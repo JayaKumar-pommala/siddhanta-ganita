@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "siddhanta-ganita"
+version = "1.0.0"
+description = "Native Sanskrit-source-based astronomical mathematics for ICRE"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+siddhanta-ganita = "siddhanta_ganita.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["siddhanta_ganita*"]
