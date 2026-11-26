@@ -1,6 +1,6 @@
 # Siddhanta Ganita — सिद्धान्त गणित
 
-**v1 · 1.0.0** | Sanskrit-source-based native astronomical mathematics for ICRE.
+**v1 · 1.0.0** | Sanskrit-source-based native astronomical mathematics.
 
 This repository reconstructs the 3438-radius ज्या system, धनुः–ज्या–शर geometry, प्राण–कला rotation and classical interpolation from the सूर्यसिद्धान्तः and आर्यभटीयम्. It contains the relevant original Sanskrit verses, independent textual profiles, explicit derivations, runnable Python and separate numerical validation.
 
@@ -10,7 +10,12 @@ This repository reconstructs the 3438-radius ज्या system, धनुः�
 
 | Document | Contents |
 |---|---|
-| [Complete Sanskrit research dossier](research/SANSKRIT_TRIGONOMETRY_ICRE.md) | All relevant verses, witness registry, decoding, mathematical derivations, all tables, ICRE architecture and research boundaries |
+| [In-depth research index](research/RESEARCH_INDEX.md) | Topic chapters, glossary, proofs, native algorithms, worked examples and all 15 illustrations |
+| [Complete Sanskrit verse anthology](research/SANSKRIT_VERSES.md) | **102 individual root verses**, Devanagari, independent English translation, detailed meaning, selected पदच्छेद, phrase glosses, working अन्वय or procedure, examples, formulas, commentary extracts and variants |
+| [Expanded astronomical mathematics](research/ASTRONOMICAL_MATHEMATICS.md) | Eight native domain kernels, worked examples and remaining gates |
+| [Complete Sanskrit research dossier](research/SANSKRIT_TRIGONOMETRY.md) | All relevant verses, witness registry, decoding, mathematical derivations, all tables and research boundaries |
+| [Manuscript collation supplement](research/collation/MANUSCRIPT_COLLATION.md) | Open Sanskrit witness registry, printed-page checks, manuscript access gaps and numerical variants |
+| [Expanded mathematical research scope](research/collation/EXPANDED_RESEARCH_SCOPE.md) | Historical witnesses, spherical geometry, astronomical applications and evidence rules |
 | [Formula register](docs/FORMULAS.md) | Consolidated equations for angle, time, geometry, recurrence, interpolation, inverse and declination |
 | [Python API](docs/API.md) | Functions, contracts, units, inputs, outputs and integration examples |
 | [Changelog](CHANGELOG.md) | Initial public release and pre-release corrections |
@@ -20,12 +25,13 @@ This repository reconstructs the 3438-radius ज्या system, धनुः�
 Python 3.9+; no third-party runtime dependencies. Run from the extracted repo root (installation optional).
 
 ```sh
-python -m siddhanta_ganita jya 24 --degrees
-python -m siddhanta_ganita inverse 1397
-python -m siddhanta_ganita declination 90 --degrees
-python -m siddhanta_ganita seconds 3438 --day-seconds 86400
+python -m src jya 24 --degrees
+python -m src inverse 1397
+python -m src declination 90 --degrees
+python -m src seconds 3438 --day-seconds 86400
 python -m unittest discover -s tests -v
 python -m validation.compare
+python tools/check_documentation_examples.py
 ```
 
 Expected first four exact results: 1397 scaled ordinate, 1440 kala, 1440 kala, 13752 seconds. For optional installation use `python -m pip install .` (build tooling may need to be installed). Core computations use Fraction, with Decimal for separate square-root geometry. No modern sine or ephemeris in the production path.
@@ -47,7 +53,7 @@ Expected first four exact results: 1397 scaled ordinate, 1440 kala, 1440 kala, 1
 | Time degrees | P/60 |
 | Seconds | P × day_seconds / 21600 |
 
-The [full formula register](docs/FORMULAS.md) gives every formula and its textual or derived status. Modern radians and modern sine are used for explanation and comparison, not as claims of verbatim Sanskrit definitions.
+The [full formula register](docs/FORMULAS.md) gives every formula and its textual or derived status. Modern radians, modern sine and other modern concepts are for separate reference or independent validation only; they do not define or interpret the native framework.
 
 ![Radius 3438](assets/images/trijya-3438.png)
 
@@ -85,13 +91,11 @@ The [full formula register](docs/FORMULAS.md) gives every formula and its textua
 
 The same ledger is available as [CSV](data/jya_ledger.csv). See [all geometric and recurrence nodes](data/reconstruction.csv), [annotation discrepancies](data/numeric_discrepancies.csv), [witness registry](data/witness_registry.json), and [validation report](data/validation_report.json).
 
-## Time and ICRE
+## Time and angular rotation
 
 ![Prana and Kala](assets/images/prana-kala.png)
 
-![ICRE architecture](assets/images/icre-architecture.png)
-
-ICRE Core owns calendar, site/time, sunrise and Lagna policies; Astro owns positional mathematics; Jyotisha owns source-specific procedures. ICRE PT stays independent. Swiss, Dṛk and modern math are independent validation only. The library is not yet merged into ICRE.
+The time conversion uses an explicit day-length model. Swiss, Dṛk and modern mathematics are independent validation only.
 
 ## Validation
 
@@ -100,16 +104,48 @@ The local test suite checks both SS and AB profiles across all 5,401 integer pos
 ## Repository layout
 
 ```text
-siddhanta_ganita/  documented native Python modules and CLI
+src/  documented native Python modules and CLI
 tests/             native unittest suite
 validation/        independent modern numerical comparison
 data/              CSV and JSON numerical/source ledgers
 docs/              complete formula and API registers
 research/          Sanskrit dossier
-assets/images/     five technical diagrams
+assets/images/     four original PNGs and 11 reproducible SVGs
+tools/             diagram generator and documentation arithmetic checks
 .github/workflows/ continuous integration configuration
 ```
 
 ## Evidence and publication status
 
-Original Sanskrit root text and Sanskrit traditional commentary are the textual authorities. Modern mathematical expressions, code and comparisons are explicitly labelled as derived, engineering or validation evidence. Alternative witnesses are not silently reconciled. Diagrams are mathematical illustrations, not manuscript facsimiles. Manuscript-level collation, actual ICRE integration, live GitHub rendering and CI execution on GitHub remain unverified. A repository license has not been selected; no new license grant is implied by this package. Respect the terms of third-party electronic texts.
+Original Sanskrit root texts are primary evidence. Sanskrit commentaries composed before 1500 CE are eligible supplementary evidence; those composed after 1600 CE are reference only. The interval 1500–1600 CE (including both boundary years) and uncertain composition dates remain unclassified and are not used to establish rules pending clarification. Composition date, manuscript copy date and publication date are distinct. Modern mathematical expressions, code and comparisons are explicitly labelled as derived, engineering or validation evidence. Alternative witnesses are not silently reconciled. Diagrams are mathematical illustrations, not manuscript facsimiles. Manuscript-level collation, live GitHub rendering and CI execution on GitHub remain unverified. A repository license has not been selected; no new license grant is implied by this package. Respect the terms of third-party electronic texts.
+
+### Expanded commentary collation
+
+See the [chronological registry](research/collation/commentary_chronology.csv), [34-locus coverage](research/collation/passage_coverage.csv), [apparatus variants](research/collation/apparatus_variants.csv) and [expanded collation report](research/collation/MANUSCRIPT_COLLATION.md). The 119 value is corroborated by early Sanskrit commentary; 117 remains an unresolved printed discrepancy. Direct folio collation remains open.
+
+### Further early-commentary audit
+
+See [the latest printed-witness audit](research/collation/PRE1500_PRINTED_WITNESS_AUDIT.md). Selected Sanskrit pages of परमेश्वर’s भटदीपिका were visually verified, including the 119 reading and recurrence. All eight AB loci now have at least partial printed early-commentary evidence. SS early-commentary acquisition and direct folio collation remain outstanding.
+
+### Expanded Siddhanta Ganita research scope
+
+The original 34 trigonometric and time-related loci remain the fixed v1 baseline, not the limit of the research. The expanded program covers गोलगणित, कालगणना, क्रान्ति, अक्षांश, छायागणित, उदयास्त, ग्रहणगणित, ग्रहगणित, यन्त्र and छेद्यक alongside the existing geometry and trigonometry. The 1395 CE चण्डेश्वर and 1402 CE मदनपाल manuscript copies (catalogue dates) are included as priority research witnesses; no direct readings are claimed. See [scope and evidence policy](research/collation/EXPANDED_RESEARCH_SCOPE.md) and [topic inventory](research/collation/expanded_research_inventory.csv). Baseline coverage is unchanged; 18 manuscript records and 25 commentary candidates are registered. Native Python and numerical tables are unchanged.
+
+
+## Expanded mathematical astronomy milestones
+
+The original trigonometric baseline is preserved. The [consolidated Sanskrit anthology](research/SANSKRIT_VERSES.md) now contains 102 distinct root-text loci (34 baseline and 68 expanded/contextual) with individual translations, explanations and native formulas or application notes. The [expanded Sanskrit mathematical astronomy supplement](research/ASTRONOMICAL_MATHEMATICS.md) covers eight additional domains with bounded executable kernels in `src/astronomy_math.py`. See [API supplement](docs/ASTRONOMICAL_API.md) and [milestone ledger](data/milestone_status.csv).
+
+Modern terminology, units, formulas and astronomical models are for comparison or independent validation only. Original Sanskrit definitions and procedures govern the native framework. Pre-1500 commentaries are eligible supplementary evidence; later than 1600 are reference only; intervening/uncertain dates remain held.
+
+The [machine-readable verse inventory](data/verse_inventory.csv) and [corpus summary](data/corpus_summary.json) track new electronic quotations separately from the original 34-locus historical collation ledger. The 68 expanded loci include 48 previously quoted and 20 newly retrieved context verses; six incomplete loci have their remaining halves included. The alternative electronic ending for SS 13.23 is explicitly recorded. The four existing mathematical diagrams remain embedded.
+
+The new milestone work does not close the full early-commentary or manuscript-collation gates. The 1957 परमेश्वर edition has been located publicly; its OCR is readable only in fragments, and the scanned images could not be retrieved. No new handwritten folio is claimed.
+
+[Milestone validation report](data/milestone_validation.json).
+
+[Consolidated documentation validation report](data/documentation_validation.json).
+
+## Expanded verse-by-verse research
+
+The [research index](research/RESEARCH_INDEX.md) links the 11 mathematical subject chapters, [terminology](research/SANSKRIT_TERMINOLOGY.md), [proofs](research/MATHEMATICAL_PROOFS.md), [native algorithms](research/NATIVE_ALGORITHMS.md) and [worked examples](research/NUMERICAL_EXAMPLES.md). The 102-locus anthology now has selected technical compound segmentation, word/phrase meanings, working prose or procedural explanations, locus-specific reasoning, evidence notes and figure links. These are draft editorial study aids, not independent manuscript readings or a critical grammatical edition. The original native Python algorithms remain unchanged.

@@ -8,10 +8,10 @@ No external ephemeris or observed astronomical positions are tested.
 """
 import math
 import json
-from siddhanta_ganita import R, STEP, QUADRANT, jya
-from siddhanta_ganita.profiles import SS_JYA
-from siddhanta_ganita.geometry import geometric_table
-from siddhanta_ganita.recurrence import recurrence_exact
+from src import R, STEP, QUADRANT, jya
+from src.profiles import SS_JYA
+from src.geometry import geometric_table
+from src.recurrence import recurrence_exact
 
 
 def report():

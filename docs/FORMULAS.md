@@ -1,6 +1,6 @@
 # Formula register — सिद्धान्त गणित v1
 
-Complete derivations, original Sanskrit verses, numerical ledgers and source witnesses: [Sanskrit dossier](../research/SANSKRIT_TRIGONOMETRY_ICRE.md). This register consolidates the equations used in the dossier and package; it does not claim modern symbolic notation is quoted verbatim in Sanskrit.
+Complete derivations, original Sanskrit verses, numerical ledgers and source witnesses: [102-locus Sanskrit anthology](../research/SANSKRIT_VERSES.md), [Sanskrit dossier](../research/SANSKRIT_TRIGONOMETRY.md). This register consolidates the equations used in the dossier and package; it does not claim modern symbolic notation is quoted verbatim in Sanskrit.
 
 **Notation:** A, λ, δ in कला unless specified; n = table index; R = 3438; J = ज्या, K = कोटिज्या, V = उत्क्रमज्या / sagitta. P = प्राण, T = chosen day duration in seconds. θ in radians only for continuous geometry equations. Distinguish full central bow angle 2θ from tabular argument θ.
 
@@ -37,9 +37,9 @@ Complete derivations, original Sanskrit verses, numerical ledgers and source wit
 | Circumference approximation | C/D = ((104×8)+62000)/20000 = 3.1416 | AB 2.10 |
 | Radius from circumference | R = C/(2π); C=21600 ⇒ R≈3438 | Derived |
 | π implied by rounded radius | π≈21600/(2×3438) | Derived |
-| Modern radian equivalent | 21600/(2π)≈3437.74677 कला | Validation/derived |
+| Modern radian equivalent | 21600/(2π)≈3437.74677 कला | Separate reference only |
 | Full chord | AB = 2J | Geometry |
-| Bow arc length | L = 2Rθ | Continuous geometry |
+| Bow arc length | L = 2Rθ | Separate continuous-geometry comparison |
 | Right triangle | J² + K² = R² | AB 2.17 |
 | Sagitta | V = R − K | Derived |
 | Complementary sagittas | V and 2R−V | AB 2.17 |
@@ -104,9 +104,59 @@ Example: J(1440)=1315+90(1520−1315)/225=1397. Inverse returns 1440. At λ=1800
 
 ## Complete tables
 
-- [25-row canonical ledger including zero, all differences, complementary and versed sines, modern reference and residual](../research/SANSKRIT_TRIGONOMETRY_ICRE.md#6-complete-numerical-ledger) · [CSV](../data/jya_ledger.csv)
+- [25-row canonical ledger including zero, all differences, complementary and versed sines, modern reference and residual](../research/SANSKRIT_TRIGONOMETRY.md#6-complete-numerical-ledger) · [CSV](../data/jya_ledger.csv)
 - [All recurrence and geometry reconstruction nodes](../data/reconstruction.csv)
 - [Sanskrit numerical discrepancies](../data/numeric_discrepancies.csv)
 - [Validation results](../data/validation_report.json)
 
-![ICRE architecture](../assets/images/icre-architecture.png)
+
+## Expanded mathematical astronomy — native formula register
+
+Original Sanskrit, independent working translations, detailed explanations and witness qualifications: [ASTRONOMICAL_MATHEMATICS.md](../research/ASTRONOMICAL_MATHEMATICS.md). T = text rule; D = composition or derivation; E = engineering convention. The formulas below are arithmetic transcription of the cited procedures, not modern replacements. R=3438, J=ज्या, K=कोटिज्या, V=उत्क्रमज्या.
+
+| Rule | Native arithmetic | Locus / status |
+|---|---|---|
+| Shadow hypotenuse | H=√(g²+s²) | SS 3.8 T |
+| Equinoctial अक्षज्या | Rs/H | SS 3.13–14 T |
+| Equinoctial लम्बज्या | Rg/H | SS 3.13–14 T |
+| Noon shadow / hypotenuse | gJ(z)/K(z), gR/K(z), z=φ−δ in signed convention | SS 3.20–22 T/E |
+| Day-circle radius | H=R−V(δ) | SS 2.60 T |
+| क्षितिज्या | X=J(δ)B/12 | SS 2.61 T |
+| चर | C=J⁻¹(RX/H) | SS 2.61–62 T |
+| Day and night | A/2+2C, A/2−2C | SS 2.62–63 T/E |
+| Local rising durations | e−c, reverse(e+c), then reverse first six | SS 3.44–45 T; received profile e=(1670,1795,1935) |
+| Rising fraction | (remaining time / sign duration)×1800 कला | SS 3.46–48 T |
+| Visibility threshold | abs(lagna interval in प्राण)/60 vs stated कालांश | SS 9.5–9 T; equality E |
+| ग्रास | min(a,max(0,(a+b)/2−abs(x))) | SS 4.10–11 T/E |
+| स्थित्यर्ध / विमर्दार्ध | 60√(((a±b)/2)²−x²)/v, when radicand nonnegative | SS 4.12–13 T |
+| अवनति | Xv/(15R), X/70, 49X/R, separately | SS 5.10–11 T |
+| Terrestrial cycle days | 1582237828−4320000=1577917828 | SS 1.34,39 T/D |
+| Mean motion | (origin+21600*d*N/B) modulo 21600 | SS 1.53–54 T/E |
+| Variable periphery | e+(o−e)abs(J)/R | SS 2.38 T |
+| मान्द magnitude | J⁻¹(abs(J)*periphery/360) | SS 2.39 T |
+| Calibrated water vessel | 60 sinkings = one अहोरात्र; 1 sinking = 1 नाडी | SS 13.23 T/D |
+| Drawing circle radii | 49, (a+b)*scale/2, a*scale/2 | SS 6.2–3 T/E |
+| Three-point path | intersect two perpendicular bisectors via squared-distance differences | SS 6.14–16 D |
+
+The completed kernel boundaries and open work are listed in the [milestone ledger](../data/milestone_status.csv).
+
+
+## Additional contextual rules (not implemented by this supplement)
+
+| Rule | Native arithmetic or scope | Verse |
+|---|---|---|
+| Lunar months | 57753336−4320000=53433336 | [SS 1.35](../research/SANSKRIT_VERSES.md#ss-1-35) |
+| Solar months | 12×4320000=51840000 | [SS 1.39](../research/SANSKRIT_VERSES.md#ss-1-39) |
+| Intercalary month count | 53433336−51840000=1593336 | [SS 1.35, 1.38](../research/SANSKRIT_VERSES.md#ss-1-38) |
+| Lunar day count | 30×53433336=1603000080 | [SS 1.37](../research/SANSKRIT_VERSES.md#ss-1-37) |
+| Tithi-loss count | 1603000080−1577917828=25082252 | [SS 1.36–38](../research/SANSKRIT_VERSES.md#ss-1-36) |
+| Body-specific अहोरात्र | 21600 + motion×rising_prana/1800; inputs to be established | [SS 2.59](../research/SANSKRIT_VERSES.md#ss-2-59) |
+| Reference rising intervals | successive differences of the prescribed arcs; preceding 3.42 is required | [SS 3.43](../research/SANSKRIT_VERSES.md#ss-3-43) |
+| Equatorial duration | 30 नाडी day and 30 नाडी night | [SS 12.56](../research/SANSKRIT_VERSES.md#ss-12-56) |
+| Instrument ring construction | scale, directional offsets, star and horizon circles; construction audit required | [SS 13.3–15](../research/SANSKRIT_VERSES.md#ss-13-3) |
+
+These cycle identities and contextual rules are documented, not promoted to new software APIs. See [verse inventory](../data/verse_inventory.csv) and [milestone status](../data/milestone_status.csv).
+
+## Expanded research and proofs
+
+See the [research index](../research/RESEARCH_INDEX.md), [mathematical proof register](../research/MATHEMATICAL_PROOFS.md), [checked examples](../research/NUMERICAL_EXAMPLES.md) and [algorithm register](../research/NATIVE_ALGORITHMS.md). The fixed वलन radius of 49 अङ्गुल in `projection_circles` is not rescaled; the scale applies only to the two apparent-diameter-derived radii.

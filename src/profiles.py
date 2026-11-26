@@ -4,7 +4,7 @@ SS 2.17–22 gives direct क्रमज्या values; SS 2.23–27 gives �
 AB Gītikāpāda 12 (AB1/AB2C numbering) gives 24 first differences. The
 zero entry is a mathematical boundary, not an additional quoted numeral.
 The canonical integers are never regenerated from modern trig or from
-the drifting SS recurrence. See research/SANSKRIT_TRIGONOMETRY_ICRE.md.
+the drifting SS recurrence. See research/SANSKRIT_TRIGONOMETRY.md.
 """
 from dataclasses import dataclass
 from .units import R

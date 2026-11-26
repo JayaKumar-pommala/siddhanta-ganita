@@ -1,6 +1,6 @@
 """Dependency-free CLI for reproducible native calculations.
 
-Run `python -m siddhanta_ganita --help` from the repository root. Values
+Run `python -m src --help` from the repository root. Values
 are passed as exact decimal/rational strings. Results include exact
 fractions and a display decimal; the display is not a rounding policy.
 The SS declination operation always uses SS, regardless of other profiles.

@@ -5,7 +5,7 @@ SS 1.11–12 defines 6 prāṇa per विनाडी, 60 विनाडी pe
 SS 9.5 converts a specified rising-time interval into कालांश by /60.
 A time duration and angular increment remain dimensionally distinct.
 UTC, UT1, TT, ΔT, time zones and observer-dependent rising times are
-outside this module; they belong to ICRE Core's explicit time boundary.
+outside this module; they belong to an explicit time-mapping boundary.
 """
 from .units import rational, Number, PRANA_PER_DAY
 

@@ -7,13 +7,13 @@ not physical accuracy. Modern numerical comparison is a separate script.
 import unittest
 from fractions import Fraction as F
 from decimal import Decimal
-from siddhanta_ganita import *
-from siddhanta_ganita.profiles import SS_JYA, SS_VERSED, AB_DIFF, AB_JYA
-from siddhanta_ganita.numerals import AB_WORDS, decode_ab_word
-from siddhanta_ganita.jya import quadrant_versed_lookup
-from siddhanta_ganita.prana import seconds_to_prana, prana_to_time_degrees, rotation_kala_to_sidereal_prana
-from siddhanta_ganita.recurrence import recurrence_exact
-from siddhanta_ganita.geometry import geometric_table, jya_from_sagitta, sagitta_from_jya, half_angle_jya, rotate_components
+from src import *
+from src.profiles import SS_JYA, SS_VERSED, AB_DIFF, AB_JYA
+from src.numerals import AB_WORDS, decode_ab_word
+from src.jya import quadrant_versed_lookup
+from src.prana import seconds_to_prana, prana_to_time_degrees, rotation_kala_to_sidereal_prana
+from src.recurrence import recurrence_exact
+from src.geometry import geometric_table, jya_from_sagitta, sagitta_from_jya, half_angle_jya, rotate_components
 
 
 class NativeTests(unittest.TestCase):
