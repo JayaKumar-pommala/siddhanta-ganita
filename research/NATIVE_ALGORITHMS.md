@@ -114,3 +114,68 @@ The calibrated count of sinkings is returned as नाडी; physical water flo
 ## Cross-domain and publication gates
 
 The code modules above have bounded unit contracts. Root-text coverage, direct handwritten witness verification, early commentary corroboration, algorithmic verification and a complete-domain milestone are independent acceptance gates. The [milestone ledger](../data/milestone_status.csv) retains partial/full-domain status; the expanded documentation is not a claim that all outstanding astronomical procedures are implemented. See [the checked numerical examples](NUMERICAL_EXAMPLES.md) and [`tests/`](../tests/).
+
+## General mathematics — integrated algorithm families through Cycle 09
+
+The executable contracts, input restrictions and exact/approximate distinctions are in the individual topic chapters and actual code. No new algorithms are inferred merely from a source title.
+
+| Subject | Integrated code |
+|---|---|
+| [MEASUREMENT_SYSTEMS](MEASUREMENT_SYSTEMS.md) | [units](../src/units.py) · [lilavati_root_and_remainder](../src/lilavati_root_and_remainder.py) · [lilavati_progression_and_solids](../src/lilavati_progression_and_solids.py) |
+| [ARITHMETIC](ARITHMETIC.md) | [arithmetic](../src/arithmetic.py) · [lilavati_arithmetic](../src/lilavati_arithmetic.py) · [lilavati_procedures](../src/lilavati_procedures.py) · [lilavati_triangle_constructions](../src/lilavati_triangle_constructions.py) |
+| [ROOT_EXTRACTION](ROOT_EXTRACTION.md) | [roots](../src/roots.py) · [lilavati_arithmetic](../src/lilavati_arithmetic.py) · [lilavati_triangle_constructions](../src/lilavati_triangle_constructions.py) |
+| [FRACTIONS](FRACTIONS.md) | [arithmetic](../src/arithmetic.py) · [lilavati_arithmetic](../src/lilavati_arithmetic.py) |
+| [ZERO_OPERATIONS](ZERO_OPERATIONS.md) | Textual only; no unrestricted zero division |
+| [ALGEBRA](ALGEBRA.md) | [algebra](../src/algebra.py) · [lilavati_procedures](../src/lilavati_procedures.py) · [lilavati_square_constructions](../src/lilavati_square_constructions.py) · [lilavati_root_and_remainder](../src/lilavati_root_and_remainder.py) |
+| [PROPORTIONAL_MATHEMATICS](PROPORTIONAL_MATHEMATICS.md) | [algebra](../src/algebra.py) · [lilavati_procedures](../src/lilavati_procedures.py) · [lilavati_proportion_and_geometry](../src/lilavati_proportion_and_geometry.py) · [lilavati_root_and_remainder](../src/lilavati_root_and_remainder.py) |
+| [MIXTURE_MATHEMATICS](MIXTURE_MATHEMATICS.md) | [lilavati_procedures](../src/lilavati_procedures.py) · [lilavati_proportion_and_geometry](../src/lilavati_proportion_and_geometry.py) · [lilavati_mixtures_and_constructions](../src/lilavati_mixtures_and_constructions.py) |
+| [COMBINATORICS](COMBINATORICS.md) | [combinatorics](../src/combinatorics.py) · [lilavati_series_and_circle](../src/lilavati_series_and_circle.py) |
+| [SERIES](SERIES.md) | [series](../src/series.py) · [lilavati_math](../src/lilavati_math.py) · [lilavati_series_and_circle](../src/lilavati_series_and_circle.py) · [lilavati_progression_and_solids](../src/lilavati_progression_and_solids.py) |
+| [PROSODY_MATHEMATICS](PROSODY_MATHEMATICS.md) | [prosody](../src/prosody.py) · [lilavati_series_and_circle](../src/lilavati_series_and_circle.py) · [lilavati_progression_and_solids](../src/lilavati_progression_and_solids.py) |
+| [PLANE_GEOMETRY](PLANE_GEOMETRY.md) | [plane_geometry](../src/plane_geometry.py) · [lilavati_procedures](../src/lilavati_procedures.py) · [lilavati_triangle_constructions](../src/lilavati_triangle_constructions.py) · [lilavati_proportion_and_geometry](../src/lilavati_proportion_and_geometry.py) · [lilavati_mixtures_and_constructions](../src/lilavati_mixtures_and_constructions.py) · [lilavati_progression_and_solids](../src/lilavati_progression_and_solids.py) |
+| [CIRCULAR_GEOMETRY](CIRCULAR_GEOMETRY.md) | [geometry](../src/geometry.py) · [lilavati_math](../src/lilavati_math.py) · [lilavati_procedures](../src/lilavati_procedures.py) · [lilavati_series_and_circle](../src/lilavati_series_and_circle.py) · [lilavati_mixtures_and_constructions](../src/lilavati_mixtures_and_constructions.py) |
+| [SOLID_GEOMETRY](SOLID_GEOMETRY.md) | [lilavati_math](../src/lilavati_math.py) · [lilavati_procedures](../src/lilavati_procedures.py) · [lilavati_series_and_circle](../src/lilavati_series_and_circle.py) · [lilavati_progression_and_solids](../src/lilavati_progression_and_solids.py) |
+| [SHADOW_MATHEMATICS](SHADOW_MATHEMATICS.md) | [lilavati_procedures](../src/lilavati_procedures.py) · [lilavati_two_shadow](../src/lilavati_two_shadow.py) |
+| [KUTTAKA](KUTTAKA.md) | [kuttaka](../src/kuttaka.py) · [lilavati_kuttaka_variants](../src/lilavati_kuttaka_variants.py) · [lilavati_root_and_remainder](../src/lilavati_root_and_remainder.py) |
+
+[Formula conditions](../docs/LILAVATI_CYCLE_FORMULAS.md) · [Callable register](../docs/IMPLEMENTATION_REGISTER.md) · [Separate derived prime experiment](NUMBER_THEORY.md).
+
+
+## Cycle 13 integration — working mathematical evidence
+
+All 272 numbered slots now have working reviews. This is not a complete critical edition or all-example audit.
+
+## Cycles 10–12: verified accessible procedures
+
+| Loci | Native arithmetic realization | Conditions and implementation |
+|---|---|---|
+| 151–152 | x=(D−h²/D)/2 | Equal paths, D>h>0; `equal_path_meeting` |
+| 153–155 | k=(b²/d−d)/2, c=(b²/d+d)/2 | 0<d<b; `leg_and_hypotenuse_difference` |
+| 156–157 | r=hb/(b+2h) | Positive height and horizontal length; `equal_journey_rise` |
+| 158–160 | Auxiliary square 2c²−s² or 2c²−d²; halve sum/difference | Positive legs, rational auxiliary root for this API; `legs_from_hypotenuse` |
+| 161–162 | h=ab/(a+b); segments aL/(a+b), bL/(a+b) | Uprights on level ground; `crossed_cords` |
+| 163–164 | longest side < sum of other sides | Positive lengths; `admissible_straight_sides` |
+| 165–168 | p=(b²+l²−r²)/(2b), q=b−p, h²=l²−p², A=bh/2 | Signed segments; `field_triangle` |
+| 169–170 | √[s(s−a)(s−b)(s−c)] (triangle); √∏(s−side) (four sides) | Three sides exact; four sides labelled अस्फुट in general; `side_product_area` |
+| 172–174 | e²=4a²−d²; A=de/2 | Equal sides and 0<d<2a; `equal_side_diagonals` |
+| 173–175 | A=h(b+t)/2 | Parallel sides and common perpendicular; `equal_height_area` |
+| 223–226 | Mean thickness × length × cuts /576; width × thickness × cuts /576 | Inputs angula; outputs square hasta; `longitudinal_saw_area`, `transverse_saw_area` |
+| 227–231 | h=C/k, Q=(C/6)²h; wall multipliers 2,4,4/3 | Source-specific heap estimate, not general volume; `grain_heap_estimate` |
+| 237–238 | D=s(H−g)/g | Level ground and H>g>0; `lamp_ground_distance` |
+
+Sources: [Cycle 10](lilavati/LILAVATI_CYCLE_10.md), [Cycle 11](lilavati/LILAVATI_CYCLE_11.md), [Cycle 12](lilavati/LILAVATI_CYCLE_12.md). Historical evidence remains partial; the enhanced scheduled commentary output is not present in this build.
+
+## Cycle 10 — native geometry algorithms
+
+| Locus | Original or supplementary procedure | Formula / scope | Callable |
+|---|---|---|---|
+| 151–152 | स्तम्भ–अहिबिलान्तर | x=(D−h²/D)/2; c=D−x; D>h>0 | `equal_path_meeting` |
+| 153–155 | कोटिकर्णान्तर; पद्म | k=(b²/d−d)/2, c=(b²/d+d)/2; 0<d<b | `leg_and_hypotenuse_difference` |
+| 156–157 | उड्डीनमान | r=hb/(b+2h); c=h+b−r; h,b>0 | `equal_journey_rise` |
+| 158–160 | भुजकोटियोग/अन्तर | auxiliary root of 2c²−v², sum/difference halving; positive rational legs | `legs_from_hypotenuse` |
+| 161–162 | अन्योन्यमूलाग्रगसूत्र | h=ab/(a+b); x=aL/(a+b), y=bL/(a+b) | `crossed_cords` |
+| 163 | अक्षेत्र | 2 max(sides)<sum(sides); positive straight sides | `admissible_straight_sides` |
+| PCL प.53, not root | अर्धयोग | legs=S/2±√(c²/2−S²/4); positive rational legs | `pcl_half_sum_legs` |
+| PCL प.50–51 | आसन्नमूल supplements | text and variants inspected, operation unresolved | None (hold) |
+
+[Detailed evidence](lilavati/LILAVATI_CYCLE_10.md).

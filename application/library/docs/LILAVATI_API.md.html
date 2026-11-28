@@ -1,0 +1,137 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>लीलावती — additional API</title><link rel="stylesheet" href="/application/style.css"></head><body class="reader"><nav class="readerbar"><a href="/">← Research workbench</a><a href="/docs/LILAVATI_API.md">Original Markdown</a></nav><article><h1 id="ललवत-additional-api">लीलावती — additional API</h1>
+<p>All new functions accept exact rational inputs except integer counts. See <a href="/application/library/research/LILAVATI_STUDY.md.html">root passages and examples</a> and <a href="/src/lilavati_procedures.py">documented implementation</a>.</p>
+<table>
+<thead>
+<tr>
+<th>Procedure</th>
+<th>Source group</th>
+<th>Formula</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>square_shift</code></td>
+<td><a href="/application/library/research/LILAVATI_STUDY.md.html#lil-study-parikarma-9">parikarma 9</a></td>
+<td><code>(u+v)^2=u^2+2uv+v^2; n²=(n−e)(n+e)+e²</code></td>
+<td>297²=294×300+9=88209.</td>
+</tr>
+<tr>
+<td><code>fraction_adjust</code></td>
+<td><a href="/application/library/research/LILAVATI_STUDY.md.html#lil-study-fractions-17-18">fractions 17–18</a></td>
+<td><code>v=a/b; share=c/d; v_new=a(d+c)/(bd) with signed c</code></td>
+<td>A quarter increased by its third becomes 1/3; then increased by its half becomes 1/2.</td>
+</tr>
+<tr>
+<td><code>reverse_operations</code></td>
+<td><a href="/application/library/research/LILAVATI_STUDY.md.html#lil-study-reverse-23-24">reverse 23–24</a></td>
+<td><code>v←v−a, v+a, v/a, va, √v, v² or v/(1+c/d), according to the forward operation</code></td>
+<td>Forward 5×3+2=17; square gives 289. Reverse 289→17→15→5.</td>
+</tr>
+<tr>
+<td><code>ishta_scale</code></td>
+<td><a href="/application/library/research/LILAVATI_STUDY.md.html#lil-study-ishta-25">ishta 25</a></td>
+<td><code>x=x0 y/y0</code></td>
+<td>Trial 6 yields 15; observed 35 gives 6×35/15=14.</td>
+</tr>
+<tr>
+<td><code>square_difference_pair</code></td>
+<td><a href="/application/library/research/LILAVATI_STUDY.md.html#lil-study-sankramana-26">sankramana 26</a></td>
+<td><code>s=(a²−b²)/d; a=(s+d)/2; b=(s−d)/2</code></td>
+<td>Original numerical example: difference 8, square difference 400 → sum 50 → 29 and 21.</td>
+</tr>
+<tr>
+<td><code>root_quantity_solutions</code></td>
+<td><a href="/application/library/research/LILAVATI_STUDY.md.html#lil-study-mulagunaka-31">mulagunaka 31</a></td>
+<td><code>u²+cu=v; (u+c/2)²=v+c²/4; x=u²</code></td>
+<td>The adjacent example gives x+9√x=1240. Add (9/2)² to get 5041/4; its root is 71/2. Subtract 9/2 to get 31; x=961.</td>
+</tr>
+<tr>
+<td><code>inverse_proportion</code></td>
+<td><a href="/application/library/research/LILAVATI_STUDY.md.html#lil-study-proportion-33">proportion 33</a></td>
+<td><code>f_new=f×i/p; inverse f_new=f×p/i</code></td>
+<td>Reference 7 measures gives 100 units; inverse with measure 5 gives 140 units.</td>
+</tr>
+<tr>
+<td><code>inverse_proportion</code></td>
+<td><a href="/application/library/research/LILAVATI_STUDY.md.html#lil-study-proportion-34">proportion 34</a></td>
+<td><code>p f=i f_new</code></td>
+<td>100 containers of capacity 7 hold the same quantity as 140 of capacity 5 (700 units).</td>
+</tr>
+<tr>
+<td><code>compound_proportion</code></td>
+<td><a href="/application/library/research/LILAVATI_STUDY.md.html#lil-study-proportion-35">proportion 35</a></td>
+<td><code>f_new=f×Π(i/p)direct×Π(p/i)inverse</code></td>
+<td>The adjacent example: 5 interest units on 100 for one month; on 16 for twelve months gives 5×16/100×12=48/5. This is a proportional, not compound-interest, example.</td>
+</tr>
+<tr>
+<td><code>allocate_proportion</code></td>
+<td><a href="/application/library/research/LILAVATI_STUDY.md.html#lil-study-mishra-unnumbered-after-36">mishra unnumbered-after-36</a></td>
+<td><code>s_i=T w_i/Σw</code></td>
+<td>Original example contributions 51, 68, 85 and total 300 give 75, 100, 125; gains are 24, 32, 40.</td>
+</tr>
+<tr>
+<td><code>filling_time</code></td>
+<td><a href="/application/library/research/LILAVATI_STUDY.md.html#lil-study-mishra-40">mishra 40</a></td>
+<td><code>T=1/(Σ1/t_i)</code></td>
+<td>Rates 1,2,3,6 vessels per day sum to 12; combined time 1/12 day.</td>
+</tr>
+<tr>
+<td><code>alloy_ratio; allocate_proportion</code></td>
+<td><a href="/application/library/research/LILAVATI_STUDY.md.html#lil-study-suvarna-46">suvarna 46</a></td>
+<td><code>w_low:w_high=(high−target):(target−low)</code></td>
+<td>Grades 10,16 with target 12 give 4:2; for total 30 choose 20 and 10. Weighted grade=(200+160)/30=12.</td>
+</tr>
+<tr>
+<td><code>accumulated_sums</code></td>
+<td><a href="/application/library/research/LILAVATI_STUDY.md.html#lil-study-shredhi-50">shredhi 50</a></td>
+<td><code>S=n(n+1)/2; A=S(n+2)/3</code></td>
+<td>n=9 gives S=45 and A=165. A(n)−A(n−1)=S(n).</td>
+</tr>
+<tr>
+<td><code>right_triangle</code></td>
+<td><a href="/application/library/research/LILAVATI_STUDY.md.html#lil-study-kshetra-7">kshetra 7</a></td>
+<td><code>(2pq)²+(p²−q²)²=(p²+q²)²</code></td>
+<td>p=3, q=2 gives sides 12,5,13.</td>
+</tr>
+<tr>
+<td><code>triangle_measure</code></td>
+<td><a href="/application/library/research/LILAVATI_STUDY.md.html#lil-study-kshetra-16-17">kshetra 16–17</a></td>
+<td><code>x=(b²+l²−r²)/(2b); y=b−x; h²=l²−x²; area²=b²h²/4</code></td>
+<td>Base 14, other sides 13 and 15 → segments 5 and 9, altitude 12, area 84. UoH 165–167 includes the same example.</td>
+</tr>
+<tr>
+<td><code>No general quadrilateral area API; triangle_measure for triangle only.</code></td>
+<td><a href="/application/library/research/LILAVATI_STUDY.md.html#lil-study-kshetra-18-19">kshetra 18–19</a></td>
+<td><code>Triangle: A²=s(s−a)(s−b)(s−c), derived with fourth side zero; general quadrilateral: underdetermined</code></td>
+<td>Four sides all 5: a square area 25, a rhombus with height 3 area 15. Both have identical side lengths; different diagonals and areas.</td>
+</tr>
+<tr>
+<td><code>approximate_chord</code></td>
+<td><a href="/application/library/research/LILAVATI_STUDY.md.html#lil-study-kshetra-47-arc-rule">kshetra 47 (arc rule)</a></td>
+<td><code>P=a(C−a); chord=4DP/(5C²/4−P)</code></td>
+<td>Using the adjacent example scale C=18, D=240, a=1: P=17, denominator 388, numerator 16320, result 4080/97≈42.0619. At a=9 the chord is 240.</td>
+</tr>
+<tr>
+<td><code>excavation_volume</code></td>
+<td><a href="/application/library/research/LILAVATI_STUDY.md.html#lil-study-khata-50-51">khata 50–51</a></td>
+<td><code>V=h[wl+uv+(w+u)(l+v)]/6</code></td>
+<td>Source example: top 10×12, bottom 5×6, depth 7 → 7(120+30+270)/6=490. Pointed 12×12, depth 9 gives 432.</td>
+</tr>
+<tr>
+<td><code>lamp_shadow</code></td>
+<td><a href="/application/library/research/LILAVATI_STUDY.md.html#lil-study-chaya-unnumbered-before-59">chaya unnumbered-before-59</a></td>
+<td><code>s=h d/(H−h)</code></td>
+<td>Gnomon height 1, lamp height 7/2, separation 3: s=6/5 in the same unit.</td>
+</tr>
+<tr>
+<td><code>lamp_height</code></td>
+<td><a href="/application/library/research/LILAVATI_STUDY.md.html#lil-study-chaya-59">chaya 59</a></td>
+<td><code>H=h+h d/s</code></td>
+<td>h=1, d=3, s=6/5 → H=7/2.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="additional-implemented-cycles">Additional implemented cycles</h2>
+<p><a href="/application/library/docs/LILAVATI_CYCLE_FORMULAS.md.html">All cycle formulas and native implementations</a> · <a href="/application/library/docs/IMPLEMENTATION_REGISTER.md.html">Public callable register</a> · <a href="/application/library/docs/VALIDATION.md.html">Tests and validation</a>.</p>
+</article></body></html>

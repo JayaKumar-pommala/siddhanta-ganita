@@ -242,11 +242,8 @@ def manda_magnitude(anomaly, even_periphery, odd_periphery):
     interpolate from even endpoint to odd endpoint. The inverse ज्या
     yields the arc in कला. Sign, sequence and epoch are separate tasks.
     """
-    e,o=map(rational,(even_periphery,odd_periphery))
-    if not (0<=e<=360 and 0<=o<=360):
-        raise ValueError('periphery outside [0,360]')
     j=abs(jya(anomaly))
-    p=e+(o-e)*j/R
+    p=manda_periphery(anomaly,even_periphery,odd_periphery)
     return inverse_jya(j*p/360)
 
 
@@ -345,3 +342,43 @@ def three_point_circle(points):
         raise ValueError('collinear or coincident points')
     cx,cy=(E*D-B*F)/det,(A*F-E*C)/det
     return cx,cy,(cx-x)**2+(cy-y)**2
+
+
+def ksitijya(declination, equinoctial_shadow):
+    """SS 2.61: signed क्षितिज्या from a 12-unit equinoctial shadow."""
+    d,b=map(rational,(declination,equinoctial_shadow))
+    if abs(d)>QUADRANT:
+        raise ValueError('declination outside quadrant')
+    return jya(d)*b/12
+
+
+def chara_from_ksitijya(ksiti, day_radius):
+    """SS 2.61–62: चर, finite ordinary branch; no polar extrapolation."""
+    x,h=map(rational,(ksiti,day_radius))
+    if not 0<h<=R or abs(x)>h:
+        raise ValueError('outside finite चर branch')
+    return inverse_jya(R*x/h)
+
+
+def manda_periphery(anomaly, even_periphery, odd_periphery):
+    """SS 2.38: native linear periphery interpolation, in भाग."""
+    e,o=map(rational,(even_periphery,odd_periphery))
+    if not (0<=e<=360 and 0<=o<=360):
+        raise ValueError('periphery outside [0,360]')
+    return e+(o-e)*abs(jya(anomaly))/R
+
+
+def reference_rising_derived():
+    """SS 3.42b–43, using native SS table day-circle radii (2.60).
+
+    Scale J(1800i) by solstitial day radius / corresponding day radius;
+    inverse ज्या yields cumulative arcs. Subtract successive arcs. At the
+    third sign numerator and denominator radii coincide. Received rounded
+    3.44 constants are retained separately and never replaced by this result.
+    """
+    from .declination import declination_ss
+    h=day_circle(declination_ss(5400))
+    a=[Fraction(0)]
+    for l in (1800,3600,5400):
+        a.append(inverse_jya(jya(l)*h/day_circle(declination_ss(l))))
+    return tuple(a[i+1]-a[i] for i in range(3))

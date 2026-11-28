@@ -1,0 +1,33 @@
+{
+  "revision": 3,
+  "worker_records": 30,
+  "proposal_rows": 1610,
+  "distinct_partial_proposal_tasks": 1592,
+  "unmapped_rows": 0,
+  "historical_gates": 5440,
+  "status_before": {
+    "PARTIAL": 1173,
+    "BLOCKED": 112,
+    "COMPLETE": 423,
+    "N/A": 14,
+    "PENDING": 4551
+  },
+  "status_after": {
+    "PARTIAL": 2423,
+    "COMPLETE": 425,
+    "N/A": 15,
+    "BLOCKED": 109,
+    "PENDING": 3301
+  },
+  "historical_status": {
+    "PARTIAL": 2329,
+    "N/A": 14,
+    "BLOCKED": 108,
+    "PENDING": 2941,
+    "COMPLETE": 48
+  },
+  "changes": 1585,
+  "tests": "................................................................................................................................................................................\n----------------------------------------------------------------------\nRan 176 tests in 2.918s\n\nOK\n",
+  "preserved_source_and_archive_files": 101,
+  "github_push": false
+}

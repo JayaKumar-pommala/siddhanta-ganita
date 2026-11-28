@@ -1,0 +1,1758 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Implementation register — all public callables</title><link rel="stylesheet" href="/application/style.css"></head><body class="reader"><nav class="readerbar"><a href="/">← Research workbench</a><a href="/docs/IMPLEMENTATION_REGISTER.md">Original Markdown</a></nav><article><h1 id="implementation-register-all-public-callables">Implementation register — all public callables</h1>
+<p>Generated from the actual integrated source modules, with signatures, original docstrings, research context and source line links. Counts exclude private helper functions and data classes without public methods. This index is not evidence that every callable has an individual test or fully collated Sanskrit source. Source-specific contracts, approximations and editorial extensions remain as documented.</p>
+<p><a href="/application/library/docs/FORMULAS.md.html">Formula register</a> · <a href="/application/library/research/RESEARCH_INDEX.md.html">Research index</a> · <a href="/application/library/docs/VALIDATION.md.html">Validation</a></p>
+<h2 id="__init__"><code>__init__</code></h2>
+<p><a href="/src/__init__.py">Source module</a> · <a href="/application/library/README.md.html">Research context</a></p>
+<p>Siddhanta Ganita v1: source-profiled native astronomical arithmetic.</p>
+<p>Public API uses exact rational values except explicitly labelled Decimal
+geometry. See the linked Sanskrit dossier for verse evidence and limits.
+No external ephemeris or modern trigonometric function is imported here.</p>
+<p>Related test files (module name present in file): see full suite; no individual test-file association asserted.</p>
+<h2 id="__main__"><code>__main__</code></h2>
+<p><a href="/src/__main__.py">Source module</a> · <a href="/application/library/README.md.html">Research context</a></p>
+<p>Dependency-free CLI for reproducible native calculations.</p>
+<p>Run <code>python -m src --help</code> from the repository root. Values
+are passed as exact decimal/rational strings. Results include exact
+fractions and a display decimal; the display is not a rounding policy.
+The SS declination operation always uses SS, regardless of other profiles.</p>
+<p>Related test files (module name present in file): <a href="/tests/test_advanced_math.py">test_advanced_math.py</a> · <a href="/tests/test_cycle04.py">test_cycle04.py</a> · <a href="/tests/test_lilavati_opening.py">test_lilavati_opening.py</a> · <a href="/tests/test_lilavati_procedures.py">test_lilavati_procedures.py</a> · <a href="/tests/test_native.py">test_native.py</a></p>
+<h3 id="main"><code>main</code></h3>
+<p><a href="/src/__main__.py#L15-L51">Implementation lines 15–51</a></p>
+<pre><code class="language-python">main()
+</code></pre>
+<p>Parse a single operation, select a textual profile, print value/units.</p>
+<h2 id="algebra"><code>algebra</code></h2>
+<p><a href="/src/algebra.py">Source module</a> · <a href="/application/library/research/ALGEBRA.md.html">Research context</a></p>
+<p>बीजगणित foundations — AB 2.24, 2.26, 2.28; BSS 18.43 first clause.</p>
+<p>These small equation-solving kernels are not a full बीजगणित or कुट्टक
+implementation. Exact rational representations preserve native arithmetic;
+no modern symbolic solver is used. Root-taking is exposed as a squared
+quantity when its exact rational root does not exist.</p>
+<p>Related test files (module name present in file): <a href="/tests/test_general_math.py">test_general_math.py</a></p>
+<h3 id="rule_of_three"><code>rule_of_three</code></h3>
+<p><a href="/src/algebra.py#L12-L14">Implementation lines 12–14</a></p>
+<pre><code class="language-python">rule_of_three(pramana, phala, iccha)
+</code></pre>
+<p>AB 2.26: इच्छाफल = फल × इच्छा / प्रमाण; nonzero प्रमाण required.</p>
+<h3 id="sum_difference"><code>sum_difference</code></h3>
+<p><a href="/src/algebra.py#L17-L23">Implementation lines 17–23</a></p>
+<pre><code class="language-python">sum_difference(total, difference)
+</code></pre>
+<p>BSS 18.36 first clause: half the sum augmented/diminished by difference.</p>
+<p>Return ordered pair (x,y) satisfying x+y=total and x-y=difference.</p>
+<h3 id="product_difference"><code>product_difference</code></h3>
+<p><a href="/src/algebra.py#L26-L38">Implementation lines 26–38</a></p>
+<pre><code class="language-python">product_difference(product, difference)
+</code></pre>
+<p>AB 2.24: root of four times product plus squared difference, then halves.</p>
+<p>Exact rational magnitude solution when product and difference are
+nonnegative and the radicand has a rational square root. Raises if
+an irrational root would be necessary; does not round secretly.</p>
+<h3 id="linear_equal"><code>linear_equal</code></h3>
+<p><a href="/src/algebra.py#L41-L49">Implementation lines 41–49</a></p>
+<pre><code class="language-python">linear_equal(a, b, c, d)
+</code></pre>
+<p>BSS 18.43 first clause: reverse constant difference / unknown difference.</p>
+<p>Solve a<em>x+b=c</em>x+d for a != c. Equal coefficients are classified as
+indeterminate or inconsistent by explicit exceptions, not divided by 0.</p>
+<h2 id="arithmetic"><code>arithmetic</code></h2>
+<p><a href="/src/arithmetic.py">Source module</a> · <a href="/application/library/research/ARITHMETIC.md.html">Research context</a></p>
+<p>अङ्कगणित / संख्या / भिन्नगणित: source-led elementary arithmetic.</p>
+<p>Aryabhatiya (AB) 2.2 supplies decimal positional scaling; AB 2.3 defines
+square and cube. Brahmasphutasiddhanta (BSS) 12.2–4 supplies the product
+of denominators and cross-multiplication rules for fractions. BSS 18.30–35
+supplies signed arithmetic (धन, ऋण, ख). See research/GENERAL_MATHEMATICS.md
+for original Sanskrit, independent translations and witness qualifications.</p>
+<p>Python integers and Fraction are representations, not historical claims.
+Inputs to the raw fraction operations are integer pairs with positive
+nonzero denominators. Results intentionally retain the source's unreduced
+product denominator; reduce with Fraction only when the caller chooses.
+Zero-denominator statements in BSS 18.34–35 are documented separately and
+are not coerced into executable ordinary rational arithmetic.</p>
+<p>Related test files (module name present in file): <a href="/tests/test_cycle03.py">test_cycle03.py</a> · <a href="/tests/test_cycle05.py">test_cycle05.py</a> · <a href="/tests/test_cycle07.py">test_cycle07.py</a> · <a href="/tests/test_general_math.py">test_general_math.py</a> · <a href="/tests/test_lilavati_opening.py">test_lilavati_opening.py</a> · <a href="/tests/test_native.py">test_native.py</a></p>
+<h3 id="place_value"><code>place_value</code></h3>
+<p><a href="/src/arithmetic.py#L19-L34">Implementation lines 19–34</a></p>
+<pre><code class="language-python">place_value(digits)
+</code></pre>
+<p>AB 2.2: fold a nonempty sequence of decimal digits, most significant first.</p>
+<p>Each new place multiplies the preceding value by ten. E.g. [3,0,7] -&gt; 307.
+Reject noninteger digits, including bool, and values outside 0..9.</p>
+<h3 id="square"><code>square</code></h3>
+<p><a href="/src/arithmetic.py#L37-L39">Implementation lines 37–39</a></p>
+<pre><code class="language-python">square(n)
+</code></pre>
+<p>AB 2.3: सदृशद्वयस्य संवर्गः, product of two equal quantities.</p>
+<h3 id="cube"><code>cube</code></h3>
+<p><a href="/src/arithmetic.py#L42-L44">Implementation lines 42–44</a></p>
+<pre><code class="language-python">cube(n)
+</code></pre>
+<p>AB 2.3: सदृशत्रयसंवर्गः, product of three equal quantities.</p>
+<h3 id="fraction_add"><code>fraction_add</code></h3>
+<p><a href="/src/arithmetic.py#L54-L62">Implementation lines 54–62</a></p>
+<pre><code class="language-python">fraction_add(left, right, subtract=False)
+</code></pre>
+<p>BSS 12.2: cross-multiply, then add or subtract numerators.</p>
+<p>Returns (ad ± bc, bd) for a/b and c/d, without cancelling factors.
+Example: (1,3) + (1,4) -&gt; (7,12). Negative numerators extend the
+representation using the separate signed-number rules.</p>
+<h3 id="fraction_multiply"><code>fraction_multiply</code></h3>
+<p><a href="/src/arithmetic.py#L65-L68">Implementation lines 65–68</a></p>
+<pre><code class="language-python">fraction_multiply(left, right)
+</code></pre>
+<p>BSS 12.3: multiply numerators and denominators separately.</p>
+<h3 id="fraction_divide"><code>fraction_divide</code></h3>
+<p><a href="/src/arithmetic.py#L71-L80">Implementation lines 71–80</a></p>
+<pre><code class="language-python">fraction_divide(left, right)
+</code></pre>
+<p>BSS 12.4: invert divisor, then multiply; positive denominator invariant.</p>
+<p>Division by zero is outside this executable rational domain. Example:
+(2,3)/(4,5) -&gt; (10,12), not automatically reduced to (5,6).</p>
+<h3 id="signed_operation"><code>signed_operation</code></h3>
+<p><a href="/src/arithmetic.py#L83-L96">Implementation lines 83–96</a></p>
+<pre><code class="language-python">signed_operation(a, b, op)
+</code></pre>
+<p>BSS 18.30–34: धन/ऋण/ख operations in the nonzero-divisor domain.</p>
+<p>Accept integers or Fraction. Addition/subtraction preserve sign; product
+sign follows the source rules. Division returns an exact Fraction and
+raises for divisor zero, a software-domain guard rather than emendation.</p>
+<h2 id="astronomy_math"><code>astronomy_math</code></h2>
+<p><a href="/src/astronomy_math.py">Source module</a> · <a href="/application/library/research/ASTRONOMICAL_MATHEMATICS.md.html">Research context</a></p>
+<p>Selected source-led astronomical kernels beyond the original ज्या library.</p>
+<p>The Sanskrit rule map, translations and worked cases are in
+research/ASTRONOMICAL_MATHEMATICS.md. This module uses the existing canonical
+ज्या interpolant, exact rational arithmetic and Decimal square roots only.
+No ephemeris, modern trigonometric function, civil-date epoch or modern
+coordinate transform is used. These are bounded mathematical operations,
+not a complete predictive astronomy system. Signed coordinates and explicit
+input domains are engineering conventions. Each function states its locus.</p>
+<p>Related test files (module name present in file): <a href="/tests/test_astronomy_math.py">test_astronomy_math.py</a></p>
+<h3 id="shadow_triangle"><code>shadow_triangle</code></h3>
+<p><a href="/src/astronomy_math.py#L32-L42">Implementation lines 32–42</a></p>
+<pre><code class="language-python">shadow_triangle(gnomon, shadow)
+</code></pre>
+<p>SS 3.8: कर्ण = square root of शङ्कु² + छाया².</p>
+<p>Both lengths must use the same arbitrary unit, conventionally अङ्गुल.
+Positive gnomon, nonnegative shadow. Returns exact/decimal length.
+Does not account for instrument tilt, terrain or observational error.</p>
+<h3 id="equinox_latitude"><code>equinox_latitude</code></h3>
+<p><a href="/src/astronomy_math.py#L45-L56">Implementation lines 45–56</a></p>
+<pre><code class="language-python">equinox_latitude(gnomon, signed_shadow)
+</code></pre>
+<p>SS 3.12–14: equinoctial noon shadow yields अक्षज्या and लम्बज्या.</p>
+<p>Positive signed shadow denotes northward shadow, hence northern अक्ष.
+Returns (latitude in कला, अक्षज्या, लम्बज्या), with exact or finite
+decimal-derived Fraction ordinates. Use equinoctial noon only.
+No geographical datum or external coordinate system is assumed.</p>
+<h3 id="noon_shadow"><code>noon_shadow</code></h3>
+<p><a href="/src/astronomy_math.py#L59-L73">Implementation lines 59–73</a></p>
+<pre><code class="language-python">noon_shadow(latitude, declination, gnomon=12)
+</code></pre>
+<p>SS 3.20–22: noon नत = अक्ष−क्रान्ति with signed directions.</p>
+<p>Returns (signed shadow, positive hypotenuse) in gnomon units. Uses
+scaled ज्या and कोटिज्या: S=g J(z)/K(z), H=g R/K(z).
+Rejects a noon Sun on or below the horizon; no observation predicted.</p>
+<h3 id="day_circle"><code>day_circle</code></h3>
+<p><a href="/src/astronomy_math.py#L76-L81">Implementation lines 76–81</a></p>
+<pre><code class="language-python">day_circle(declination)
+</code></pre>
+<p>SS 2.60: day-circle radius = त्रिज्या−उत्क्रमज्या(क्रान्ति).</p>
+<h3 id="class-daynight">Class <code>DayNight</code></h3>
+<p>Duration in प्राण; state labels distinguish ordinary and polar regimes.
+<a href="/src/astronomy_math.py#L85-L89">Class definition</a></p>
+<h3 id="day_night"><code>day_night</code></h3>
+<p><a href="/src/astronomy_math.py#L92-L120">Implementation lines 92–120</a></p>
+<pre><code class="language-python">day_night(latitude, declination, ahoratra=21600)
+</code></pre>
+<p>SS 2.60–63: चर via क्षितिज्या and day-circle radius.</p>
+<p>Signed northern latitude/declination positive. With equinoctial shadow
+B=12 J(अक्ष)/K(अक्ष), X=J(क्रान्ति) B/12, char=J^-1(R X/K(क्रान्ति)).
+Add/subtract twice the चर arc (as प्राण) to the supplied half-day. The default 21600 is a fixed-cycle
+test, not a complete moving-body अहोरात्र calculation (SS 2.59).
+Polar saturation is a documented derived boundary convention; a point
+lying continuously on the horizon is rejected as indeterminate.</p>
+<h3 id="rising_periods"><code>rising_periods</code></h3>
+<p><a href="/src/astronomy_math.py#L123-L140">Implementation lines 123–140</a></p>
+<pre><code class="language-python">rising_periods(char_quadrants)
+</code></pre>
+<p>SS 3.43–45: local उदयासवः from three successive चरखण्ड.</p>
+<p>Inputs are three signed increments C(30), C(60)−C(30), C(90)−C(60)
+in प्राण, supplied by caller. Textual लङ्कोदय 1670,1795,1935. Return
+12 durations from मेष to मीन, summing to 21600. Reject nonpositive
+durations: this linear scheme is not valid in polar non-rising cases.</p>
+<h3 id="rising_advance"><code>rising_advance</code></h3>
+<p><a href="/src/astronomy_math.py#L143-L162">Implementation lines 143–162</a></p>
+<pre><code class="language-python">rising_advance(start, elapsed_prana, periods)
+</code></pre>
+<p>SS 3.46–48: consume remaining राशि rising times, interpolate final arc.</p>
+<p>start is a longitude in कला; elapsed is signed प्राण measured relative
+to that rising point. periods must contain 12 positive durations whose
+sum is 21600. Negative motion is handled by inverting a cumulative
+time-coordinate (derived engineering extension of the stated rule).
+Returns normalized longitude; no sunrise or civil-date calculation.</p>
+<h3 id="class-eclipsegeometry">Class <code>EclipseGeometry</code></h3>
+<p>Fixed-geometry ग्रहण: linear obscuration, not an obscured area fraction.
+<a href="/src/astronomy_math.py#L166-L171">Class definition</a></p>
+<h3 id="eclipse_geometry"><code>eclipse_geometry</code></h3>
+<p><a href="/src/astronomy_math.py#L174-L201">Implementation lines 174–201</a></p>
+<pre><code class="language-python">eclipse_geometry(grahya, grahaka, viksepa, relative_daily_motion)
+</code></pre>
+<p>SS 4.10–13: ग्रहण eligibility, ग्रास and half-durations.</p>
+<p>Inputs: positive apparent diameters in कला, signed विक्षेप in कला,
+positive relative daily motion in कला/day. The outer and inner
+distances are sqrt(((D1±D2)/2)^2−b^2); time = distance*60/motion
+in नाडी. Fixed supplied geometry only: no iteration (4.14–15),
+conjunction search, size calculation, or local solar correction.
+Grasp is a linear extent clipped to the obscured body's diameter.
+Inner duration may be None for partial; containment is distinguished
+from totality when the obscuring disc is smaller.</p>
+<h3 id="solar_nati"><code>solar_nati</code></h3>
+<p><a href="/src/astronomy_math.py#L204-L215">Implementation lines 204–215</a></p>
+<pre><code class="language-python">solar_nati(drkksepa, mean_relative_daily_motion)
+</code></pre>
+<p>SS 5.10–11: magnitude of अवनति in कला, three stated alternatives.</p>
+<p>Signed direction is NOT inferred here (SS 5.12 requires middle-ज्या
+direction). Inputs: दृक्क्षेप scaled ordinate, mean daily difference in
+कला/day. Returns ordered tuple (primary, /70 approximation, *49/R).
+Alternatives are deliberately not averaged or silently reconciled.</p>
+<h3 id="mean_position"><code>mean_position</code></h3>
+<p><a href="/src/astronomy_math.py#L227-L234">Implementation lines 227–234</a></p>
+<pre><code class="language-python">mean_position(body, elapsed_days, origin=0)
+</code></pre>
+<p>SS 1.53–54: स्वभगण × द्युगण / कुवासर, converted to कला.</p>
+<p>Elapsed days are counted from the caller's declared model origin; the
+origin in कला is explicit. No civil epoch or absolute historic date is
+provided. Return mean position modulo 21600. Not a corrected ग्रह.</p>
+<h3 id="manda_magnitude"><code>manda_magnitude</code></h3>
+<p><a href="/src/astronomy_math.py#L237-L250">Implementation lines 237–250</a></p>
+<pre><code class="language-python">manda_magnitude(anomaly, even_periphery, odd_periphery)
+</code></pre>
+<p>SS 2.38–39: periphery interpolation and मान्द correction magnitude.</p>
+<p>Peripheries are in भाग out of 360. Caller supplies witness-specific
+values; no silent profile selection. Use folded भुजज्या magnitude to
+interpolate from even endpoint to odd endpoint. The inverse ज्या
+yields the arc in कला. Sign, sequence and epoch are separate tasks.</p>
+<h3 id="water_clock_nadi"><code>water_clock_nadi</code></h3>
+<p><a href="/src/astronomy_math.py#L253-L262">Implementation lines 253–262</a></p>
+<pre><code class="language-python">water_clock_nadi(sink_count)
+</code></pre>
+<p>SS 13.23: 60 sinkings per अहोरात्र; one sinking = one नाडी.</p>
+<p>Ideal calibrated instrument, count only; no hydraulic construction,
+vessel aperture size, or physical calibration asserted.</p>
+<h3 id="projection_circles"><code>projection_circles</code></h3>
+<p><a href="/src/astronomy_math.py#L265-L276">Implementation lines 265–276</a></p>
+<pre><code class="language-python">projection_circles(grahya, grahaka, scale=1)
+</code></pre>
+<p>SS 6.2–3: वलन, समास, ग्राह्य drawing circle radii.</p>
+<p>The fixed वलन drawing radius is 7² = 49 अङ्गुल. scale converts
+angular diameter units to drawing lengths, applied to the other two
+radii only. Returns (49, समास radius, ग्राह्य radius). This is the
+initial geometric construction, not a completed directional परिलेख.</p>
+<h3 id="local_rising_periods"><code>local_rising_periods</code></h3>
+<p><a href="/src/astronomy_math.py#L279-L293">Implementation lines 279–293</a></p>
+<pre><code class="language-python">local_rising_periods(latitude)
+</code></pre>
+<p>SS 2.60–63 + 3.43–45: derive three चर increments from the native
+declinations of 30, 60, 90 भाग, then compute local राशि durations.
+Uses the fixed 21600 cycle and rejects non-rising/polar boundaries.
+Composition of two textual procedures, not an extra quoted formula.</p>
+<h3 id="visibility_threshold"><code>visibility_threshold</code></h3>
+<p><a href="/src/astronomy_math.py#L296-L310">Implementation lines 296–310</a></p>
+<pre><code class="language-python">visibility_threshold(body, branch=None)
+</code></pre>
+<p>SS 9.6–8: textual कालांश thresholds, returned in कला.</p>
+<p>Venus: 8 for western setting/eastern rising (larger apparent body),
+10 for eastern setting/western rising (smaller). Mercury: 12 for
+retrograde, 14 for swift/direct. These are rule thresholds, NOT a
+physical naked-eye visibility forecast. Unknown branch is rejected.</p>
+<h3 id="visibility_by_kalamsa"><code>visibility_by_kalamsa</code></h3>
+<p><a href="/src/astronomy_math.py#L313-L323">Implementation lines 313–323</a></p>
+<pre><code class="language-python">visibility_by_kalamsa(body, interval_prana, branch=None)
+</code></pre>
+<p>SS 9.5–9: compare magnitude of supplied लग्नान्तरप्राण.</p>
+<p>The numerical correspondence gives कला equal to interval प्राण;
+source कालांश is that interval divided by 60. Equality is recorded
+as boundary instead of inventing a visible/not-visible decision.
+The upstream दृक्कर्म and sunrise/sunset lagna are NOT calculated.</p>
+<h3 id="three_point_circle"><code>three_point_circle</code></h3>
+<p><a href="/src/astronomy_math.py#L326-L347">Implementation lines 326–347</a></p>
+<pre><code class="language-python">three_point_circle(points)
+</code></pre>
+<p>SS 6.14–16: three marked विक्षेप points, intersect two मत्स्य lines.</p>
+<p>Algebraic realization of the perpendicular-bisector construction,
+not a verbatim coordinate formula. Inputs three planar drawing points
+(same length units); returns center x, y, and squared radius, exact
+Fractions. Collinear/coincident points have no unique finite circle.
+Does not decide contact orientation or physical eclipse conditions.</p>
+<h2 id="chakravala"><code>chakravala</code></h2>
+<p><a href="/src/chakravala.py">Source module</a> · <a href="/application/library/research/CHAKRAVALA.md.html">Research context</a></p>
+<p>वर्गप्रकृति, भावना and चक्रवाल — बीजगणित 70–75 (segmented witness).</p>
+<p>State (x,y,k) denotes ज्येष्ठ, ह्रस्व, क्षेप with x²-D<em>y²=k. Positive
+nonsquare integer प्रकृति D only.  Each cycle solves the prescribed
+कुट्टक (y</em>m+x divisible by |k|); the candidate minimizing |m²-D| is
+selected in that residue class.  The division by |k| and composition
+identities are an explicit algebraic realization of the source. This
+bounded implementation stops at k=±1; at -1 it applies भावना to the
+same pair. The textual shortcuts for ±2 and ±4 are not implemented.
+A step limit or repeated state raises, never returns a guessed solution.</p>
+<p>Related test files (module name present in file): <a href="/tests/test_advanced_math.py">test_advanced_math.py</a></p>
+<h3 id="class-state">Class <code>State</code></h3>
+<p>(Data structure; consult source.)
+<a href="/src/chakravala.py#L18-L21">Class definition</a></p>
+<h3 id="class-cycleresult">Class <code>CycleResult</code></h3>
+<p>(Data structure; consult source.)
+<a href="/src/chakravala.py#L24-L28">Class definition</a></p>
+<h3 id="bhavana"><code>bhavana</code></h3>
+<p><a href="/src/chakravala.py#L31-L35">Implementation lines 31–35</a></p>
+<pre><code class="language-python">bhavana(D: int, p: State, q: State) -&gt; State
+</code></pre>
+<p>वज्राभ्यास composition: multiply the क्षेप values, preserving identity.</p>
+<h3 id="chakravala-1"><code>chakravala</code></h3>
+<p><a href="/src/chakravala.py#L38-L73">Implementation lines 38–73</a></p>
+<pre><code class="language-python">chakravala(D: int, max_steps: int=1000) -&gt; CycleResult
+</code></pre>
+<p>Run the cyclic method; ties use the smaller nonnegative multiplier.</p>
+<p>The initial square is the first integer square above D; the closest
+allowed m below and above sqrt(D) exhaust the minimum candidates
+because m² is monotone for nonnegative m. No floating point is used.
+k=−1 is composed with itself. This is not a claim of global minimality
+or termination for all starting states.</p>
+<h2 id="combinatorics"><code>combinatorics</code></h2>
+<p><a href="/src/combinatorics.py">Source module</a> · <a href="/application/library/research/COMBINATORICS.md.html">Research context</a></p>
+<p>अङ्कपाश and प्रस्तारयोगभेद — counting using successive products.</p>
+<p>लीलावती 76–79 (part 2 witness) distinguishes fixed digit permutations,
+repeated digits, arrangements from a larger inventory, and restricted
+positive digit sums. गणितसारसङ्ग्रह, मिश्रकव्यवहार 218 (OCR provisional)
+gives ascending/descending product rows for unordered choices. The
+implementation of choice_count is a transparent working interpretation
+also supported by the separate वृत्तरत्नाकर counting construction.
+No built-in factorial, combinations or permutations in production.</p>
+<p>Related test files (module name present in file): <a href="/tests/test_advanced_math.py">test_advanced_math.py</a> · <a href="/tests/test_cycle04.py">test_cycle04.py</a></p>
+<h3 id="product_row"><code>product_row</code></h3>
+<p><a href="/src/combinatorics.py#L17-L21">Implementation lines 17–21</a></p>
+<pre><code class="language-python">product_row(n)
+</code></pre>
+<p>Product of successive integers from one to n; empty product one.</p>
+<h3 id="arrangement_count"><code>arrangement_count</code></h3>
+<p><a href="/src/combinatorics.py#L23-L29">Implementation lines 23–29</a></p>
+<pre><code class="language-python">arrangement_count(n, r)
+</code></pre>
+<p>Descending product of r different objects drawn from n.</p>
+<h3 id="choice_count"><code>choice_count</code></h3>
+<p><a href="/src/combinatorics.py#L31-L33">Implementation lines 31–33</a></p>
+<pre><code class="language-python">choice_count(n, r)
+</code></pre>
+<p>Unordered selections: descending numerator / ascending denominator.</p>
+<h3 id="fixed_digit_count"><code>fixed_digit_count</code></h3>
+<p><a href="/src/combinatorics.py#L35-L42">Implementation lines 35–42</a></p>
+<pre><code class="language-python">fixed_digit_count(digits)
+</code></pre>
+<p>Distinct fixed-width digit arrangements; leading zero is not allowed here.</p>
+<h3 id="fixed_digit_sum"><code>fixed_digit_sum</code></h3>
+<p><a href="/src/combinatorics.py#L44-L50">Implementation lines 44–50</a></p>
+<pre><code class="language-python">fixed_digit_sum(digits)
+</code></pre>
+<p>Sum over all distinct arrangements via equal occupancy of each place.</p>
+<h3 id="positive_digit_sum_count"><code>positive_digit_sum_count</code></h3>
+<p><a href="/src/combinatorics.py#L52-L62">Implementation lines 52–62</a></p>
+<pre><code class="language-python">positive_digit_sum_count(total, places)
+</code></pre>
+<p>लीलावती 78–79 restricted positive decimal digits, total &lt; places+9.</p>
+<p>Outside the stated bound no extrapolation is accepted. A total below
+places is impossible; total=places+9 is also outside this profile.</p>
+<h2 id="declination"><code>declination</code></h2>
+<p><a href="/src/declination.py">Source module</a> · <a href="/application/library/research/SPHERICAL_MATHEMATICS.md.html">Research context</a></p>
+<p>सूर्यसिद्धान्त 2.28: ecliptic-point declination (क्रान्ति).</p>
+<p>The Sanskrit numerical expression सप्तरन्ध्रगुणेन्दवः encodes 1397.
+This is a literal source constant, not an epoch-dependent modern
+obliquity. Input longitude is referred to the equinoctial origin; a
+sidereal longitude requires a separate coordinate transformation. Bodies
+with nonzero ecliptic latitude require additional source-specific rules.
+This is not a complete planetary, sunrise or eclipse model.</p>
+<p>Related test files (module name present in file): see full suite; no individual test-file association asserted.</p>
+<h3 id="declination_ss"><code>declination_ss</code></h3>
+<p><a href="/src/declination.py#L18-L25">Implementation lines 18–25</a></p>
+<pre><code class="language-python">declination_ss(equinoctial_longitude_kala: Number)
+</code></pre>
+<p>Return δ=J⁻¹(1397*J(λ)/3438) in signed कला, SS profile only.</p>
+<p>Uses exact fractions and the canonical SS interpolant, so λ=5400
+returns 1440 kala (24°) and λ=16200 returns −1440. At λ=1800,
+the intermediate ordinate is 1397/2, not a rounded integer.</p>
+<h2 id="geometry"><code>geometry</code></h2>
+<p><a href="/src/geometry.py">Source module</a> · <a href="/application/library/research/CIRCULAR_GEOMETRY.md.html">Research context</a></p>
+<p>Separate square-root geometry profile, derived from AB 2.9, 2.11, 2.17.</p>
+<p>For half-angle θ, half-chord J, complementary length K, sagitta V and
+radius R: J²+K²=R², V=R−K, J²=V(2R−V). Unlike rounded textual nodes,
+these identities describe exact geometry. Square roots are evaluated with
+Decimal at caller-selected precision; irrational results are approximate.
+The canonical integer table is not adjusted to enforce geometric closure.
+No sine/cosine functions are used, even for geometric reconstruction.</p>
+<p>Related test files (module name present in file): <a href="/tests/test_native.py">test_native.py</a></p>
+<h3 id="jya_from_sagitta"><code>jya_from_sagitta</code></h3>
+<p><a href="/src/geometry.py#L25-L36">Implementation lines 25–36</a></p>
+<pre><code class="language-python">jya_from_sagitta(sagitta: Number, precision=50)
+</code></pre>
+<p>Compute nonnegative J=sqrt(V*(2R−V)); accepts 0≤V≤2R.</p>
+<p>Minor and major arcs may share a half-chord; no angular branch inferred.
+Decimal precision controls evaluation, not historical table rounding.</p>
+<h3 id="sagitta_from_jya"><code>sagitta_from_jya</code></h3>
+<p><a href="/src/geometry.py#L39-L51">Implementation lines 39–51</a></p>
+<pre><code class="language-python">sagitta_from_jya(ordinate: Number, *, major=False, precision=50)
+</code></pre>
+<p>Return R−sqrt(R²−J²) (minor) or R+sqrt(...) (major), |J|≤R.</p>
+<p>The minor expression is rationalized to avoid cancellation near zero.
+<code>major=True</code> explicitly selects the other sagitta; signs of J are lost.</p>
+<h3 id="half_angle_jya"><code>half_angle_jya</code></h3>
+<p><a href="/src/geometry.py#L54-L65">Implementation lines 54–65</a></p>
+<pre><code class="language-python">half_angle_jya(koti: Number, precision=50)
+</code></pre>
+<p>Derived J(θ/2)=sqrt(R*(R−K(θ))/2), assuming θ in [0°,180°].</p>
+<p>Caller supplies the complementary ordinate K, not an angle. A rounded
+tabular input propagates its error; use geometric components instead.</p>
+<h3 id="rotate_components"><code>rotate_components</code></h3>
+<p><a href="/src/geometry.py#L68-L76">Implementation lines 68–76</a></p>
+<pre><code class="language-python">rotate_components(j_a: Number, k_a: Number, j_b: Number, k_b: Number)
+</code></pre>
+<p>Derived plane rotation: (Ja<em>Kb+Ka</em>Jb, Ka<em>Kb−Ja</em>Jb)/R.</p>
+<p>Return exact fractions for the given inputs. This is not quoted as a
+separate Sanskrit algorithm; if the inputs are rounded, exact rational
+arithmetic does not restore their original geometric accuracy.</p>
+<h3 id="geometric_table"><code>geometric_table</code></h3>
+<p><a href="/src/geometry.py#L79-L104">Implementation lines 79–104</a></p>
+<pre><code class="language-python">geometric_table(precision=50)
+</code></pre>
+<p>Generate 25 geometric nodes without modern trig (research only).</p>
+<p>Start at J(30°)=R/2 from the 60° full chord. Halve 30° three times
+using square roots to obtain the 3°45′ step. Iterate the rotation
+formulas through 90°. Extra working digits reduce cumulative error;
+return Decimal nodes rounded to requested precision, never integers
+fitted to the source table. Zero and radius are exact mathematical
+boundaries, not evidence of historical construction method.</p>
+<h2 id="jya"><code>jya</code></h2>
+<p><a href="/src/jya.py">Source module</a> · <a href="/application/library/research/TRIGONOMETRY.md.html">Research context</a></p>
+<p>Exact piecewise-linear native trigonometry (SS 2.29–33).</p>
+<p>Input: angular कला, not radians or degrees. Output: Fraction scaled
+ordinates on radius R=3438, not dimensionless sines. The textual table is
+fixed independently of modern sine. Linear interpolation and symmetry
+extend it to signed full-circle arguments, including multiple turns.
+No rounding is applied. This makes inverse round-trips exact for the
+interpolant, not for the physical sine. Near the maximum the inverse is
+ill-conditioned relative to physical measurements.</p>
+<p>Related test files (module name present in file): <a href="/tests/test_native.py">test_native.py</a></p>
+<h3 id="quadrant_lookup"><code>quadrant_lookup</code></h3>
+<p><a href="/src/jya.py#L27-L33">Implementation lines 27–33</a></p>
+<pre><code class="language-python">quadrant_lookup(arc_kala: Number, profile: TableProfile=SS)
+</code></pre>
+<p>SS 2.31–32: J[n] + r*(J[n+1]−J[n])/225, n=floor(A/225).</p>
+<p>Valid domain is 0≤A≤5400. The last node is handled separately to avoid
+reading past the table. Example: A=1440 gives 1315+90*205/225=1397.</p>
+<h3 id="jya-1"><code>jya</code></h3>
+<p><a href="/src/jya.py#L36-L51">Implementation lines 36–51</a></p>
+<pre><code class="language-python">jya(arc_kala: Number, profile: TableProfile=SS)
+</code></pre>
+<p>Signed full-circle ज्या using quadrant folding; periodic in 21600 kala.</p>
+<p>[0,5400]: +J(A); (5400,10800]: +J(10800−A);
+(10800,16200]: −J(A−10800); (16200,21600): −J(21600−A).
+This engine sign convention must not replace source-specific signs of
+planetary corrections. Example: jya(-1800) == -1719.</p>
+<h3 id="koti_jya"><code>koti_jya</code></h3>
+<p><a href="/src/jya.py#L54-L56">Implementation lines 54–56</a></p>
+<pre><code class="language-python">koti_jya(arc_kala: Number, profile: TableProfile=SS)
+</code></pre>
+<p>Complementary signed sine K(A)=J(5400−A), SS 2.29–30.</p>
+<h3 id="utkrama_jya"><code>utkrama_jya</code></h3>
+<p><a href="/src/jya.py#L59-L65">Implementation lines 59–65</a></p>
+<pre><code class="language-python">utkrama_jya(arc_kala: Number, profile: TableProfile=SS)
+</code></pre>
+<p>Versed sine V(A)=R−K(A), range [0,6876]; SS 2.22–27, 2.32.</p>
+<p>The full-circle extension is an explicit engine convention. The
+original table covers only the quadrant. At 180° the value is 6876.</p>
+<h3 id="quadrant_versed_lookup"><code>quadrant_versed_lookup</code></h3>
+<p><a href="/src/jya.py#L68-L70">Implementation lines 68–70</a></p>
+<pre><code class="language-python">quadrant_versed_lookup(arc_kala: Number, profile: TableProfile=SS)
+</code></pre>
+<p>Independently interpolate the complementary versed table (SS 2.32).</p>
+<h3 id="inverse_jya"><code>inverse_jya</code></h3>
+<p><a href="/src/jya.py#L73-L90">Implementation lines 73–90</a></p>
+<pre><code class="language-python">inverse_jya(value: Number, profile: TableProfile=SS)
+</code></pre>
+<p>SS 2.33: recover principal arc in [-5400,5400] kala.</p>
+<p>Find n with J[n]≤|y|&lt;J[n+1] by binary search, then compute
+A=225<em>n+225</em>(|y|−J[n])/(J[n+1]−J[n]). Apply sign of y.
+Reject out-of-range input rather than clipping; ±3438 are explicit
+endpoints. Other arcs with the same sine require quadrant context.</p>
+<h2 id="karani"><code>karani</code></h2>
+<p><a href="/src/karani.py">Source module</a> · <a href="/application/library/research/KARANI.md.html">Research context</a></p>
+<p>करणी — exact signed root quantities, बीजगणित 34 and 41–42.</p>
+<p>A signed root is represented by (sign, nonnegative rational radicand),
+not a floating point value. Two-root addition/subtraction is combined into
+one signed root only when the cross-product root is rational; otherwise
+both terms are retained. Rationality is tested by native वर्गमूल extraction
+of numerator and denominator. The inverse square rule is restricted to
+rational constant plus/minus one root. It returns exact rational radicands
+or an explicit error; this is not a universal symbolic simplifier.</p>
+<p>Related test files (module name present in file): <a href="/tests/test_advanced_math.py">test_advanced_math.py</a> · <a href="/tests/test_cycle03.py">test_cycle03.py</a> · <a href="/tests/test_cycle07.py">test_cycle07.py</a></p>
+<h3 id="rational_root"><code>rational_root</code></h3>
+<p><a href="/src/karani.py#L16-L22">Implementation lines 16–22</a></p>
+<pre><code class="language-python">rational_root(value: Fraction) -&gt; Optional[Fraction]
+</code></pre>
+<p>Exact rational square root, or None when unavailable.</p>
+<h3 id="class-karani">Class <code>Karani</code></h3>
+<p>sign * root(radicand); zero normalized to positive sign.
+<a href="/src/karani.py#L25-L49">Class definition</a></p>
+<h3 id="karaninegated"><code>Karani.negated</code></h3>
+<p><a href="/src/karani.py#L37-L39">Implementation lines 37–39</a></p>
+<pre><code class="language-python">Karani.negated(self)
+</code></pre>
+<p>Change the sign, leaving the root quantity intact.</p>
+<h3 id="karanimultiply"><code>Karani.multiply</code></h3>
+<p><a href="/src/karani.py#L41-L43">Implementation lines 41–43</a></p>
+<pre><code class="language-python">Karani.multiply(self, other)
+</code></pre>
+<p>Multiply radicands and combine signs.</p>
+<h3 id="karanidivide"><code>Karani.divide</code></h3>
+<p><a href="/src/karani.py#L45-L49">Implementation lines 45–49</a></p>
+<pre><code class="language-python">Karani.divide(self, other)
+</code></pre>
+<p>Divide radicands; zero divisor excluded from executable domain.</p>
+<h3 id="add_roots"><code>add_roots</code></h3>
+<p><a href="/src/karani.py#L52-L59">Implementation lines 52–59</a></p>
+<pre><code class="language-python">add_roots(a: Karani, b: Karani) -&gt; Tuple[Karani, ...]
+</code></pre>
+<p>बीज 34: return one root if cross term rational, otherwise two terms.</p>
+<h3 id="square_pair"><code>square_pair</code></h3>
+<p><a href="/src/karani.py#L62-L64">Implementation lines 62–64</a></p>
+<pre><code class="language-python">square_pair(a: Karani, b: Karani) -&gt; Tuple[Fraction, Karani]
+</code></pre>
+<p>Return rational part and signed root cross term of (a+b)^2.</p>
+<h3 id="root_of_binomial_square"><code>root_of_binomial_square</code></h3>
+<p><a href="/src/karani.py#L67-L78">Implementation lines 67–78</a></p>
+<pre><code class="language-python">root_of_binomial_square(constant, cross: Karani) -&gt; Tuple[Karani, Karani]
+</code></pre>
+<p>बीज 41–42: inverse of square_pair in its rational-radicand domain.</p>
+<p>Solve u+v=constant, 4uv=cross.radicand. For the negative cross term,
+choose the smaller root negative to represent the nonnegative result.</p>
+<h2 id="kuttaka"><code>kuttaka</code></h2>
+<p><a href="/src/kuttaka.py">Source module</a> · <a href="/application/library/research/KUTTAKA.md.html">Research context</a></p>
+<p>कुट्टक — mutual division and vallī reconstruction.</p>
+<p>Source: लीलावती, कुट्टक 63–67 (electronic witness).  The executable domain is positive
+integer भाज्य and हार, signed क्षेप.  The source's divisibility gate,
+quotient stack, multiplication/addition ascent and parity reversal are
+retained.  Return a least nonnegative गुण and its exact लब्धि, with the
+full family obtained by adding reduced हार and भाज्य respectively.
+No external solver, modular inverse, or modern number theory routine.</p>
+<p>Related test files (module name present in file): <a href="/tests/test_advanced_math.py">test_advanced_math.py</a> · <a href="/tests/test_cycle03.py">test_cycle03.py</a></p>
+<h3 id="class-kuttakaresult">Class <code>KuttakaResult</code></h3>
+<p>a<em>multiplier+c=b</em>quotient; add steps times any integer to both.
+<a href="/src/kuttaka.py#L14-L22">Class definition</a></p>
+<h3 id="mutual_divisor"><code>mutual_divisor</code></h3>
+<p><a href="/src/kuttaka.py#L25-L31">Implementation lines 25–31</a></p>
+<pre><code class="language-python">mutual_divisor(a: int, b: int) -&gt; int
+</code></pre>
+<p>Repeated mutual division until the final nonzero remainder.</p>
+<h3 id="kuttaka-1"><code>kuttaka</code></h3>
+<p><a href="/src/kuttaka.py#L34-L61">Implementation lines 34–61</a></p>
+<pre><code class="language-python">kuttaka(a: int, b: int, c: int) -&gt; KuttakaResult
+</code></pre>
+<p>Solve a<em>x+c=b</em>y by the quotient ladder, or reject दुष्ट उद्दिष्ट.</p>
+<p>Reduction of all three quantities preserves the equation. The stack
+ends before division by one. Starting with (क्षेप, ख), each reversed
+quotient updates (u,v) to (q*u+v,u). For an odd number of divisions
+reverse the signs (equivalent to subtraction from the reduced moduli).
+Normalize x and recompute y exactly; this handles signed c and b=1.
+The order of returned fields is गुण, लब्धि, not the visual stack order.</p>
+<h2 id="lilavati_arithmetic"><code>lilavati_arithmetic</code></h2>
+<p><a href="/src/lilavati_arithmetic.py">Source module</a> · <a href="/application/library/research/lilavati/OPENING_LOCUS_AUDIT.md.html">Research context</a></p>
+<p>Source-led Līlāvatī arithmetic, continuous loci 14–18, 30–46, 54.</p>
+<p>See research/lilavati/OPENING_LOCUS_AUDIT.md for the textual crosswalk.
+The digit layouts below are explicit arithmetic realizations of the source,
+not claims about the original manuscript's exact written alignment. Inputs
+are nonnegative integers unless specified; Fraction is an exact storage type.
+No modern mathematical model is required for these procedures.</p>
+<p>Related test files (module name present in file): <a href="/tests/test_lilavati_opening.py">test_lilavati_opening.py</a></p>
+<h3 id="multiply_by_places"><code>multiply_by_places</code></h3>
+<p><a href="/src/lilavati_arithmetic.py#L13-L22">Implementation lines 13–22</a></p>
+<pre><code class="language-python">multiply_by_places(a, b)
+</code></pre>
+<p>LIL 14–15: multiply by each positional digit, adding shifted products.</p>
+<p>Returns (product, partial_products); the first partial is the units place.
+For 135×12, partial products are 270 and 1350.</p>
+<h3 id="multiply_by_parts"><code>multiply_by_parts</code></h3>
+<p><a href="/src/lilavati_arithmetic.py#L25-L31">Implementation lines 25–31</a></p>
+<pre><code class="language-python">multiply_by_parts(a, parts)
+</code></pre>
+<p>LIL 14–16: split the multiplier into additive, possibly signed parts.</p>
+<p>Returns the sum of individual products. Offset multiplication
+is represented by parts (chosen larger multiplier, negative offset).</p>
+<h3 id="multiply_by_factor_split"><code>multiply_by_factor_split</code></h3>
+<p><a href="/src/lilavati_arithmetic.py#L34-L38">Implementation lines 34–38</a></p>
+<pre><code class="language-python">multiply_by_factor_split(a, b, divisor)
+</code></pre>
+<p>LIL 15: divide multiplier by an exact divisor and multiply in stages.</p>
+<h3 id="divide_by_places"><code>divide_by_places</code></h3>
+<p><a href="/src/lilavati_arithmetic.py#L41-L55">Implementation lines 41–55</a></p>
+<pre><code class="language-python">divide_by_places(n, d)
+</code></pre>
+<p>LIL 18: choose each quotient digit by repeated subtraction.</p>
+<p>Returns quotient, remainder, and per-place (available, digit, remainder)
+trace. Restricts divisor to positive integers and dividend to nonnegative
+integers. This is a derived layout, not a facsimile of a manuscript.</p>
+<h3 id="common_denominator"><code>common_denominator</code></h3>
+<p><a href="/src/lilavati_arithmetic.py#L58-L66">Implementation lines 58–66</a></p>
+<pre><code class="language-python">common_denominator(a, b, c, d, cancel=1)
+</code></pre>
+<p>LIL 30: cross-multiply denominators, optionally remove common factor.</p>
+<p>cancel must divide both denominators; return numerator1, numerator2,
+common denominator. No automatic choice of reduction is implied.</p>
+<h3 id="fraction_chain"><code>fraction_chain</code></h3>
+<p><a href="/src/lilavati_arithmetic.py#L69-L76">Implementation lines 69–76</a></p>
+<pre><code class="language-python">fraction_chain(parts)
+</code></pre>
+<p>LIL 32: nested portions; multiply numerators and denominators separately.</p>
+<p>Return the exact product, without forcing intermediate rounding.</p>
+<h3 id="self_share_chain"><code>self_share_chain</code></h3>
+<p><a href="/src/lilavati_arithmetic.py#L79-L83">Implementation lines 79–83</a></p>
+<pre><code class="language-python">self_share_chain(initial, signed_shares)
+</code></pre>
+<p>LIL 34–36: each signed share is taken of the current quantity.</p>
+<h3 id="rational_power_root"><code>rational_power_root</code></h3>
+<p><a href="/src/lilavati_arithmetic.py#L86-L98">Implementation lines 86–98</a></p>
+<pre><code class="language-python">rational_power_root(value, power)
+</code></pre>
+<p>LIL 43–44: extract roots of numerator and denominator separately.</p>
+<p>Only nonnegative perfect rational powers are supported; otherwise fail
+explicitly, not by approximating or assuming a root is rational.</p>
+<h3 id="initial_from_remainder"><code>initial_from_remainder</code></h3>
+<p><a href="/src/lilavati_arithmetic.py#L101-L109">Implementation lines 101–109</a></p>
+<pre><code class="language-python">initial_from_remainder(final, removed_shares)
+</code></pre>
+<p>LIL 54: successive shares removed from what remains, not initial total.</p>
+<p>A fraction of one destroys information and is excluded. Compute surviving
+proportion then divide the observed remainder by it; exact arithmetic.</p>
+<h2 id="lilavati_kuttaka_variants"><code>lilavati_kuttaka_variants</code></h2>
+<p><a href="/src/lilavati_kuttaka_variants.py">Source module</a> · <a href="/application/library/shared/dossiers/lilavati-cycles/cycle-03/B-ondemand-03.md.html">Research context</a></p>
+<p>Native variants of कुट्टक from लीलावती continuous loci 248–257.</p>
+<p>All solve a<em>x+c=b</em>y, with integer x (गुण), y (लब्धि), positive a,b.
+The existing quotient-ladder implementation remains the base method.
+These separate procedures reproduce source alternatives rather than
+silently substituting a different solver. Output pairs are normalized to
+0&lt;=x&lt;reduced b; y may be negative. An optional positive-quotient shift is
+separate from the source's signed result. No external solver is used.</p>
+<p>Related test files (module name present in file): <a href="/tests/test_cycle03.py">test_cycle03.py</a></p>
+<h3 id="pair_cancel"><code>pair_cancel</code></h3>
+<p><a href="/src/lilavati_kuttaka_variants.py#L28-L47">Implementation lines 28–47</a></p>
+<pre><code class="language-python">pair_cancel(a, b, c, method='both')
+</code></pre>
+<p>LIL-248–249: after common cancellation, cancel dividend and offset,
+divisor and offset, or both; restore quotient and multiplier respectively.
+Select greatest available divisor as an explicit implementation choice;
+the text does not require the greatest. Works also for zero offset.
+Return normalized (multiplier, quotient).</p>
+<h3 id="complement_subtraction"><code>complement_subtraction</code></h3>
+<p><a href="/src/lilavati_kuttaka_variants.py#L50-L59">Implementation lines 50–59</a></p>
+<pre><code class="language-python">complement_subtraction(a, b, c)
+</code></pre>
+<p>LIL-250: from positive offset c solve the negative offset -c by
+subtracting both quantities from respective periods, then normalize.
+c&gt;=0. Keep signed quotient if necessary; use shift_family separately.</p>
+<h3 id="offset_reduction"><code>offset_reduction</code></h3>
+<p><a href="/src/lilavati_kuttaka_variants.py#L62-L71">Implementation lines 62–71</a></p>
+<pre><code class="language-python">offset_reduction(a, b, c)
+</code></pre>
+<p>LIL-252–255: divide magnitude of offset by divisor, solve smaller
+remainder, restore the quotient of offset division with its sign.
+No separate independent normalization of quotient and multiplier.</p>
+<h3 id="fixed_unit"><code>fixed_unit</code></h3>
+<p><a href="/src/lilavati_kuttaka_variants.py#L74-L81">Implementation lines 74–81</a></p>
+<pre><code class="language-python">fixed_unit(a, b, c)
+</code></pre>
+<p>LIL-257: solve unit addition/subtraction once on reduced coefficients;
+multiply both solutions by absolute reduced offset and subtract equal
+period counts. This is the स्थिरकुट्टक method, not a new base solver.</p>
+<h3 id="shift_family"><code>shift_family</code></h3>
+<p><a href="/src/lilavati_kuttaka_variants.py#L84-L92">Implementation lines 84–92</a></p>
+<pre><code class="language-python">shift_family(a, b, x, y, t)
+</code></pre>
+<p>LIL-256: add chosen integer multiple of each respective period.
+This shifts a given solution while preserving its offset. Input must
+already be a solution; no offset is supplied or inferred as authority.</p>
+<h2 id="lilavati_math"><code>lilavati_math</code></h2>
+<p><a href="/src/lilavati_math.py">Source module</a> · <a href="/application/library/research/LILAVATI_ADDITIONAL_MATH.md.html">Research context</a></p>
+<p>Further लीलावती procedures: श्रेढी 52–55, क्षेत्र 39–43, चिति 52.</p>
+<p>Exact rational arithmetic. The circumference ratios are separate textual
+profiles, not imported modern constants. Root-valued chord calculations
+retain an exact radicand through Karani. Geometric power follows the
+odd-decrement/even-halving and reversed operation sequence of verse 55.</p>
+<p>Related test files (module name present in file): <a href="/tests/test_advanced_math.py">test_advanced_math.py</a> · <a href="/tests/test_cycle07.py">test_cycle07.py</a></p>
+<h3 id="progression_first"><code>progression_first</code></h3>
+<p><a href="/src/lilavati_math.py#L11-L14">Implementation lines 11–14</a></p>
+<pre><code class="language-python">progression_first(total, n, increment)
+</code></pre>
+<p>Recover मुख from total, गच्छ and चय.</p>
+<h3 id="progression_increment"><code>progression_increment</code></h3>
+<p><a href="/src/lilavati_math.py#L16-L19">Implementation lines 16–19</a></p>
+<pre><code class="language-python">progression_increment(total, n, first)
+</code></pre>
+<p>Recover चय; a single term does not identify an increment.</p>
+<h3 id="geometric_power"><code>geometric_power</code></h3>
+<p><a href="/src/lilavati_math.py#L21-L30">Implementation lines 21–30</a></p>
+<pre><code class="language-python">geometric_power(r, n)
+</code></pre>
+<p>Odd decrement records multiplication, even halving records square.</p>
+<h3 id="geometric_sum"><code>geometric_sum</code></h3>
+<p><a href="/src/lilavati_math.py#L32-L35">Implementation lines 32–35</a></p>
+<pre><code class="language-python">geometric_sum(first, r, n)
+</code></pre>
+<p>गुणोत्तर total; r=1 is the explicitly derived constant-row case.</p>
+<h3 id="circle_measures"><code>circle_measures</code></h3>
+<p><a href="/src/lilavati_math.py#L37-L43">Implementation lines 37–43</a></p>
+<pre><code class="language-python">circle_measures(diameter, profile='sukshma')
+</code></pre>
+<p>क्षेत्र 39–40: circumference, plane area, surface area, globe volume.</p>
+<h3 id="full_chord"><code>full_chord</code></h3>
+<p><a href="/src/lilavati_math.py#L45-L49">Implementation lines 45–49</a></p>
+<pre><code class="language-python">full_chord(diameter, sagitta)
+</code></pre>
+<p>क्षेत्र 43: twice the root of sagitta times remaining diameter.</p>
+<h3 id="diameter_from_chord"><code>diameter_from_chord</code></h3>
+<p><a href="/src/lilavati_math.py#L51-L55">Implementation lines 51–55</a></p>
+<pre><code class="language-python">diameter_from_chord(chord, sagitta)
+</code></pre>
+<p>क्षेत्र 43: half-chord squared divided by sagitta, plus sagitta.</p>
+<h3 id="brick_count"><code>brick_count</code></h3>
+<p><a href="/src/lilavati_math.py#L57-L61">Implementation lines 57–61</a></p>
+<pre><code class="language-python">brick_count(area, height, brick_volume)
+</code></pre>
+<p>चिति: volume divided by volume of one brick; exact quotient retained.</p>
+<h2 id="lilavati_mixtures_and_constructions"><code>lilavati_mixtures_and_constructions</code></h2>
+<p><a href="/src/lilavati_mixtures_and_constructions.py">Source module</a> · <a href="/application/library/shared/dossiers/lilavati-cycles/cycle-06/COORD-ondemand-06.md.html">Research context</a></p>
+<p>Līlāvatī 95–110, 186–200; Paramēśvara supplementary rule p.56.</p>
+<p>All inputs are in one native measurement unit per dimension. Fraction is
+an exact arithmetic carrier; no modern trigonometric or solver dependency.
+Symbols and domain guards are editorial reconstructions, not Sanskrit
+quotations. Root-text and commentary-only functions remain distinguishable.</p>
+<p>Related test files (module name present in file): <a href="/tests/test_cycle06.py">test_cycle06.py</a></p>
+<h3 id="proportional_shares"><code>proportional_shares</code></h3>
+<p><a href="/src/lilavati_mixtures_and_constructions.py#L17-L24">Implementation lines 17–24</a></p>
+<pre><code class="language-python">proportional_shares(total, weights)
+</code></pre>
+<p>LIL-94–95: प्रक्षेपक; multiply each contribution by combined value,
+then divide by the sum of contributions. Return exact shares in input order.
+Example: 300 distributed as 51:68:85 -&gt; 75,100,125. Total &gt;= 0.</p>
+<h3 id="commodity_bundle"><code>commodity_bundle</code></h3>
+<p><a href="/src/lilavati_mixtures_and_constructions.py#L27-L37">Implementation lines 27–37</a></p>
+<pre><code class="language-python">commodity_bundle(budget, items)
+</code></pre>
+<p>LIL-98–100: पण्य, मूल्य and स्वभाग. Each item is (price, lot, share).
+Calculate the price of each share, sum the prices, divide budget by that
+sum and scale both quantities and costs. All prices use a common unit;
+quantities may be different commodities with explicitly fixed share units.
+Returns (quantities, costs). Positive lot, price, share; nonnegative budget.</p>
+<h3 id="equal_gem_values"><code>equal_gem_values</code></h3>
+<p><a href="/src/lilavati_mixtures_and_constructions.py#L40-L57">Implementation lines 40–57</a></p>
+<pre><code class="language-python">equal_gem_values(counts, gift=1, chosen=None)
+</code></pre>
+<p>LIL-101–102: each merchant gives gift gems to every other merchant.
+Residual coefficient = original count minus number of merchants times gift.
+Common remaining value is a freely chosen इष्ट; when omitted use product
+of residual coefficients as the text's integral-value construction.
+Returns (unit values, equal final holdings value). Requires positive residuals;
+does not assert uniqueness of prices without fixing the chosen scale.</p>
+<h3 id="gold_grade"><code>gold_grade</code></h3>
+<p><a href="/src/lilavati_mixtures_and_constructions.py#L60-L68">Implementation lines 60–68</a></p>
+<pre><code class="language-python">gold_grade(lots)
+</code></pre>
+<p>LIL-103: सुवर्णवर्ण; weighted grade from (weight, वर्ण) pairs.
+Grades are native grades, not converted to modern fineness; positive weights,
+nonnegative grades. Returns (total mass, grade, weight-grade product sum).</p>
+<h3 id="refined_gold"><code>refined_gold</code></h3>
+<p><a href="/src/lilavati_mixtures_and_constructions.py#L71-L79">Implementation lines 71–79</a></p>
+<pre><code class="language-python">refined_gold(lots, *, mass=None, grade=None)
+</code></pre>
+<p>LIL-103–105: preserve the sum of weight-grade products under the
+prescribed idealized purification. Supply exactly one final mass or grade;
+return the other. No chemical or metallurgical claim beyond the model.</p>
+<h3 id="unknown_gold_grade"><code>unknown_gold_grade</code></h3>
+<p><a href="/src/lilavati_mixtures_and_constructions.py#L82-L90">Implementation lines 82–90</a></p>
+<pre><code class="language-python">unknown_gold_grade(known, unknown_mass, target_grade)
+</code></pre>
+<p>LIL-106–107: subtract known weight-grade products from total desired
+product and divide by the unknown lot's known mass. Nonnegative solution.</p>
+<h3 id="unknown_gold_mass"><code>unknown_gold_mass</code></h3>
+<p><a href="/src/lilavati_mixtures_and_constructions.py#L93-L102">Implementation lines 93–102</a></p>
+<pre><code class="language-python">unknown_gold_mass(known, unknown_grade, target_grade)
+</code></pre>
+<p>LIL-108–109: divide the difference of desired and actual known products
+by the difference of grades. Equal grades do not determine a unique mass.
+Returns a nonnegative mass or raises for inconsistent/nonunique data.</p>
+<h3 id="two_gold_weights"><code>two_gold_weights</code></h3>
+<p><a href="/src/lilavati_mixtures_and_constructions.py#L105-L112">Implementation lines 105–112</a></p>
+<pre><code class="language-python">two_gold_weights(low, high, target, chosen=1)
+</code></pre>
+<p>LIL-110–111: weights are opposite grade differences times इष्ट.
+Return low-grade weight, high-grade weight. Strict interior target gives
+both weights positive; scale chosen freely. No unique total mass stated.</p>
+<h3 id="prescribed_diagonal_squares"><code>prescribed_diagonal_squares</code></h3>
+<p><a href="/src/lilavati_mixtures_and_constructions.py#L121-L127">Implementation lines 121–127</a></p>
+<pre><code class="language-python">prescribed_diagonal_squares(sides)
+</code></pre>
+<p>LIL-188: sides in cyclic order; return squared diagonal lengths for
+the particular constructed configuration, not arbitrary four-sided figures.
+Return (B<em>C/A,A</em>C/B), where A=ab+cd, B=ad+bc, C=ac+bd.</p>
+<h3 id="constructed_quad_from_right_triangles"><code>constructed_quad_from_right_triangles</code></h3>
+<p><a href="/src/lilavati_mixtures_and_constructions.py#L130-L138">Implementation lines 130–138</a></p>
+<pre><code class="language-python">constructed_quad_from_right_triangles(first, second)
+</code></pre>
+<p>LIL-189–190: scale each जात्य triangle's legs by other's hypotenuse.
+Inputs (भुजा, कोटि, कर्ण), both positive exact right triples. Output ordered
+sides, two bilinear diagonal lengths and common hypotenuse product for
+the permuted configuration. Side order chosen to match LIL-188 convention.</p>
+<h3 id="commentary_circumradius_squared"><code>commentary_circumradius_squared</code></h3>
+<p><a href="/src/lilavati_mixtures_and_constructions.py#L141-L151">Implementation lines 141–151</a></p>
+<pre><code class="language-python">commentary_circumradius_squared(sides)
+</code></pre>
+<p>Paramēśvara commentary, supplementary verse p.56 (printed p.93–94),
+not a Līlāvatī root verse: product of three pairwise-product sums divided
+by the product of four differences (sum of other sides minus each side).
+Returns squared half-diameter for the configuration whose four corners
+lie on the circle; no assumption that a general quadrilateral is cyclic.
+The limiting triangle case is separately described by the commentator.</p>
+<h3 id="sandhi_segments"><code>sandhi_segments</code></h3>
+<p><a href="/src/lilavati_mixtures_and_constructions.py#L154-L168">Implementation lines 154–168</a></p>
+<pre><code class="language-python">sandhi_segments(base, heights, sides, diagonals, offsets)
+</code></pre>
+<p>LIL-193–194: संधि and पीठ; offsets are the horizontal segment from
+the associated outer base endpoint, measured inwards. Heights and sides
+must satisfy the right-triangle relation. Each diagonal is the line
+from the opposite base endpoint to the given top point. Return पीठ,
+lower perpendicular segments and lower diagonal segments, in corresponding
+order (the lower diagonal uses the <em>other</em> diagonal length). Interior
+foot and noncrossed top sides required. No irrational root rounding.</p>
+<h3 id="diagonal_crossing"><code>diagonal_crossing</code></h3>
+<p><a href="/src/lilavati_mixtures_and_constructions.py#L171-L182">Implementation lines 171–182</a></p>
+<pre><code class="language-python">diagonal_crossing(base, heights, offsets)
+</code></pre>
+<p>LIL-195: extend diagonals to opposite verticals, making वंश values.
+The previous crossed-pole proportion gives intersection height and base
+segments. Return poles, crossing height, two segments from left/right.
+Input ordering as sandhi_segments; positive interior offsets.</p>
+<h3 id="suchi_extension"><code>suchi_extension</code></h3>
+<p><a href="/src/lilavati_mixtures_and_constructions.py#L185-L195">Implementation lines 185–195</a></p>
+<pre><code class="language-python">suchi_extension(base, heights, offsets, sides)
+</code></pre>
+<p>LIL-196–198: extend both sides to their common apex (सूची).
+Equalize the first संधि to the second height by proportion, sum with
+the second संधि, recover both base segments and full apex height, then
+scale the original sides. Exact Fraction results. Same inward-offset
+convention as sandhi_segments; positive interior feet required.</p>
+<h2 id="lilavati_procedures"><code>lilavati_procedures</code></h2>
+<p><a href="/src/lilavati_procedures.py">Source module</a> · <a href="/application/library/research/LILAVATI_STUDY.md.html">Research context</a></p>
+<p>Selected independent लीलावती rules; see research/LILAVATI_STUDY.md.</p>
+<p>References use the local numbering of Sanskrit Wikisource लीलावती ३,
+qualified by subject (the geometry section restarts numbering). Arithmetic
+is rational, with exact root extraction delegated to the existing native
+roots/Karani modules. No external numerical or astronomical model is used.
+The APIs and domain checks are editorial engineering decisions, not verses.</p>
+<p>Related test files (module name present in file): <a href="/tests/test_cycle03.py">test_cycle03.py</a> · <a href="/tests/test_cycle04.py">test_cycle04.py</a> · <a href="/tests/test_cycle05.py">test_cycle05.py</a> · <a href="/tests/test_cycle07.py">test_cycle07.py</a> · <a href="/tests/test_lilavati_opening.py">test_lilavati_opening.py</a> · <a href="/tests/test_lilavati_procedures.py">test_lilavati_procedures.py</a> · <a href="/tests/test_manual_shadow_cycles.py">test_manual_shadow_cycles.py</a></p>
+<h3 id="square_shift"><code>square_shift</code></h3>
+<p><a href="/src/lilavati_procedures.py#L13-L19">Implementation lines 13–19</a></p>
+<pre><code class="language-python">square_shift(n, offset)
+</code></pre>
+<p>परिकर्म 9: square via (n-offset)(n+offset)+offset².</p>
+<p>Example: 297² = (297-3)(297+3)+9. Rational inputs allowed.</p>
+<h3 id="fraction_adjust"><code>fraction_adjust</code></h3>
+<p><a href="/src/lilavati_procedures.py#L22-L28">Implementation lines 22–28</a></p>
+<pre><code class="language-python">fraction_adjust(value, share)
+</code></pre>
+<p>भागानुबन्ध/अपवाह 17–18: add signed fraction of the value itself.</p>
+<p>share=1/3 adds a third; share=-1/3 removes a third. This is the
+self-share case, not an arbitrary nested fraction parser.</p>
+<h3 id="reverse_operations"><code>reverse_operations</code></h3>
+<p><a href="/src/lilavati_procedures.py#L31-L58">Implementation lines 31–58</a></p>
+<pre><code class="language-python">reverse_operations(result, operations)
+</code></pre>
+<p>व्यस्तविधि 23–24: undo an ordered sequence, last operation first.</p>
+<p>Operations are (name, rational operand) pairs: add, subtract, multiply,
+divide, self_share, square, root. Square inversion uses the nonnegative
+rational root only; irrational or ambiguous signed branches are outside
+this API. Root denotes the forward nonnegative square root. A zero
+multiplier or zero self-share factor destroys invertibility.</p>
+<h3 id="ishta_scale"><code>ishta_scale</code></h3>
+<p><a href="/src/lilavati_procedures.py#L61-L67">Implementation lines 61–67</a></p>
+<pre><code class="language-python">ishta_scale(trial, trial_result, observed)
+</code></pre>
+<p>इष्टकर्म 25: scale trial quantity by observed/trial-result.</p>
+<p>Only homogeneous proportional operations; additive constants or roots
+of the unknown do not generally preserve proportionality.</p>
+<h3 id="square_difference_pair"><code>square_difference_pair</code></h3>
+<p><a href="/src/lilavati_procedures.py#L70-L76">Implementation lines 70–76</a></p>
+<pre><code class="language-python">square_difference_pair(square_difference, difference)
+</code></pre>
+<p>वर्गसंक्रमण 26: recover ordered quantities from a²-b² and a-b.</p>
+<p>A zero difference leaves the pair underdetermined; reject it.</p>
+<h3 id="root_quantity_solutions"><code>root_quantity_solutions</code></h3>
+<p><a href="/src/lilavati_procedures.py#L79-L91">Implementation lines 79–91</a></p>
+<pre><code class="language-python">root_quantity_solutions(observed, coefficient)
+</code></pre>
+<p>मूलगुणक 31: x + c√x = observed, with signed rational c.</p>
+<p>Complete the square in the nonnegative root u. Keep all nonnegative
+rational u branches; return squared roots. Irrational discriminant
+raises rather than pretending the equation has no solution.</p>
+<h3 id="inverse_proportion"><code>inverse_proportion</code></h3>
+<p><a href="/src/lilavati_procedures.py#L94-L98">Implementation lines 94–98</a></p>
+<pre><code class="language-python">inverse_proportion(reference, result, desired)
+</code></pre>
+<p>व्यस्तत्रैराशिक 33–34: constant product, reference*result/desired.</p>
+<h3 id="compound_proportion"><code>compound_proportion</code></h3>
+<p><a href="/src/lilavati_procedures.py#L101-L113">Implementation lines 101–113</a></p>
+<pre><code class="language-python">compound_proportion(base_result, direct=(), inverse=())
+</code></pre>
+<p>पञ्चराशिकादि 35: each pair is (reference, desired), with its role explicit.</p>
+<p>Multiply desired/reference for direct factors; reference/desired for
+inverse factors. Never infer a factor's role from its position alone.</p>
+<h3 id="allocate_proportion"><code>allocate_proportion</code></h3>
+<p><a href="/src/lilavati_procedures.py#L116-L123">Implementation lines 116–123</a></p>
+<pre><code class="language-python">allocate_proportion(total, weights)
+</code></pre>
+<p>मिश्रव्यवहार: प्रक्षेपक proportional allocation, unnumbered after 36.</p>
+<p>Preserve the total exactly. Weights are nonnegative and not all zero.</p>
+<h3 id="filling_time"><code>filling_time</code></h3>
+<p><a href="/src/lilavati_procedures.py#L126-L133">Implementation lines 126–133</a></p>
+<pre><code class="language-python">filling_time(times)
+</code></pre>
+<p>वापीपरिपूर्ति 40: simultaneous constant positive filling rates.</p>
+<p>Each time is for one complete vessel. Leaks and changing flow excluded.</p>
+<h3 id="alloy_ratio"><code>alloy_ratio</code></h3>
+<p><a href="/src/lilavati_procedures.py#L136-L144">Implementation lines 136–144</a></p>
+<pre><code class="language-python">alloy_ratio(low, high, target)
+</code></pre>
+<p>सुवर्ण 46: weights in ratio high-target : target-low.</p>
+<p>Target must lie between two distinct grades. Returns unscaled weights;
+use allocate_proportion to obtain quantities for a supplied total.</p>
+<h3 id="accumulated_sums"><code>accumulated_sums</code></h3>
+<p><a href="/src/lilavati_procedures.py#L147-L150">Implementation lines 147–150</a></p>
+<pre><code class="language-python">accumulated_sums(n)
+</code></pre>
+<p>श्रेढी 50: sum of successive sums from one through n.</p>
+<h3 id="right_triangle"><code>right_triangle</code></h3>
+<p><a href="/src/lilavati_procedures.py#L153-L161">Implementation lines 153–161</a></p>
+<pre><code class="language-python">right_triangle(p, q)
+</code></pre>
+<p>क्षेत्र 7 (UoH 147): sides 2pq, p²-q², p²+q², p&gt;q&gt;0.</p>
+<p>Generates a valid right triangle; does not claim primitive or unique
+enumeration, nor a prime-number generator.</p>
+<h3 id="triangle_measure"><code>triangle_measure</code></h3>
+<p><a href="/src/lilavati_procedures.py#L164-L174">Implementation lines 164–174</a></p>
+<pre><code class="language-python">triangle_measure(base, left, right)
+</code></pre>
+<p>क्षेत्र 16–17: base segments, exact height and area as Karani.</p>
+<p>Signed projection from left base vertex may be outside the base. A
+strict triangle inequality is required. Area is returned as an exact
+root quantity, not rounded to a decimal.</p>
+<h3 id="approximate_chord"><code>approximate_chord</code></h3>
+<p><a href="/src/lilavati_procedures.py#L177-L190">Implementation lines 177–190</a></p>
+<pre><code class="language-python">approximate_chord(diameter, circumference, arc)
+</code></pre>
+<p>क्षेत्र 47 / UoH 210: स्थूलजीवा, a full chord for a full-circle arc.</p>
+<p>P = arc<em>(C-arc); chord = 4</em>D<em>P/(5</em>C²/4-P). All inputs in consistent
+length units, 0&lt;=arc&lt;=C. C may be a supplied native circumference
+scale, D an independent diameter scale. Output is a rational
+approximation. Do not merge with canonical ज्या nodes. To obtain
+half-chord for a half-angle, supply the corresponding doubled arc
+and divide the resulting full chord by two.</p>
+<h3 id="excavation_volume"><code>excavation_volume</code></h3>
+<p><a href="/src/lilavati_procedures.py#L193-L202">Implementation lines 193–202</a></p>
+<pre><code class="language-python">excavation_volume(top_width, top_length, bottom_width, bottom_length, depth)
+</code></pre>
+<p>खात 50–51: face areas plus area formed from sums of side dimensions.</p>
+<p>Rectangular parallel sections with corresponding widths and lengths
+varying linearly along the depth (derived domain condition).
+Does not apply to arbitrary excavations from endpoint dimensions alone.</p>
+<h3 id="lamp_shadow"><code>lamp_shadow</code></h3>
+<p><a href="/src/lilavati_procedures.py#L205-L209">Implementation lines 205–209</a></p>
+<pre><code class="language-python">lamp_shadow(gnomon, lamp_height, distance)
+</code></pre>
+<p>छाया unnumbered before 59: h*d/(H-h); level ground, H&gt;h&gt;0.</p>
+<h3 id="lamp_height"><code>lamp_height</code></h3>
+<p><a href="/src/lilavati_procedures.py#L212-L216">Implementation lines 212–216</a></p>
+<pre><code class="language-python">lamp_height(gnomon, distance, shadow)
+</code></pre>
+<p>छाया 59: inverse of lamp_shadow, H=h+h*d/s; nonzero d and s.</p>
+<h2 id="lilavati_proportion_and_geometry"><code>lilavati_proportion_and_geometry</code></h2>
+<p><a href="/src/lilavati_proportion_and_geometry.py">Source module</a> · <a href="/application/library/shared/dossiers/lilavati-cycles/cycle-05/COORD-ondemand-05.md.html">Research context</a></p>
+<p>Līlāvatī 79–94 and 176–185, continuous edition numbering.</p>
+<p>Native product/quotient and triangle-splitting procedures. Fraction preserves
+all intermediate quantities exactly. Square-root lengths are represented by
+Karani; no trigonometry. Domain guards are editorial, not textual readings.
+The APIs retain independent source profiles; no replacement of earlier APIs.</p>
+<p>Related test files (module name present in file): <a href="/tests/test_cycle05.py">test_cycle05.py</a></p>
+<h3 id="exchanged_quantity"><code>exchanged_quantity</code></h3>
+<p><a href="/src/lilavati_proportion_and_geometry.py#L12-L22">Implementation lines 12–22</a></p>
+<pre><code class="language-python">exchanged_quantity(quantity, source_price, source_lot, target_price, target_lot)
+</code></pre>
+<p>LIL-088–089, भाण्डप्रतिभाण्डक: equalize value, then recover quantity.</p>
+<p>Prices must share one monetary unit. Each price refers to its supplied
+lot size. Return exact target quantity; no assumption of market rates.
+Example: ten mangoes, 16 pana per 300 mangoes, 1 pana per 30 pomegranates
+gives 16 pomegranates. (The source's 30 is the number of pomegranates.)</p>
+<h3 id="split_principal_interest"><code>split_principal_interest</code></h3>
+<p><a href="/src/lilavati_proportion_and_geometry.py#L25-L35">Implementation lines 25–35</a></p>
+<pre><code class="language-python">split_principal_interest(total, reference_principal, reference_period, reference_interest, elapsed)
+</code></pre>
+<p>LIL-090–091, मिश्रक: split combined amount in the ratio P<em>T : I</em>t.</p>
+<p>Periods use the same unit. Constant simple proportional accrual only,
+not compounding. Returns (मूलधन, कलान्तर). For total 1000 and reference
+100, 1 month, 5, elapsed 12 months: (625,375).</p>
+<h3 id="equal_interest_allocation"><code>equal_interest_allocation</code></h3>
+<p><a href="/src/lilavati_proportion_and_geometry.py#L38-L54">Implementation lines 38–54</a></p>
+<pre><code class="language-python">equal_interest_allocation(total, terms)
+</code></pre>
+<p>LIL-092–093: portions giving equal फल under differing simple rates.</p>
+<p>Each term is (reference capital, reference period, reference interest,
+elapsed period). Form each समफल weight P<em>T/(I</em>t); distribute total
+in these weights. Returns portions, common interest; exact rational.
+All rates and periods must be positive. No compounding assumed.</p>
+<h3 id="triangle_components"><code>triangle_components</code></h3>
+<p><a href="/src/lilavati_proportion_and_geometry.py#L57-L67">Implementation lines 57–67</a></p>
+<pre><code class="language-python">triangle_components(base, left, right)
+</code></pre>
+<p>LIL-178/180: base projection and squared height, using difference of squares.</p>
+<p>left/right measure from the same respective endpoints in both triangles.
+Strict triangle inequalities; signed projection allowed for obtuse case.
+Return (आबाधा from left, squared लम्ब). Units are length and length².</p>
+<h3 id="quadrilateral_diagonal_exact"><code>quadrilateral_diagonal_exact</code></h3>
+<p><a href="/src/lilavati_proportion_and_geometry.py#L70-L84">Implementation lines 70–84</a></p>
+<pre><code class="language-python">quadrilateral_diagonal_exact(base, upper_left, upper_right, lower_left, lower_right)
+</code></pre>
+<p>LIL-180–183: two triangles on opposite sides of a chosen diagonal.</p>
+<p>Returns projections, rational heights, second diagonal squared and area.
+Requires rational heights; use triangle_components for exact radicands
+when irrational. The opposite-side construction is an explicit input
+assumption; no claim that four sides determine a general quadrilateral.
+Area sums the two triangles; no cyclicity assumption. A second diagonal
+may fall outside the first for a concave construction.</p>
+<h3 id="parallel_side_geometry"><code>parallel_side_geometry</code></h3>
+<p><a href="/src/lilavati_proportion_and_geometry.py#L87-L97">Implementation lines 87–97</a></p>
+<pre><code class="language-python">parallel_side_geometry(bottom, top, left, right)
+</code></pre>
+<p>LIL-184–185: equal perpendiculars; triangle based on difference of parallel sides.</p>
+<p>bottom&gt;top&gt;0. Return left offset, squared common height, squared diagonals,
+squared area, preserving exact radicands. Equal bases are a separate case
+not resolved by this difference-base procedure. Left offset may be signed.</p>
+<h2 id="lilavati_root_and_remainder"><code>lilavati_root_and_remainder</code></h2>
+<p><a href="/src/lilavati_root_and_remainder.py">Source module</a> · <a href="/application/library/shared/dossiers/lilavati-cycles/cycle-04/COORD-ondemand-04.md.html">Research context</a></p>
+<p>Native mathematical research supplement for Līlāvatī continuous loci 65–66,
+73–78, 258–260. Sanskrit authority is the cited root text; the filtering
+safeguard below is an explicit editorial deduction, not a textual claim.</p>
+<p>All calculations use exact integer/Fraction arithmetic and the existing
+native root and kuttaka modules. No modern trigonometric or number-theory
+solver is used. Continuous references follow the Āpaṭe/Śarma index.</p>
+<p>Related test files (module name present in file): <a href="/tests/test_cycle04.py">test_cycle04.py</a></p>
+<h3 id="scaled_root_quantity"><code>scaled_root_quantity</code></h3>
+<p><a href="/src/lilavati_root_and_remainder.py#L14-L29">Implementation lines 14–29</a></p>
+<pre><code class="language-python">scaled_root_quantity(observed, root_coefficient, retained_share=1)
+</code></pre>
+<p>LIL-065–066: solve s<em>x+c</em>sqrt(x)=v for rational nonnegative x.</p>
+<p>s is the signed remaining coefficient of the original rāśi (e.g. 7/8
+when one eighth is removed). Divide both the observed quantity and
+the signed root coefficient by s before the half-coefficient square
+construction. Returns all admissible rational branches from the
+existing root solver; the all-branches policy is an explicit software
+extension of the text's displayed branch. s=0 is outside this profile.
+An irrational discriminant raises as in the existing rational profile.
+Example: scaled_root_quantity(6,-10,Fraction(7,8)) == (144,).</p>
+<h3 id="source_unit_parts"><code>source_unit_parts</code></h3>
+<p><a href="/src/lilavati_root_and_remainder.py#L32-L48">Implementation lines 32–48</a></p>
+<pre><code class="language-python">source_unit_parts(value, subdivision_radices)
+</code></pre>
+<p>Express a nonnegative exact quantity in successive native units.</p>
+<p>LIL-074–076 and definitions 2–8: e.g. niṣka -&gt; dramma -&gt; paṇa -&gt;
+kākiṇī -&gt; varāṭaka uses (16,16,4,20). Each radix is the number of next
+smaller units in the current one. Return integral components followed
+by the residual fractional part of the smallest supplied unit.
+This is an editorial arithmetic realization of the textual layouts;
+no modern conversion or inferred historical currency value is used.</p>
+<h3 id="merged_remainder_candidates"><code>merged_remainder_candidates</code></h3>
+<p><a href="/src/lilavati_root_and_remainder.py#L51-L67">Implementation lines 51–67</a></p>
+<pre><code class="language-python">merged_remainder_candidates(a, b, modulus, r, s)
+</code></pre>
+<p>LIL-259–260: solve summed equation (a+b)<em>x-(r+s)=modulus</em>y.</p>
+<p>Return the candidate residue and period, followed by a tuple of all
+candidates in 0 &lt;= x &lt; modulus that independently satisfy BOTH initial
+remainder statements. Summation is the textual operation; enumeration
+and independent filtering are a derived safeguard. If summed equation
+is inconsistent, return (None, None, ()). Positive integer multipliers
+and modulus, canonical nonnegative remainders required. The output
+residue set describes all solutions modulo modulus, not only one.</p>
+<h3 id="remainder_unfold"><code>remainder_unfold</code></h3>
+<p><a href="/src/lilavati_root_and_remainder.py#L70-L87">Implementation lines 70–87</a></p>
+<pre><code class="language-python">remainder_unfold(remainder, denominator, multipliers)
+</code></pre>
+<p>Generic arithmetic reconstruction of the LIL-258 remainder ladder.</p>
+<p>At each level solve factor<em>x - remainder = denominator</em>q by the
+native kuttaka, record its least nonnegative x and associated quotient,
+then pass x to the next level as the remainder. Preserve periods in the
+returned states: without a selected range the inverse may not be unique.
+This generic function is a mathematical demonstration only; it is not
+a dated planetary algorithm or a claim that the least representative
+alone always recovers the original historical inputs.</p>
+<h2 id="lilavati_series_and_circle"><code>lilavati_series_and_circle</code></h2>
+<p><a href="/src/lilavati_series_and_circle.py">Source module</a> · <a href="/application/library/shared/dossiers/lilavati-cycles/cycle-07/COORD-ondemand-07.md.html">Research context</a></p>
+<p>Native गणित kernels from continuous Līlāvatī 112–126 and 201–214.</p>
+<p>The continuous numbering follows the Hayashi electronic root witness.
+Read the accompanying A/B/S reports for source links, proof and caveats.
+Fractions retain exact intermediate values; textual integer approximations
+are never silently imposed. Existing choice, series and chord APIs are not
+modified. Modern comparison is outside the production functions.</p>
+<p>Related test files (module name present in file): <a href="/tests/test_cycle07.py">test_cycle07.py</a></p>
+<h3 id="selection_row"><code>selection_row</code></h3>
+<p><a href="/src/lilavati_series_and_circle.py#L16-L30">Implementation lines 16–30</a></p>
+<pre><code class="language-python">selection_row(n)
+</code></pre>
+<p>LIL-112–116: divide descending counts by ascending counts and
+successively multiply the quotients. Include one empty choice at index 0
+(the all-light pattern of 115). For nonempty selections sum row[1:].
+The same operation is used for guru counts, architectural alternatives
+and taste combinations; it does not count orderings or multiplicities.</p>
+<h3 id="accumulated_sums-1"><code>accumulated_sums</code></h3>
+<p><a href="/src/lilavati_series_and_circle.py#L33-L41">Implementation lines 33–41</a></p>
+<pre><code class="language-python">accumulated_sums(n)
+</code></pre>
+<p>LIL-117: संकलित, then संकलितैक्य, for 1 through n.
+Return (sum of integers, sum of the successive cumulative sums).
+n=0 is an explicitly supported empty-sum software boundary.</p>
+<h3 id="alternate_area_and_volume"><code>alternate_area_and_volume</code></h3>
+<p><a href="/src/lilavati_series_and_circle.py#L44-L58">Implementation lines 44–58</a></p>
+<pre><code class="language-python">alternate_area_and_volume(diameter, profile='sukshma')
+</code></pre>
+<p>LIL-203: direct circle area and separate rough globe volume.
+Area coefficient 3927/5000 (सूक्ष्म) or 11/14 (स्थूल).
+Globe volume = half the cubed diameter increased by its 1/21.
+Volume is explicitly the rough rule regardless of selected area profile.
+Return (plane area, rough volume), not a unified constant profile.</p>
+<h3 id="minor_sagitta"><code>minor_sagitta</code></h3>
+<p><a href="/src/lilavati_series_and_circle.py#L61-L71">Implementation lines 61–71</a></p>
+<pre><code class="language-python">minor_sagitta(diameter, chord)
+</code></pre>
+<p>LIL-204: return exact expression (D/2, Karani((D²-J²)/4))
+to be read as rational part MINUS root. J is the full chord.
+This selects the smaller of the two possible sagittas. The major sagitta
+D minus minor is a derived companion, not the stated source branch.
+Keeping the radicand permits nonrational outputs without floating roots.</p>
+<h3 id="polygon_side"><code>polygon_side</code></h3>
+<p><a href="/src/lilavati_series_and_circle.py#L74-L83">Implementation lines 74–83</a></p>
+<pre><code class="language-python">polygon_side(diameter, sides)
+</code></pre>
+<p>LIL-206–209: source numerical profile for regular inscribed polygons
+with 3 through 9 sides. Multiply diameter by the recorded numerator,
+divide by 120000. Do not substitute modern trigonometric values or
+invent coefficients for additional polygons. Output is a full chord.</p>
+<h3 id="approximate_minor_arc"><code>approximate_minor_arc</code></h3>
+<p><a href="/src/lilavati_series_and_circle.py#L86-L99">Implementation lines 86–99</a></p>
+<pre><code class="language-python">approximate_minor_arc(diameter, circumference, chord)
+</code></pre>
+<p>LIL-212: inverse of the LIL-210 स्थूलजीवा rule.
+Set P=(5<em>C</em>C/4)<em>J/(4</em>D+J); return (C/2, Karani(C²/4-P)),
+an exact representation of C/2 minus the root, the minor arc.
+The complementary arc is C minus that result. Inputs share length units;
+C may be scaled independently if arc output uses the same scale as C.
+Rounded chords need not recover exact original arcs; no hidden rounding.
+This inverts the native approximate model, not the exact physical circle.</p>
+<h3 id="sampled_excavation_volume"><code>sampled_excavation_volume</code></h3>
+<p><a href="/src/lilavati_series_and_circle.py#L102-L114">Implementation lines 102–114</a></p>
+<pre><code class="language-python">sampled_excavation_volume(lengths, widths, depths)
+</code></pre>
+<p>LIL-214: arithmetic means of measured lengths, widths and depths,
+multiplied together. Equal-interval sampling is supported by
+Paramēśvara p.97. Accept separate nonempty positive sample sets;
+return a native estimated volume, not exact volume of arbitrary terrain.
+The original question spans LIL-215–216.</p>
+<h2 id="lilavati_square_constructions"><code>lilavati_square_constructions</code></h2>
+<p><a href="/src/lilavati_square_constructions.py">Source module</a> · <a href="/application/library/shared/dossiers/lilavati-cycles/cycle-03/A-ondemand-03.md.html">Research context</a></p>
+<p>लीलावती 60–63: वर्गकर्म, three constructions of two root quantities.</p>
+<p>References use continuous Āpaṭe/Śarma locus numbers. The arithmetic below
+is an exact reconstruction of the given prescriptions, with domain checks
+added for this API. No modern root formula or external solver is used.
+The returned pair is ordered (smaller, larger), not necessarily the order
+of the two quantities in the original example. Each construction makes
+both the sum and the positive difference of their squares, diminished by
+one, perfect rational squares. It does not enumerate all possible pairs.</p>
+<p>Related test files (module name present in file): <a href="/tests/test_cycle03.py">test_cycle03.py</a></p>
+<h3 id="square_pair_first"><code>square_pair_first</code></h3>
+<p><a href="/src/lilavati_square_constructions.py#L14-L24">Implementation lines 14–24</a></p>
+<pre><code class="language-python">square_pair_first(chosen)
+</code></pre>
+<p>LIL-060: multiply the chosen square by eight, subtract one,
+halve, divide by the chosen quantity to obtain a. Square a,
+halve and increase by one to obtain b. Require a positive first
+quantity: t&gt;0 and 8<em>t</em>t&gt;1. Example t=1/2 -&gt; (1, 3/2).</p>
+<h3 id="square_pair_second"><code>square_pair_second</code></h3>
+<p><a href="/src/lilavati_square_constructions.py#L27-L34">Implementation lines 27–34</a></p>
+<pre><code class="language-python">square_pair_second(chosen)
+</code></pre>
+<p>LIL-061: add the reciprocal of twice t to t; the other is one.
+Positive rational chosen quantity. Example t=2 -&gt; (1, 9/4).</p>
+<h3 id="square_pair_third"><code>square_pair_third</code></h3>
+<p><a href="/src/lilavati_square_constructions.py#L37-L45">Implementation lines 37–45</a></p>
+<pre><code class="language-python">square_pair_third(chosen)
+</code></pre>
+<p>LIL-063: multiply fourth power and cube by eight; add one to
+the fourth-power quantity. Example t=1 -&gt; (8, 9).
+The text gives rational as well as integral choices; require t&gt;0.</p>
+<h2 id="lilavati_two_shadow"><code>lilavati_two_shadow</code></h2>
+<p><a href="/src/lilavati_two_shadow.py">Source module</a> · <a href="/application/library/shared/dossiers/lilavati-cycles/cycle-02/B-ondemand-02.md.html">Research context</a></p>
+<p>Līlāvatī 239: same-ray, two-shadow lamp geometry.</p>
+<p>Exact arithmetic implementation of the two successive proportional
+calculations in LIL-239; no external trigonometry or approximation.
+Inputs must be positive lengths expressed in the same unit, on level
+terrain, with a vertical common gnomon and a fixed higher lamp. Shadow
+tip separation is not the distance between the gnomon positions.
+Returns (lamp height, distances from lamp base to tips, distances from
+lamp base to gnomon positions). Equal shadows are underdetermined.
+Integrated in the accessible v1 software snapshot. Historical gate
+reconciliation remains pending; see the archived worker evidence.</p>
+<p>Related test files (module name present in file): <a href="/tests/test_manual_shadow_cycles.py">test_manual_shadow_cycles.py</a></p>
+<h3 id="two_shadow_height"><code>two_shadow_height</code></h3>
+<p><a href="/src/lilavati_two_shadow.py#L15-L26">Implementation lines 15–26</a></p>
+<pre><code class="language-python">two_shadow_height(gnomon, shadow1, shadow2, tip_separation)
+</code></pre>
+<p>Perform the stated two proportions; reject inconsistent geometry.</p>
+<h3 id="shadow_pair"><code>shadow_pair</code></h3>
+<p><a href="/src/lilavati_two_shadow.py#L29-L51">Implementation lines 29–51</a></p>
+<pre><code class="language-python">shadow_pair(shadow_difference, hypotenuse_difference, gnomon=12)
+</code></pre>
+<p>LIL-232–233: recover two shadows from their differences and hypotenuses.</p>
+<p>The source fixes a 12-अङ्गुल gnomon, hence 576=4*12². Supplying another
+gnomon is an explicitly derived extension. Require d&gt;e&gt;0, h&gt;0 and an
+exact rational root; reject negative shadows. Return (smaller shadow,
+larger shadow, smaller hypotenuse, larger hypotenuse). Use the native
+वर्गमूल implementation for the exact rational root, not the independent
+isqrt checker retained in the archived manual report.</p>
+<h2 id="numerals"><code>numerals</code></h2>
+<p><a href="/src/numerals.py">Source module</a> · <a href="/application/library/research/SANSKRIT_TRIGONOMETRY.md.html">Research context</a></p>
+<p>Decode the limited अक्षरसङ्ख्या notation used in AB Gītikāpāda 12.</p>
+<p>AB 1.2 assigns consonant values and vowel multipliers. The particular
+24-word sequence in AB1/AB2C needs only the inherent vowel अ (1) and
+इ (100). This is NOT a general Sanskrit numeral or भूतसङ्ख्या parser.
+Consonants joined by virāma are summed before applying the vowel factor.
+The alternative verse-10 witness is deliberately not normalized into this
+profile. See the Sanskrit dossier §§5.4–5.5 and source registry.</p>
+<p>Related test files (module name present in file): <a href="/tests/test_native.py">test_native.py</a></p>
+<h3 id="decode_ab_word"><code>decode_ab_word</code></h3>
+<p><a href="/src/numerals.py#L15-L42">Implementation lines 15–42</a></p>
+<pre><code class="language-python">decode_ab_word(word: str) -&gt; int
+</code></pre>
+<p>Decode one supported letter-numeral; reject other vowels/characters.</p>
+<p>Example: मखि = 25 + 2×100 = 225; हस्झ = 100+90+9 = 199.
+A virāma links a consonant to the next member of the same cluster.
+The next ordinary consonant without such a link begins a new syllable.
+This implementation supports exactly the notation required by the
+selected witness, not every orthographic convention in Aryabhata.</p>
+<h2 id="plane_geometry"><code>plane_geometry</code></h2>
+<p><a href="/src/plane_geometry.py">Source module</a> · <a href="/application/library/research/PLANE_GEOMETRY.md.html">Research context</a></p>
+<p>क्षेत्रगणित: शुल्बसूत्र and Brahmasphutasiddhanta geometric procedures.</p>
+<p>All lengths share one caller-selected unit, areas its square. Return exact
+rational radicands where a length or area requires a root. This preserves
+the distinction between an exact squared quantity and a numerical root
+approximation. See research/PLANE_GEOMETRY.md. No modern trigonometry.</p>
+<p>Related test files (module name present in file): <a href="/tests/test_general_math.py">test_general_math.py</a></p>
+<h3 id="diagonal_squared"><code>diagonal_squared</code></h3>
+<p><a href="/src/plane_geometry.py#L17-L20">Implementation lines 17–20</a></p>
+<pre><code class="language-python">diagonal_squared(a, b)
+</code></pre>
+<p>Baudhayana online numbering 0.12: diagonal produces the two side areas.</p>
+<h3 id="double_square_side"><code>double_square_side</code></h3>
+<p><a href="/src/plane_geometry.py#L23-L32">Implementation lines 23–32</a></p>
+<pre><code class="language-python">double_square_side(side)
+</code></pre>
+<p>Baudhayana 1.12 / Apastamba 1.6: finite दीर्घकरणी approximation.</p>
+<p>Increase the side by one third, then one fourth of that third less
+one thirty-fourth of that fourth. Returns exact rational 577/408 times
+the side, not an exact diagonal. Source numbering is witness-specific.</p>
+<h3 id="joined_square_side_squared"><code>joined_square_side_squared</code></h3>
+<p><a href="/src/plane_geometry.py#L35-L37">Implementation lines 35–37</a></p>
+<pre><code class="language-python">joined_square_side_squared(a, b)
+</code></pre>
+<p>Baudhayana 1.1: combine two square areas using a rectangle diagonal.</p>
+<h3 id="triangle_area_squared"><code>triangle_area_squared</code></h3>
+<p><a href="/src/plane_geometry.py#L40-L49">Implementation lines 40–49</a></p>
+<pre><code class="language-python">triangle_area_squared(a, b, c)
+</code></pre>
+<p>BSS 12.21: three-sided case of the semiperimeter product.</p>
+<p>Returns s(s-a)(s-b)(s-c); rejects degenerate/impossible triangles.
+The fourth side is zero in the algebraic specialization, not a
+literal instruction to construct a degenerate quadrilateral.</p>
+<h3 id="cyclic_quadrilateral_area_squared"><code>cyclic_quadrilateral_area_squared</code></h3>
+<p><a href="/src/plane_geometry.py#L52-L63">Implementation lines 52–63</a></p>
+<pre><code class="language-python">cyclic_quadrilateral_area_squared(a, b, c, d, *, cyclic)
+</code></pre>
+<p>BSS 12.21: four-factor product under explicit cyclic restriction.</p>
+<p>Four sides alone do not determine an arbitrary quadrilateral's area.
+Cyclicity is a domain guard of the mathematical realization, not a
+word silently added to the cited verse. Caller must assert cyclic=True.
+Returns the area squared; reject impossible or degenerate lengths.</p>
+<h2 id="prana"><code>prana</code></h2>
+<p><a href="/src/prana.py">Source module</a> · <a href="/application/library/research/TIME_MATHEMATICS.md.html">Research context</a></p>
+<p>प्राण–कला rotational reckoning, not an absolute time-scale converter.</p>
+<p>SS 1.11–12 defines 6 prāṇa per विनाडी, 60 विनाडी per नाडी and
+60 नाडी per sidereal day. AB 1.6 directly relates stellar rotation to कला.
+SS 9.5 converts a specified rising-time interval into कालांश by /60.
+A time duration and angular increment remain dimensionally distinct.
+UTC, UT1, TT, ΔT, time zones and observer-dependent rising times are
+outside this module; they belong to an explicit time-mapping boundary.</p>
+<p>Related test files (module name present in file): <a href="/tests/test_native.py">test_native.py</a></p>
+<h3 id="sidereal_prana_to_rotation_kala"><code>sidereal_prana_to_rotation_kala</code></h3>
+<p><a href="/src/prana.py#L16-L22">Implementation lines 16–22</a></p>
+<pre><code class="language-python">sidereal_prana_to_rotation_kala(prana: Number)
+</code></pre>
+<p>Uniform sidereal rotation: one prāṇa corresponds to one kala.</p>
+<p>Returns an unwrapped angular increment; does not describe Sun/Moon
+longitude motion or the nonuniform rising of ecliptic signs.</p>
+<h3 id="rotation_kala_to_sidereal_prana"><code>rotation_kala_to_sidereal_prana</code></h3>
+<p><a href="/src/prana.py#L25-L27">Implementation lines 25–27</a></p>
+<pre><code class="language-python">rotation_kala_to_sidereal_prana(kala: Number)
+</code></pre>
+<p>Inverse of the uniform rotation mapping, preserving signed duration.</p>
+<h3 id="prana_to_time_degrees"><code>prana_to_time_degrees</code></h3>
+<p><a href="/src/prana.py#L30-L32">Implementation lines 30–32</a></p>
+<pre><code class="language-python">prana_to_time_degrees(prana: Number)
+</code></pre>
+<p>SS 9.5: P/60 yields rotational time-degrees (कालांश).</p>
+<h3 id="prana_to_seconds"><code>prana_to_seconds</code></h3>
+<p><a href="/src/prana.py#L35-L44">Implementation lines 35–44</a></p>
+<pre><code class="language-python">prana_to_seconds(prana: Number, day_seconds: Number)
+</code></pre>
+<p>P * day_seconds / 21600; caller must specify a positive day model.</p>
+<p>86400 seconds is nominal civil scaling, not a sidereal day. The
+illustrative 86164.0905-second sidereal model is not epoch-specific.</p>
+<h3 id="seconds_to_prana"><code>seconds_to_prana</code></h3>
+<p><a href="/src/prana.py#L47-L52">Implementation lines 47–52</a></p>
+<pre><code class="language-python">seconds_to_prana(seconds: Number, day_seconds: Number)
+</code></pre>
+<p>Inverse duration conversion with the same explicit positive day model.</p>
+<h2 id="profiles"><code>profiles</code></h2>
+<p><a href="/src/profiles.py">Source module</a> · <a href="/application/library/research/TRIGONOMETRY.md.html">Research context</a></p>
+<p>Immutable textual profiles and separately attributed numerical witnesses.</p>
+<p>SS 2.17–22 gives direct क्रमज्या values; SS 2.23–27 gives उत्क्रमज्या.
+AB Gītikāpāda 12 (AB1/AB2C numbering) gives 24 first differences. The
+zero entry is a mathematical boundary, not an additional quoted numeral.
+The canonical integers are never regenerated from modern trig or from
+the drifting SS recurrence. See research/SANSKRIT_TRIGONOMETRY.md.</p>
+<p>Related test files (module name present in file): <a href="/tests/test_native.py">test_native.py</a></p>
+<h3 id="accumulate_differences"><code>accumulate_differences</code></h3>
+<p><a href="/src/profiles.py#L18-L25">Implementation lines 18–25</a></p>
+<pre><code class="language-python">accumulate_differences(differences)
+</code></pre>
+<p>Return J[0]=0 and successive cumulative sums of integer increments.</p>
+<h3 id="class-tableprofile">Class <code>TableProfile</code></h3>
+<p>A validated, immutable 3438-radius, 225-kala-step profile.</p>
+<p>The inverse assumes strictly increasing nodes. Radius and grid are
+fixed in v1; arbitrary-radius tables require a different API. A custom
+profile is permitted only with explicit identifiers and provenance.
+Validation does not certify that a custom table is a textual witness.
+<a href="/src/profiles.py#L32-L55">Class definition</a></p>
+<h3 id="tableprofileversed"><code>TableProfile.versed</code></h3>
+<p><a href="/src/profiles.py#L53-L55">Implementation lines 53–55</a></p>
+<pre><code class="language-python">TableProfile.versed(self)
+</code></pre>
+<p>SS 2.22: V[n]=R−J[24−n], including mathematical zero.</p>
+<h2 id="prosody"><code>prosody</code></h2>
+<p><a href="/src/prosody.py">Source module</a> · <a href="/application/library/research/PROSODY_MATHEMATICS.md.html">Research context</a></p>
+<p>छन्दोगणित — वर्णप्रस्तार, नष्ट, उद्दिष्ट, लगक्रिया, सङ्ख्या, अध्वयोग.</p>
+<p>Piṅgala 8.2–9 and Kedara's वृत्तरत्नाकर 6.1–9. G denotes गुरु and L
+लघु; leftmost place changes first, all-G row is numbered ONE. These are
+symbolic metre patterns, not a Sanskrit syllable scanner. Rank uses
+successive doubling of weights; unrank uses the even/odd halving rule.
+Enumeration is lazy and follows the explicit row construction of 6.2–3.
+The lagakriya implementation counts patterns by number of L syllables
+using accumulated adjacent counts, a derived implementation, not a
+claim about the exact historical table layout.</p>
+<p>Related test files (module name present in file): <a href="/tests/test_advanced_math.py">test_advanced_math.py</a></p>
+<h3 id="pattern_count"><code>pattern_count</code></h3>
+<p><a href="/src/prosody.py#L13-L18">Implementation lines 13–18</a></p>
+<pre><code class="language-python">pattern_count(n)
+</code></pre>
+<p>Double one once per place (including the empty-pattern extension).</p>
+<h3 id="uddishta"><code>uddishta</code></h3>
+<p><a href="/src/prosody.py#L20-L27">Implementation lines 20–27</a></p>
+<pre><code class="language-python">uddishta(pattern)
+</code></pre>
+<p>One-based row number from L positions; first weight is one.</p>
+<h3 id="nashta"><code>nashta</code></h3>
+<p><a href="/src/prosody.py#L29-L37">Implementation lines 29–37</a></p>
+<pre><code class="language-python">nashta(n, row)
+</code></pre>
+<p>Recover pattern: even → L/halve; odd → G/add one then halve.</p>
+<h3 id="prastara"><code>prastara</code></h3>
+<p><a href="/src/prosody.py#L39-L46">Implementation lines 39–46</a></p>
+<pre><code class="language-python">prastara(n)
+</code></pre>
+<p>Enumerate rows: change first G to L and restore preceding places to G.</p>
+<h3 id="lagakriya"><code>lagakriya</code></h3>
+<p><a href="/src/prosody.py#L48-L53">Implementation lines 48–53</a></p>
+<pre><code class="language-python">lagakriya(n)
+</code></pre>
+<p>Counts for zero to n L places by adjoining G or L to shorter rows.</p>
+<h3 id="adhvayoga"><code>adhvayoga</code></h3>
+<p><a href="/src/prosody.py#L55-L57">Implementation lines 55–57</a></p>
+<pre><code class="language-python">adhvayoga(n)
+</code></pre>
+<p>Numerical span from VR 6.9; physical spacing not modeled.</p>
+<h2 id="recurrence"><code>recurrence</code></h2>
+<p><a href="/src/recurrence.py">Source module</a> · <a href="/application/library/research/TRIGONOMETRY.md.html">Research context</a></p>
+<p>Research-only unrounded recurrence reconstruction (SS 2.15–16; AB 2.12).</p>
+<p>The cumulative quotient rule is interpreted as J0=0, d1=J1=225,
+then d[n+1]=d[n]−J[n]/225 and J[n+1]=J[n]+d[n+1]. No intermediate
+rounding, endpoint adjustment or fitted coefficient is performed. This
+specific interpretation ends at ~3375.407295, not the explicit 3438.
+It must never overwrite or masquerade as the canonical textual profile.</p>
+<p>Related test files (module name present in file): <a href="/tests/test_native.py">test_native.py</a></p>
+<h3 id="recurrence_exact"><code>recurrence_exact</code></h3>
+<p><a href="/src/recurrence.py#L13-L26">Implementation lines 13–26</a></p>
+<pre><code class="language-python">recurrence_exact(count: int=24)
+</code></pre>
+<p>Return count+1 exact cumulative nodes; count must be integer 1..24.</p>
+<p>Output is an experimental sequence rather than a TableProfile; the
+endpoint fails the canonical 3438 contract by design.</p>
+<h2 id="roots"><code>roots</code></h2>
+<p><a href="/src/roots.py">Source module</a> · <a href="/application/library/research/ROOT_EXTRACTION.md.html">Research context</a></p>
+<p>वर्गमूल and घनमूल — decimal digit extraction (AB 2.4–5).</p>
+<p>The text distinguishes square/non-square and cube/non-cube places. The
+implementation below is a transparent arithmetic reconstruction of the
+place-wise procedure, not an assertion that the compact verses specify
+Python control flow. It selects the next digit by testing 9 down to 0,
+using the expanded square or cube increment. No modern root function is
+used. See research/ROOT_EXTRACTION.md for derivation, trace and limits.</p>
+<p>Domain: nonnegative integers, no floating point; returns floor root and
+remainder, along with a trace. For nonperfect powers the remainder is
+explicit. Decimal extension is a separate derived scaling operation.</p>
+<p>Related test files (module name present in file): <a href="/tests/test_general_math.py">test_general_math.py</a></p>
+<h3 id="class-rootstep">Class <code>RootStep</code></h3>
+<p>One digit group: brought-down group, base root, remainder before/after.
+<a href="/src/roots.py#L18-L25">Class definition</a></p>
+<h3 id="class-rootresult">Class <code>RootResult</code></h3>
+<p>Integer root, leftover, and immutable extraction trace.
+<a href="/src/roots.py#L28-L32">Class definition</a></p>
+<h3 id="square_root"><code>square_root</code></h3>
+<p><a href="/src/roots.py#L52-L58">Implementation lines 52–58</a></p>
+<pre><code class="language-python">square_root(n)
+</code></pre>
+<p>AB 2.4: two-place groups, double the accumulated root, subtract square.</p>
+<p>Example square_root(15625).root == 125; invariant n = root² + remainder.
+The selected digit is maximal so remainder &lt; 2*root+1.</p>
+<h3 id="cube_root"><code>cube_root</code></h3>
+<p><a href="/src/roots.py#L61-L68">Implementation lines 61–68</a></p>
+<pre><code class="language-python">cube_root(n)
+</code></pre>
+<p>AB 2.5: three-place groups; subtract 3b²d, 3bd² and d³.</p>
+<p>Example cube_root(1953125).root == 125; n = root³ + remainder.
+The remainder is less than (root+1)³-root³. No negative input is
+accepted by this particular magnitude-extraction profile.</p>
+<h2 id="series"><code>series</code></h2>
+<p><a href="/src/series.py">Source module</a> · <a href="/application/library/research/SERIES.md.html">Research context</a></p>
+<p>श्रेढीगणित — arithmetic accumulation, AB 2.19, 2.22–23.</p>
+<p>Exact rational arithmetic is used to represent halves and sixths without
+rounding. Formulas are direct translations into operations; the finite
+sum identities in the documentation are independently derived checks.</p>
+<p>Related test files (module name present in file): <a href="/tests/test_cycle07.py">test_cycle07.py</a> · <a href="/tests/test_general_math.py">test_general_math.py</a></p>
+<h3 id="progression_sum"><code>progression_sum</code></h3>
+<p><a href="/src/series.py#L14-L22">Implementation lines 14–22</a></p>
+<pre><code class="language-python">progression_sum(first, increment, n)
+</code></pre>
+<p>AB 2.19: middle value times count, or half count times endpoints.</p>
+<p>The empty-series value 0 is an explicit software extension. Example:
+progression_sum(3,4,5) == 55. Signed increments are representational
+extensions; the source describes accumulated amounts.</p>
+<h3 id="square_sum"><code>square_sum</code></h3>
+<p><a href="/src/series.py#L25-L28">Implementation lines 25–28</a></p>
+<pre><code class="language-python">square_sum(n)
+</code></pre>
+<p>AB 2.22: 1²+...+n² = n(n+1)(2n+1)/6.</p>
+<h3 id="cube_sum"><code>cube_sum</code></h3>
+<p><a href="/src/series.py#L31-L34">Implementation lines 31–34</a></p>
+<pre><code class="language-python">cube_sum(n)
+</code></pre>
+<p>AB 2.22: sum of cubes is square of the sum of the first n integers.</p>
+<h3 id="pair_product_sum"><code>pair_product_sum</code></h3>
+<p><a href="/src/series.py#L37-L44">Implementation lines 37–44</a></p>
+<pre><code class="language-python">pair_product_sum(values)
+</code></pre>
+<p>AB 2.23: half the difference of squared sum and sum of squares.</p>
+<p>For values [2,3,4], return 26, the sum of products of distinct pairs.
+The empty/singleton input gives zero by the same identity.</p>
+<h2 id="units"><code>units</code></h2>
+<p><a href="/src/units.py">Source module</a> · <a href="/application/library/research/SANSKRIT_TRIGONOMETRY.md.html">Research context</a></p>
+<p>Native angular units and explicit rational input conversion.</p>
+<p>Source: सूर्यसिद्धान्त 1.28 (angular subdivisions), 1.11–12 (time).
+A कला is an angular measure, whereas a scaled ordinate is a length in
+units of the tabular circle. The two must not be interchanged merely
+because both are represented by fractions. A प्राण is a time duration.</p>
+<p>All functions return exact Fraction values; no implicit binary floating
+point conversion is accepted. Strings such as '698.5' and Decimal values
+are accepted so callers can retain decimal intent. Negative unwrapped
+angles and durations are supported; normalization is always explicit.</p>
+<p>Related test files (module name present in file): see full suite; no individual test-file association asserted.</p>
+<h3 id="rational"><code>rational</code></h3>
+<p><a href="/src/units.py#L28-L42">Implementation lines 28–42</a></p>
+<pre><code class="language-python">rational(value: Number) -&gt; Fraction
+</code></pre>
+<p>Convert an exact input to Fraction; reject float, bool and nonfinite values.</p>
+<p>Raises TypeError for unsupported types and ValueError for invalid strings,
+nonfinite decimals or a zero denominator. Floats must be intentionally
+converted to decimal strings by the calling boundary, not by this library.</p>
+<h3 id="degrees_to_kala"><code>degrees_to_kala</code></h3>
+<p><a href="/src/units.py#L45-L47">Implementation lines 45–47</a></p>
+<pre><code class="language-python">degrees_to_kala(degrees: Number) -&gt; Fraction
+</code></pre>
+<p>SS 1.28: multiply degree-sized भाग by 60; do not wrap the result.</p>
+<h3 id="kala_to_degrees"><code>kala_to_degrees</code></h3>
+<p><a href="/src/units.py#L50-L52">Implementation lines 50–52</a></p>
+<pre><code class="language-python">kala_to_degrees(kala: Number) -&gt; Fraction
+</code></pre>
+<p>SS 1.28: divide कला by 60, preserving sign and full revolutions.</p>
+<h3 id="normalize_kala"><code>normalize_kala</code></h3>
+<p><a href="/src/units.py#L55-L57">Implementation lines 55–57</a></p>
+<pre><code class="language-python">normalize_kala(kala: Number) -&gt; Fraction
+</code></pre>
+<p>Return the unique cyclic representative in [0, 21600).</p>
+<h2 id="lilavati_progression_and_solids"><code>lilavati_progression_and_solids</code></h2>
+<p><a href="/src/lilavati_progression_and_solids.py">Source module</a> · <a href="/application/library/research/lilavati/LILAVATI_CYCLE_08.md.html">Research dossier</a> · <a href="/tests/test_cycle08.py">Tests</a></p>
+<h3 id="progression_count"><code>progression_count</code></h3>
+<p><code>progression_count(total, first, increment)</code> · <a href="/src/lilavati_progression_and_solids.py#L15-L37">Source lines</a></p>
+<p>LIL-128: recover गच्छ from सर्वधन, मुख and positive चय.</p>
+<p>Multiply the total by twice the increment; add the square of the
+difference between half the increment and the first term. Extract its
+root, remove the first term, restore half the increment, divide by the
+increment. Return the exact positive integer count. The positive first
+term, increment and total restrictions and integer-result check are
+explicit software domain guards. Constant/decreasing progressions and
+irrational or fractional counts are not supported by this profile.
+Example: progression_count(360, 3, 2) == 18.</p>
+<h3 id="metre_class_counts"><code>metre_class_counts</code></h3>
+<p><code>metre_class_counts(positions)</code> · <a href="/src/lilavati_progression_and_solids.py#L40-L55">Source lines</a></p>
+<p>LIL-133–134: सम, अर्धसम and विषम counts in the four-pāda model.</p>
+<p>Obtain the गुण-वर्ग result with multiplier 2 for the stated number of
+syllabic positions, using the earlier odd/even operation procedure.
+Let m denote the resulting number of possible pāda patterns. Return
+(m, m<em>m-m, m**4-m</em>m). Four equal-length pādas and two alternatives
+per position are the textual model; lexical/metrical validity is not
+tested. Zero positions is excluded from this source profile.
+Example: metre_class_counts(8) == (256,65280,4294901760).</p>
+<h3 id="right_side_root"><code>right_side_root</code></h3>
+<p><code>right_side_root(first, second, missing='karna')</code> · <a href="/src/lilavati_progression_and_solids.py#L58-L74">Source lines</a></p>
+<p>LIL-135–136: भुजा, कोटि, कर्ण from two perpendicular quantities.</p>
+<p>With missing='karna', first and second are the two perpendicular legs.
+With missing='koti' or 'bhuja', first is the known leg and second is
+the hypotenuse. All lengths must be positive, with hypotenuse &gt; leg.
+Return the exact positive Karani, even if no rational root exists.
+Does not apply to arbitrary nonperpendicular triangles.</p>
+<h3 id="pointed_excavation"><code>pointed_excavation</code></h3>
+<p><code>pointed_excavation(base_area, depth)</code> · <a href="/src/lilavati_progression_and_solids.py#L77-L91">Source lines</a></p>
+<p>LIL-217 and 219: सूचीखात = one third of the corresponding समखात.</p>
+<p>Input an already calculated mouth area in squared length units and
+depth in the same length unit. Return (uniform prism volume, pointed
+volume). The model assumes a pointed solid with similar parallel
+sections decreasing linearly toward its apex; arbitrary irregular
+excavations cannot be recovered from these two values alone.
+Example: pointed_excavation(144,9) == (1296,432).</p>
+<h3 id="brick_course_measure"><code>brick_course_measure</code></h3>
+<p><code>brick_course_measure(length, width, height, brick_length, brick_width, brick_height, angula_per_hasta=24)</code> · <a href="/src/lilavati_progression_and_solids.py#L94-L113">Source lines</a></p>
+<p>LIL-220–222: चिति volume, इष्टका volume, number and courses (स्तर).</p>
+<p>Construction dimensions are supplied in हस्त; brick dimensions in
+अङ्गुल. Convert each brick dimension before multiplying. Return
+(construction_volume, brick_volume, brick_count, courses), all exact
+fractions. The default 24 comes from LIL-5–8 measurement definitions.
+This is volume-based arithmetic, not an exact tiling or mortar model;
+fractional counts/courses are retained without rounding. Changing the
+conversion factor is an explicit caller-controlled profile extension.
+Example: (8,5,3,18,12,3) -&gt; (120,3/64,2560,24).</p>
+<h2 id="lilavati_triangle_constructions-cycle-09"><code>lilavati_triangle_constructions</code> — Cycle 09</h2>
+<p><a href="/application/library/research/lilavati/LILAVATI_CYCLE_09.md.html">Research context</a> · <a href="/tests/test_cycle09.py">Tests</a></p>
+<h3 id="square_sum_differencea-b"><code>square_sum_difference(a, b)</code></h3>
+<p><a href="/src/lilavati_triangle_constructions.py#L12-L19">Source</a></p>
+<p>LIL-138: return (a²+b², a²−b²) using the alternate product rules.</p>
+<p>Square the difference and add twice the product; multiply sum by
+difference. The second output is signed. Inputs are exact rationals.</p>
+<h3 id="approximate_fraction_rootvalue-scale-roundingnearest"><code>approximate_fraction_root(value, scale, rounding='nearest')</code></h3>
+<p><a href="/src/lilavati_triangle_constructions.py#L22-L39">Source</a></p>
+<p>LIL-140: approximate the root of numerator/denominator by scaling.</p>
+<p>Form numerator × denominator × scale², extract integer root, then
+divide by denominator × scale. The explicit nearest rounding policy
+reproduces the worked example 3677/800; floor is retained separately.
+The verse does not prescribe a universal rounding tie convention.
+Nearest is selected by comparing 4N with (2r+1)², no float needed.
+Return an exact rational approximation, not an exact surd.</p>
+<h3 id="triangle_given_legleg-chosen-methodratio"><code>triangle_given_leg(leg, chosen, method='ratio')</code></h3>
+<p><a href="/src/lilavati_triangle_constructions.py#L42-L57">Source</a></p>
+<p>LIL-141–142: given भुजा and an इष्ट, return (भुजा, कोटि, कर्ण).</p>
+<p>ratio: k=2<em>a</em>t/(t²−1), c=t*k−a with t&gt;1.
+difference: k=(a²/t−t)/2, c=(a²/t+t)/2, 0&lt;t&lt;a.
+These are different native parameterizations; do not force identical
+results for identical t. Rational output need not be integral.</p>
+<h3 id="triangle_given_hypotenusehypotenuse-chosen-methodfirst"><code>triangle_given_hypotenuse(hypotenuse, chosen, method='first')</code></h3>
+<p><a href="/src/lilavati_triangle_constructions.py#L60-L75">Source</a></p>
+<p>LIL-144,146: two legs from known कर्ण and chosen t&gt;1.</p>
+<p>first: k=2<em>c</em>t/(t²+1), a=t<em>k−c; return (a,k,c).
+second: q=2</em>c/(t²+1), k=c−q, a=t*q; return (a,k,c).
+The same two leg lengths occur with exchanged labels. The t&gt;1 guard
+ensures positive lengths in both profiles; no integrality is asserted.</p>
+<h3 id="broken_bamboototal-ground"><code>broken_bamboo(total, ground)</code></h3>
+<p><a href="/src/lilavati_triangle_constructions.py#L78-L89">Source</a></p>
+<p>LIL-149–150: recover lower upright and upper broken portion.</p>
+<p>Assumes a straight original pole of length total, no stretching, level
+ground, the upper segment reaches ground at distance ground from base.
+Compute d=ground²/total, then halve total−d and total+d. Returns
+(upright, fallen segment). Original example (32,16) -&gt; (12,20).</p>
+<h2 id="living-subject-cross-reference">Living subject cross-reference</h2>
+<p><a href="/application/library/research/LIVING_DOSSIER_INDEX.md.html">Complete living dossier index and all 272 locus slots</a> · <a href="/data/living_dossier_evidence.csv">Evidence crosswalk</a> · <a href="/application/library/research/collation/LILAVATI_CYCLE_SOURCE_AUDIT.md.html">Commentary and variant audit</a> · <a href="/application/library/research/NUMBER_THEORY.md.html">Number theory (derived experiments separate)</a>.</p>
+<p>This documentation consolidation incorporates the actual available opening and cycle passage studies into permanent topics without changing the native formulas, source readings or master historical ledger. The original cycle archives remain available. See the index for explicitly uncovered loci.</p>
+<p><a href="/data/living_module_crosswalk.csv">Module-to-living-dossier mapping</a> supplements the original callable register; signatures and source line locations are unchanged.</p>
+<h2 id="lilavati_advanced_triangles-cycle-10"><code>lilavati_advanced_triangles</code> — Cycle 10</h2>
+<p><a href="/application/library/research/lilavati/LILAVATI_CYCLE_10.md.html">Research context</a> · <a href="/tests/test_cycle10.py">Tests</a></p>
+<h3 id="equal_path_meetingheight-initial_distance"><code>equal_path_meeting(height, initial_distance)</code></h3>
+<p>LIL-151–152: स्तम्भ and अहिबिलान्तर, equal path lengths.</p>
+<p>With height h and original horizontal distance D, the horizontal
+meeting distance x is half of D minus h²/D. The diagonal path is
+D-x. Return (x, diagonal), requiring D&gt;h&gt;0 for a nondegenerate path.
+Example: 9,27 -&gt; 12,15. Equal speed, straight paths, level ground.</p>
+<p><a href="/src/lilavati_advanced_triangles.py#L13-L24">Source</a></p>
+<h3 id="leg_and_hypotenuse_differenceleg-difference"><code>leg_and_hypotenuse_difference(leg, difference)</code></h3>
+<p>LIL-153–155: known भुजा b and कर्ण–कोटि difference d.</p>
+<p>Divide b² by d, then halve the sum and difference with d. Return
+(कोटि, कर्ण). Positive height requires b&gt;d&gt;0. For a rigid lotus
+stem, d is its visible height and b its displacement at water level.
+Example b=2,d=1/2 -&gt; (15/4,17/4). No bending/stretching is modeled.</p>
+<p><a href="/src/lilavati_advanced_triangles.py#L27-L38">Source</a></p>
+<h3 id="equal_journey_riseheight-horizontal"><code>equal_journey_rise(height, horizontal)</code></h3>
+<p>LIL-156–157: upward rise before a direct diagonal journey.</p>
+<p>Let h be original height and b the ground distance. The first path
+is h+b; the second is rise r plus a diagonal from h+r. The source
+prescribes r=hb/(b+2h). Return (rise, diagonal), with h,b&gt;0.
+Example h=100,b=200 -&gt; (50,250). Assumes equal path lengths.</p>
+<p><a href="/src/lilavati_advanced_triangles.py#L41-L52">Source</a></p>
+<h3 id="legs_from_hypotenusehypotenuse-relation-modesum"><code>legs_from_hypotenuse(hypotenuse, relation, mode='sum')</code></h3>
+<p>LIL-158–160: recover the two legs using a sum or a difference.</p>
+<p>In sum mode, delta²=2c²-s²; in difference mode, sum²=2c²-d².
+Return ascending rational legs. A nonrational auxiliary root is
+explicitly outside this executable profile, not outside the verse.
+Example (17,23,'sum')-&gt;(8,15); (13,7,'difference')-&gt;(5,12).</p>
+<p><a href="/src/lilavati_advanced_triangles.py#L55-L70">Source</a></p>
+<h3 id="crossed_cordsfirst_height-second_height-distancenone"><code>crossed_cords(first_height, second_height, distance=None)</code></h3>
+<p>LIL-161–162: cords from the foot of each upright to the other top.</p>
+<p>Height is ab/(a+b). If distance L is supplied, return additionally
+ground segments from the foot of upright a and upright b, respectively:
+aL/(a+b), bL/(a+b). Independent of L when only height is asked.
+Example 15,10,5 -&gt; (6,3,2). Both poles vertical on level ground.</p>
+<p><a href="/src/lilavati_advanced_triangles.py#L73-L87">Source</a></p>
+<h3 id="admissible_straight_sidessides"><code>admissible_straight_sides(sides)</code></h3>
+<p>LIL-163: अक्षेत्र criterion for straight-sided fields.</p>
+<p>Each side must be positive and the longest strictly less than the sum
+of all others. Equality is degenerate. This checks only the stated
+length obstruction, not the shape, area or cyclicity of a field.</p>
+<p><a href="/src/lilavati_advanced_triangles.py#L90-L99">Source</a></p>
+<h3 id="pcl_half_sum_legshypotenuse-leg_sum"><code>pcl_half_sum_legs(hypotenuse, leg_sum)</code></h3>
+<p>PCL supplementary प.53 (printed p.82), not Bhāskara's root rule.</p>
+<p>Half the squared कर्ण less squared half of दोःकोटियोग; extract
+the exact rational root and subtract/add it to the half-sum.
+Output ascending positive legs; irrational root outside profile.
+See research/collation/PCL_CYCLE_10.md for A's omission.</p>
+<p><a href="/src/lilavati_advanced_triangles.py#L102-L117">Source</a></p>
+<h2 id="lilavati_field_areas-cycle-11"><code>lilavati_field_areas</code> — Cycle 11</h2>
+<p><a href="/application/library/research/lilavati/LILAVATI_CYCLE_11.md.html">Research context</a> · <a href="/tests/test_cycle11_reconstructed.py">Tests</a></p>
+<h3 id="field_trianglebase-left-right"><code>field_triangle(base, left, right)</code></h3>
+<p>LIL-165–168: signed base segments, height and area as Karani.</p>
+<p>Inputs are positive lengths satisfying strict triangle inequalities.
+First signed segment is from the left endpoint toward the right.
+A negative segment indicates an exterior perpendicular. Return
+(left segment, right segment, height root, area root). Example:
+(14,13,15) -&gt; (5,9,√144,√7056).</p>
+<p><a href="/src/lilavati_field_areas.py#L13-L24">Source</a></p>
+<h3 id="side_product_areasides"><code>side_product_area(sides)</code></h3>
+<p>LIL-169: four-factor area expression, with three or four sides.</p>
+<p>Three sides: the fourth factor is the half perimeter itself.
+Four sides: return the textual अस्फुट quantity, not an asserted
+actual area. All sides positive, strict length admissibility.
+Returns exact Karani of the four-factor product.</p>
+<p><a href="/src/lilavati_field_areas.py#L27-L40">Source</a></p>
+<h3 id="equal_side_diagonalsside-diagonal"><code>equal_side_diagonals(side, diagonal)</code></h3>
+<p>LIL-172–174: second diagonal and area for equal-sided quadrilateral.</p>
+<p>All four sides have length a and one diagonal d lies strictly between
+zero and 2a. Returns (other diagonal root, area root); area is half
+the diagonal product. Example (25,30) -&gt; (√1600,√360000).</p>
+<p><a href="/src/lilavati_field_areas.py#L43-L53">Source</a></p>
+<h3 id="equal_height_areabottom-top-height"><code>equal_height_area(bottom, top, height)</code></h3>
+<p>LIL-173,175: average parallel sides times common perpendicular.</p>
+<p>Positive dimensions, parallel straight bases and equal perpendiculars.
+No general four-sided area inference. Example 22,11,12 -&gt; 198.</p>
+<p><a href="/src/lilavati_field_areas.py#L56-L64">Source</a></p>
+<h2 id="lilavati_quadrilateral_measure-cycle-11"><code>lilavati_quadrilateral_measure</code> — Cycle 11</h2>
+<p><a href="/application/library/research/lilavati/LILAVATI_CYCLE_11.md.html">Research context</a> · <a href="/tests/test_cycle11.py">Tests</a></p>
+<h3 id="is_aksetrasides"><code>is_aksetra(*sides)</code></h3>
+<p>LIL-163/164: अक्षेत्र if largest side &gt;= sum of remaining sides.</p>
+<p>True includes the equal (zero-area) case. False means a nondegenerate
+simple configuration can exist, not that any chosen arrangement is valid.</p>
+<p><a href="/src/lilavati_quadrilateral_measure.py#L19-L26">Source</a></p>
+<h3 id="abadha_measurebase-left-right"><code>abadha_measure(base, left, right)</code></h3>
+<p>LIL-165–168: signed आबाधे, exact लम्ब and स्पष्ट फल.</p>
+<p>Form the sum times signed difference of the slant sides divided by भू;
+subtract/add this quantity to the base, then halve. Left/right sides
+touch the corresponding base endpoints. Negative projection records
+विपरीत दिशा, not a negative physical length. Return (left projection,
+right projection, Karani(height²), Karani(area²)).</p>
+<p><a href="/src/lilavati_quadrilateral_measure.py#L29-L44">Source</a></p>
+<h3 id="four_factor_phalasides"><code>four_factor_phala(*sides)</code></h3>
+<p>LIL-169–170: four copies of half the side sum, remove sides.</p>
+<p>Return (profile, Karani(product)); three sides give स्पष्ट, retaining
+one unchanged half-sum. Four sides always return अस्फुट profile per
+root rule, even when an additional special configuration makes it exact.
+Never use this output as the actual general quadrilateral area.</p>
+<p><a href="/src/lilavati_quadrilateral_measure.py#L47-L63">Source</a></p>
+<h3 id="equal_side_diagonalside-chosen_diagonal"><code>equal_side_diagonal(side, chosen_diagonal)</code></h3>
+<p>LIL-172/173: तुल्यचतुर्भुज, one chosen श्रुति.</p>
+<p>For a simple nondegenerate equal-sided quadrilateral, subtract the
+chosen diagonal square from four side squares. Return other diagonal
+and स्पष्ट area as Karani values. Requires 0 &lt; diagonal &lt; 2*side.</p>
+<p><a href="/src/lilavati_quadrilateral_measure.py#L66-L77">Source</a></p>
+<h3 id="equal_diagonal_rectanglewidth-length"><code>equal_diagonal_rectangle(width, length)</code></h3>
+<p>LIL-173/174: समश्रुति square or आयत rectangle (not any equal diagonals).</p>
+<p>Return both-diagonals' common Karani and exact भुजकोटिघात area.
+Caller supplies the rectangular perpendicular arrangement.</p>
+<p><a href="/src/lilavati_quadrilateral_measure.py#L80-L88">Source</a></p>
+<h3 id="equal_height_phalabottom-top-height-parallel"><code>equal_height_phala(bottom, top, height, *, parallel)</code></h3>
+<p>LIL-173/175: समानलम्बे, half भूमि+मुख times common लम्ब.</p>
+<p>Requires caller to assert parallel=True; both heights must refer to
+perpendicular distance between the same parallel lines. May include
+an overhanging मुख. No general quadrilateral inference from sides.</p>
+<p><a href="/src/lilavati_quadrilateral_measure.py#L91-L101">Source</a></p>
+<h2 id="lilavati_timber_heaps-cycle-12"><code>lilavati_timber_heaps</code> — Cycle 12</h2>
+<p><a href="/application/library/research/lilavati/LILAVATI_CYCLE_12.md.html">Research context</a> · <a href="/tests/test_cycle12.py">Tests</a></p>
+<h3 id="longitudinal_saw_arearoot_thickness-tip_thickness-length-cuts"><code>longitudinal_saw_area(root_thickness, tip_thickness, length, cuts)</code></h3>
+<p>LIL-223–224: mean end thickness × length × cut count / 576.</p>
+<p>Inputs are अङ्गुल; output square हस्त of cut surface. Equal-length
+cuts, linear end-thickness model. Count is the number of cut paths,
+not the number of resulting boards. Example 20,16,100,4 -&gt; 25/2.</p>
+<p><a href="/src/lilavati_timber_heaps.py#L12-L22">Source</a></p>
+<h3 id="transverse_saw_areawidth-thickness-cuts"><code>transverse_saw_area(width, thickness, cuts)</code></h3>
+<p>LIL-225–226: rectangular transverse cut area × count / 576.</p>
+<p>Inputs अङ्गुल, result square हस्त. Equal rectangular cut areas only.
+No volume or price is returned. Example 32,16,9 -&gt; 8.</p>
+<p><a href="/src/lilavati_timber_heaps.py#L25-L34">Source</a></p>
+<h3 id="grain_heap_estimatecircumference-graincoarse-positionopen"><code>grain_heap_estimate(circumference, grain='coarse', position='open')</code></h3>
+<p>LIL-227–231: native estimated heap quantity in cubic हस्त.</p>
+<p>Grain type ananu (coarse), anu (fine), or shuka (awned) determines
+height as full circumference divided by 10, 11 or 9 respectively.
+Square one sixth of full circumference and multiply by this height.
+For a wall, inside corner or outside corner, reconstruct full
+circumference by factors 2,4,4/3 and divide final quantity by that
+factor. This is the source's fixed shape model; not a general heap
+volume or modern bulk-density calculation. Example open 60 -&gt; 600
+for coarse grain; wall 30 -&gt; 300.</p>
+<p><a href="/src/lilavati_timber_heaps.py#L37-L53">Source</a></p>
+<h3 id="lamp_ground_distancegnomon-lamp_height-shadow"><code>lamp_ground_distance(gnomon, lamp_height, shadow)</code></h3>
+<p>LIL-238: recover ground separation from lamp height and shadow.</p>
+<p>Multiply छाया by the difference of lamp and gnomon heights; divide
+by gnomon height. All lengths in same unit, positive, lamp higher
+than the gnomon. Example g=12,H=66,s=16 -&gt; 72 अङ्गुल = 3 हस्त.
+The inverse height calculation at LIL-236 is already implemented in
+src.lilavati_procedures.lamp_height. Assumes straight rays, level ground.</p>
+<p><a href="/src/lilavati_timber_heaps.py#L56-L67">Source</a></p>
+</article></body></html>

@@ -50,3 +50,18 @@ def seconds_to_prana(seconds: Number, day_seconds: Number):
     if day <= 0:
         raise ValueError('day duration must be positive')
     return rational(seconds)*PRANA_PER_DAY/day
+
+
+def vinadi_to_prana(vinadi: Number):
+    """SS 1.11: six प्राण per विनाडी; signed durations."""
+    return rational(vinadi)*6
+
+
+def nadi_to_prana(nadi: Number):
+    """SS 1.11–12: sixty विनाडी per नाडी."""
+    return vinadi_to_prana(rational(nadi)*60)
+
+
+def prana_to_nadi(prana: Number):
+    """Exact inverse of नाडी to प्राण subdivision."""
+    return rational(prana)/360

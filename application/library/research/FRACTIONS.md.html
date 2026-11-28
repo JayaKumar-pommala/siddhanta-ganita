@@ -1,0 +1,273 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>भिन्नगणित — Fractions</title><link rel="stylesheet" href="/application/style.css"></head><body class="reader"><nav class="readerbar"><a href="/">← Research workbench</a><a href="/research/FRACTIONS.md">Original Markdown</a></nav><article><h1 id="भननगणत-fractions">भिन्नगणित — Fractions</h1>
+<p><a href="/application/library/research/GENERAL_MATHEMATICS.md.html">General Sanskrit source corpus</a> · <a href="/application/library/research/MATHEMATICS_ROADMAP.md.html">Research roadmap</a></p>
+<p>Selected source-based rules; not the complete historical domain.</p>
+<h2 id="सवरणतव-common-denominator">सवर्णत्व — common denominator</h2>
+<p><a href="/application/library/research/GENERAL_MATHEMATICS.md.html#general-ab-2-27">Original Sanskrit, translation and lexical notes — AB 2.27</a></p>
+<p>This is a related source for common-denominator treatment. The separate BSS 12.2–4 rules state the arithmetic operations more explicitly, so the AB locus is retained without silently substituting the other text.</p>
+<p><strong>Formula:</strong> For a/b and c/d, equivalent representations ad/bd and bc/bd.</p>
+<p><strong>Worked example:</strong> 2/3=10/15 and 4/5=12/15.</p>
+<p><strong>Implementation:</strong> <code>src/arithmetic.py: fraction_add (BSS profile); AB comparison</code>.</p>
+<h2 id="सङकलत-एव-वयवकलत">सङ्कलित एवं व्यवकलित</h2>
+<p><a href="/application/library/research/GENERAL_MATHEMATICS.md.html#general-bss-12-2">Original Sanskrit, translation and lexical notes — BSS 12.2</a></p>
+<p>The method constructs the product denominator rather than demanding the least common denominator. Retaining that denominator preserves the textual operation; simplifying the result is optional.</p>
+<p><strong>Formula:</strong> (a/b)±(c/d)=(ad±bc)/(bd).</p>
+<p><strong>Worked example:</strong> 1/3+1/4=7/12; 1/3−1/4=1/12.</p>
+<p><strong>Implementation:</strong> <code>src/arithmetic.py: fraction_add</code>.</p>
+<h2 id="परतयतपनन-fraction-multiplication">प्रत्युत्पन्न — fraction multiplication</h2>
+<p><a href="/application/library/research/GENERAL_MATHEMATICS.md.html#general-bss-12-3">Original Sanskrit, translation and lexical notes — BSS 12.3</a></p>
+<p>The first clause handles mixed quantities before multiplication. The code accepts already converted numerator-denominator pairs; conversion uses wb+a for w+a/b. The second clause is applicable to multiple factors by repetition.</p>
+<p><strong>Formula:</strong> (w+a/b)=(wb+a)/b; (a/b)(c/d)=ac/bd.</p>
+<p><strong>Worked example:</strong> 1+1/2 becomes 3/2; times 2/5 gives 6/10.</p>
+<p><strong>Implementation:</strong> <code>src/arithmetic.py: fraction_multiply</code>.</p>
+<h2 id="भगहर-fraction-division">भागहार — fraction division</h2>
+<p><a href="/application/library/research/GENERAL_MATHEMATICS.md.html#general-bss-12-4">Original Sanskrit, translation and lexical notes — BSS 12.4</a></p>
+<p>The exchange applies to the divisor, not the dividend. A nonzero divisor is an explicit software domain restriction. The raw result preserves the product denominator.</p>
+<p><strong>Formula:</strong> (a/b)/(c/d)=ad/bc (c≠0).</p>
+<p><strong>Worked example:</strong> 2/3 ÷ 4/5 = 10/12.</p>
+<p><strong>Implementation:</strong> <code>src/arithmetic.py: fraction_divide</code>.</p>
+<h2 id="living-dossier-update-through-cycle-09">Living dossier update — through Cycle 09</h2>
+<p>Documentation-only consolidation of the accessible opening audit and manual cycles 01–09. <strong>Evidence status remains working review:</strong> Sanskrit quotations, translations, numerical layouts and procedural explanations are carried over from the cited reports. Where a report contains only a key phrase or procedural reading, it is not expanded into an invented complete verse. Earlier source profiles are retained above; repeated reviews below remain independent. No new textual authority, manuscript reading, or completion promotion is asserted.</p>
+<p>Common denominators, successive portions, self-share additions/removals and division by inversion are supported by the archived calculations. A common denominator need not be the least one. Preserve intermediate representations and distinct textual variants.</p>
+<p><a href="/application/library/research/collation/LILAVATI_CYCLE_SOURCE_AUDIT.md.html">Source and variant dossier</a> · <a href="/application/library/docs/FORMULAS.md.html">Formula register</a> · <a href="/application/library/docs/IMPLEMENTATION_REGISTER.md.html">Implementation register</a> · <a href="/application/library/docs/VALIDATION.md.html">Validation</a>.</p>
+<p><strong>Relevant executable modules:</strong> <a href="/src/arithmetic.py">arithmetic</a> · <a href="/src/lilavati_arithmetic.py">lilavati_arithmetic</a>. The module may include other procedures; follow the individual locus conditions and implementation register.</p>
+<h3 id="consolidated-formula-rows">Consolidated formula rows</h3>
+<p>Copied from the <a href="/application/library/docs/LILAVATI_CYCLE_FORMULAS.md.html">cycle formula register</a>, retaining its source-specific conditions. The Cycle 09 table has a different third-column meaning (formula/condition rather than callable).</p>
+<p><strong>01–02 · छायाव्यवहार and fractional arithmetic</strong></p>
+<table>
+<thead>
+<tr>
+<th>Locus / rule</th>
+<th>Native arithmetic realization</th>
+<th>Callable / scope</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>37–42 भिन्नपरिकर्म</td>
+<td>Common denominator, addition/subtraction, product and divisor exchange</td>
+<td>Existing fraction routines; see <a href="/application/library/docs/GENERAL_MATH_API.md.html">general API</a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="sanskrit-locus-studies-examples-and-reasoning">Sanskrit locus studies, examples and reasoning</h3>
+<p><a id="living-opening-lil-030"></a></p>
+<h4 id="lil-030-common-denominator-opening-audit">LIL-030 — Common denominator · Opening audit</h4>
+<p><strong>Evidence:</strong> <a href="/application/library/research/lilavati/OPENING_LOCUS_AUDIT.md.html">Opening audit — original report</a>; continuous locus 030. Read the report introduction for source URLs, edition concordance, composition dates and witness status.</p>
+<p><strong>Witness locators:</strong> W3 lines 179–180; index Lil_30, lines 146–147.</p>
+<p><strong>मूलपाठः — Working Sanskrit reading</strong></p>
+<blockquote>
+<p>अन्योन्यहाराभिहतौ हरांशौ राश्योः समच्छेदविधानमेवम् । मिथो हराभ्यामपवर्तिताभ्यां यद्वा हरांशौ सुधियात्र गुण्यौ ॥</p>
+</blockquote>
+<p><strong>अनुवादः — Translation</strong></p>
+<p>Multiply numerator and denominator of each quantity by the other's denominator; alternatively first remove a common factor from the multipliers.</p>
+<p><strong>भावार्थः / प्रक्रियार्थः — Meaning, terms and native mathematical reading</strong></p>
+<p>हर denominator, अंश numerator, समच्छेद common denominator. For 1/63 and 1/14, cancel common factor 7: 2/126 and 9/126. No compulsory reduction rule.</p>
+<p><strong>Evidence status:</strong> Electronic source comparison only. Independent manuscript/early commentary/linguistic verification not complete.</p>
+<p><a id="living-opening-lil-031"></a></p>
+<h4 id="lil-031-original-common-denominator-examples-opening-audit">LIL-031 — Original common-denominator examples · Opening audit</h4>
+<p><strong>Evidence:</strong> <a href="/application/library/research/lilavati/OPENING_LOCUS_AUDIT.md.html">Opening audit — original report</a>; continuous locus 031. Read the report introduction for source URLs, edition concordance, composition dates and witness status.</p>
+<p><strong>Witness locators:</strong> W3 lines 182–183; index Lil_31, lines 151–153.</p>
+<p><strong>मूलपाठः — Working Sanskrit reading</strong></p>
+<blockquote>
+<p>रूपत्रयं पञ्चलवस्त्रिभागो योगार्थमेतान् वद तुल्यहारान् । त्रिषष्टिभागश्च चतुर्दशांशः समच्छिदौ मित्र वियोजनार्थम् ॥</p>
+</blockquote>
+<p><strong>अनुवादः — Translation</strong></p>
+<p>Prepare three units, one fifth and one third for addition; one sixty-third and one fourteenth for subtraction.</p>
+<p><strong>भावार्थः / प्रक्रियार्थः — Meaning, terms and native mathematical reading</strong></p>
+<p>45/15+3/15+5/15=53/15; difference 7/126=1/18, larger minus smaller as in prose. Signed order is separately a software choice.</p>
+<p><strong>Evidence status:</strong> Electronic source comparison only. Independent manuscript/early commentary/linguistic verification not complete.</p>
+<p><a id="living-opening-lil-032"></a></p>
+<h4 id="lil-032-nested-fractions-opening-audit">LIL-032 — Nested fractions · Opening audit</h4>
+<p><strong>Evidence:</strong> <a href="/application/library/research/lilavati/OPENING_LOCUS_AUDIT.md.html">Opening audit — original report</a>; continuous locus 032. Read the report introduction for source URLs, edition concordance, composition dates and witness status.</p>
+<p><strong>Witness locators:</strong> W3 lines 185; index Lil_32, lines 155.</p>
+<p><strong>मूलपाठः — Working Sanskrit reading</strong></p>
+<blockquote>
+<p>लवा लवघ्नाश्च हरा हरघ्ना भागप्रभागेषु सवर्णनं स्यात् ।</p>
+</blockquote>
+<p><strong>अनुवादः — Translation</strong></p>
+<p>For fractions of fractions, multiply numerators by numerators and denominators by denominators.</p>
+<p><strong>भावार्थः / प्रक्रियार्थः — Meaning, terms and native mathematical reading</strong></p>
+<p>भाग, प्रभाग = portion and portion of portion. Exact product of fractions; no mixed-unit rounding. Split half-stanza continues in 34.</p>
+<p><strong>Evidence status:</strong> Electronic source comparison only. Independent manuscript/early commentary/linguistic verification not complete.</p>
+<p><a id="living-opening-lil-033"></a></p>
+<h4 id="lil-033-original-nested-fraction-gift-opening-audit">LIL-033 — Original nested fraction gift · Opening audit</h4>
+<p><strong>Evidence:</strong> <a href="/application/library/research/lilavati/OPENING_LOCUS_AUDIT.md.html">Opening audit — original report</a>; continuous locus 033. Read the report introduction for source URLs, edition concordance, composition dates and witness status.</p>
+<p><strong>Witness locators:</strong> W3 lines 187–190; index Lil_33, lines 158–161.</p>
+<p><strong>मूलपाठः — Working Sanskrit reading</strong></p>
+<blockquote>
+<p>द्रम्मार्धत्रिलवद्वयस्य सुमते पादत्रयं यद्भवेत् तत्पञ्चांशकषोडशांशचरणः संप्रार्थितेनार्थिने । दत्तो येन वराटकाः कति कदर्य्येणार्पितास्तेन मे ब्रूहि त्वं यदि वेत्सि वत्स गणिते जातिं प्रभागाभिधाम् ॥</p>
+</blockquote>
+<p><strong>अनुवादः — Translation</strong></p>
+<p>How many varāṭakas did a miser give, taking a quarter of a sixteenth of a fifth of three quarters of two thirds of half a dramma?</p>
+<p><strong>भावार्थः / प्रक्रियार्थः — Meaning, terms and native mathematical reading</strong></p>
+<p>Product 1/2×2/3×3/4×1/5×1/16×1/4=1/1280 dramma = one varāṭaka by locus 2. Index prose confirms.</p>
+<p><strong>Evidence status:</strong> Electronic source comparison only. Independent manuscript/early commentary/linguistic verification not complete.</p>
+<p><a id="living-opening-lil-034"></a></p>
+<h4 id="lil-034-mixed-fractions-and-self-shares-opening-audit">LIL-034 — Mixed fractions and self-shares · Opening audit</h4>
+<p><strong>Evidence:</strong> <a href="/application/library/research/lilavati/OPENING_LOCUS_AUDIT.md.html">Opening audit — original report</a>; continuous locus 034. Read the report introduction for source URLs, edition concordance, composition dates and witness status.</p>
+<p><strong>Witness locators:</strong> W3 lines 193–195; index Lil_34, lines 162–164.</p>
+<p><strong>मूलपाठः — Working Sanskrit reading</strong></p>
+<blockquote>
+<p>छेदघ्नरूपेषु लवा धनर्णमेकस्य भागा अधिकोनकाश्चेत् । स्वांशाधिकोनः खलु यत्र तत्र भागानुबन्धे च लवापवाहे । तलस्थहारेण हरं निहन्यात् स्वांशाधिकोनेन तु तेन भागान् ॥</p>
+</blockquote>
+<p><strong>अनुवादः — Translation</strong></p>
+<p>For units with added or subtracted portions, multiply units by the denominator and add or subtract the numerators; for a quantity increased or diminished by its own share, multiply its denominator by the share denominator and its numerator by that denominator plus or minus the share numerator.</p>
+<p><strong>भावार्थः / प्रक्रियार्थः — Meaning, terms and native mathematical reading</strong></p>
+<p>Distinguish additive mixed unit m±a/b from multiplicative self-share x(1±a/b). Both are native operations, not interchangeable. Split rule follows 32.</p>
+<p><strong>Evidence status:</strong> Electronic source comparison only. Independent manuscript/early commentary/linguistic verification not complete.</p>
+<p><a id="living-opening-lil-035"></a></p>
+<h4 id="lil-035-mixed-fraction-examples-opening-audit">LIL-035 — Mixed-fraction examples · Opening audit</h4>
+<p><strong>Evidence:</strong> <a href="/application/library/research/lilavati/OPENING_LOCUS_AUDIT.md.html">Opening audit — original report</a>; continuous locus 035. Read the report introduction for source URLs, edition concordance, composition dates and witness status.</p>
+<p><strong>Witness locators:</strong> W3 lines 197–198; index Lil_35, lines 168–171.</p>
+<p><strong>मूलपाठः — Working Sanskrit reading</strong></p>
+<blockquote>
+<p>साङ्घ्रि द्वयं त्रयं व्यङ्घ्रि कीदृग् ब्रूहि सवर्णितम् । जानास्यंशानुबन्धं चेत् तथा भगापवाहनम् ॥</p>
+</blockquote>
+<p><strong>अनुवादः — Translation</strong></p>
+<p>Express two with an added quarter and three diminished by a quarter as fractions.</p>
+<p><strong>भावार्थः / प्रक्रियार्थः — Meaning, terms and native mathematical reading</strong></p>
+<p>2+1/4=9/4; 3−1/4=11/4. W3 भगापवाहनम् spelling recorded; no change to numerical rule.</p>
+<p><strong>Evidence status:</strong> Electronic source comparison only. Independent manuscript/early commentary/linguistic verification not complete.</p>
+<p><a id="living-opening-lil-036"></a></p>
+<h4 id="lil-036-successive-self-shares-opening-audit">LIL-036 — Successive self-shares · Opening audit</h4>
+<p><strong>Evidence:</strong> <a href="/application/library/research/lilavati/OPENING_LOCUS_AUDIT.md.html">Opening audit — original report</a>; continuous locus 036. Read the report introduction for source URLs, edition concordance, composition dates and witness status.</p>
+<p><strong>Witness locators:</strong> W3 lines 200–203; index Lil_36, lines 172–174.</p>
+<p><strong>मूलपाठः — Working Sanskrit reading</strong></p>
+<blockquote>
+<p>अङ्घ्रिः स्वत्त्रंशयुक्तः स निजदलयुतः कीदृशः कीदृशौ द्वौ त्र्यंशौ स्वाष्टांशहीनौ तदनु च रहितौ तौ त्रिभिः सप्तभागैः । अर्द्धं स्वाष्टांशहीनं नवभिरथ युतं सप्तमांशैः स्वकीयैः कीदृक् स्याद् ब्रूहि वेत्सि त्वमिह यदि सखेंऽशानुबन्धापवाहौ ॥</p>
+</blockquote>
+<p><strong>अनुवादः — Translation</strong></p>
+<p>Find a quarter increased by its third then its half; two thirds decreased by its eighth then three sevenths; and a half decreased by its eighth then increased by nine sevenths.</p>
+<p><strong>भावार्थः / प्रक्रियार्थः — Meaning, terms and native mathematical reading</strong></p>
+<p>Results 1/2, 1/3, 1. Each new share is of the current remainder. The index explicitly supplies a three-column layout, not yet independently verified against a scan.</p>
+<p><strong>Evidence status:</strong> Electronic source comparison only. Independent manuscript/early commentary/linguistic verification not complete.</p>
+<p><a id="living-opening-lil-037"></a></p>
+<h4 id="lil-037-fraction-addition-opening-audit">LIL-037 — Fraction addition · Opening audit</h4>
+<p><strong>Evidence:</strong> <a href="/application/library/research/lilavati/OPENING_LOCUS_AUDIT.md.html">Opening audit — original report</a>; continuous locus 037. Read the report introduction for source URLs, edition concordance, composition dates and witness status.</p>
+<p><strong>Witness locators:</strong> W3 lines 205; index Lil_37, lines 176.</p>
+<p><strong>मूलपाठः — Working Sanskrit reading</strong></p>
+<blockquote>
+<p>योगोऽन्तरं तुल्यहरांशकानां कल्प्यो हरो रूपमहारराशेः ॥</p>
+</blockquote>
+<p><strong>अनुवादः — Translation</strong></p>
+<p>Add or subtract the numerators with equal denominators; consider an integer as having denominator one.</p>
+<p><strong>भावार्थः / प्रक्रियार्थः — Meaning, terms and native mathematical reading</strong></p>
+<p>तुल्यहर = same denominator; रूप = unit. W3 महारराशेः suspect; index ahāra-rāśes supports अहारराशेः. Compare BSS 12.2 without merging the readings.</p>
+<p><strong>Evidence status:</strong> Electronic source comparison only. Independent manuscript/early commentary/linguistic verification not complete.</p>
+<p><a id="living-01-lil-037"></a></p>
+<h4 id="lil-037-cycle-01">LIL-037 · Cycle 01</h4>
+<p><strong>Evidence:</strong> <a href="/application/library/shared/dossiers/lilavati-cycles/cycle-01-manual/A-manual-20261127.md.html">Cycle 01 — original report</a>; continuous locus 037. Read the report introduction for source URLs, edition concordance, composition dates and witness status.</p>
+<p>Key phrase: योगोऽन्तरं तुल्यहरांशकानाम् ।</p>
+<p>Word separation: योगः, अन्तरम्, तुल्य-हर-अंशकानाम्. योग = sum; अन्तर = difference; हर = denominator; अंशक = numerator; तुल्य = equal. Procedural reading: make denominators equal; add or subtract numerators; an integer is represented with denominator one. A shared positive denominator D is sufficient, not necessarily least. If D=bd, (a/b)±(c/d)=(ad±bc)/D. This follows by scaling each fraction by a unit ratio. Preserve unsimplified denominator when the source calls for it; reduction is independent. See LIL-038.</p>
+<p><a id="living-opening-lil-038"></a></p>
+<h4 id="lil-038-original-sum-and-remainder-opening-audit">LIL-038 — Original sum and remainder · Opening audit</h4>
+<p><strong>Evidence:</strong> <a href="/application/library/research/lilavati/OPENING_LOCUS_AUDIT.md.html">Opening audit — original report</a>; continuous locus 038. Read the report introduction for source URLs, edition concordance, composition dates and witness status.</p>
+<p><strong>Witness locators:</strong> W3 lines 207–208; index Lil_38, lines 179–182.</p>
+<p><strong>मूलपाठः — Working Sanskrit reading</strong></p>
+<blockquote>
+<p>पञ्चांशपादत्रिलवार्धषष्ठानेकीकृतान् ब्रूहि सखे ममैतान् । एभिश्च भागैरथ वर्ज्जितानां किं स्यात् त्रयाणां कथयाशु शेषम् ॥</p>
+</blockquote>
+<p><strong>अनुवादः — Translation</strong></p>
+<p>Combine a fifth, a quarter, a third, a half and a sixth; find the remainder when these are removed from three.</p>
+<p><strong>भावार्थः / प्रक्रियार्थः — Meaning, terms and native mathematical reading</strong></p>
+<p>Sum 29/20; remainder 31/20. Denominator 60 yields 87/60 and 93/60 before reduction.</p>
+<p><strong>Evidence status:</strong> Electronic source comparison only. Independent manuscript/early commentary/linguistic verification not complete.</p>
+<p><a id="living-01-lil-038"></a></p>
+<h4 id="lil-038-cycle-01">LIL-038 · Cycle 01</h4>
+<p><strong>Evidence:</strong> <a href="/application/library/shared/dossiers/lilavati-cycles/cycle-01-manual/A-manual-20261127.md.html">Cycle 01 — original report</a>; continuous locus 038. Read the report introduction for source URLs, edition concordance, composition dates and witness status.</p>
+<p>The problem lists five fractions (fifth, quarter, third, half, sixth) and asks for their sum and the remainder from three. Common denominator 60 produces numerators 12,15,20,30,10. Sum 87/60=29/20; three less that sum gives 93/60=31/20. Both match the edition-based arithmetic prose (Lil_38p). The fraction list has a visibly corrupt first-token spelling in the transliterated witness; the Devanagari reading and the numerical layout support a fifth. Do not silently normalize the witness.</p>
+<p><a id="living-opening-lil-039"></a></p>
+<h4 id="lil-039-fraction-multiplication-opening-audit">LIL-039 — Fraction multiplication · Opening audit</h4>
+<p><strong>Evidence:</strong> <a href="/application/library/research/lilavati/OPENING_LOCUS_AUDIT.md.html">Opening audit — original report</a>; continuous locus 039. Read the report introduction for source URLs, edition concordance, composition dates and witness status.</p>
+<p><strong>Witness locators:</strong> W3 lines 210; index Lil_39, lines 184.</p>
+<p><strong>मूलपाठः — Working Sanskrit reading</strong></p>
+<blockquote>
+<p>अंशाहतिश्छेदवधेन भक्ता लब्धं विभिन्ने गुणने फलं स्यात् ॥</p>
+</blockquote>
+<p><strong>अनुवादः — Translation</strong></p>
+<p>The product of the numerators divided by the product of the denominators is the result of fraction multiplication.</p>
+<p><strong>भावार्थः / प्रक्रियार्थः — Meaning, terms and native mathematical reading</strong></p>
+<p>अंशाहति, छेदवध. For positive denominator a/b×c/d = ac/bd. The ordinary rational domain excludes zero denominators.</p>
+<p><strong>Evidence status:</strong> Electronic source comparison only. Independent manuscript/early commentary/linguistic verification not complete.</p>
+<p><a id="living-01-lil-039"></a></p>
+<h4 id="lil-039-cycle-01">LIL-039 · Cycle 01</h4>
+<p><strong>Evidence:</strong> <a href="/application/library/shared/dossiers/lilavati-cycles/cycle-01-manual/A-manual-20261127.md.html">Cycle 01 — original report</a>; continuous locus 039. Read the report introduction for source URLs, edition concordance, composition dates and witness status.</p>
+<p>Key terms अंशाहतिः (numerator product), छेदवधः (denominator product). Procedural reading: multiply numerators, multiply denominators, divide the former by the latter. For nonzero denominators, (a/b)(c/d)=ac/bd; reducing before or after the product preserves the quantity. LIL-037 and 039 are separated halves of a rule stanza, interrupted by an example in the continuous numbering.</p>
+<p><a id="living-opening-lil-040"></a></p>
+<h4 id="lil-040-original-multiplication-problems-opening-audit">LIL-040 — Original multiplication problems · Opening audit</h4>
+<p><strong>Evidence:</strong> <a href="/application/library/research/lilavati/OPENING_LOCUS_AUDIT.md.html">Opening audit — original report</a>; continuous locus 040. Read the report introduction for source URLs, edition concordance, composition dates and witness status.</p>
+<p><strong>Witness locators:</strong> W3 lines 212–213; index Lil_40, lines 187–190.</p>
+<p><strong>मूलपाठः — Working Sanskrit reading</strong></p>
+<blockquote>
+<p>सत्रंशरूपद्वितयेन निघ्नं ससप्तमांशद्वितयं भवेत् किम् । अर्द्धं त्रिभागेन हतं च विद्धि दक्षोऽसि भिन्ने गुणनाविधौ चेत् ॥</p>
+</blockquote>
+<p><strong>अनुवादः — Translation</strong></p>
+<p>Multiply two and one seventh by two and one third; multiply a half by a third.</p>
+<p><strong>भावार्थः / प्रक्रियार्थः — Meaning, terms and native mathematical reading</strong></p>
+<p>(7/3)(15/7)=5; (1/2)(1/3)=1/6. The fractions are additive mixed units, not self-share multipliers.</p>
+<p><strong>Evidence status:</strong> Electronic source comparison only. Independent manuscript/early commentary/linguistic verification not complete.</p>
+<p><a id="living-01-lil-040"></a></p>
+<h4 id="lil-040-cycle-01">LIL-040 · Cycle 01</h4>
+<p><strong>Evidence:</strong> <a href="/application/library/shared/dossiers/lilavati-cycles/cycle-01-manual/A-manual-20261127.md.html">Cycle 01 — original report</a>; continuous locus 040. Read the report introduction for source URLs, edition concordance, composition dates and witness status.</p>
+<p>The two examples are (2+1/3)(2+1/7) and (1/2)(1/3). Conversion gives (7/3)(15/7)=105/21=5; 1/6. Both match Lil_40p. The operation is not a mixed-number component-wise multiplication.</p>
+<p><a id="living-opening-lil-041"></a></p>
+<h4 id="lil-041-fraction-division-opening-audit">LIL-041 — Fraction division · Opening audit</h4>
+<p><strong>Evidence:</strong> <a href="/application/library/research/lilavati/OPENING_LOCUS_AUDIT.md.html">Opening audit — original report</a>; continuous locus 041. Read the report introduction for source URLs, edition concordance, composition dates and witness status.</p>
+<p><strong>Witness locators:</strong> W3 lines not located in W3 extract; index Lil_41, lines 192.</p>
+<p><strong>मूलपाठः — Working Sanskrit reading</strong></p>
+<blockquote>
+<p>छेदं लवं च परिवर्त्य हरस्य शेषः कार्योऽथ भागहरणे गुणनाविधिश्च ।</p>
+</blockquote>
+<p><strong>अनुवादः — Translation</strong></p>
+<p>Interchange numerator and denominator of the divisor, then perform multiplication.</p>
+<p><strong>भावार्थः / प्रक्रियार्थः — Meaning, terms and native mathematical reading</strong></p>
+<p>This Devanagari is a working reconstruction from the roman index, not a W3 transcription. For divisor c/d with c nonzero, multiply by d/c. Root transcription remains PARTIAL.</p>
+<p><strong>Evidence status:</strong> Electronic source comparison only. Independent manuscript/early commentary/linguistic verification not complete.</p>
+<p><a id="living-01-lil-041"></a></p>
+<h4 id="lil-041-cycle-01">LIL-041 · Cycle 01</h4>
+<p><strong>Evidence:</strong> <a href="/application/library/shared/dossiers/lilavati-cycles/cycle-01-manual/A-manual-20261127.md.html">Cycle 01 — original report</a>; continuous locus 041. Read the report introduction for source URLs, edition concordance, composition dates and witness status.</p>
+<p>The GRETIL edition-based locator preserves an instruction to exchange the divisor's numerator and denominator, then apply multiplication. The corresponding Wikisource portion jumps from the multiplication example to the division example without that rule. This is an electronic coverage difference, not evidence of a manuscript omission. हरस्य (of the divisor), परिवर्त्य (having exchanged), छेद (denominator), लव (numerator). The divisor must be nonzero in this executable rational profile; do not use this restriction to reinterpret the separate शून्यपरिकर्म rules. Proof: multiplication by the exchanged divisor produces unity. For a/b divided by c/d, c≠0 and b,d≠0, the result is ad/bc.</p>
+<p><a id="living-opening-lil-042"></a></p>
+<h4 id="lil-042-original-division-problems-opening-audit">LIL-042 — Original division problems · Opening audit</h4>
+<p><strong>Evidence:</strong> <a href="/application/library/research/lilavati/OPENING_LOCUS_AUDIT.md.html">Opening audit — original report</a>; continuous locus 042. Read the report introduction for source URLs, edition concordance, composition dates and witness status.</p>
+<p><strong>Witness locators:</strong> W3 lines 215–216; index Lil_42, lines 195–198.</p>
+<p><strong>मूलपाठः — Working Sanskrit reading</strong></p>
+<blockquote>
+<p>सत्र्यंशरूपद्वितयेन पञ्च त्र्यंशेन षष्ठं वद मे विभज्य । दर्भीयगर्भाग्रसुतीक्ष्णबुद्धिश्चेदस्ति ते भिन्नहृतौ समर्था ॥</p>
+</blockquote>
+<p><strong>अनुवादः — Translation</strong></p>
+<p>Divide five by two and one third; divide one sixth by one third.</p>
+<p><strong>भावार्थः / प्रक्रियार्थः — Meaning, terms and native mathematical reading</strong></p>
+<p>5÷(7/3)=15/7; (1/6)÷(1/3)=1/2. Index confirms; local W3 does not display preceding rule in this extract.</p>
+<p><strong>Evidence status:</strong> Electronic source comparison only. Independent manuscript/early commentary/linguistic verification not complete.</p>
+<p><a id="living-01-lil-042"></a></p>
+<h4 id="lil-042-linked-example-cycle-01">LIL-042 — linked example · Cycle 01</h4>
+<p><strong>Evidence:</strong> <a href="/application/library/shared/dossiers/lilavati-cycles/cycle-01-manual/A-manual-20261127.md.html">Cycle 01 — original report</a>; continuous locus 042. Read the report introduction for source URLs, edition concordance, composition dates and witness status.</p>
+<p>5/(2+1/3)=15/7; (1/6)/(1/3)=1/2. Both agree with Lil_42p. Six original result values rechecked in total for 038, 040 and 042. This is numerical confirmation, not a newly completed inventory count.</p>
+<p><a id="living-opening-lil-043"></a></p>
+<h4 id="lil-043-fraction-powers-and-roots-opening-audit">LIL-043 — Fraction powers and roots · Opening audit</h4>
+<p><strong>Evidence:</strong> <a href="/application/library/research/lilavati/OPENING_LOCUS_AUDIT.md.html">Opening audit — original report</a>; continuous locus 043. Read the report introduction for source URLs, edition concordance, composition dates and witness status.</p>
+<p><strong>Witness locators:</strong> W3 lines 218–219; index Lil_43, lines 200.</p>
+<p><strong>मूलपाठः — Working Sanskrit reading</strong></p>
+<blockquote>
+<p>वर्गे कृती घनविधौ तु घनौ विधेयौ हारांशयोरथ पदे च पदप्रसिद्ध्यै ॥</p>
+</blockquote>
+<p><strong>अनुवादः — Translation</strong></p>
+<p>Square numerator and denominator for a square; cube both for a cube; take their roots for root extraction.</p>
+<p><strong>भावार्थः / प्रक्रियार्थः — Meaning, terms and native mathematical reading</strong></p>
+<p>हारांशयोः = denominator and numerator. For rational roots require exact roots of numerator and denominator in the implemented nonnegative magnitude domain; other करणी representation separate.</p>
+<p><strong>Evidence status:</strong> Electronic source comparison only. Independent manuscript/early commentary/linguistic verification not complete.</p>
+<p><a id="living-opening-lil-044"></a></p>
+<h4 id="lil-044-original-fractional-power-exercise-opening-audit">LIL-044 — Original fractional power exercise · Opening audit</h4>
+<p><strong>Evidence:</strong> <a href="/application/library/research/lilavati/OPENING_LOCUS_AUDIT.md.html">Opening audit — original report</a>; continuous locus 044. Read the report introduction for source URLs, edition concordance, composition dates and witness status.</p>
+<p><strong>Witness locators:</strong> W3 lines 221–222; index Lil_44, lines 203–205.</p>
+<p><strong>मूलपाठः — Working Sanskrit reading</strong></p>
+<blockquote>
+<p>सार्द्धत्रयाणां कथयाशु वर्गं वर्गात्ततो वर्गपदं च मित्र । घनं च मूलं च घनात्ततोऽपि जानासि चेद्वर्गघनौ विभिन्नौ ॥</p>
+</blockquote>
+<p><strong>अनुवादः — Translation</strong></p>
+<p>Find the square and cube of three and a half, and then their corresponding roots.</p>
+<p><strong>भावार्थः / प्रक्रियार्थः — Meaning, terms and native mathematical reading</strong></p>
+<p>(7/2)²=49/4, (7/2)³=343/8, both roots 7/2. Includes solution prose in index locus; preserve distinction between rule and example.</p>
+<p><strong>Evidence status:</strong> Electronic source comparison only. Independent manuscript/early commentary/linguistic verification not complete.</p>
+</article></body></html>

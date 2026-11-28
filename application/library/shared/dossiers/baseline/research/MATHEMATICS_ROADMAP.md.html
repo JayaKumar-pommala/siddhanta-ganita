@@ -1,0 +1,218 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Siddhanta Ganita — mathematics-first research roadmap</title><link rel="stylesheet" href="/application/style.css"></head><body class="reader"><nav class="readerbar"><a href="/">← Research workbench</a><a href="/shared/dossiers/baseline/research/MATHEMATICS_ROADMAP.md">Original Markdown</a></nav><article><h1 id="siddhanta-ganita-mathematics-first-research-roadmap">Siddhanta Ganita — mathematics-first research roadmap</h1>
+<h2 id="frozen-objective">Frozen objective</h2>
+<p>Research, reconstruct, document and implement mathematical definitions, operations, constructions, reasoning and numerical algorithms from original Sanskrit literature, organized by mathematical subject rather than by a single treatise. Astronomy is an application of mathematics; completing an astronomical prediction engine is not a core project acceptance criterion. Preserve all previous source quotations, source profiles, algorithms and images. Existing astronomical kernels remain available under <code>src/astronomy_math.py</code>, without driving the roadmap or forcing changes to unrelated mathematics.</p>
+<p>Original Sanskrit root texts are primary evidence. Sanskrit commentary composed before 1500 CE is eligible supplementary evidence; 1500–1600 CE and uncertain dates remain on hold; after 1600 CE reference only. Composition date is distinct from copy, edition and publication dates. Modern terminology, mathematics and astronomical models are only reference, comparison or independent validation. Source operations are implemented as arithmetic; any additional algorithmic choice is explicitly labelled derived or engineering. Distinct witnesses are not harmonized silently. No new handwritten manuscript collation is claimed here.</p>
+<h2 id="mathematical-milestones-authoritative-current-project-roadmap">Mathematical milestones (authoritative current project roadmap)</h2>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Domain</th>
+<th>Current standing</th>
+<th>Next specific research gate</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>M01</td>
+<td>संख्या</td>
+<td>Decimal place rule and existing alphabetic numeral kernel implemented</td>
+<td>Compare named places and word numerals across sources; complete evidence registry</td>
+</tr>
+<tr>
+<td>M02</td>
+<td>अङ्कगणित</td>
+<td>Selected arithmetic kernels plus additional Lilavati procedures</td>
+<td>Broaden GSS exact readings and arithmetic operations</td>
+</tr>
+<tr>
+<td>M03</td>
+<td>भिन्नगणित</td>
+<td>Selected BSS common-denominator, product, quotient rules implemented</td>
+<td>Mixed numbers, cancellation, compound fractions, fraction roots across sources</td>
+</tr>
+<tr>
+<td>M04</td>
+<td>वर्गमूल / घनमूल</td>
+<td>AB digit extraction implemented; nonperfect powers retain remainder</td>
+<td>Additional early commentary and alternate algorithms, decimal/fraction extensions</td>
+</tr>
+<tr>
+<td>M05</td>
+<td>क्षेत्रगणित</td>
+<td>Rope and plane geometry plus full chord and inverse diameter</td>
+<td>Further area transformations and quadrilateral rules</td>
+</tr>
+<tr>
+<td>M06</td>
+<td>घनगणित</td>
+<td>Globe measures and brick count implemented</td>
+<td>Independent solid geometry and alternate textual rules</td>
+</tr>
+<tr>
+<td>M07</td>
+<td>वृत्तगणित</td>
+<td>Native circle baseline and two Lilavati ratio profiles</td>
+<td>Collate circle constructions and preserve ratio variants</td>
+</tr>
+<tr>
+<td>M08</td>
+<td>ज्यागणित</td>
+<td>Prior baseline implemented</td>
+<td>Cross-source tables and separate algorithms; no forced agreement</td>
+</tr>
+<tr>
+<td>M09</td>
+<td>बीजगणित</td>
+<td>Prior algebra plus restricted exact करणी operations</td>
+<td>General equations, multi-root procedures, eligible commentary</td>
+</tr>
+<tr>
+<td>M10</td>
+<td>कुट्टक</td>
+<td>Lilavati quotient ladder and feasibility kernel implemented</td>
+<td>AB/BSS independent algorithms and source example collation</td>
+</tr>
+<tr>
+<td>M11</td>
+<td>चक्रवाल</td>
+<td>Bijaganita cyclic kernel and bhavana implemented</td>
+<td>Textual ±2/±4 shortcuts; additional examples and independent witness collation</td>
+</tr>
+<tr>
+<td>M12</td>
+<td>श्रेढीगणित</td>
+<td>Arithmetic and geometric series, inverse progression implemented</td>
+<td>Additional independent source procedures and examples</td>
+</tr>
+<tr>
+<td>M13</td>
+<td>क्रमचय</td>
+<td>Distinct/repeated arrangements and restricted digit-sum counts implemented</td>
+<td>GSS scan verification; broader choice and arrangement rules</td>
+</tr>
+<tr>
+<td>M14</td>
+<td>छन्दोगणित</td>
+<td>Prastara, rank, recovery, counts and span implemented</td>
+<td>Halayudha eligible commentary verification, full matra procedures</td>
+</tr>
+<tr>
+<td>M15</td>
+<td>Approximation/interpolation</td>
+<td>Prior ज्या interpolation and new rational doubled-square approximation</td>
+<td>खण्डखाद्यक, other independent algorithms and their precision policies</td>
+</tr>
+<tr>
+<td>M16</td>
+<td>गोलगणित</td>
+<td>Prior selected kernels preserved</td>
+<td>General spherical geometry first, astronomy-specific routines as applications</td>
+</tr>
+<tr>
+<td>M17</td>
+<td>कालगणना</td>
+<td>Prior native time kernels preserved</td>
+<td>Cross-source numerical cycle systems, only where mathematical</td>
+</tr>
+<tr>
+<td>M18</td>
+<td>उपपत्ति</td>
+<td>Prior reasoning plus cycle invariants and counting cross-checks</td>
+<td>Separate source-stated proof from derived reasoning</td>
+</tr>
+<tr>
+<td>M19</td>
+<td>Manuscript and commentary</td>
+<td>Prior collation retained; five additional root-source traditions registered</td>
+<td>GSS OCR scan, Sanskrit proofreading, early commentary and handwritten folios</td>
+</tr>
+</tbody>
+</table>
+<p>All 19 remain research workstreams; the word implemented means the named bounded kernel, not completion of an entire historical mathematical domain.</p>
+<h2 id="source-acquisition-matrix">Source acquisition matrix</h2>
+<table>
+<thead>
+<tr>
+<th>Source</th>
+<th>Status / initial mathematical target</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>आर्यभटीयम्</td>
+<td>Existing trigonometry; new selected गणितपाद loci for decimal places, roots, series, proportional and factor problems</td>
+</tr>
+<tr>
+<td>ब्राह्मस्फुटसिद्धान्तः</td>
+<td>New selected 12.2–4, 12.21, 18.30–36, 18.43: fractions, area, धन–ऋण–ख, equation rules</td>
+</tr>
+<tr>
+<td>बौधायनशुल्बसूत्रम्</td>
+<td>New selected 0.9, 0.12, 1.1, 1.12 (online numbering); cord geometry</td>
+</tr>
+<tr>
+<td>आपस्तम्बशुल्बसूत्रम्</td>
+<td>New 1.6 comparison witness, further geometry pending</td>
+</tr>
+<tr>
+<td>सूर्यसिद्धान्तः</td>
+<td>Existing corpus and applications retained; not a chapter-completion target</td>
+</tr>
+<tr>
+<td>गणितसारसङ्ग्रहः</td>
+<td>Sanskrit edition located; OCR corrupted in inspected sections, exact readings need image check; <a href="https://sa.wikisource.org/wiki/%E0%A4%97%E0%A4%A3%E0%A4%BF%E0%A4%A4%E0%A4%B8%E0%A4%BE%E0%A4%B0%E0%A4%B8%E0%A4%99%E0%A5%8D%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%B9%E0%A4%83" rel="noopener noreferrer" target="_blank">Sanskrit access</a></td>
+</tr>
+<tr>
+<td>लीलावती</td>
+<td>18 selected loci collected; kernels implemented; <a href="https://sa.wikisource.org/wiki/%E0%A4%B2%E0%A5%80%E0%A4%B2%E0%A4%BE%E0%A4%B5%E0%A4%A4%E0%A5%80" rel="noopener noreferrer" target="_blank">Sanskrit access</a></td>
+</tr>
+<tr>
+<td>बीजगणितम्</td>
+<td>Seven selected grouped loci; करणी and चक्रवाल implemented</td>
+</tr>
+<tr>
+<td>खण्डखाद्यकम्</td>
+<td>Acquisition and study pending; interpolation</td>
+</tr>
+<tr>
+<td>कात्यायन / मानव शुल्बसूत्र</td>
+<td>Acquisition and study pending; independent constructions</td>
+</tr>
+<tr>
+<td>वेदाङ्गज्योतिषम्</td>
+<td>Acquisition and study pending; time-cycle number methods</td>
+</tr>
+<tr>
+<td>सिद्धान्तशिरोमणिः, गणितकौमुदी, तन्त्रसंग्रहः</td>
+<td>Acquisition and study pending; geometry, series, algorithms and reasoning</td>
+</tr>
+<tr>
+<td>छन्दःशास्त्रम्</td>
+<td>Eight sūtras collected; nine वृत्तरत्नाकर verses provide procedural detail</td>
+</tr>
+<tr>
+<td>युक्तिभाषा</td>
+<td>Malayalam, not primary Sanskrit evidence; hold for explicit language/chronology decision</td>
+</tr>
+</tbody>
+</table>
+<h2 id="first-implementation-batch">First implementation batch</h2>
+<p><a href="/application/library/shared/dossiers/baseline/research/GENERAL_MATHEMATICS.md.html">New Sanskrit verse/sūtra corpus</a> · <a href="/application/library/shared/dossiers/baseline/research/ARITHMETIC.md.html">Arithmetic</a> · <a href="/application/library/shared/dossiers/baseline/research/FRACTIONS.md.html">Fractions</a> · <a href="/application/library/shared/dossiers/baseline/research/ROOT_EXTRACTION.md.html">Root extraction</a> · <a href="/application/library/shared/dossiers/baseline/research/SERIES.md.html">Series</a> · <a href="/application/library/shared/dossiers/baseline/research/PLANE_GEOMETRY.md.html">Plane geometry</a> · <a href="/application/library/shared/dossiers/baseline/research/ALGEBRA.md.html">Algebra</a> · <a href="/application/library/shared/dossiers/baseline/docs/GENERAL_MATH_API.md.html">API and contract</a>.</p>
+<h2 id="advanced-implementation-batch">Advanced implementation batch</h2>
+<p><a href="/application/library/shared/dossiers/baseline/research/ADVANCED_MATHEMATICS.md.html">Source passages and seven subject chapters</a> · <a href="/application/library/shared/dossiers/baseline/docs/ADVANCED_MATH_API.md.html">API</a>. All 45 new loci have working translations or explicitly provisional OCR renderings, not critical editions.</p>
+<h2 id="acceptance-gates">Acceptance gates</h2>
+<ol>
+<li>Exact source identity and independent witness readings; never infer text from catalogue metadata.</li>
+<li>Original Sanskrit, working translation, lexical and procedural notes, uncertainty ledger.</li>
+<li>Extracted operation, domain, assumptions and separate mathematical derivation; reproduce native examples where present.</li>
+<li>Documented implementation with explicit representation and rounding choices; test invariants, edge conditions and example arithmetic.</li>
+<li>Separate early commentary and handwritten manuscript verification; do not count a passing computational test as historical completion.</li>
+</ol>
+<h2 id="application-layer">Application layer</h2>
+<p><a href="/application/library/shared/dossiers/baseline/research/ASTRONOMICAL_MATHEMATICS.md.html">Existing astronomical mathematics</a> and its <a href="/application/library/shared/dossiers/baseline/docs/ASTRONOMICAL_API.md.html">API</a> are preserved. The old <code>data/milestone_status.csv</code> is the astronomical kernel ledger, not the project-level priority list. The new mathematics roadmap governs future work. No planetary or eclipse engine development was undertaken in this pass.</p>
+<h2 id="further-ललवत-research-batch">Further लीलावती research batch</h2>
+<p><a href="/application/library/shared/dossiers/baseline/research/LILAVATI_STUDY.md.html">20 additional passage groups and the full subject survey</a>. Expanded M02, M03, M05, M06, M08, M09, M12, M15 and M18. All are selected kernels, not complete disciplines; manuscript verification is unchanged. Direct approximate chord retained as a separate profile. Priority next: remaining लीलावती section rules (especially exchange, मिश्र, वर्गकर्म, polygon constants, inverse arc), then independent गणितसारसङ्ग्रह and गणितकौमुदी source work.</p>
+<h2 id="ललवत-workstream-ledger">लीलावती workstream ledger</h2>
+<p><a href="/application/library/shared/dossiers/baseline/research/lilavati/LILAVATI_LEDGER.md.html">Research and completion ledger</a> — 272 numbered reference slots, existing passage-group crosswalk, subject backlog, examples, and evidence-gated milestones. The machine-readable ledger is the source of truth.</p>
+</article></body></html>

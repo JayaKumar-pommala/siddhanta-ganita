@@ -1,0 +1,41 @@
+locus,case,inputs,expected,actual,implementation,source,source_layer,notes,working_result
+LIL-152,meeting distance and travel,9; 27,12; 15,12; 15,equal_path_meeting,research/lilavati/LILAVATI_CYCLE_10.md#lil-152,root text and associated layout,,PASS
+LIL-155,water depth and stem length,2; 1/2,15/4; 17/4,15/4; 17/4,leg_and_hypotenuse_difference,research/lilavati/LILAVATI_CYCLE_10.md#lil-155,root text and associated layout,,PASS
+LIL-157,upward rise and diagonal travel,100; 200,50; 250,50; 250,equal_journey_rise,research/lilavati/LILAVATI_CYCLE_10.md#lil-157,root text and associated layout,,PASS
+LIL-159,legs from sum,17; 23,8; 15,8; 15,legs_from_hypotenuse,research/lilavati/LILAVATI_CYCLE_10.md#lil-159,root text and associated layout,,PASS
+LIL-160,legs from difference,13; 7,5; 12,5; 12,legs_from_hypotenuse,research/lilavati/LILAVATI_CYCLE_10.md#lil-160,root text and associated layout,,PASS
+LIL-162,cord intersection and segments,15; 10; 5,6; 3; 2,6; 3; 2,crossed_cords,research/lilavati/LILAVATI_CYCLE_10.md#lil-162,root text and associated layout,,PASS
+LIL-162,cord intersection and segments,15; 10; 10,6; 6; 4,6; 6; 4,crossed_cords,research/lilavati/LILAVATI_CYCLE_10.md#lil-162,root text and associated layout,,PASS
+LIL-162,cord intersection and segments,15; 10; 15,6; 9; 6,6; 9; 6,crossed_cords,research/lilavati/LILAVATI_CYCLE_10.md#lil-162,root text and associated layout,,PASS
+LIL-162,cord intersection and segments,15; 10; 20,6; 12; 8,6; 12; 8,crossed_cords,research/lilavati/LILAVATI_CYCLE_10.md#lil-162,root text and associated layout,,PASS
+LIL-159,प.53 supplementary half-scale algorithm,17; 23,8; 15,8; 15,pcl_half_sum_legs,research/lilavati/LILAVATI_CYCLE_10.md#lil-159,"pre-1500 commentary, PCL प.53",LIL-159 reused; not an independently transmitted commentary example,PASS
+LIL-164,impossible field,3; 6; 2; 12,True,True,is_aksetra,research/lilavati/LILAVATI_CYCLE_11.md#lil-164,root text and associated layout,,PASS
+LIL-164,impossible field,3; 6; 9,True,True,is_aksetra,research/lilavati/LILAVATI_CYCLE_11.md#lil-164,root text and associated layout,,PASS
+LIL-167,internal perpendicular and area,14; 13; 15,5; 9; √(144); √(7056),5; 9; √(144); √(7056),abadha_measure,research/lilavati/LILAVATI_CYCLE_11.md#lil-167,root text and associated layout,,PASS
+LIL-168,external perpendicular and area,9; 10; 17,-6; 15; √(64); √(1296),-6; 15; √(64); √(1296),abadha_measure,research/lilavati/LILAVATI_CYCLE_11.md#lil-168,root text and associated layout,6 is magnitude; −6 is signed direction,PASS
+LIL-170,rough four-factor area,14; 9; 13; 12,अस्फुट; √(19800),अस्फुट; √(19800),four_factor_phala,research/lilavati/LILAVATI_CYCLE_11.md#lil-170,root text and associated layout,printed near 141; exact radical retained,PASS
+LIL-170,actual parallel-sided area,14; 9; 12,138,138,equal_height_phala,research/lilavati/LILAVATI_CYCLE_11.md#lil-170,root text and associated layout,,PASS
+LIL-170,triangle example repeated,14; 13; 15,स्पष्ट; √(7056),स्पष्ट; √(7056),four_factor_phala,research/lilavati/LILAVATI_CYCLE_11.md#lil-170,root text and associated layout,"84; UOH typed root prose gives 74, retained as electronic discrepancy",PASS
+LIL-174,equal-sided field,25; 30,√(1600); √(360000),√(1600); √(360000),equal_side_diagonal,research/lilavati/LILAVATI_CYCLE_11.md#lil-174,root text and associated layout,,PASS
+LIL-174,equal-sided field,25; 14,√(2304); √(112896),√(2304); √(112896),equal_side_diagonal,research/lilavati/LILAVATI_CYCLE_11.md#lil-174,root text and associated layout,,PASS
+LIL-174,square,25; 25,√(1250); 625,√(1250); 625,equal_diagonal_rectangle,research/lilavati/LILAVATI_CYCLE_11.md#lil-174,root text and associated layout,,PASS
+LIL-174,rectangle,6; 8,√(100); 48,√(100); 48,equal_diagonal_rectangle,research/lilavati/LILAVATI_CYCLE_11.md#lil-174,root text and associated layout,,PASS
+LIL-175,rough four-factor area,11; 22; 13; 20,अस्फुट; √(62920),अस्फुट; √(62920),four_factor_phala,research/lilavati/LILAVATI_CYCLE_11.md#lil-175,root text and associated layout,recorded rough 250; exact radical between 250 and 251,PASS
+LIL-175,actual area,22; 11; 12,198,198,equal_height_phala,research/lilavati/LILAVATI_CYCLE_11.md#lil-175,root text and associated layout,,PASS
+LIL-175,three-piece area sum,5; 6; 16; 12,30; 72; 96; 198,30; 72; 96; 198,exact native dissection arithmetic,research/lilavati/LILAVATI_CYCLE_11.md#lil-175,root text and associated layout,,PASS
+LIL-224,longitudinal,20; 16; 100; 4,25/2,25/2,longitudinal_saw_area,research/lilavati/LILAVATI_CYCLE_12.md#lil-224,root text and associated layout,,PASS
+LIL-226,transverse,32; 16; 9,8,8,transverse_saw_area,research/lilavati/LILAVATI_CYCLE_12.md#lil-226,root text and associated layout,,PASS
+LIL-228,open coarse,60,600,600,grain_heap_estimate,research/lilavati/LILAVATI_CYCLE_12.md#lil-228,root text and associated layout,,PASS
+LIL-228,open fine,60,6000/11,6000/11,grain_heap_estimate,research/lilavati/LILAVATI_CYCLE_12.md#lil-228,root text and associated layout,,PASS
+LIL-228,open awned,60,2000/3,2000/3,grain_heap_estimate,research/lilavati/LILAVATI_CYCLE_12.md#lil-228,root text and associated layout,,PASS
+LIL-230,wall coarse,30,300,300,grain_heap_estimate,research/lilavati/LILAVATI_CYCLE_12.md#lil-230,root text and associated layout,,PASS
+LIL-230,wall fine,30,3000/11,3000/11,grain_heap_estimate,research/lilavati/LILAVATI_CYCLE_12.md#lil-230,root text and associated layout,,PASS
+LIL-230,wall awned,30,1000/3,1000/3,grain_heap_estimate,research/lilavati/LILAVATI_CYCLE_12.md#lil-230,root text and associated layout,,PASS
+LIL-230,inner coarse,15,150,150,grain_heap_estimate,research/lilavati/LILAVATI_CYCLE_12.md#lil-230,root text and associated layout,,PASS
+LIL-230,inner fine,15,1500/11,1500/11,grain_heap_estimate,research/lilavati/LILAVATI_CYCLE_12.md#lil-230,root text and associated layout,1500/11 = 136 4/11; corrupted indexed numeric token preserved separately,PASS
+LIL-230,inner awned,15,500/3,500/3,grain_heap_estimate,research/lilavati/LILAVATI_CYCLE_12.md#lil-230,root text and associated layout,,PASS
+LIL-231,outer coarse,45,450,450,grain_heap_estimate,research/lilavati/LILAVATI_CYCLE_12.md#lil-231,root text and associated layout,450; typed carrier 140 recorded separately as discrepancy,PASS
+LIL-231,outer fine,45,4500/11,4500/11,grain_heap_estimate,research/lilavati/LILAVATI_CYCLE_12.md#lil-231,root text and associated layout,,PASS
+LIL-231,outer awned,45,500,500,grain_heap_estimate,research/lilavati/LILAVATI_CYCLE_12.md#lil-231,root text and associated layout,,PASS
+LIL-237,lamp height,12; 72; 16,66,66,lamp_height,research/lilavati/LILAVATI_CYCLE_12.md#lil-237,root text and associated layout,,PASS
+LIL-238,ground distance,12; 66; 16,72,72,lamp_ground_distance,research/lilavati/LILAVATI_CYCLE_12.md#lil-238,root text and associated layout,,PASS

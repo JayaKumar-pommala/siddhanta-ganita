@@ -123,3 +123,7 @@ The [verse inventory](../../data/verse_inventory.csv) and [anthology](../SANSKRI
 ## Documentation-depth audit — 2026-11-26
 
 The [expanded research index](../RESEARCH_INDEX.md) links 102 root loci with editorial lexical and mathematical study notes. No direct handwritten folio or new early commentary was transcribed. A new open lexical question concerns दिङ्नागास् at SS 2.24: the [Vidhyamitra Sanskrit chapter](https://surya-siddhanta.vidhyamitra.com/2/) and [Sanskrit Wikisource chapter](https://sa.wikisource.org/wiki/सूर्यसिद्धान्त_स्पष्टाधिकारः) preserve the spelling; [siva.sh](https://www.siva.sh/surya-siddhanta/2/24) gives the same reading. The adopted numerical 710 is independently consistent with 3438−2728. The straightforward ordinary number-word decomposition does not establish 710. Acquire a readable witness or eligible commentary before choosing an explanation; no emendation, new manuscript variant or runtime change.
+
+## Living लीलावती source dossier
+
+[Cycle 01–09 source and variant report](LILAVATI_CYCLE_SOURCE_AUDIT.md). Printed evidence and direct manuscript evidence remain separately classified; no historical completion gates changed in this documentation pass.

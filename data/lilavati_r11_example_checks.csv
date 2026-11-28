@@ -1,0 +1,29 @@
+rule,locus,actual,expected,pass_check
+N01,097,1/12,1/12,True
+N02,099,"((Fraction(7, 12), Fraction(7, 24)), (Fraction(1, 6), Fraction(7, 192)))","((Fraction(7, 12), Fraction(7, 24)), (Fraction(1, 6), Fraction(7, 192)))",True
+N02,100,"((Fraction(4, 9), Fraction(64, 9), Fraction(32, 9)), (Fraction(128, 9), Fraction(8, 9), Fraction(8, 9)))","((Fraction(4, 9), Fraction(64, 9), Fraction(32, 9)), (Fraction(128, 9), Fraction(8, 9), Fraction(8, 9)))",True
+N03,102,"((Fraction(24, 1), Fraction(16, 1), Fraction(1, 1), Fraction(96, 1)), Fraction(233, 1))","((24, 16, 1, 96), 233)",True
+N03,102,"((Fraction(576, 1), Fraction(384, 1), Fraction(24, 1), Fraction(2304, 1)), Fraction(5592, 1))","((576, 384, 24, 2304), 5592)",True
+N04,104,"(Fraction(20, 1), Fraction(12, 1), Fraction(240, 1))","(20, 12, 240)",True
+N04,105,15,15,True
+N04,105,15,15,True
+N05,107,15,15,True
+N05,109,1,1,True
+N06,111,"(Fraction(4, 1), Fraction(2, 1))","(4, 2)",True
+N07,178,"(Fraction(144, 5), Fraction(94864, 25))","(Fraction(144, 5), Fraction(94864, 25))",True
+N07,179,"(Fraction(144, 5), Fraction(5929, 1))","(Fraction(144, 5), 5929)",True
+N08,180–183,"(Fraction(32, 1), Fraction(45, 1), Fraction(60, 1), Fraction(24, 1), Fraction(7225, 1), Fraction(3234, 1))","(32, 45, 60, 24, 7225, 3234)",True
+N10,190,"((Fraction(25, 1), Fraction(39, 1), Fraction(60, 1), Fraction(52, 1)), (Fraction(56, 1), Fraction(63, 1)), Fraction(65, 1))","((25, 39, 60, 52), (56, 63), 65)",True
+N12,202,"(Fraction(27489, 1250), Fraction(192423, 5000), Fraction(192423, 1250), Fraction(448987, 2500))","(Fraction(27489, 1250), Fraction(192423, 5000), Fraction(192423, 1250), Fraction(448987, 2500))",True
+N13,205,36,36,True
+N13,205,10,10,True
+N14,085,"((0, 14, 9, 1, 6), Fraction(2, 3))","((0, 14, 9, 1, 6), Fraction(2, 3))",True
+N15,080,2/3,2/3,True
+N15,081,140,140,True
+N15,083,48/5,48/5,True
+N15,084,39/5,39/5,True
+N15,085,175/192,175/192,True
+N15,086,50/3,50/3,True
+N15,087,8,8,True
+N18,057,"(Fraction(63, 1), Fraction(38, 1))","(63, 38)",True
+N18,059,"(Fraction(29, 1), Fraction(21, 1))","(29, 21)",True

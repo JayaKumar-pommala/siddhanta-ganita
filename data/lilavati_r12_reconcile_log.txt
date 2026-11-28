@@ -1,0 +1,205 @@
+{
+  "revision": 12,
+  "prior_counts": {
+    "PARTIAL": 2847,
+    "COMPLETE": 702,
+    "N/A": 15,
+    "BLOCKED": 109,
+    "PENDING": 2600
+  },
+  "counts": {
+    "PARTIAL": 3177,
+    "COMPLETE": 727,
+    "N/A": 15,
+    "BLOCKED": 109,
+    "PENDING": 2245
+  },
+  "evidence_updates": 545,
+  "new_completed": 25,
+  "checked_loci": 96,
+  "nonprocedural_loci": 6,
+  "cumulative_loci_reviewed": 272,
+  "math_gates_before": {
+    "formula_and_conditions": {
+      "N/A": 2,
+      "PARTIAL": 208,
+      "PENDING": 62
+    },
+    "proof_or_reasoning": {
+      "N/A": 2,
+      "PARTIAL": 97,
+      "PENDING": 67,
+      "COMPLETE": 106
+    },
+    "original_examples": {
+      "N/A": 2,
+      "PENDING": 113,
+      "COMPLETE": 14,
+      "PARTIAL": 143
+    },
+    "diagram_if_applicable": {
+      "N/A": 2,
+      "PENDING": 251,
+      "PARTIAL": 19
+    },
+    "native_algorithm": {
+      "N/A": 2,
+      "PENDING": 94,
+      "PARTIAL": 176
+    },
+    "documented_implementation": {
+      "N/A": 2,
+      "PENDING": 94,
+      "COMPLETE": 94,
+      "PARTIAL": 82
+    },
+    "tests_and_independent_validation": {
+      "N/A": 2,
+      "PARTIAL": 226,
+      "PENDING": 44
+    }
+  },
+  "math_gates_after": {
+    "formula_and_conditions": {
+      "N/A": 2,
+      "PARTIAL": 266,
+      "PENDING": 4
+    },
+    "proof_or_reasoning": {
+      "N/A": 2,
+      "COMPLETE": 119,
+      "PARTIAL": 147,
+      "PENDING": 4
+    },
+    "original_examples": {
+      "N/A": 2,
+      "PENDING": 97,
+      "COMPLETE": 14,
+      "PARTIAL": 159
+    },
+    "diagram_if_applicable": {
+      "N/A": 2,
+      "PENDING": 251,
+      "PARTIAL": 19
+    },
+    "native_algorithm": {
+      "N/A": 2,
+      "PARTIAL": 265,
+      "PENDING": 5
+    },
+    "documented_implementation": {
+      "N/A": 2,
+      "COMPLETE": 106,
+      "PARTIAL": 159,
+      "PENDING": 5
+    },
+    "tests_and_independent_validation": {
+      "N/A": 2,
+      "PARTIAL": 266,
+      "PENDING": 4
+    }
+  },
+  "checks": 1203,
+  "regression_tests": 204,
+  "documentation_checks": 45,
+  "new_functions": 3,
+  "workers": [
+    {
+      "worker": "LIL-MATH-R12-W01",
+      "scope": "Native measurements and decimal names",
+      "loci": 9,
+      "checks": 214,
+      "execution": "COMPLETE",
+      "research_scope": "PARTIAL",
+      "evidence": "data/lilavati_r12_checks.csv; data/lilavati_r12_crosswalk.csv; research/lilavati/LILAVATI_MATHEMATICAL_PRIORITY_R12.md"
+    },
+    {
+      "worker": "LIL-MATH-R12-W02",
+      "scope": "Arithmetic examples",
+      "loci": 5,
+      "checks": 32,
+      "execution": "COMPLETE",
+      "research_scope": "PARTIAL",
+      "evidence": "data/lilavati_r12_checks.csv; data/lilavati_r12_crosswalk.csv; research/lilavati/LILAVATI_MATHEMATICAL_PRIORITY_R12.md"
+    },
+    {
+      "worker": "LIL-MATH-R12-W03",
+      "scope": "Fractions and retained zero",
+      "loci": 9,
+      "checks": 97,
+      "execution": "COMPLETE",
+      "research_scope": "PARTIAL",
+      "evidence": "data/lilavati_r12_checks.csv; data/lilavati_r12_crosswalk.csv; research/lilavati/LILAVATI_MATHEMATICAL_PRIORITY_R12.md"
+    },
+    {
+      "worker": "LIL-MATH-R12-W04",
+      "scope": "Reverse and trial methods, square and root quantities",
+      "loci": 12,
+      "checks": 26,
+      "execution": "COMPLETE",
+      "research_scope": "PARTIAL",
+      "evidence": "data/lilavati_r12_checks.csv; data/lilavati_r12_crosswalk.csv; research/lilavati/LILAVATI_MATHEMATICAL_PRIORITY_R12.md"
+    },
+    {
+      "worker": "LIL-MATH-R12-W05",
+      "scope": "Proportion, progressions and metre patterns",
+      "loci": 13,
+      "checks": 32,
+      "execution": "COMPLETE",
+      "research_scope": "PARTIAL",
+      "evidence": "data/lilavati_r12_checks.csv; data/lilavati_r12_crosswalk.csv; research/lilavati/LILAVATI_MATHEMATICAL_PRIORITY_R12.md"
+    },
+    {
+      "worker": "LIL-MATH-R12-W06",
+      "scope": "Field geometry and ambiguity",
+      "loci": 21,
+      "checks": 465,
+      "execution": "COMPLETE",
+      "research_scope": "PARTIAL",
+      "evidence": "data/lilavati_r12_checks.csv; data/lilavati_r12_crosswalk.csv; research/lilavati/LILAVATI_MATHEMATICAL_PRIORITY_R12.md"
+    },
+    {
+      "worker": "LIL-MATH-R12-W07",
+      "scope": "Chord, excavation, timber, heaps and shadows",
+      "loci": 15,
+      "checks": 35,
+      "execution": "COMPLETE",
+      "research_scope": "PARTIAL",
+      "evidence": "data/lilavati_r12_checks.csv; data/lilavati_r12_crosswalk.csv; research/lilavati/LILAVATI_MATHEMATICAL_PRIORITY_R12.md"
+    },
+    {
+      "worker": "LIL-MATH-R12-W08",
+      "scope": "Kuttaka examples and conditions",
+      "loci": 7,
+      "checks": 281,
+      "execution": "COMPLETE",
+      "research_scope": "PARTIAL",
+      "evidence": "data/lilavati_r12_checks.csv; data/lilavati_r12_crosswalk.csv; research/lilavati/LILAVATI_MATHEMATICAL_PRIORITY_R12.md"
+    },
+    {
+      "worker": "LIL-MATH-R12-W09",
+      "scope": "Ankapasa enumeration",
+      "loci": 5,
+      "checks": 21,
+      "execution": "COMPLETE",
+      "research_scope": "PARTIAL",
+      "evidence": "data/lilavati_r12_checks.csv; data/lilavati_r12_crosswalk.csv; research/lilavati/LILAVATI_MATHEMATICAL_PRIORITY_R12.md"
+    },
+    {
+      "worker": "LIL-MATH-R12-W10",
+      "scope": "Nonprocedural classifications, regression and ledger reconciliation",
+      "loci": 6,
+      "checks": 0,
+      "execution": "COMPLETE",
+      "research_scope": "PARTIAL",
+      "evidence": "data/lilavati_r12_checks.csv; data/lilavati_r12_crosswalk.csv; research/lilavati/LILAVATI_MATHEMATICAL_PRIORITY_R12.md"
+    }
+  ],
+  "remaining_examples": [
+    "E-211-01",
+    "Z47-1",
+    "Z47-2",
+    "F-175-MS229-24"
+  ],
+  "historical_text_gate_changes": 0
+}

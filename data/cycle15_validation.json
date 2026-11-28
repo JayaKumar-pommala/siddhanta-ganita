@@ -1,0 +1,33 @@
+{
+  "revision": 6,
+  "prior_counts": {
+    "PARTIAL": 2444,
+    "COMPLETE": 426,
+    "N/A": 15,
+    "BLOCKED": 109,
+    "PENDING": 3279
+  },
+  "counts": {
+    "PARTIAL": 2462,
+    "COMPLETE": 461,
+    "N/A": 15,
+    "BLOCKED": 109,
+    "PENDING": 3226
+  },
+  "cycle15_counts": {
+    "PARTIAL": 639,
+    "N/A": 10,
+    "PENDING": 978,
+    "COMPLETE": 105
+  },
+  "changed_records": 56,
+  "new_complete": 35,
+  "new_partial": 18,
+  "targeted_assertions": 56503,
+  "regression_tests": 179,
+  "documentation_checks": 45,
+  "source_linked_checks": 47,
+  "example_ids_tested": 43,
+  "formula_crosswalk": 233,
+  "historical_gate_promotions": 0
+}

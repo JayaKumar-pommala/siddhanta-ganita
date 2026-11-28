@@ -1,0 +1,39 @@
+{
+  "revision": 7,
+  "prior_counts": {
+    "PARTIAL": 2462,
+    "COMPLETE": 461,
+    "N/A": 15,
+    "BLOCKED": 109,
+    "PENDING": 3226
+  },
+  "counts": {
+    "PARTIAL": 2542,
+    "COMPLETE": 465,
+    "N/A": 15,
+    "BLOCKED": 109,
+    "PENDING": 3142
+  },
+  "cycle15_counts": {
+    "PARTIAL": 719,
+    "N/A": 10,
+    "PENDING": 894,
+    "COMPLETE": 109
+  },
+  "changed_records": 240,
+  "formula_classification": {
+    "CALLABLE_CANDIDATE": 210,
+    "CONSTANT_OR_DATA": 9,
+    "DERIVED_RELATION_NO_DEDICATED_API": 6,
+    "REFERENCE_ONLY": 5,
+    "UNRESOLVED_PROCEDURE": 2,
+    "TEXTUAL_PROFILE_ONLY": 1
+  },
+  "formula_entries_with_checks": 84,
+  "formula_checks": 430,
+  "example_groups_completed": 4,
+  "split_example_results": 41,
+  "regression_tests": 186,
+  "documentation_checks": 45,
+  "historical_gate_promotions": 0
+}

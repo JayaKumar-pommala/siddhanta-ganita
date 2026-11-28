@@ -1,0 +1,142 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>उदयास्तगणितम् — Rising, setting and लग्न</title><link rel="stylesheet" href="/application/style.css"></head><body class="reader"><nav class="readerbar"><a href="/">← Research workbench</a><a href="/research/RISING_AND_SETTING.md">Original Markdown</a></nav><article><h1 id="उदयसतगणतम-rising-setting-and-लगन">उदयास्तगणितम् — Rising, setting and लग्न</h1>
+<p><a href="/application/library/research/RESEARCH_INDEX.md.html">Research index</a> · <a href="/application/library/research/SANSKRIT_VERSES.md.html">Complete Sanskrit anthology</a> · <a href="/application/library/docs/FORMULAS.md.html">Formula register</a></p>
+<p><strong>Evidence policy.</strong> Original Sanskrit is primary. Pre-1500 Sanskrit commentary is supplementary when actually checked; uncertain and 1500–1600 dating is held, post-1600 is reference only. All derivations below distinguish the textual prescription from derived arithmetic and engineering. Figures are newly authored explanations, not manuscript illustrations. Modern comparisons are outside the native procedure.</p>
+<p><strong>Primary loci:</strong> <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-9-5">SS 9.5</a>, <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-3-43">SS 3.43</a>, <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-3-44">SS 3.44</a>, <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-3-45">SS 3.45</a>, <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-3-46">SS 3.46</a>, <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-3-47">SS 3.47</a>, <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-3-48">SS 3.48</a>, <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-9-6">SS 9.6</a>, <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-9-7">SS 9.7</a>, <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-9-8">SS 9.8</a>, <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-9-9">SS 9.9</a>. See each linked मूलश्लोक for the full quotation, translation, lexical notes, working अन्वय or procedural sense and source status.</p>
+<h2 id="लङकदय-and-local-durations">लङ्कोदय and local durations</h2>
+<p>The reference procedure in SS 3.43–44 gives the received three initial durations 1670,1795,1935 प्राण. The successive चर arc values at one, two and three sign spans yield incremental चरखण्ड values. For each first group subtract the corresponding increments, reverse the order and add them for the next group; reverse all six to obtain the remaining six (3.45). This gives twelve strictly positive durations at ordinary localities and preserves the sum 21600. Positivity is checked; the simple representation is not valid for non-rising cases. The computation of the reference numbers themselves requires preceding source operands and is not independently re-derived here.</p>
+<p><img alt="Reference and local rising durations" src="/assets/images/local-rising-periods.svg"/></p>
+<table>
+<thead>
+<tr>
+<th>राशि</th>
+<th style="text-align:right">Reference प्राण</th>
+<th style="text-align:right">Local प्राण at φ=1800 कला</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>मेष</td>
+<td style="text-align:right">1670</td>
+<td style="text-align:right">1257.294</td>
+</tr>
+<tr>
+<td>वृषभ</td>
+<td style="text-align:right">1795</td>
+<td style="text-align:right">1455.026</td>
+</tr>
+<tr>
+<td>मिथुन</td>
+<td style="text-align:right">1935</td>
+<td style="text-align:right">1794.891</td>
+</tr>
+<tr>
+<td>कर्कट</td>
+<td style="text-align:right">1935</td>
+<td style="text-align:right">2075.109</td>
+</tr>
+<tr>
+<td>सिंह</td>
+<td style="text-align:right">1795</td>
+<td style="text-align:right">2134.974</td>
+</tr>
+<tr>
+<td>कन्या</td>
+<td style="text-align:right">1670</td>
+<td style="text-align:right">2082.706</td>
+</tr>
+<tr>
+<td>तुला</td>
+<td style="text-align:right">1670</td>
+<td style="text-align:right">2082.706</td>
+</tr>
+<tr>
+<td>वृश्चिक</td>
+<td style="text-align:right">1795</td>
+<td style="text-align:right">2134.974</td>
+</tr>
+<tr>
+<td>धनुस्</td>
+<td style="text-align:right">1935</td>
+<td style="text-align:right">2075.109</td>
+</tr>
+<tr>
+<td>मकर</td>
+<td style="text-align:right">1935</td>
+<td style="text-align:right">1794.891</td>
+</tr>
+<tr>
+<td>कुम्भ</td>
+<td style="text-align:right">1795</td>
+<td style="text-align:right">1455.026</td>
+</tr>
+<tr>
+<td>मीन</td>
+<td style="text-align:right">1670</td>
+<td style="text-align:right">1257.294</td>
+</tr>
+</tbody>
+</table>
+<p>The displayed local values are rounded for reading; the algorithm maintains exact fractions. Sum of unrounded values is exactly 21600.</p>
+<h2 id="लगन-arithmetic-ss-34648">लग्न arithmetic, SS 3.46–48</h2>
+<p>Let p be a sign's rising duration and a the traversed portion of its 1800 कला. The elapsed duration is p a/1800; remaining duration is p(1800−a)/1800. Start from the supplied reference position/time. Subtract the remaining current-sign duration and subsequent complete sign durations from the elapsed time. The last partial arc is 1800×residual/current-duration, added to the sign start. For an earlier time reverse the procedure. At reference p=1670 and a=600, the elapsed part is 1670/3 and remaining 3340/3. If the input starts at मेष zero and elapsed is 1670, the returned arc is exactly 1800. The implementation uses a cumulative piecewise-linear time coordinate for equivalent forward/backward traversal. A dated लग्न needs a reference time and solar position, neither supplied by this bounded function.</p>
+<h2 id="कलश-and-visibility-branches-ss-959">कालांश and visibility branches, SS 9.5–9</h2>
+<p>The relevant lagna interval is computed first, and its count in प्राण divided by 60. For the western case the text applies a six-sign adjustment to both positions before finding the interval. The source thresholds are:</p>
+<table>
+<thead>
+<tr>
+<th>ग्रह</th>
+<th>Branch</th>
+<th style="text-align:right">कालांश</th>
+<th style="text-align:right">प्राण</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>गुरु</td>
+<td>stated</td>
+<td style="text-align:right">11</td>
+<td style="text-align:right">660</td>
+</tr>
+<tr>
+<td>शनि</td>
+<td>stated</td>
+<td style="text-align:right">15</td>
+<td style="text-align:right">900</td>
+</tr>
+<tr>
+<td>कुज</td>
+<td>stated</td>
+<td style="text-align:right">17</td>
+<td style="text-align:right">1020</td>
+</tr>
+<tr>
+<td>शुक्र</td>
+<td>महत्त्व</td>
+<td style="text-align:right">8</td>
+<td style="text-align:right">480</td>
+</tr>
+<tr>
+<td>शुक्र</td>
+<td>अल्पत्व</td>
+<td style="text-align:right">10</td>
+<td style="text-align:right">600</td>
+</tr>
+<tr>
+<td>बुध</td>
+<td>वक्री</td>
+<td style="text-align:right">12</td>
+<td style="text-align:right">720</td>
+</tr>
+<tr>
+<td>बुध</td>
+<td>शीघ्रगति</td>
+<td style="text-align:right">14</td>
+<td style="text-align:right">840</td>
+</tr>
+</tbody>
+</table>
+<p>For the Jupiter threshold, 659 is below, 661 above, 660 at boundary. The code does not infer Venus/Mercury branch or calculate the preceding actual rising-time interval for a date. This is an explicit threshold of the textual procedure, not an atmospheric visibility forecast. See the individual Sanskrit notes for the east/west branch wording.</p>
+<p><strong>API:</strong> <a href="/src/astronomy_math.py"><code>src/astronomy_math.py</code></a> <code>rising_periods</code>, <code>local_rising_periods</code>, <code>rising_advance</code>, <code>visibility_threshold</code>, <code>visibility_by_kalamsa</code>. <code>prana_to_time_degrees</code> is in <a href="/src/prana.py"><code>src/prana.py</code></a>. Full दृक्कर्म and dated events remain open.</p>
+<h2 id="cycle-15-revision-9-separate-derived-लङकदय-profile">Cycle 15 Revision 9 — separate derived लङ्कोदय profile</h2>
+<p><code>reference_rising_derived()</code> reconstructs 3.42b–43 using the existing native day-circle/jya profiles. See <a href="/application/library/research/lilavati/CYCLE15_PASS4.md.html">Pass 4</a> for source, differences and scope. The received 3.44 durations are unchanged.</p>
+</article></body></html>

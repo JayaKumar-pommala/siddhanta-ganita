@@ -1,0 +1,64 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>General mathematics API — v1</title><link rel="stylesheet" href="/application/style.css"></head><body class="reader"><nav class="readerbar"><a href="/">← Research workbench</a><a href="/shared/dossiers/baseline/docs/GENERAL_MATH_API.md">Original Markdown</a></nav><article><h1 id="general-mathematics-api-v1">General mathematics API — v1</h1>
+<p><a href="/application/library/shared/dossiers/baseline/research/GENERAL_MATHEMATICS.md.html">Source corpus</a> · <a href="/application/library/shared/dossiers/baseline/research/MATHEMATICS_ROADMAP.md.html">Roadmap</a>. These 22 public functions extend the original mathematical library; no prior astronomical or trigonometric function is modified. Modules retain detailed source and representation notes in their docstrings.</p>
+<table>
+<thead>
+<tr>
+<th>Import module</th>
+<th>Functions</th>
+<th>Return and domain</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>src.arithmetic</code></td>
+<td><code>place_value(digits)</code>, <code>square(n)</code>, <code>cube(n)</code></td>
+<td>integer positional value, products</td>
+</tr>
+<tr>
+<td><code>src.arithmetic</code></td>
+<td><code>fraction_add(left,right,subtract=False)</code>, <code>fraction_multiply(left,right)</code>, <code>fraction_divide(left,right)</code></td>
+<td>raw unreduced integer pair, positive denominator; division by zero rejected</td>
+</tr>
+<tr>
+<td><code>src.arithmetic</code></td>
+<td><code>signed_operation(a,b,op)</code></td>
+<td>integer/Fraction; op <code>+ - * /</code>; nonzero divisor</td>
+</tr>
+<tr>
+<td><code>src.roots</code></td>
+<td><code>square_root(n)</code>, <code>cube_root(n)</code></td>
+<td><code>RootResult(root,remainder,steps)</code> for nonnegative integers; immutable <code>RootStep</code> entries</td>
+</tr>
+<tr>
+<td><code>src.series</code></td>
+<td><code>progression_sum(first,increment,n)</code>, <code>square_sum(n)</code>, <code>cube_sum(n)</code>, <code>pair_product_sum(values)</code></td>
+<td>exact rational/integer, nonnegative integer counts</td>
+</tr>
+<tr>
+<td><code>src.plane_geometry</code></td>
+<td><code>diagonal_squared(a,b)</code>, <code>double_square_side(side)</code>, <code>joined_square_side_squared(a,b)</code>, <code>triangle_area_squared(a,b,c)</code>, <code>cyclic_quadrilateral_area_squared(a,b,c,d,*,cyclic)</code></td>
+<td>exact rational, positive lengths, triangle inequalities; caller confirms cyclicity</td>
+</tr>
+<tr>
+<td><code>src.algebra</code></td>
+<td><code>rule_of_three(pramana,phala,iccha)</code>, <code>sum_difference(total,difference)</code>, <code>product_difference(product,difference)</code>, <code>linear_equal(a,b,c,d)</code></td>
+<td>exact rational values or ordered pairs; rational roots only for product/difference; equal coefficients raise classified exception</td>
+</tr>
+</tbody>
+</table>
+<p>Use integer or <code>Fraction</code> inputs for exact quantities (avoid binary floating point inputs). All root routines use digit extraction, not a modern root routine. For a nonperfect power the leftover is returned, not silently discarded. Geometry APIs return squared magnitudes rather than pretending every root is rational. The explicit <code>cyclic</code> argument is a mathematical domain restriction, not a silently interpolated word of BSS 12.21. Historical zero-divisor clauses of BSS 18.34–35 are separately preserved in the corpus; the executable ordinary rational profile rejects such operations by design. Modern representations are software choices, not textual evidence.</p>
+<pre><code class="language-python">from src.arithmetic import fraction_add
+from src.roots import square_root, cube_root
+from src.series import progression_sum
+from src.plane_geometry import double_square_side
+from src.algebra import product_difference
+
+assert fraction_add((1,3),(1,4)) == (7,12)
+assert square_root(15625).root == 125
+assert cube_root(1953125).root == 125
+assert progression_sum(3,4,5) == 55
+assert double_square_side(408) == 577
+assert product_difference(48,2) == (8,6)
+</code></pre>
+<p>Run <code>python -m unittest discover -s tests -v</code>; this covers the older native library and new domain tests. Reproduce the new figures with <code>python tools/build_general_math_diagrams.py</code>. No third-party runtime dependency.</p>
+</article></body></html>

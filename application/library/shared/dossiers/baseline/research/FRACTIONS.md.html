@@ -1,0 +1,28 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>भिन्नगणित — Fractions</title><link rel="stylesheet" href="/application/style.css"></head><body class="reader"><nav class="readerbar"><a href="/">← Research workbench</a><a href="/shared/dossiers/baseline/research/FRACTIONS.md">Original Markdown</a></nav><article><h1 id="भननगणत-fractions">भिन्नगणित — Fractions</h1>
+<p><a href="/application/library/shared/dossiers/baseline/research/GENERAL_MATHEMATICS.md.html">General Sanskrit source corpus</a> · <a href="/application/library/shared/dossiers/baseline/research/MATHEMATICS_ROADMAP.md.html">Research roadmap</a></p>
+<p>Selected source-based rules; not the complete historical domain.</p>
+<h2 id="सवरणतव-common-denominator">सवर्णत्व — common denominator</h2>
+<p><a href="/application/library/shared/dossiers/baseline/research/GENERAL_MATHEMATICS.md.html#general-ab-2-27">Original Sanskrit, translation and lexical notes — AB 2.27</a></p>
+<p>This is a related source for common-denominator treatment. The separate BSS 12.2–4 rules state the arithmetic operations more explicitly, so the AB locus is retained without silently substituting the other text.</p>
+<p><strong>Formula:</strong> For a/b and c/d, equivalent representations ad/bd and bc/bd.</p>
+<p><strong>Worked example:</strong> 2/3=10/15 and 4/5=12/15.</p>
+<p><strong>Implementation:</strong> <code>src/arithmetic.py: fraction_add (BSS profile); AB comparison</code>.</p>
+<h2 id="सङकलत-एव-वयवकलत">सङ्कलित एवं व्यवकलित</h2>
+<p><a href="/application/library/shared/dossiers/baseline/research/GENERAL_MATHEMATICS.md.html#general-bss-12-2">Original Sanskrit, translation and lexical notes — BSS 12.2</a></p>
+<p>The method constructs the product denominator rather than demanding the least common denominator. Retaining that denominator preserves the textual operation; simplifying the result is optional.</p>
+<p><strong>Formula:</strong> (a/b)±(c/d)=(ad±bc)/(bd).</p>
+<p><strong>Worked example:</strong> 1/3+1/4=7/12; 1/3−1/4=1/12.</p>
+<p><strong>Implementation:</strong> <code>src/arithmetic.py: fraction_add</code>.</p>
+<h2 id="परतयतपनन-fraction-multiplication">प्रत्युत्पन्न — fraction multiplication</h2>
+<p><a href="/application/library/shared/dossiers/baseline/research/GENERAL_MATHEMATICS.md.html#general-bss-12-3">Original Sanskrit, translation and lexical notes — BSS 12.3</a></p>
+<p>The first clause handles mixed quantities before multiplication. The code accepts already converted numerator-denominator pairs; conversion uses wb+a for w+a/b. The second clause is applicable to multiple factors by repetition.</p>
+<p><strong>Formula:</strong> (w+a/b)=(wb+a)/b; (a/b)(c/d)=ac/bd.</p>
+<p><strong>Worked example:</strong> 1+1/2 becomes 3/2; times 2/5 gives 6/10.</p>
+<p><strong>Implementation:</strong> <code>src/arithmetic.py: fraction_multiply</code>.</p>
+<h2 id="भगहर-fraction-division">भागहार — fraction division</h2>
+<p><a href="/application/library/shared/dossiers/baseline/research/GENERAL_MATHEMATICS.md.html#general-bss-12-4">Original Sanskrit, translation and lexical notes — BSS 12.4</a></p>
+<p>The exchange applies to the divisor, not the dividend. A nonzero divisor is an explicit software domain restriction. The raw result preserves the product denominator.</p>
+<p><strong>Formula:</strong> (a/b)/(c/d)=ad/bc (c≠0).</p>
+<p><strong>Worked example:</strong> 2/3 ÷ 4/5 = 10/12.</p>
+<p><strong>Implementation:</strong> <code>src/arithmetic.py: fraction_divide</code>.</p>
+</article></body></html>

@@ -1,0 +1,102 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Native Python API — v1</title><link rel="stylesheet" href="/application/style.css"></head><body class="reader"><nav class="readerbar"><a href="/">← Research workbench</a><a href="/shared/dossiers/baseline/docs/API.md">Original Markdown</a></nav><article><h1 id="native-python-api-v1">Native Python API — v1</h1>
+<p>No runtime dependencies beyond the Python standard library. Run examples from the repository root or install the distribution with <code>python -m pip install .</code>. The import package is <code>src</code>. See the <a href="/application/library/shared/dossiers/baseline/research/SANSKRIT_TRIGONOMETRY.md.html">complete Sanskrit dossier</a> for exact verses, witness IDs, source links, derivations and limitations. See <a href="/application/library/shared/dossiers/baseline/docs/FORMULAS.md.html">formula register</a> for the equations. Python functions contain module-level source descriptions and detailed docstrings accessible with <code>help()</code>.</p>
+<h2 id="contracts">Contracts</h2>
+<ul>
+<li>Angular arguments are in कला (arcminutes), unless the CLI explicitly receives <code>--degrees</code>. <code>degrees_to_kala</code> and <code>kala_to_degrees</code> never wrap their input.</li>
+<li>Ordinary inputs accept integers, exact decimal/fraction strings, Decimal and Fraction. Binary floats and booleans are rejected to avoid implicit rounding. Results are <code>Fraction</code> except explicitly documented <code>Decimal</code> geometry and integer data.</li>
+<li>Radius is 3438 scaled linear units. The full revolution is 21600 angular units. Do not equate the units of an ordinate with an angular argument.</li>
+<li>SS and AB are independent immutable profiles. AB uses the SS interpolation rule as an explicit engineering policy, not an assertion that the AB verse quotes that rule.</li>
+<li>Native functions do not load ephemerides, modern sine or cosine. <code>validation/</code> is not part of the installed package.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Module</th>
+<th>Operations</th>
+<th>Result and domain</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="/shared/dossiers/baseline/src/units.py">units.py</a></td>
+<td>rational, degrees_to_kala, kala_to_degrees, normalize_kala</td>
+<td>Exact fractions; normalized angle in [0,21600)</td>
+</tr>
+<tr>
+<td><a href="/shared/dossiers/baseline/src/numerals.py">numerals.py</a></td>
+<td>decode_ab_word</td>
+<td>Integer; limited अ/इ letter-numeral grammar for selected witness</td>
+</tr>
+<tr>
+<td><a href="/shared/dossiers/baseline/src/profiles.py">profiles.py</a></td>
+<td>SS, AB, TableProfile, accumulate_differences</td>
+<td>Immutable 25-node profiles; strict monotonicity and endpoints</td>
+</tr>
+<tr>
+<td><a href="/shared/dossiers/baseline/src/jya.py">jya.py</a></td>
+<td>jya, koti_jya, utkrama_jya</td>
+<td>Full-circle fractions; signed sine/cosine ±3438, versed sine 0..6876</td>
+</tr>
+<tr>
+<td>jya.py</td>
+<td>quadrant_lookup, quadrant_versed_lookup</td>
+<td>0..5400 kala only; explicit endpoint</td>
+</tr>
+<tr>
+<td>jya.py</td>
+<td>inverse_jya</td>
+<td>±3438 ordinate to principal ±5400 kala; no silent clipping</td>
+</tr>
+<tr>
+<td><a href="/shared/dossiers/baseline/src/prana.py">prana.py</a></td>
+<td>sidereal_prana_to_rotation_kala, rotation_kala_to_sidereal_prana, prana_to_time_degrees</td>
+<td>Signed unwrapped duration/rotation mapping</td>
+</tr>
+<tr>
+<td>prana.py</td>
+<td>prana_to_seconds, seconds_to_prana</td>
+<td>Explicit positive day length required; exact duration, not civil instant</td>
+</tr>
+<tr>
+<td><a href="/shared/dossiers/baseline/src/declination.py">declination.py</a></td>
+<td>declination_ss</td>
+<td>Signed kala; equinoctial ecliptic longitude only; no latitude correction</td>
+</tr>
+<tr>
+<td><a href="/shared/dossiers/baseline/src/geometry.py">geometry.py</a></td>
+<td>jya_from_sagitta, sagitta_from_jya, half_angle_jya, geometric_table</td>
+<td>Decimal square-root reconstruction; precision ≥16; separate research profile</td>
+</tr>
+<tr>
+<td>geometry.py</td>
+<td>rotate_components</td>
+<td>Exact fractions for supplied components, no correction of input errors</td>
+</tr>
+<tr>
+<td><a href="/shared/dossiers/baseline/src/recurrence.py">recurrence.py</a></td>
+<td>recurrence_exact</td>
+<td>2..25 exact cumulative nodes; experimental noncanonical sequence</td>
+</tr>
+</tbody>
+</table>
+<h2 id="examples">Examples</h2>
+<pre><code class="language-python">from fractions import Fraction
+from src import jya, inverse_jya, declination_ss, AB
+from src.prana import prana_to_seconds
+assert jya(1440) == 1397
+assert jya(1440, AB) == 1397
+assert inverse_jya('698.5') == Fraction(675) + Fraction(225) * Fraction('27.5') / 219
+assert declination_ss(5400) == 1440
+assert prana_to_seconds(3438, 86400) == 13752
+</code></pre>
+<p>Any downstream adapter must carry the input unit, output unit, profile ID, source refs, coordinate frame, time model, and rounding policy. It must not silently fall back to Swiss, Dṛk, modern trig or another witness. The code is a reference library, not a complete calendar or planetary engine.</p>
+<h2 id="expanded-astronomy-and-sanskrit-cross-reference">Expanded astronomy and Sanskrit cross-reference</h2>
+<p>See <a href="/application/library/shared/dossiers/baseline/docs/ASTRONOMICAL_API.md.html">astronomical API</a> for the 17 expanded functions and their bounds, and <a href="/application/library/shared/dossiers/baseline/research/SANSKRIT_VERSES.md.html">Sanskrit verses</a> for the 102 root-text loci with independent translations and explanations.</p>
+<h2 id="research-companions">Research companions</h2>
+<p><a href="/application/library/shared/dossiers/baseline/research/NATIVE_ALGORITHMS.md.html">Native algorithms</a> · <a href="/application/library/shared/dossiers/baseline/research/MATHEMATICAL_PROOFS.md.html">Proofs</a> · <a href="/application/library/shared/dossiers/baseline/research/NUMERICAL_EXAMPLES.md.html">Checked numerical examples</a>. The documentation check is <code>python tools/check_documentation_examples.py</code>.</p>
+<h2 id="general-mathematics-extension">General mathematics extension</h2>
+<p><a href="/application/library/shared/dossiers/baseline/docs/GENERAL_MATH_API.md.html">22 public general mathematics functions, detailed API contracts and examples</a>. Existing functions remain unchanged.</p>
+<h2 id="advanced-mathematical-extension">Advanced mathematical extension</h2>
+<p>See <a href="/application/library/shared/dossiers/baseline/docs/ADVANCED_MATH_API.md.html">Advanced mathematics API</a> for कुट्टक, चक्रवाल, करणी, arrangements, prosody, series and geometry.</p>
+<p><a href="/application/library/shared/dossiers/baseline/docs/LILAVATI_API.md.html">Further LIL native mathematical procedures</a>.</p>
+</article></body></html>

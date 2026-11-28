@@ -1,0 +1,11 @@
+worker,scope,loci,checks,execution,research_scope,evidence
+LIL-MATH-R12-W01,Native measurements and decimal names,9,214,COMPLETE,PARTIAL,data/lilavati_r12_checks.csv; data/lilavati_r12_crosswalk.csv; research/lilavati/LILAVATI_MATHEMATICAL_PRIORITY_R12.md
+LIL-MATH-R12-W02,Arithmetic examples,5,32,COMPLETE,PARTIAL,data/lilavati_r12_checks.csv; data/lilavati_r12_crosswalk.csv; research/lilavati/LILAVATI_MATHEMATICAL_PRIORITY_R12.md
+LIL-MATH-R12-W03,Fractions and retained zero,9,97,COMPLETE,PARTIAL,data/lilavati_r12_checks.csv; data/lilavati_r12_crosswalk.csv; research/lilavati/LILAVATI_MATHEMATICAL_PRIORITY_R12.md
+LIL-MATH-R12-W04,"Reverse and trial methods, square and root quantities",12,26,COMPLETE,PARTIAL,data/lilavati_r12_checks.csv; data/lilavati_r12_crosswalk.csv; research/lilavati/LILAVATI_MATHEMATICAL_PRIORITY_R12.md
+LIL-MATH-R12-W05,"Proportion, progressions and metre patterns",13,32,COMPLETE,PARTIAL,data/lilavati_r12_checks.csv; data/lilavati_r12_crosswalk.csv; research/lilavati/LILAVATI_MATHEMATICAL_PRIORITY_R12.md
+LIL-MATH-R12-W06,Field geometry and ambiguity,21,465,COMPLETE,PARTIAL,data/lilavati_r12_checks.csv; data/lilavati_r12_crosswalk.csv; research/lilavati/LILAVATI_MATHEMATICAL_PRIORITY_R12.md
+LIL-MATH-R12-W07,"Chord, excavation, timber, heaps and shadows",15,35,COMPLETE,PARTIAL,data/lilavati_r12_checks.csv; data/lilavati_r12_crosswalk.csv; research/lilavati/LILAVATI_MATHEMATICAL_PRIORITY_R12.md
+LIL-MATH-R12-W08,Kuttaka examples and conditions,7,281,COMPLETE,PARTIAL,data/lilavati_r12_checks.csv; data/lilavati_r12_crosswalk.csv; research/lilavati/LILAVATI_MATHEMATICAL_PRIORITY_R12.md
+LIL-MATH-R12-W09,Ankapasa enumeration,5,21,COMPLETE,PARTIAL,data/lilavati_r12_checks.csv; data/lilavati_r12_crosswalk.csv; research/lilavati/LILAVATI_MATHEMATICAL_PRIORITY_R12.md
+LIL-MATH-R12-W10,"Nonprocedural classifications, regression and ledger reconciliation",6,0,COMPLETE,PARTIAL,data/lilavati_r12_checks.csv; data/lilavati_r12_crosswalk.csv; research/lilavati/LILAVATI_MATHEMATICAL_PRIORITY_R12.md

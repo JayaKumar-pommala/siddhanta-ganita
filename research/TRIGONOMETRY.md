@@ -59,3 +59,7 @@ SS 2.30 exchanges the elapsed and remaining arc in alternate quadrants. In the e
 The initial loss is 1. The unrounded reconstruction tests d[n+1]=d[n]−J[n]/225 and J[n+1]=J[n]+d[n+1]. Its last ordinate is about 3375.407295; the textual table reaches 3438. Do not correct the recurrence by fitting its coefficient or renormalizing the endpoint. Keep three separate objects: SS integer table, AB cumulative differences and geometric or recurrence reconstructions. The printed 117 would lower the AB cumulative endpoint to 3436; early commentary and the adopted root encoding support 119. The alternative reading remains separately recorded.
 
 **API:** [`src/jya.py`](../src/jya.py), [`src/numerals.py`](../src/numerals.py), [`src/profiles.py`](../src/profiles.py), [`src/recurrence.py`](../src/recurrence.py). Tests check 5401 integer कला positions per profile, endpoint behaviour, exact inverse of the interpolant and decoded differences. This is not manuscript collation or a statement of continuous geometric equality.
+
+## Cross-domain consolidation through Cycle 09
+
+LIL-210–213 supplies independent approximate full-chord and inverse arc procedures, not a replacement for the half-chord ज्या table. See [CIRCULAR_GEOMETRY](CIRCULAR_GEOMETRY.md#living-07-lil-210).

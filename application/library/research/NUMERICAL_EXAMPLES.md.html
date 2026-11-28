@@ -1,0 +1,260 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>उदाहरणानि — Worked native numerical examples</title><link rel="stylesheet" href="/application/style.css"></head><body class="reader"><nav class="readerbar"><a href="/">← Research workbench</a><a href="/research/NUMERICAL_EXAMPLES.md">Original Markdown</a></nav><article><h1 id="उदहरणन-worked-native-numerical-examples">उदाहरणानि — Worked native numerical examples</h1>
+<p><a href="/application/library/research/RESEARCH_INDEX.md.html">Research index</a> · <a href="/application/library/research/SANSKRIT_VERSES.md.html">Sanskrit anthology</a> · <a href="/application/library/research/MATHEMATICAL_PROOFS.md.html">Proofs</a> · <a href="/application/library/research/NATIVE_ALGORITHMS.md.html">Algorithm register</a></p>
+<p>These cases are selected, reproducible native arithmetic examples. They are not claims of observational accuracy, historical dates or a completed manuscript collation. The input values not given as textual constants are explicitly illustrative. All expected arithmetic is checked by <a href="/tools/check_documentation_examples.py"><code>tools/check_documentation_examples.py</code></a>; the results are stored in <a href="/data/research_example_checks.json">research_example_checks.json</a>. Exact fractions are retained where possible. Finite square-root evaluations are checked to a declared tolerance.</p>
+<h2 id="1-time-and-angle-ss-11112-128-ab-16">1. Time and angle, SS 1.11–12, 1.28, AB 1.6</h2>
+<p>For three नाडी: 3×60=180 विनाडी, then 180×6=1080 प्राण. The specified uniform stellar rotation gives 1080 कला, or 18 भाग by the native subdivision. One turn: 12×30×60=21600 कला. For the stated time-angle procedure 720 प्राण/60=12 कालांश. These are distinct from the separate sunrise-based day count.</p>
+<h2 id="2-sanskrit-numeral-and-tabular-values-ab-12-112-ss-21527">2. Sanskrit numeral and tabular values, AB 1.2, 1.12; SS 2.15–27</h2>
+<p>मखि=25+2×100=225; भखि=24+2×100=224; the first two cumulative values are 225 and 449. धकि=19+100=119. All 24 differences sum to 3438. The ordinary ordinate at A=3600 is 2978; at A=1800 it is 1719. Thus the complementary ordinate at 1800 is 2978 and the versed ordinate is 460. At A=2250 the versed ordinate is 3438−2728=710. The separate lexical question at SS 2.24 does not change this arithmetic.</p>
+<h2 id="3-forward-and-inverse-ss-23133">3. Forward and inverse, SS 2.31–33</h2>
+<p>For A=1440, divide by 225 to get n=6 and r=90. Use 1315 and 1520; Δ=205. The addition 90×205/225=82 gives 1397. To recover the arc subtract 1315, multiply 82 by 225 and divide by 205; add 90 to 1350. For A=1000, n=4, r=100, Δ=215, J=890+100×215/225=8870/9. The versed computation uses 117 and 182 and yields 1313/9. Inverting J returns 1000. Signed J(7200)=2978 and K(7200)=−1719 by quadrant folding.</p>
+<p><img alt="Interpolation example" src="/assets/images/jya-interpolation.svg"/></p>
+<h2 id="4-circle-and-sagitta-ab-2911-217">4. Circle and sagitta, AB 2.9–11, 2.17</h2>
+<p>For the exact illustrative circle R=5, V1=2,V2=8: J=√(2×8)=4 and K=3. For native scale R=3438, V1=1719, V2=5157: J=√8864883≈2977.395338; the tabular value at 3600 is 2978. Their distinction is preserved. The squared closure residual of the rounded pair is 3601. AB 2.10 gives C=62832 for D=20000; proportional radius at C=21600 is 216000000/62832≈3437.738732, rounded to 3438. The unrounded experimental recurrence gives endpoint 3375.407295 instead of the prescribed 3438; no correction is applied to force equality.</p>
+<p><img alt="Exact two-sagitta example" src="/assets/images/sagitta-proof.svg"/></p>
+<h2 id="5-cycle-month-and-day-counts-ss-13439">5. Cycle month and day counts, SS 1.34–39</h2>
+<p>Terrestrial days = 1582237828−4320000=1577917828. Lunar months=57753336−4320000=53433336. Solar months=12×4320000=51840000. Their difference=1593336. The lunar day count is 30×53433336=1603000080; subtract the terrestrial days to obtain 25082252. These are counts over the given युग; a per-date calendar algorithm is not established here.</p>
+<h2 id="6-declination-and-day-circle-ss-228-26063">6. Declination and day circle, SS 2.28, 2.60–63</h2>
+<p>At λ=1800, J=1719, so the declination ordinate is 1397×1719/3438=1397/2. This lies between 671 and 890. Inverse: 675+225×(698.5−671)/219=102675/146 कला. At λ=5400 the result is 1440 कला. With δ=1800, day-circle radius is 3438−460=2978. If C=300 and A=21600, day=10800+600=11400, night=10800−600=10200. The complete signed table-composition example for φ=1800, δ=1440 is in <a href="/application/library/research/SPHERICAL_MATHEMATICS.md.html">spherical mathematics</a>; its exact rational sum is 21600.</p>
+<h2 id="7-shadow-and-अकष-ss-38-31214-32022">7. Shadow and अक्ष, SS 3.8, 3.12–14, 3.20–22</h2>
+<p>Take g=12, s=9. H=√(144+81)=15. अक्षज्या=10314/5=2062.8; लम्बज्या=13752/5=2750.4. Inverse of the former gives 134985/61 कला for northward equinoctial noon shadow. For the separate noon-shadow prediction with φ=1800, δ=0: J=1719, K=2978; s=12×1719/2978=10314/1489, H=12×3438/2978=20628/1489. This uses the rounded table components rather than exact geometric closure.</p>
+<p><img alt="Shadow example" src="/assets/images/shadow-latitude.svg"/></p>
+<h2 id="8-local-rising-periods-and-visibility-ss-34348-959">8. Local rising periods and visibility, SS 3.43–48, 9.5–9</h2>
+<p>Supply illustrative चरखण्ड (100,80,20). The first three durations are (1570,1715,1915); the next three are (1955,1875,1770). Reverse the six for the remaining signs. Total=21600. At the reference durations, start at मेष zero and advance by 1670 प्राण: the result is exactly 1800 कला. For Jupiter the stated threshold is 660 प्राण; the code reports equality as <code>boundary</code>. It does not assume a physical visibility forecast. The computed twelve-sign table at φ=1800 is in <a href="/application/library/research/RISING_AND_SETTING.md.html">rising and setting</a>.</p>
+<p><img alt="Reference and local rising durations" src="/assets/images/local-rising-periods.svg"/></p>
+<h2 id="9-eclipse-contact-and-अवनत-ss-41013-51012">9. Eclipse contact and अवनति, SS 4.10–13, 5.10–12</h2>
+<p>Supply diameters 30,50 and relative motion 720 कला/day. S=40,D=10. For x=0, outer half-duration 40×60/720=10/3 नाडी, inner half-duration 10×60/720=5/6. At x=6, inner root √(100−36)=8 gives 2/3 नाडी. At x=15 the linear ग्रास is 25 and inner contact does not exist. At x=41 there is no overlap. For the separate supplied दृक्क्षेप=1719 and relative motion 720, the three अवनति magnitudes are 24,1719/70,49/2 कला. Direction and actual local event calculation remain separate.</p>
+<p><img alt="Fixed contact geometry" src="/assets/images/eclipse-contacts.svg"/></p>
+<h2 id="10-गरहगणत-ss-15354-23839">10. ग्रहगणित, SS 1.53–54, 2.38–39</h2>
+<p>With zero origin and elapsed one day, solar mean arc is 21600×4320000/1577917828=23328000000/394479457 कला. A full cycle returns any given normalized origin. A reverse node follows the negative revolution count. For illustrative anomaly A=1800 and endpoints e=30,o=40, j=1719, p=35. The scaled भुज component is 1719×35/360=1337/8; the first interpolation interval has slope 1, so its inverse arc is also 1337/8 कला. This is magnitude only; the correction sequence is not inferred.</p>
+<h2 id="11-instruments-and-projection-ss-1323-623-61416">11. Instruments and projection, SS 13.23, 6.2–3, 6.14–16</h2>
+<p>Five calibrated water-vessel sinkings give 5 नाडी, or 1800 प्राण. With diameters 30 and 50 and drawing scale 1, radii are 49,40,15. With scale 2, radii are <strong>49,80,30</strong>, since the first radius is fixed in अङ्गुल and the scale applies to the other two radii. For points (0,1),(1,0),(0,−1), the two perpendicular-bisector lines meet at (0,0); radius squared=1. These are the arithmetic subproblems, not a physical instrument test or full projection of an actual eclipse.</p>
+<p><img alt="Three reference circles" src="/assets/images/projection-circles.svg"/></p>
+<h2 id="executable-check">Executable check</h2>
+<p>From the repository root:</p>
+<pre><code class="language-bash">python tools/check_documentation_examples.py
+python -m unittest discover -s tests -v
+</code></pre>
+<p>The example script checks 45 arithmetic cases; the original unit suite remains separate. Modern reference comparisons are run independently by <code>python -m validation.compare</code>, not used to set the native expected results.</p>
+<h2 id="original-example-cross-reference-cycles-0109">Original example cross-reference — Cycles 01–09</h2>
+<p>Selected original examples; the full locus notes include other numerical cases. Not a claim that every example in the work has been closed.</p>
+<table>
+<thead>
+<tr>
+<th>Example</th>
+<th>Result / reference</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fraction operations</td>
+<td>Original fraction division exercises; <a href="/application/library/research/FRACTIONS.md.html#living-01-lil-042">worked example</a></td>
+</tr>
+<tr>
+<td>Reverse operations</td>
+<td>Unknown 28; <a href="/application/library/research/ALGEBRA.md.html#living-02-lil-050">worked example</a></td>
+</tr>
+<tr>
+<td>Square construction</td>
+<td>8,9 yield square sum/difference diminished by one; <a href="/application/library/research/ALGEBRA.md.html#living-03-lil-063">worked example</a></td>
+</tr>
+<tr>
+<td>Kuttaka</td>
+<td>100x+90=63y gives (18,30); <a href="/application/library/research/KUTTAKA.md.html#living-03-lil-249">worked example</a></td>
+</tr>
+<tr>
+<td>Root example</td>
+<td>7x/8−10√x=6, x=144; <a href="/application/library/research/ALGEBRA.md.html#living-04-lil-069">worked example</a></td>
+</tr>
+<tr>
+<td>Digit sums</td>
+<td>Five positive positions sum 13: 495; <a href="/application/library/research/COMBINATORICS.md.html#living-04-lil-270">worked example</a></td>
+</tr>
+<tr>
+<td>Compound proportion</td>
+<td>50/3; <a href="/application/library/research/PROPORTIONAL_MATHEMATICS.md.html#living-05-lil-086">worked example</a></td>
+</tr>
+<tr>
+<td>Equal fruit</td>
+<td>24,28,42; each accrual 42/5; <a href="/application/library/research/MIXTURE_MATHEMATICS.md.html#living-05-lil-093">worked example</a></td>
+</tr>
+<tr>
+<td>Gem exchange</td>
+<td>24,16,1,96; common holding 233; <a href="/application/library/research/MIXTURE_MATHEMATICS.md.html#living-06-lil-102">worked example</a></td>
+</tr>
+<tr>
+<td>Gold grades</td>
+<td>Total weight 20, product sum 240, grade 12; <a href="/application/library/research/MIXTURE_MATHEMATICS.md.html#living-06-lil-104">worked example</a></td>
+</tr>
+<tr>
+<td>Special quadrilateral</td>
+<td>Diagonals 56 and 63; alternate construction 65; <a href="/application/library/research/PLANE_GEOMETRY.md.html#living-06-lil-190">worked example</a></td>
+</tr>
+<tr>
+<td>Accumulation</td>
+<td>Nine-term register; last accumulated total 165; <a href="/application/library/research/SERIES.md.html#living-07-lil-118">worked example</a></td>
+</tr>
+<tr>
+<td>Polygon table</td>
+<td>All seven coefficient examples for diameter 2000; <a href="/application/library/research/CIRCULAR_GEOMETRY.md.html#living-07-lil-209">worked example</a></td>
+</tr>
+<tr>
+<td>Inverse chord</td>
+<td>Nine rounded chords recover integer indices approximately; <a href="/application/library/research/CIRCULAR_GEOMETRY.md.html#living-07-lil-213">worked example</a></td>
+</tr>
+<tr>
+<td>Inverse count</td>
+<td>360, start 3, increment 2 gives 18; <a href="/application/library/research/SERIES.md.html#living-08-lil-129">worked example</a></td>
+</tr>
+<tr>
+<td>Four-pāda patterns</td>
+<td>256 + 65280 + 4294901760 = 4294967296; <a href="/application/library/research/PROSODY_MATHEMATICS.md.html#living-08-lil-134">worked example</a></td>
+</tr>
+<tr>
+<td>Brick measurement</td>
+<td>2560 bricks, 24 courses; <a href="/application/library/research/SOLID_GEOMETRY.md.html#living-08-lil-222">worked example</a></td>
+</tr>
+<tr>
+<td>Scaled root</td>
+<td>√(169/8) ≈ 3677/800; <a href="/application/library/research/ROOT_EXTRACTION.md.html#living-09-lil-140">worked example</a></td>
+</tr>
+<tr>
+<td>Broken bamboo</td>
+<td>32 original length, 16 ground separation gives 12 and 20; <a href="/application/library/research/PLANE_GEOMETRY.md.html#living-09-lil-150">worked example</a></td>
+</tr>
+<tr>
+<td>Two-shadow height</td>
+<td>Lamp height 156; <a href="/application/library/research/SHADOW_MATHEMATICS.md.html#living-02-lil-240">worked example</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="cycle-13-integration-working-mathematical-evidence">Cycle 13 integration — working mathematical evidence</h2>
+<p>All 272 numbered slots now have working reviews. This is not a complete critical edition or all-example audit.</p>
+<h2 id="cycles-1012-verified-accessible-procedures">Cycles 10–12: verified accessible procedures</h2>
+<table>
+<thead>
+<tr>
+<th>Loci</th>
+<th>Native arithmetic realization</th>
+<th>Conditions and implementation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>151–152</td>
+<td>x=(D−h²/D)/2</td>
+<td>Equal paths, D&gt;h&gt;0; <code>equal_path_meeting</code></td>
+</tr>
+<tr>
+<td>153–155</td>
+<td>k=(b²/d−d)/2, c=(b²/d+d)/2</td>
+<td>0&lt;d&lt;b; <code>leg_and_hypotenuse_difference</code></td>
+</tr>
+<tr>
+<td>156–157</td>
+<td>r=hb/(b+2h)</td>
+<td>Positive height and horizontal length; <code>equal_journey_rise</code></td>
+</tr>
+<tr>
+<td>158–160</td>
+<td>Auxiliary square 2c²−s² or 2c²−d²; halve sum/difference</td>
+<td>Positive legs, rational auxiliary root for this API; <code>legs_from_hypotenuse</code></td>
+</tr>
+<tr>
+<td>161–162</td>
+<td>h=ab/(a+b); segments aL/(a+b), bL/(a+b)</td>
+<td>Uprights on level ground; <code>crossed_cords</code></td>
+</tr>
+<tr>
+<td>163–164</td>
+<td>longest side &lt; sum of other sides</td>
+<td>Positive lengths; <code>admissible_straight_sides</code></td>
+</tr>
+<tr>
+<td>165–168</td>
+<td>p=(b²+l²−r²)/(2b), q=b−p, h²=l²−p², A=bh/2</td>
+<td>Signed segments; <code>field_triangle</code></td>
+</tr>
+<tr>
+<td>169–170</td>
+<td>√[s(s−a)(s−b)(s−c)] (triangle); √∏(s−side) (four sides)</td>
+<td>Three sides exact; four sides labelled अस्फुट in general; <code>side_product_area</code></td>
+</tr>
+<tr>
+<td>172–174</td>
+<td>e²=4a²−d²; A=de/2</td>
+<td>Equal sides and 0&lt;d&lt;2a; <code>equal_side_diagonals</code></td>
+</tr>
+<tr>
+<td>173–175</td>
+<td>A=h(b+t)/2</td>
+<td>Parallel sides and common perpendicular; <code>equal_height_area</code></td>
+</tr>
+<tr>
+<td>223–226</td>
+<td>Mean thickness × length × cuts /576; width × thickness × cuts /576</td>
+<td>Inputs angula; outputs square hasta; <code>longitudinal_saw_area</code>, <code>transverse_saw_area</code></td>
+</tr>
+<tr>
+<td>227–231</td>
+<td>h=C/k, Q=(C/6)²h; wall multipliers 2,4,4/3</td>
+<td>Source-specific heap estimate, not general volume; <code>grain_heap_estimate</code></td>
+</tr>
+<tr>
+<td>237–238</td>
+<td>D=s(H−g)/g</td>
+<td>Level ground and H&gt;g&gt;0; <code>lamp_ground_distance</code></td>
+</tr>
+</tbody>
+</table>
+<p>Sources: <a href="/application/library/research/lilavati/LILAVATI_CYCLE_10.md.html">Cycle 10</a>, <a href="/application/library/research/lilavati/LILAVATI_CYCLE_11.md.html">Cycle 11</a>, <a href="/application/library/research/lilavati/LILAVATI_CYCLE_12.md.html">Cycle 12</a>. Historical evidence remains partial; the enhanced scheduled commentary output is not present in this build.</p>
+<h2 id="cycle-10-native-numerical-layouts">Cycle 10 — native numerical layouts</h2>
+<table>
+<thead>
+<tr>
+<th>Example</th>
+<th>Inputs (native length units)</th>
+<th>Original result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>152</td>
+<td>9, 27</td>
+<td>12 (diagonal 15)</td>
+</tr>
+<tr>
+<td>155</td>
+<td>2, 1/2</td>
+<td>15/4 (stem 17/4)</td>
+</tr>
+<tr>
+<td>157</td>
+<td>100, 200</td>
+<td>50 (diagonal 250)</td>
+</tr>
+<tr>
+<td>159</td>
+<td>17, 23</td>
+<td>8,15</td>
+</tr>
+<tr>
+<td>160</td>
+<td>13, 7</td>
+<td>5,12</td>
+</tr>
+<tr>
+<td>162</td>
+<td>15,10; separation unspecified</td>
+<td>6</td>
+</tr>
+<tr>
+<td>162 prose</td>
+<td>separation 5,10,15,20</td>
+<td>(3,2),(6,4),(9,6),(12,8); height 6 throughout</td>
+</tr>
+</tbody>
+</table>
+<p><a href="/application/library/research/lilavati/LILAVATI_CYCLE_10.md.html">Detailed evidence</a>.</p>
+<h2 id="cycle-12-original-worked-results">Cycle 12 — original worked results</h2>
+<p>Saw 25/2 and 8 square hasta; twelve heap estimates across four placements and three grains; lamp height 66 angula and distance 72 angula. <a href="/data/cycle12_native_examples.csv">Exact native table</a>; <a href="/application/library/research/lilavati/LILAVATI_CYCLE_12.md.html">full derivations</a>.</p>
+</article></body></html>

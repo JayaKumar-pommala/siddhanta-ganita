@@ -1,0 +1,6 @@
+id,conditions,derivation,limitation,evidence
+FR-113,"Positive integer nonsquare D; valid positive roots; |k|=2,4; exact scale divisions",Derived square/cube scaling and exact invariant,"Legacy optional shortcut, no universal minimality",research/lilavati/CYCLE15_PASS4.md
+FR-087,"SS table J; H positive; 3 sign arcs, fixed reference cycle",3.42b–43 scale and successive differences,Received rounding unresolved; 3.44 remains default,research/lilavati/CYCLE15_PASS4.md
+FR-089,Caller-chosen positive globe diameter; checklist only,Six construction stages indexed,"Ring dimensions, star coordinates and physical test unresolved",research/lilavati/CYCLE15_PASS4.md
+FR-151,Retained quantity and prescribed own-share/scale history only,LIL 45–47 example 14→63,Not 0/0 or general zero-divisor arithmetic,research/lilavati/CYCLE15_PASS4.md
+FR-222,Source operation not yet determinate,Printed p.78 apparatus 420–421 reviewed,No production formula; direct folios pending,research/lilavati/CYCLE15_PASS4.md

@@ -1,0 +1,26 @@
+{
+  "revision_before": 4,
+  "revision_after": 5,
+  "counts_before": {
+    "PARTIAL": 2442,
+    "COMPLETE": 425,
+    "N/A": 15,
+    "BLOCKED": 109,
+    "PENDING": 3282
+  },
+  "counts_after": {
+    "PARTIAL": 2444,
+    "COMPLETE": 426,
+    "N/A": 15,
+    "BLOCKED": 109,
+    "PENDING": 3279
+  },
+  "tasks": 6273,
+  "evidence_updates": 12,
+  "online_workers_reviewed": 8,
+  "direct_folios_acquired": 0,
+  "historical_gate_complete_promotions": 0,
+  "arithmetic_example_complete_promotions": 1,
+  "remote_publication": false,
+  "library_upload": false
+}

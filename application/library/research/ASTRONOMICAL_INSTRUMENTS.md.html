@@ -1,0 +1,56 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>यन्त्राणि — Astronomical instrument mathematics</title><link rel="stylesheet" href="/application/style.css"></head><body class="reader"><nav class="readerbar"><a href="/">← Research workbench</a><a href="/research/ASTRONOMICAL_INSTRUMENTS.md">Original Markdown</a></nav><article><h1 id="यनतरण-astronomical-instrument-mathematics">यन्त्राणि — Astronomical instrument mathematics</h1>
+<p><a href="/application/library/research/RESEARCH_INDEX.md.html">Research index</a> · <a href="/application/library/research/SANSKRIT_VERSES.md.html">Complete Sanskrit anthology</a> · <a href="/application/library/docs/FORMULAS.md.html">Formula register</a></p>
+<p><strong>Evidence policy.</strong> Original Sanskrit is primary. Pre-1500 Sanskrit commentary is supplementary when actually checked; uncertain and 1500–1600 dating is held, post-1600 is reference only. All derivations below distinguish the textual prescription from derived arithmetic and engineering. Figures are newly authored explanations, not manuscript illustrations. Modern comparisons are outside the native procedure.</p>
+<p><strong>Primary loci:</strong> <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-13-3">SS 13.3</a>, <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-13-4">SS 13.4</a>, <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-13-5">SS 13.5</a>, <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-13-6">SS 13.6</a>, <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-13-7">SS 13.7</a>, <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-13-8">SS 13.8</a>, <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-13-9">SS 13.9</a>, <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-13-10">SS 13.10</a>, <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-13-11">SS 13.11</a>, <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-13-12">SS 13.12</a>, <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-13-13">SS 13.13</a>, <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-13-14">SS 13.14</a>, <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-13-15">SS 13.15</a>, <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-13-23">SS 13.23</a>. See each linked मूलश्लोक for the full quotation, translation, lexical notes, working अन्वय or procedural sense and source status.</p>
+<h2 id="गलयनतर-construction-inventory">गोलयन्त्र construction inventory</h2>
+<p>SS 13.3–15 prescribes a staged physical arrangement of a terrestrial and stellar sphere. The source distinguishes the initially chosen wooden globe, the axis, supporting circles, equinoctial ring, sign-related rings, named star-related rings, inclined solar circle, displaced paths and local horizon. These are component requirements, not a finished modern CAD drawing. Preserve मूल terminology and the chosen scale. The verse about half of the degrees of the turn (13.5) requires the full construction and commentary before freezing a physical radius/diameter interpretation.</p>
+<p><img alt="Schematic sphere and reference ring system" src="/assets/images/sphere-rings.svg"/></p>
+<table>
+<thead>
+<tr>
+<th>Text loci</th>
+<th>Construction task</th>
+<th>Acceptance requirement</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>13.3–4</td>
+<td>पृथिवीगोल, axial दण्ड, आधारकक्षा and वैषुवती कक्षा</td>
+<td>chosen scale and centered axis</td>
+</tr>
+<tr>
+<td>13.5–7</td>
+<td>measures, क्रान्ति/विक्षेप offsets and sign-ring groupings</td>
+<td>verify dimension semantics and order</td>
+</tr>
+<tr>
+<td>13.8–9</td>
+<td>named stellar ring references</td>
+<td>source-defined positions, not inferred modern identifications</td>
+</tr>
+<tr>
+<td>13.10–11</td>
+<td>विषुव, अयन and oblique constructions</td>
+<td>check marks and the actual geometry of तिर्यग्ज्या</td>
+</tr>
+<tr>
+<td>13.12–13</td>
+<td>क्रान्तिकक्षा and अपमण्डल, horizon crossings</td>
+<td>independent path and node/latitude model</td>
+</tr>
+<tr>
+<td>13.14–15</td>
+<td>named मध्य, अन्त्या, चरदल and local horizon</td>
+<td>derive lengths from the preceding source context</td>
+</tr>
+</tbody>
+</table>
+<p>The figure gives the relationship of a few reference planes, not exact placement or number of all rings. SVG ellipse orientation is illustration notation only; no angle or scale is adopted from the drawing as a production parameter. A physical build needs a text-derived dimension ledger, tolerances, assembly and observation tests. None is asserted complete.</p>
+<h2 id="कपलक-timing-device">कपालक timing device</h2>
+<p>SS 13.23 describes a copper vessel with a hole beneath it placed in clean water, with sixty sinkings in one अहोरात्र. Under that calibration, one sinking corresponds to one नाडी. Five complete sinkings give five नाडी or 1800 प्राण within the unit scheme. The text does not specify hole diameter, fluid flow, vessel volume or dependence on water conditions; those are unresolved physical design quantities, not arbitrary inputs to a source-based formula.</p>
+<p><img alt="Water vessel timing schematic" src="/assets/images/water-clock.svg"/></p>
+<p><a href="/src/astronomy_math.py"><code>src/astronomy_math.py</code></a> implements <code>water_clock_nadi</code>, which returns a calibrated count-to-duration relation only. Instrument construction and physical testing remain open. The <a href="/application/library/research/collation/MANUSCRIPT_COLLATION.md.html">early manuscript registry</a> lists historical witnesses that may provide further geometric explanations, without invented folio transcriptions.</p>
+<h2 id="cycle-15-revision-9-structured-construction-inventory">Cycle 15 Revision 9 — structured construction inventory</h2>
+<p><code>src/instrument_plan.py</code> records six source-linked construction stages for a caller-selected globe scale. It is not a completed physical construction or fully specified ring geometry. See <a href="/application/library/research/lilavati/CYCLE15_PASS4.md.html">Pass 4</a>.</p>
+</article></body></html>

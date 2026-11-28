@@ -1,17 +1,40 @@
 # Siddhanta Ganita — सिद्धान्त गणित
 
-**v1 · 1.0.0** | Sanskrit-source-based native astronomical mathematics.
+**Current documentation:** [Living subject dossiers through Cycle 09](research/LIVING_DOSSIER_INDEX.md) · [Retrospective audit](docs/DOSSIER_UPDATE_AUDIT.md).
 
-This repository reconstructs the 3438-radius ज्या system, धनुः–ज्या–शर geometry, प्राण–कला rotation and classical interpolation from the सूर्यसिद्धान्तः and आर्यभटीयम्. It contains the relevant original Sanskrit verses, independent textual profiles, explicit derivations, runnable Python and separate numerical validation.
+**v1 · 1.0.0** | Sanskrit-source-based native mathematics.
+
+This repository reconstructs Sanskrit mathematical principles, operations, geometry, algorithms and reasoning across multiple original texts. The foundational 3438-radius ज्या system, time mathematics and astronomical kernels remain intact as mathematical applications. The new general mathematics modules are based on आर्यभटीयम्, ब्राह्मस्फुटसिद्धान्तः and the बौधायन and आपस्तम्ब शुल्बसूत्र traditions. The [mathematics-first roadmap](research/MATHEMATICS_ROADMAP.md) supersedes the astronomy-first priority order.
 
 ![Bow geometry](assets/images/dhanus-jya-shara.png)
+
+
+## Consolidated repository — current entry points
+
+**Accessible v1 snapshot:** all nine manual-cycle dossiers, original Sanskrit anthology, full formula register, integrated Python source, tests and illustrations. The current local suite passes 136 test methods. Historical ledger status remains separate from software completion.
+
+| Repository directory | Contents |
+|---|---|
+| [research/](research/RESEARCH_INDEX.md) | Original Sanskrit, translations, meanings, proofs, examples, cross-text studies, manuscript and commentary reports |
+| [docs/](docs/FORMULAS.md) | Complete available formula register, [cycle formulas](docs/LILAVATI_CYCLE_FORMULAS.md), [public implementation register](docs/IMPLEMENTATION_REGISTER.md) |
+| [src/](src/) | Executable documented native Python modules, including cycles 01–09 |
+| [assets/images/](assets/images/) | Technical illustrations linked from their respective dossiers; [figure index](docs/FIGURE_INDEX.md) |
+| [tests/](tests/) | Unified local regression suite |
+| [data/](data/) | Inventories, numerical tables, source profiles and validation records |
+| [shared/dossiers/](shared/dossiers/README.md) | Preserved baseline, all accessible original worker reports, JSON gate proposals, code and figures |
+
+**Research tracking:** [all 272 Līlāvatī reference slots and linked cycle evidence](research/lilavati/RESEARCH_CYCLE_INDEX.md) · [baseline ledger](research/lilavati/LILAVATI_LEDGER.md) · [retained worker group](shared/dossiers/WORKER_GROUP.md) · [validation and limitations](docs/VALIDATION.md).
+
+The historical body of this README describes earlier releases; their counts are retained as historical metrics. The source dossier and linked reports remain primary research records. No COORD-012 underlying file was available, so the historical ledger has not been silently replaced or promoted.
+
+**Latest cycle:** [Līlāvatī — Cycle 09](research/lilavati/LILAVATI_CYCLE_09.md) · [Derived number theory](research/NUMBER_THEORY_CYCLE_09.md) · [validation](docs/VALIDATION.md#cycle-09-increment).
 
 ## Documentation
 
 | Document | Contents |
 |---|---|
-| [In-depth research index](research/RESEARCH_INDEX.md) | Topic chapters, glossary, proofs, native algorithms, worked examples and all 15 illustrations |
-| [Complete Sanskrit verse anthology](research/SANSKRIT_VERSES.md) | **102 individual root verses**, Devanagari, independent English translation, detailed meaning, selected पदच्छेद, phrase glosses, working अन्वय or procedure, examples, formulas, commentary extracts and variants |
+| [In-depth research index](research/RESEARCH_INDEX.md) | Topic chapters, glossary, proofs, native algorithms, worked examples and the original 32 illustrations |
+| [Complete Sanskrit verse anthology](research/SANSKRIT_VERSES.md) | **194 root loci/passages (181 verse/group loci and 13 sūtras)**, Devanagari, independent English translation, detailed meaning, selected पदच्छेद, phrase glosses, working अन्वय or procedure, examples, formulas, commentary extracts and variants |
 | [Expanded astronomical mathematics](research/ASTRONOMICAL_MATHEMATICS.md) | Eight native domain kernels, worked examples and remaining gates |
 | [Complete Sanskrit research dossier](research/SANSKRIT_TRIGONOMETRY.md) | All relevant verses, witness registry, decoding, mathematical derivations, all tables and research boundaries |
 | [Manuscript collation supplement](research/collation/MANUSCRIPT_COLLATION.md) | Open Sanskrit witness registry, printed-page checks, manuscript access gaps and numerical variants |
@@ -19,6 +42,39 @@ This repository reconstructs the 3438-radius ज्या system, धनुः�
 | [Formula register](docs/FORMULAS.md) | Consolidated equations for angle, time, geometry, recurrence, interpolation, inverse and declination |
 | [Python API](docs/API.md) | Functions, contracts, units, inputs, outputs and integration examples |
 | [Changelog](CHANGELOG.md) | Initial public release and pre-release corrections |
+
+## Mathematics-first extension
+
+| Area | Native research and examples |
+|---|---|
+| Arithmetic and numbers | [अङ्कगणित](research/ARITHMETIC.md) |
+| Fractions | [भिन्नगणित](research/FRACTIONS.md) |
+| Roots | [वर्गमूल / घनमूल](research/ROOT_EXTRACTION.md) |
+| Series | [श्रेढीगणित](research/SERIES.md) |
+| Plane geometry | [क्षेत्रगणित](research/PLANE_GEOMETRY.md) |
+| Algebra | [बीजगणित](research/ALGEBRA.md) |
+
+[27 new Sanskrit verse/sūtra loci](research/GENERAL_MATHEMATICS.md) · [General mathematics API](docs/GENERAL_MATH_API.md) · [19-domain roadmap](research/MATHEMATICS_ROADMAP.md).
+
+![Rope geometry](assets/images/rope-geometry.svg)
+
+## Advanced mathematics
+
+[45 additional Sanskrit loci](research/ADVANCED_MATHEMATICS.md) · [Advanced API](docs/ADVANCED_MATH_API.md) · [Source registry](data/advanced_source_registry.json).
+
+| Research | Focus |
+|---|---|
+| [कुट्टक](research/KUTTAKA.md) | Mutual division and quotient ascent |
+| [चक्रवाल](research/CHAKRAVALA.md) | Cyclic states for 61 |
+| [करणी](research/KARANI.md) | Two-root square construction |
+| [अङ्कपाश](research/COMBINATORICS.md) | Digit arrangements |
+| [छन्दोगणित](research/PROSODY_MATHEMATICS.md) | One-based pattern enumeration |
+| [लीलावती](research/LILAVATI_ADDITIONAL_MATH.md) | Geometric series |
+| [गणितसारसङ्ग्रह](research/GANITASARASANGRAHA.md) | Selection counts; provisional GSS witness |
+
+![Cyclic state example](assets/images/chakravala-61.svg)
+
+59 tests passed at the earlier advanced-mathematics milestone; source proofreading, GSS OCR correction and manuscript/early commentary collation remain open. The existing astronomy applications are unchanged.
 
 ## Quick start
 
@@ -110,7 +166,7 @@ validation/        independent modern numerical comparison
 data/              CSV and JSON numerical/source ledgers
 docs/              complete formula and API registers
 research/          Sanskrit dossier
-assets/images/     four original PNGs and 11 reproducible SVGs
+assets/images/     four original PNGs and 14 reproducible SVGs
 tools/             diagram generator and documentation arithmetic checks
 .github/workflows/ continuous integration configuration
 ```
@@ -134,7 +190,7 @@ The original 34 trigonometric and time-related loci remain the fixed v1 baseline
 
 ## Expanded mathematical astronomy milestones
 
-The original trigonometric baseline is preserved. The [consolidated Sanskrit anthology](research/SANSKRIT_VERSES.md) now contains 102 distinct root-text loci (34 baseline and 68 expanded/contextual) with individual translations, explanations and native formulas or application notes. The [expanded Sanskrit mathematical astronomy supplement](research/ASTRONOMICAL_MATHEMATICS.md) covers eight additional domains with bounded executable kernels in `src/astronomy_math.py`. See [API supplement](docs/ASTRONOMICAL_API.md) and [milestone ledger](data/milestone_status.csv).
+The original trigonometric baseline is preserved. The [consolidated Sanskrit anthology](research/SANSKRIT_VERSES.md) originally contained 102 distinct root-text loci (34 baseline and 68 expanded/contextual) with individual translations, explanations and native formulas or application notes. The [expanded Sanskrit mathematical astronomy supplement](research/ASTRONOMICAL_MATHEMATICS.md) covers eight additional domains with bounded executable kernels in `src/astronomy_math.py`. See [API supplement](docs/ASTRONOMICAL_API.md) and [milestone ledger](data/milestone_status.csv).
 
 Modern terminology, units, formulas and astronomical models are for comparison or independent validation only. Original Sanskrit definitions and procedures govern the native framework. Pre-1500 commentaries are eligible supplementary evidence; later than 1600 are reference only; intervening/uncertain dates remain held.
 
@@ -148,4 +204,58 @@ The new milestone work does not close the full early-commentary or manuscript-co
 
 ## Expanded verse-by-verse research
 
-The [research index](research/RESEARCH_INDEX.md) links the 11 mathematical subject chapters, [terminology](research/SANSKRIT_TERMINOLOGY.md), [proofs](research/MATHEMATICAL_PROOFS.md), [native algorithms](research/NATIVE_ALGORITHMS.md) and [worked examples](research/NUMERICAL_EXAMPLES.md). The 102-locus anthology now has selected technical compound segmentation, word/phrase meanings, working prose or procedural explanations, locus-specific reasoning, evidence notes and figure links. These are draft editorial study aids, not independent manuscript readings or a critical grammatical edition. The original native Python algorithms remain unchanged.
+The [research index](research/RESEARCH_INDEX.md) links the 11 mathematical subject chapters, [terminology](research/SANSKRIT_TERMINOLOGY.md), [proofs](research/MATHEMATICAL_PROOFS.md), [native algorithms](research/NATIVE_ALGORITHMS.md) and [worked examples](research/NUMERICAL_EXAMPLES.md). The original 102-locus baseline has selected technical compound segmentation, word/phrase meanings, working prose or procedural explanations, locus-specific reasoning, evidence notes and figure links. These are draft editorial study aids, not independent manuscript readings or a critical grammatical edition. The original native Python algorithms remain unchanged.
+
+[Advanced mathematics validation report](data/advanced_math_validation.json).
+
+## Further लीलावती study
+
+[Subject survey and 20 new passage groups](research/LILAVATI_STUDY.md) · [API](docs/LILAVATI_API.md) · [exact native chord comparison](data/lilavati_chord_comparison.csv). 18 new functions and 6 reproducible SVGs; 59 tests passed in the local run.
+
+![Direct approximate chord](assets/images/lilavati-chord.svg)
+
+## लीलावती research ledger
+
+[Research and completion ledger](research/lilavati/LILAVATI_LEDGER.md) — 272 numbered reference slots, existing passage-group crosswalk, subject backlog, examples, and evidence-gated milestones. The machine-readable ledger is the source of truth.
+
+
+## लीलावती — opening-locus ledger update
+
+[Research ledger](research/lilavati/LILAVATI_LEDGER.md) · [Opening 54 loci: Sanskrit, translation and mathematical explanation](research/lilavati/OPENING_LOCUS_AUDIT.md) · [Manuscript and commentary acquisition](research/lilavati/SOURCE_ACQUISITION_AUDIT.md). The new audit includes native arithmetic implementations and a directly viewed manuscript figure at locus 175. No full locus or milestone has been closed; all previous research is retained.
+
+## Permanent mathematical dossiers — Cycles 01–09
+
+[Complete living dossier index and all 272 locus slots](research/LIVING_DOSSIER_INDEX.md) · [Evidence crosswalk](data/living_dossier_evidence.csv) · [Commentary and variant audit](research/collation/LILAVATI_CYCLE_SOURCE_AUDIT.md) · [Number theory (derived experiments separate)](research/NUMBER_THEORY.md).
+
+This documentation consolidation incorporates the actual available opening and cycle passage studies into permanent topics without changing the native formulas, source readings or master historical ledger. The original cycle archives remain available. See the index for explicitly uncovered loci.
+
+
+## Cycle 13 accessible consolidation
+
+Working coverage 272/272; 159 unit tests passed. 36 newly indexed locus reviews; 14 new public callables in three modules. The older historical ledger is preserved unchanged. See [audit](docs/CYCLE13_AUDIT.md) and [coverage](data/cycle13_coverage.csv).
+
+## Cycle 13 enhanced final release
+
+The [enhanced audit](docs/CYCLE13_AUDIT.md) supersedes the preceding accessible snapshot: 272/272 numbered working reviews, 176 passing unit-test methods, 195 indexed public callables, 37 source modules. This is a working mathematical release, not exhaustive historical closure. [Remaining gaps](data/cycle13_gap_inventory.csv).
+
+
+## Repository distribution policy
+
+Retain the GitHub-compatible repository structure; deliver local ZIPs and Library copies only. No remote push is required. [Worker reconstruction report](research/lilavati/worker-reconstruction/WORKER_RECONSTRUCTION_REPORT.md).
+
+
+### Cycle 14 historical prose audit (local)
+
+[Cycle 14 dossier](research/lilavati/LILAVATI_CYCLE_14.md) · [Revision 4 ledger](shared/dossiers/master-ledger/MASTER_TASK_LEDGER.md). This is the historical Līlāvatī track, not the separate prime-number experiment.
+
+## Cycle 15 (local, Revision 6)
+
+See [first execution audit](research/lilavati/CYCLE15_AUDIT.md). Two decimal layout procedures, 16 work packages, 56,503 assertions, 179 regression tests, 45 documentation examples. Historical collation remains open.
+
+### Cycle 15, Revision 7 — formula-specific second pass
+
+See [audit](research/lilavati/CYCLE15_PASS2.md), [formula mapping](data/cycle15_r7_formula_mapping.csv), [checks](data/cycle15_r7_formula_checks.csv), [example subcases](data/cycle15_r7_example_subcases.csv) and [validation](data/cycle15_r7_validation.json). New received cycle-count and native subdivision APIs; all historical source gates remain independent.
+
+### Cycle 15 Revision 9
+
+[Fourth-pass research dossier](research/lilavati/CYCLE15_PASS4.md) · [Master ledger](shared/dossiers/master-ledger/MASTER_TASK_LEDGER.md) · [Validation](data/cycle15_r9_validation.json). This revision adds an opt-in small-offset चक्रवाल branch, a separate derived reference-rising profile, a bounded retained-zero trace, and a source-linked construction checklist. No historical source gates were promoted.

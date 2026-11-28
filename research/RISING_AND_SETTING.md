@@ -50,3 +50,7 @@ The relevant lagna interval is computed first, and its count in प्राण 
 For the Jupiter threshold, 659 is below, 661 above, 660 at boundary. The code does not infer Venus/Mercury branch or calculate the preceding actual rising-time interval for a date. This is an explicit threshold of the textual procedure, not an atmospheric visibility forecast. See the individual Sanskrit notes for the east/west branch wording.
 
 **API:** [`src/astronomy_math.py`](../src/astronomy_math.py) `rising_periods`, `local_rising_periods`, `rising_advance`, `visibility_threshold`, `visibility_by_kalamsa`. `prana_to_time_degrees` is in [`src/prana.py`](../src/prana.py). Full दृक्कर्म and dated events remain open.
+
+## Cycle 15 Revision 9 — separate derived लङ्कोदय profile
+
+`reference_rising_derived()` reconstructs 3.42b–43 using the existing native day-circle/jya profiles. See [Pass 4](lilavati/CYCLE15_PASS4.md) for source, differences and scope. The received 3.44 durations are unchanged.

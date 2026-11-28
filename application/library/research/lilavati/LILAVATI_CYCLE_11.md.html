@@ -1,0 +1,159 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>लीलावती — Cycle 11: independently reconstructed mathematical review</title><link rel="stylesheet" href="/application/style.css"></head><body class="reader"><nav class="readerbar"><a href="/">← Research workbench</a><a href="/research/lilavati/LILAVATI_CYCLE_11.md">Original Markdown</a></nav><article><h1 id="ललवत-cycle-11-independently-reconstructed-mathematical-review">लीलावती — Cycle 11: independently reconstructed mathematical review</h1>
+<p><strong>Status:</strong> working review, not a diplomatic transcription or critical edition. The scheduled Cycle 11 report was received but its actual ZIP was unavailable in this Library view. The root-text review was reconstructed independently; the actual worker source module and test file were subsequently recovered and integrated. The full worker archive and its commentary checks remain unavailable. Selected Sanskrit phrases in the independent review are supplemented by the full segmented electronic reading attached to each numbered block; the carrier contains evident encoding errors. No later commentary is used as authority.</p>
+<p>Sources: <a href="https://sa.wikisource.org/wiki/%E0%A4%B2%E0%A5%80%E0%A4%B2%E0%A4%BE%E0%A4%B5%E0%A4%A4%E0%A5%80_2" rel="noopener noreferrer" target="_blank">Indexed Sanskrit root text, loci 164–175 and adjoining prose, lines 734–783</a>; <a href="https://sanskrit.uohyd.ac.in/Corpus/Typed-Texts/typed-books/lilavti2-5-09/lilavati.html" rel="noopener noreferrer" target="_blank">University of Hyderabad typed Sanskrit edition, printed pages 159–164</a>. The second witness has visible transcription errors; its commentaries are not admitted here. The two electronic sources do not establish manuscript independence.</p>
+<p><img alt="Equal-sided fields, same sides but different diagonals and areas" src="/assets/images/cycle11-rhombi.svg"/></p>
+<p><a id="lil-164"></a></p>
+<h2 id="lil-164-अकषतर">LIL-164 — अक्षेत्र</h2>
+<p><strong>Indexed मूलपाठ carrier — segmented, not diplomatic</strong> (lines 734–735; editorial notes and numbering excluded):</p>
+<blockquote>
+<p>चतुर्-अस्रे त्रि-षष्-द्वि-आर्रय्र्कास् भुजास् त्रि-अस्रे त्रि-षष्-नवास्।
+उद्दिष्टास् यत्र धृष्टेन तत् अक्षेत्रम् विनिर्दिशेत्॥</p>
+</blockquote>
+<p><strong>Selected Sanskrit:</strong> अक्षेत्रम्.</p>
+<p><strong>Working translation / procedural reading:</strong> The example asks whether sides 3, 6, 2, 12 or triangle sides 3, 6, 9 can form a straight-sided field.</p>
+<p><strong>भावार्थ and mathematical reasoning:</strong> The first longest side exceeds the sum of the other three; the second equals the sum of the others. Neither is a nondegenerate field. The prose proposes laying straight rods of the prescribed lengths to demonstrate the impossibility.</p>
+<p><strong>Implementation:</strong> <code>admissible_straight_sides</code>; see <a href="/src/lilavati_field_areas.py">field areas</a>, <a href="/tests/test_cycle11_reconstructed.py">tests</a>.</p>
+<p><strong>Evidence:</strong> electronic root-text review; historical and independent Sanskrit verification remain open.</p>
+<p><a id="lil-165"></a></p>
+<h2 id="lil-165-आबध">LIL-165 — आबाधा</h2>
+<p><strong>Indexed मूलपाठ carrier — segmented, not diplomatic</strong> (lines 738–739; editorial notes and numbering excluded):</p>
+<blockquote>
+<p>त्रि-भुजे भुजयोस् योगस् तद्-अन्तर-गुणस् भुवा हृतस् लब्ध्या।
+द्विस्-स्था भूस् ऊन-युता दलिता आबाधे तयोस् स्याताम्॥</p>
+</blockquote>
+<p><strong>Selected Sanskrit:</strong> भुजयोः योगः तदन्तरगुणः.</p>
+<p><strong>Working translation / procedural reading:</strong> Multiply the sum of the two sides by their difference and divide by the base. Add and subtract that quotient from the base, then halve.</p>
+<p><strong>भावार्थ and mathematical reasoning:</strong> Let b be base and l,r the distances from left and right endpoints. Signed segments p=(b²+l²−r²)/(2b), q=b−p. The derivation subtracts l²=p²+h² and r²=q²+h², giving (p−q)b=l²−r².</p>
+<p><strong>Implementation:</strong> <code>field_triangle</code>; see <a href="/src/lilavati_field_areas.py">field areas</a>, <a href="/tests/test_cycle11_reconstructed.py">tests</a>.</p>
+<p><strong>Evidence:</strong> electronic root-text review; historical and independent Sanskrit verification remain open.</p>
+<p><a id="lil-166"></a></p>
+<h2 id="lil-166-लमब-फल">LIL-166 — लम्ब, फल</h2>
+<p><strong>Indexed मूलपाठ carrier — segmented, not diplomatic</strong> (lines 741–742; editorial notes and numbering excluded):</p>
+<blockquote>
+<p>स्व-आबाधा-भुज-कृत्योस् अन्तर-मूलम् प्रजायते लम्बस्।
+लम्ब-गुणम् भूमि-अर्धम् स्पष्टम् त्रि-भुजे फलम् भवति॥</p>
+</blockquote>
+<p><strong>Selected Sanskrit:</strong> लम्बगुणं भूम्यर्धम्.</p>
+<p><strong>Working translation / procedural reading:</strong> The square root of the difference between the square of a side and of its corresponding base segment gives the perpendicular; half the base multiplied by the perpendicular gives the exact triangle area.</p>
+<p><strong>भावार्थ and mathematical reasoning:</strong> h²=l²−p², A=bh/2. Exact irrational values are represented as करणी.</p>
+<p><strong>Implementation:</strong> <code>field_triangle</code>; see <a href="/src/lilavati_field_areas.py">field areas</a>, <a href="/tests/test_cycle11_reconstructed.py">tests</a>.</p>
+<p><strong>Evidence:</strong> electronic root-text review; historical and independent Sanskrit verification remain open.</p>
+<p><a id="lil-167"></a></p>
+<h2 id="lil-167-आबध-उदहरण">LIL-167 — आबाधा उदाहरण</h2>
+<p><strong>Indexed मूलपाठ carrier — segmented, not diplomatic</strong> (lines 745–746; editorial notes and numbering excluded):</p>
+<blockquote>
+<p>क्षेत्रे मही मनु-मिता त्रि-भुजे भुजौ तु यत्र त्रयोदश-आर्रयिथि-प्रमितौ च यस्य।
+तत्र अवलम्बकम् अथो कथय अवबाधे क्षिप्रम् तथा च सम-कोष्ठ-मितिम् फल-आख्यम्॥</p>
+</blockquote>
+<p><strong>Selected Sanskrit:</strong> क्षेत्रे मही मनुमिता.</p>
+<p><strong>Working translation / procedural reading:</strong> For base fourteen and sides thirteen and fifteen, determine both base segments, perpendicular and area.</p>
+<p><strong>भावार्थ and mathematical reasoning:</strong> p=5, q=9, h=12, A=84. Check 5²+12²=13² and 9²+12²=15².</p>
+<p><strong>Implementation:</strong> <code>field_triangle</code>; see <a href="/src/lilavati_field_areas.py">field areas</a>, <a href="/tests/test_cycle11_reconstructed.py">tests</a>.</p>
+<p><strong>Evidence:</strong> electronic root-text review; historical and independent Sanskrit verification remain open.</p>
+<p><a id="lil-168"></a></p>
+<h2 id="lil-168-ऋणबध">LIL-168 — ऋणाबाधा</h2>
+<p><strong>Indexed मूलपाठ carrier — segmented, not diplomatic</strong> (lines 750–751; editorial notes and numbering excluded):</p>
+<blockquote>
+<p>दश-सप्तदश-प्रमौ ह्बुजौ त्रि-भुजे यत्र नव-प्रमा मही।
+अबधे वद लम्बकम् तथा गणितम् गाणितिक आशु तत्र मे॥</p>
+</blockquote>
+<p><strong>Selected Sanskrit:</strong> दशसप्तदशप्रमौ भुजौ.</p>
+<p><strong>Working translation / procedural reading:</strong> For sides ten and seventeen with base nine, find the segments, perpendicular and area.</p>
+<p><strong>भावार्थ and mathematical reasoning:</strong> p=−6, q=15, h=8, A=36. The negative segment indicates an exterior perpendicular, not a negative length. Both 10²−6² and 17²−15² equal 64.</p>
+<p><strong>Implementation:</strong> <code>field_triangle</code>; see <a href="/src/lilavati_field_areas.py">field areas</a>, <a href="/tests/test_cycle11_reconstructed.py">tests</a>.</p>
+<p><strong>Evidence:</strong> electronic root-text review; historical and independent Sanskrit verification remain open.</p>
+<p><a id="lil-169"></a></p>
+<h2 id="lil-169-असफटफल-सपषटफल">LIL-169 — अस्फुटफल / स्पष्टफल</h2>
+<p><strong>Indexed मूलपाठ carrier — segmented, not diplomatic</strong> (lines 754–755; editorial notes and numbering excluded):</p>
+<blockquote>
+<p>सर्व-दोस्-युति-आर्रयलम् चतुर्-स्थितम् बाहुभिस् विरहितम् च तद्-वधात्।
+मूलम् अस्फुट-फलम् चतुर्-भुजे स्पष्टम् एवम् उदितम् त्रि-बाहुके॥</p>
+</blockquote>
+<p><strong>Selected Sanskrit:</strong> सर्वदोःयुतिदलम्.</p>
+<p><strong>Working translation / procedural reading:</strong> Take half the sum of the sides four times; subtract the respective sides and take the root of the product. This is called अस्फुट for a four-sided field and स्पष्ट for a three-sided field.</p>
+<p><strong>भावार्थ and mathematical reasoning:</strong> For a triangle use factors s,s−a,s−b,s−c; for a quadrilateral use s−a,s−b,s−c,s−d. The latter is the textual approximate quantity, not a general area theorem.</p>
+<p><strong>Implementation:</strong> <code>side_product_area</code>; see <a href="/src/lilavati_field_areas.py">field areas</a>, <a href="/tests/test_cycle11_reconstructed.py">tests</a>.</p>
+<p><strong>Evidence:</strong> electronic root-text review; historical and independent Sanskrit verification remain open.</p>
+<p><a id="lil-170"></a></p>
+<h2 id="lil-170-सथलफल-उदहरण">LIL-170 — स्थूलफल उदाहरण</h2>
+<p><strong>Indexed मूलपाठ carrier — segmented, not diplomatic</strong> (lines 758–759; editorial notes and numbering excluded):</p>
+<blockquote>
+<p>भूमिस् चतुर्दश-मिता मुखम् आर्रय्ङ्क-संख्यम् बाहू त्रयोदश-आर्रयिवाकर-संमितौ च।
+लम्बस् अपि यत्र आर्रयवि-संख्यकस् एव तत्र क्षेत्रे फलम् कथय तत् कथितम् यत् आद्यैस्॥</p>
+</blockquote>
+<p><strong>Selected Sanskrit:</strong> भूमिश्चतुर्दशमिता.</p>
+<p><strong>Working translation / procedural reading:</strong> For a field of base fourteen, upper side nine, lateral sides thirteen and twelve, and perpendicular twelve, compare the prior calculation with the actual area.</p>
+<p><strong>भावार्थ and mathematical reasoning:</strong> Four-factor product 19800; the root is just below 141. Actual area (14+9)×12/2=138. Earlier triangle 14,13,15 gives √7056=84. The typed UOH prose has a conflicting 74 in one occurrence; another occurrence gives 84; do not silently equate them.</p>
+<p><strong>Implementation:</strong> <code>side_product_area; equal_height_area</code>; see <a href="/src/lilavati_field_areas.py">field areas</a>, <a href="/tests/test_cycle11_reconstructed.py">tests</a>.</p>
+<p><strong>Evidence:</strong> electronic root-text review; historical and independent Sanskrit verification remain open.</p>
+<p><a id="lil-171"></a></p>
+<h2 id="lil-171-अनयत-करण">LIL-171 — अनियत कर्ण</h2>
+<p><strong>Indexed मूलपाठ carrier — segmented, not diplomatic</strong> (lines 761–763; editorial notes and numbering excluded):</p>
+<blockquote>
+<p>चतुर्-भुजस्य अनियतौ हि कर्णौ कथम् ततस् अस्मिन् नियतम् फलम् स्यात्।
+प्रसाधितौ तद्-श्रवणौ यत् आद्यैस् स्व-कल्पितौ तौ इतरत्र न स्तस्।
+तेषु एव बाहुषु अपरौ च कर्णौ अनेकधा क्षेत्र-फलम् ततस् च॥</p>
+</blockquote>
+<p><strong>Selected Sanskrit:</strong> चतुर्भुजस्यानियतौ हि कर्णौ.</p>
+<p><strong>Working translation / procedural reading:</strong> How can a quadrilateral have a fixed area when its diagonals are not fixed? Earlier computed diagonals belong to specific constructions, not every field with those sides.</p>
+<p><strong>भावार्थ and mathematical reasoning:</strong> The prose describes shortening one diagonal by moving opposite corners inward while lengthening the other. The two following unnumbered stanzas criticize asking for fixed diagonals or area without supplying a determining measurement. These are additional prose/verse inventory candidates, not extra numbered loci.</p>
+<p><strong>Implementation:</strong> <code>equal_side_diagonals</code>; see <a href="/src/lilavati_field_areas.py">field areas</a>, <a href="/tests/test_cycle11_reconstructed.py">tests</a>.</p>
+<p><strong>Evidence:</strong> electronic root-text review; historical and independent Sanskrit verification remain open.</p>
+<p><a id="lil-172"></a></p>
+<h2 id="lil-172-तलयचतरभज">LIL-172 — तुल्यचतुर्भुज</h2>
+<p><strong>Indexed मूलपाठ carrier — segmented, not diplomatic</strong> (lines 770–771; editorial notes and numbering excluded):</p>
+<blockquote>
+<p>इष्टा श्रुतिस् तुल्य-चतुर्-भुजस्य कल्प्या अथ तद्-वर्ग-विवर्जिता या।
+चतुर्-गुणा बाहु-कृतिस् तदीयम् मूलम् द्वितीय-श्रवण-प्रमाणम्॥</p>
+</blockquote>
+<p><strong>Selected Sanskrit:</strong> इष्टा श्रुतिः.</p>
+<p><strong>Working translation / procedural reading:</strong> Choose one diagonal of the equal-sided quadrilateral. Subtract its square from four times the square of a side and extract the square root for the second diagonal.</p>
+<p><strong>भावार्थ and mathematical reasoning:</strong> For side a and first diagonal d, other diagonal e=√(4a²−d²). The perpendicular half-diagonals yield the same equation. Strictly 0&lt;d&lt;2a.</p>
+<p><strong>Implementation:</strong> <code>equal_side_diagonals</code>; see <a href="/src/lilavati_field_areas.py">field areas</a>, <a href="/tests/test_cycle11_reconstructed.py">tests</a>.</p>
+<p><strong>Evidence:</strong> electronic root-text review; historical and independent Sanskrit verification remain open.</p>
+<p><a id="lil-173"></a></p>
+<h2 id="lil-173-समलमब-फल">LIL-173 — समलम्ब फल</h2>
+<p><strong>Indexed मूलपाठ carrier — segmented, not diplomatic</strong> (lines 773–775; editorial notes and numbering excluded):</p>
+<blockquote>
+<p>अतुल्य-कर्ण-अभिहतिस् द्वि-भक्ता फलम् स्फुटम् तुल्य-चतुर्-भुजे स्यात्।
+सम-श्रुतौ तुल्य-चतुर्-भुजे च तथा आयते तद्-भुज-कोटि-घातस्।
+चतुर्-भुजे अन्यत्र समान-लम्बे लम्बेन निघ्नम् कु-मुख-ऐक्य-आर्रय्हण्डम्॥</p>
+</blockquote>
+<p><strong>Selected Sanskrit:</strong> अतुल्यकर्णाभिहतिः.</p>
+<p><strong>Working translation / procedural reading:</strong> For the equal-sided quadrilateral with unequal diagonals take half their product. For a square or rectangle multiply perpendicular sides. For an equal-perpendicular quadrilateral multiply the common height by half the sum of upper and lower sides.</p>
+<p><strong>भावार्थ and mathematical reasoning:</strong> Areas respectively de/2, width×length, and h(b+t)/2. These are shape-dependent rules.</p>
+<p><strong>Implementation:</strong> <code>equal_side_diagonals; equal_height_area</code>; see <a href="/src/lilavati_field_areas.py">field areas</a>, <a href="/tests/test_cycle11_reconstructed.py">tests</a>.</p>
+<p><strong>Evidence:</strong> electronic root-text review; historical and independent Sanskrit verification remain open.</p>
+<p><a id="lil-174"></a></p>
+<h2 id="lil-174-तलयचतरभज-उदहरण">LIL-174 — तुल्यचतुर्भुज उदाहरण</h2>
+<p><strong>Indexed मूलपाठ carrier — segmented, not diplomatic</strong> (lines 778–779; editorial notes and numbering excluded):</p>
+<blockquote>
+<p>क्षेत्रस्य पञ्च-कृति-तुल्य-चतुर्-भुजस्य कर्णौ ततस् च गणितम् गणक प्रचक्ष्व।
+तुल्य-श्रुतेस् च खलु तस्य तथा आयतस्य यद्-विस्तृतिस् आर्रयस-मिता अष्ट-मितम् च दैर्घ्यम्॥</p>
+</blockquote>
+<p><strong>Selected Sanskrit:</strong> क्षेत्रस्य पञ्चकृतितुल्यचतुर्भुजस्य.</p>
+<p><strong>Working translation / procedural reading:</strong> Find diagonals and area of an equal-sided field of side twenty-five, the equal-diagonal case and a rectangle of width six and length eight.</p>
+<p><strong>भावार्थ and mathematical reasoning:</strong> Choosing d=30 gives e=40, area 600; choosing 14 gives 48, area 336. Equal diagonals each have radicand 1250, square area 625. Rectangle area 48.</p>
+<p><strong>Implementation:</strong> <code>equal_side_diagonals; side_product_area; equal_height_area</code>; see <a href="/src/lilavati_field_areas.py">field areas</a>, <a href="/tests/test_cycle11_reconstructed.py">tests</a>.</p>
+<p><strong>Evidence:</strong> electronic root-text review; historical and independent Sanskrit verification remain open.</p>
+<p><a id="lil-175"></a></p>
+<h2 id="lil-175-समलमब-उदहरण">LIL-175 — समलम्ब उदाहरण</h2>
+<p><strong>Indexed मूलपाठ carrier — segmented, not diplomatic</strong> (lines 781–782; editorial notes and numbering excluded):</p>
+<blockquote>
+<p>क्षेत्रस्य यस्य वदनम् आर्रयदनारि-तुल्यम् विश्वंभरा द्वि-गुणितेन मुखेन तुल्या।
+बाहू त्रयोदश-आर्रयख-प्रमितौ च लम्बस् आर्रयूर्य-उन्मितस् च गणितम् वद तत्र किम् स्यात्॥</p>
+</blockquote>
+<p><strong>Selected Sanskrit:</strong> क्षेत्रस्य यस्य वदनम्.</p>
+<p><strong>Working translation / procedural reading:</strong> For upper side eleven, base twenty-two, sides thirteen and twenty, perpendicular twelve, find the area.</p>
+<p><strong>भावार्थ and mathematical reasoning:</strong> The root text prose reports rough 250, actual 198. The four-factor radicand is 22×11×20×13=62920; √62920 lies between 250 and 251, so 250 is a floor approximation, not an exact root. Exact area is 198. Decomposition uses two triangles (5,12,13) and (16,12,20) and rectangle 6×12: 30+96+72=198. This is an overhanging construction, not two inward triangles. Prior figure evidence was not re-inspected in this run.</p>
+<p><strong>Implementation:</strong> <code>side_product_area; equal_height_area</code>; see <a href="/src/lilavati_field_areas.py">field areas</a>, <a href="/tests/test_cycle11_reconstructed.py">tests</a>.</p>
+<p><strong>Evidence:</strong> electronic root-text review; historical and independent Sanskrit verification remain open.</p>
+<h2 id="recovered-worker-implementation">Recovered worker implementation</h2>
+<p>The actual <a href="/src/lilavati_quadrilateral_measure.py">worker source</a> and <a href="/tests/test_cycle11.py">ten test methods</a> were recovered from the mounted workspace. Retain the independent reconstruction above for comparison. The recovered worker uses an explicit स्पष्ट/अस्फुट profile, requires an explicit parallel-base assertion for समानलम्ब, and supplies a rectangle-specific rule. The original worker report archive is still absent; neither code nor report constitutes complete Sanskrit transcription or historical collation. See <a href="/tests/test_cycle13_reconciliation.py">reconciliation tests</a>.</p>
+<h2 id="cycle-13-electronic-witness-comparison">Cycle 13 electronic-witness comparison</h2>
+<p>The full indexed passages above retain the visibly corrupted carrier tokens (e.g. आर्रय्र्कास्, आर्रयलम्, आर्रय्हण्डम्); no conjectural emendation is adopted. <a href="https://sanskrit.uohyd.ac.in/Corpus/Typed-Texts/typed-books/lilavti2-5-09/lilavati.html" rel="noopener noreferrer" target="_blank">UOH typed witness</a> has other transcription errors (e.g. १६९ बाहुश्रिर्विरहितं, १७० prose gives ७४ where the indexed solution and exact arithmetic give ८४). Distinguish these electronic errors from attested manuscript variants. In LIL-164 the typed verse has त्रिषड्दव्यर्का and त्रिपण्णचाः, but the numeric layout specifies 2,6,3,12 and 3,6,9; the indexed carrier specifies the same side set in a different order. LIL-175 typed line 811 appears to omit यस्य while the indexed carrier retains it. Both give the numerical layout 11,22,13,20,12 and the rough 250/actual 198 distinction. Neither carrier is promoted to a critical reading.</p>
+<h3 id="unnumbered-material-associated-with-171">Unnumbered material associated with 171</h3>
+<p>The indexed text lines 765–768 contain two additional unnumbered stanzas warning that asking for determinate area/diagonal/altitude without sufficient determining conditions is ill-posed. UOH lines 734–737 include them. Inventory separately, not counted as two new numbered root loci. The prose preceding them (line 764) describes contraction of one diagonal and extension of the other. See the accompanying <a href="/data/cycle13_prose_inventory.csv">prose inventory</a>.</p>
+<h2 id="replacement-source-worker-record">Replacement source-worker record</h2>
+<p><a href="/application/library/research/lilavati/worker-reconstruction/CYCLE11_SOURCE_RECONSTRUCTION.md.html">Fresh printed commentary review</a> covers all 12 loci (9 direct, 3 contextual). The original worker archive is not recovered.</p>
+</article></body></html>

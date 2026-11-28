@@ -1,0 +1,302 @@
+{
+  "cycle": 12,
+  "baseline": "siddhanta-ganita-v1-dossiers-through-cycle09.zip",
+  "type": "normalized_root_and_working_review_proposal",
+  "historical_gate_promotions": 0,
+  "loci": [
+    {
+      "locus": "LIL-223",
+      "status": "PARTIAL",
+      "evidence": "research/lilavati/LILAVATI_CYCLE_12.md#lil-223",
+      "source_urls": [
+        "https://sa.wikisource.org/wiki/लीलावती_2",
+        "https://sanskrit.uohyd.ac.in/Corpus/Typed-Texts/typed-books/lilavti2-5-09/lilavati.html"
+      ],
+      "working_translation": true,
+      "full_transcription": false,
+      "independent_proofreading": false,
+      "direct_manuscript": false,
+      "implementation": "longitudinal_saw_area",
+      "normalized_root_reading": "पिण्डयोगदलमग्रमूलयोर्दैर्घ्यसंगुणितमङ्गुलात्मकम् ।\nदारुदारणपथैः समाहतं षट्स्वरेषु विहृतं करात्मकम् ॥",
+      "source_locators": "230; UOH 1895–1905; indexed 962–963",
+      "complete_normalized_reading": true,
+      "original_examples_tested": true,
+      "eligible_commentary_verified": true,
+      "primary_topic": "MEASUREMENT_SYSTEMS",
+      "additional_topic": null,
+      "eligible_commentary_status": "selected eligible printed Sanskrit passage visually verified; full collation open",
+      "eligible_commentary_locator": {
+        "url": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+        "pratika_number": "136",
+        "printed_page": "98–99"
+      }
+    },
+    {
+      "locus": "LIL-224",
+      "status": "PARTIAL",
+      "evidence": "research/lilavati/LILAVATI_CYCLE_12.md#lil-224",
+      "source_urls": [
+        "https://sa.wikisource.org/wiki/लीलावती_2",
+        "https://sanskrit.uohyd.ac.in/Corpus/Typed-Texts/typed-books/lilavti2-5-09/lilavati.html"
+      ],
+      "working_translation": true,
+      "full_transcription": false,
+      "independent_proofreading": false,
+      "direct_manuscript": false,
+      "implementation": "longitudinal_saw_area",
+      "normalized_root_reading": "मूले नखाङ्गुलमितोऽथ नृपाङ्गुलोऽग्रे\nपिण्डः शताङ्गुलमितं किल यस्य दैर्घ्यम् ।\nतद्दारुदारणपथेषु चतुर्षु किं स्याद्\nहस्तात्मकं वद सखे गणितं द्रुतं मे ॥",
+      "source_locators": "231; UOH 1907–1925; indexed 967–969",
+      "complete_normalized_reading": true,
+      "original_examples_tested": true,
+      "eligible_commentary_verified": false,
+      "primary_topic": "MEASUREMENT_SYSTEMS",
+      "additional_topic": null,
+      "eligible_commentary_status": "not directly verified for this example locus"
+    },
+    {
+      "locus": "LIL-225",
+      "status": "PARTIAL",
+      "evidence": "research/lilavati/LILAVATI_CYCLE_12.md#lil-225",
+      "source_urls": [
+        "https://sa.wikisource.org/wiki/लीलावती_2",
+        "https://sanskrit.uohyd.ac.in/Corpus/Typed-Texts/typed-books/lilavti2-5-09/lilavati.html"
+      ],
+      "working_translation": true,
+      "full_transcription": false,
+      "independent_proofreading": false,
+      "direct_manuscript": false,
+      "implementation": "transverse_saw_area",
+      "normalized_root_reading": "छिद्यते तु यदि तिर्यगुक्तवत्पिण्डविस्तृतिहतेः फलं तदा ।\nइष्टकाचितिदृषच्चितिखातकाकचव्यवहृतौ खलु मूल्यम् ।\nकर्मकारजनसंप्रतिपत्त्या तन्मृदुत्वकठिनत्ववशेन ॥",
+      "source_locators": "231–232; UOH 1916–1934; indexed 971–973",
+      "complete_normalized_reading": true,
+      "original_examples_tested": true,
+      "eligible_commentary_verified": true,
+      "primary_topic": "MEASUREMENT_SYSTEMS",
+      "additional_topic": null,
+      "eligible_commentary_status": "selected eligible printed Sanskrit passage visually verified; full collation open",
+      "eligible_commentary_locator": {
+        "url": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+        "pratika_number": "137",
+        "printed_page": "99"
+      }
+    },
+    {
+      "locus": "LIL-226",
+      "status": "PARTIAL",
+      "evidence": "research/lilavati/LILAVATI_CYCLE_12.md#lil-226",
+      "source_urls": [
+        "https://sa.wikisource.org/wiki/लीलावती_2",
+        "https://sanskrit.uohyd.ac.in/Corpus/Typed-Texts/typed-books/lilavti2-5-09/lilavati.html"
+      ],
+      "working_translation": true,
+      "full_transcription": false,
+      "independent_proofreading": false,
+      "direct_manuscript": false,
+      "implementation": "transverse_saw_area",
+      "normalized_root_reading": "यद्विस्तृतिर्दन्तमिताङ्गुलानि पिण्डस्तथा षोडश यत्र काष्ठे ।\nछेदेषु तिर्यङ् नवसु प्रचक्ष्व किं स्यात्फलं तत्र करात्मकं मे ॥",
+      "source_locators": "233; UOH 1944–1948; indexed 976–978",
+      "complete_normalized_reading": true,
+      "original_examples_tested": true,
+      "eligible_commentary_verified": false,
+      "primary_topic": "MEASUREMENT_SYSTEMS",
+      "additional_topic": null,
+      "eligible_commentary_status": "not directly verified for this example locus"
+    },
+    {
+      "locus": "LIL-227",
+      "status": "PARTIAL",
+      "evidence": "research/lilavati/LILAVATI_CYCLE_12.md#lil-227",
+      "source_urls": [
+        "https://sa.wikisource.org/wiki/लीलावती_2",
+        "https://sanskrit.uohyd.ac.in/Corpus/Typed-Texts/typed-books/lilavti2-5-09/lilavati.html"
+      ],
+      "working_translation": true,
+      "full_transcription": false,
+      "independent_proofreading": false,
+      "direct_manuscript": false,
+      "implementation": "grain_heap_estimate",
+      "normalized_root_reading": "अनणुषु दशमांशोऽणुष्वथैकादशांशः\nपरिधिनवमभागः शूकिधान्येषु वेधः ।\nभवति परिधिषष्ठे वर्गिते वेधनिघ्ने\nघनगणितकराः स्युर्मागधास्ताश्च खार्यः ॥",
+      "source_locators": "233–234; UOH 1950–1951,1964–1965; indexed 981–982",
+      "complete_normalized_reading": true,
+      "original_examples_tested": true,
+      "eligible_commentary_verified": true,
+      "primary_topic": "MEASUREMENT_SYSTEMS",
+      "additional_topic": "SOLID_GEOMETRY",
+      "eligible_commentary_status": "selected eligible printed Sanskrit passage visually verified; full collation open",
+      "eligible_commentary_locator": {
+        "url": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+        "pratika_number": "138",
+        "printed_page": "99"
+      }
+    },
+    {
+      "locus": "LIL-228",
+      "status": "PARTIAL",
+      "evidence": "research/lilavati/LILAVATI_CYCLE_12.md#lil-228",
+      "source_urls": [
+        "https://sa.wikisource.org/wiki/लीलावती_2",
+        "https://sanskrit.uohyd.ac.in/Corpus/Typed-Texts/typed-books/lilavti2-5-09/lilavati.html"
+      ],
+      "working_translation": true,
+      "full_transcription": false,
+      "independent_proofreading": false,
+      "direct_manuscript": false,
+      "implementation": "grain_heap_estimate",
+      "normalized_root_reading": "समभुवि किल राशिर्यः स्थितः स्थूलधान्य-\nपरिधिपरिमितिः स्याद्धस्तषष्टिर्यदीया ।\nप्रवद गणक खार्यः किंमिताः सन्ति तस्मिन्\nअथ पृथगणुधान्यैः शूकधान्यैश्च शीघ्रम् ॥",
+      "source_locators": "235–236; UOH 1974,1992–2008; indexed 985–987",
+      "complete_normalized_reading": true,
+      "original_examples_tested": true,
+      "eligible_commentary_verified": false,
+      "primary_topic": "MEASUREMENT_SYSTEMS",
+      "additional_topic": "SOLID_GEOMETRY",
+      "eligible_commentary_status": "not directly verified for this example locus"
+    },
+    {
+      "locus": "LIL-229",
+      "status": "PARTIAL",
+      "evidence": "research/lilavati/LILAVATI_CYCLE_12.md#lil-229",
+      "source_urls": [
+        "https://sa.wikisource.org/wiki/लीलावती_2",
+        "https://sanskrit.uohyd.ac.in/Corpus/Typed-Texts/typed-books/lilavti2-5-09/lilavati.html"
+      ],
+      "working_translation": true,
+      "full_transcription": false,
+      "independent_proofreading": false,
+      "direct_manuscript": false,
+      "implementation": "grain_heap_estimate",
+      "normalized_root_reading": "द्विवेदसत्रिभागैकनिघ्नात्तु परिधेः फलम् ।\nभित्त्यन्तर्बाह्यकोणस्थराशेः स्वगुणभाजितम् ॥",
+      "source_locators": "237; UOH 2015–2026; indexed 988–989",
+      "complete_normalized_reading": true,
+      "original_examples_tested": true,
+      "eligible_commentary_verified": true,
+      "primary_topic": "MEASUREMENT_SYSTEMS",
+      "additional_topic": "SOLID_GEOMETRY",
+      "eligible_commentary_status": "selected eligible printed Sanskrit passage visually verified; full collation open",
+      "eligible_commentary_locator": {
+        "url": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+        "pratika_number": "139",
+        "printed_page": "99–100"
+      }
+    },
+    {
+      "locus": "LIL-230",
+      "status": "PARTIAL",
+      "evidence": "research/lilavati/LILAVATI_CYCLE_12.md#lil-230",
+      "source_urls": [
+        "https://sa.wikisource.org/wiki/लीलावती_2",
+        "https://sanskrit.uohyd.ac.in/Corpus/Typed-Texts/typed-books/lilavti2-5-09/lilavati.html"
+      ],
+      "working_translation": true,
+      "full_transcription": false,
+      "independent_proofreading": false,
+      "direct_manuscript": false,
+      "implementation": "grain_heap_estimate",
+      "normalized_root_reading": "परिधिर्भित्तिलग्नस्य राशेस्त्रिंशत्करः किल ।\nअन्तःकोणस्थितस्यापि तिथितुल्यकरः सखे ॥",
+      "source_locators": "238; UOH 2029–2030; indexed 993–994",
+      "complete_normalized_reading": true,
+      "original_examples_tested": true,
+      "eligible_commentary_verified": false,
+      "primary_topic": "MEASUREMENT_SYSTEMS",
+      "additional_topic": "SOLID_GEOMETRY",
+      "eligible_commentary_status": "not directly verified for this example locus"
+    },
+    {
+      "locus": "LIL-231",
+      "status": "PARTIAL",
+      "evidence": "research/lilavati/LILAVATI_CYCLE_12.md#lil-231",
+      "source_urls": [
+        "https://sa.wikisource.org/wiki/लीलावती_2",
+        "https://sanskrit.uohyd.ac.in/Corpus/Typed-Texts/typed-books/lilavti2-5-09/lilavati.html"
+      ],
+      "working_translation": true,
+      "full_transcription": false,
+      "independent_proofreading": false,
+      "direct_manuscript": false,
+      "implementation": "grain_heap_estimate",
+      "normalized_root_reading": "बहिष्कोणस्थितस्यापि पञ्चघ्ननवसंमितः ।\nतेषामाचक्ष्व मे क्षिप्रं घनहस्तान् पृथक् पृथक् ॥",
+      "source_locators": "238–239; UOH 2031–2046,2050 onward; indexed 996–998",
+      "complete_normalized_reading": true,
+      "original_examples_tested": true,
+      "eligible_commentary_verified": false,
+      "primary_topic": "MEASUREMENT_SYSTEMS",
+      "additional_topic": "SOLID_GEOMETRY",
+      "eligible_commentary_status": "not directly verified for this example locus"
+    },
+    {
+      "locus": "LIL-237",
+      "status": "PARTIAL",
+      "evidence": "research/lilavati/LILAVATI_CYCLE_12.md#lil-237",
+      "source_urls": [
+        "https://sa.wikisource.org/wiki/लीलावती_2",
+        "https://sanskrit.uohyd.ac.in/Corpus/Typed-Texts/typed-books/lilavti2-5-09/lilavati.html"
+      ],
+      "working_translation": true,
+      "full_transcription": false,
+      "independent_proofreading": false,
+      "direct_manuscript": false,
+      "implementation": "lamp_height / lamp_ground_distance",
+      "normalized_root_reading": "प्रदीपशङ्क्वन्तरभूस्त्रिहस्ता छायाङ्गुलैः षोडशभिः समा चेत् ।\nदीपोच्छ्रितिः स्यात् कियती वदाशु प्रदीपशङ्क्वन्तरमुच्यतां मे ॥",
+      "source_locators": "245; UOH 2165–2169; indexed 1018–1020",
+      "complete_normalized_reading": true,
+      "original_examples_tested": true,
+      "eligible_commentary_verified": false,
+      "primary_topic": "SHADOW_MATHEMATICS",
+      "additional_topic": null,
+      "eligible_commentary_status": "contextual: LIL-236 pratīka 143, printed p.102; example not separately quoted"
+    },
+    {
+      "locus": "LIL-238",
+      "status": "PARTIAL",
+      "evidence": "research/lilavati/LILAVATI_CYCLE_12.md#lil-238",
+      "source_urls": [
+        "https://sa.wikisource.org/wiki/लीलावती_2",
+        "https://sanskrit.uohyd.ac.in/Corpus/Typed-Texts/typed-books/lilavti2-5-09/lilavati.html"
+      ],
+      "working_translation": true,
+      "full_transcription": false,
+      "independent_proofreading": false,
+      "direct_manuscript": false,
+      "implementation": "lamp_ground_distance",
+      "normalized_root_reading": "विशङ्कुदीपोच्छ्रयसंगुणा भा शङ्कूद्धृता दीपनरान्तरं स्यात् ॥",
+      "source_locators": "245–246; UOH 2171,2184–2186; indexed 1021–1022",
+      "complete_normalized_reading": true,
+      "original_examples_tested": true,
+      "eligible_commentary_verified": true,
+      "primary_topic": "SHADOW_MATHEMATICS",
+      "additional_topic": null,
+      "eligible_commentary_status": "selected eligible printed Sanskrit passage visually verified; full collation open",
+      "eligible_commentary_locator": {
+        "url": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+        "pratika_number": "144",
+        "printed_page": "102"
+      }
+    }
+  ],
+  "target_subject_dossiers": [
+    "MEASUREMENT_SYSTEMS.md",
+    "SOLID_GEOMETRY.md",
+    "SHADOW_MATHEMATICS.md"
+  ],
+  "test_scope": "136 baseline + 15 new methods across both cycle deltas = 151 passed",
+  "remaining": [
+    "full diplomatic Sanskrit transcription",
+    "independent linguistic proofreading",
+    "early commentary collation",
+    "direct manuscript collation"
+  ],
+  "baseline_sha256": "9a60b4c1d59e07f5b80b3302534c9c1c4054b8f3dd13f62651b60aef140b34ec",
+  "eligible_commentary_direct_rule_loci": 5,
+  "eligible_commentary_context_loci": [
+    "LIL-237 (via LIL-236)"
+  ],
+  "validation": {
+    "baseline_tests": 136,
+    "new_test_methods": 6,
+    "total_tests": 142,
+    "status": "passed",
+    "native_example_results": 16,
+    "scaling_comparisons": 150,
+    "lamp_inverse_roundtrips": 1000,
+    "master_ledger_changed": false
+  }
+}

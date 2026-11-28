@@ -1,0 +1,44 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Advanced mathematics API — v1</title><link rel="stylesheet" href="/application/style.css"></head><body class="reader"><nav class="readerbar"><a href="/">← Research workbench</a><a href="/docs/ADVANCED_MATH_API.md">Original Markdown</a></nav><article><h1 id="advanced-mathematics-api-v1">Advanced mathematics API — v1</h1>
+<p><a href="/application/library/research/ADVANCED_MATHEMATICS.md.html">Root-text evidence, translations and examples</a> · <a href="/application/library/docs/FORMULAS.md.html">Formula register</a>. Python 3.9+, standard library only. Exact integer and rational arithmetic; no floating-point approximations are required by these kernels. Input contracts are bounded mathematical realizations of the indicated source rules; an error outside a contract does not adjudicate a historical textual rule.</p>
+<h2 id="कटटक-srckuttaka">कुट्टक — <code>src.kuttaka</code></h2>
+<p><code>mutual_divisor(a,b)</code> requires positive integers, returns final nonzero remainder. <code>kuttaka(a,b,c)</code> requires positive integer coefficients and signed integer offset; returns immutable <code>KuttakaResult</code> solving <code>a*multiplier+c=b*quotient</code>. The multiplier is the least nonnegative solution, quotient may be signed. Steps give the family for any integer parameter. The <code>quotients</code> and <code>ascent</code> fields preserve arithmetic trace. Incompatible offset raises <code>ValueError</code>. <a href="/application/library/research/KUTTAKA.md.html">Source and ladder</a>.</p>
+<pre><code class="language-python">from src.kuttaka import kuttaka
+r = kuttaka(221,195,65)
+assert (r.multiplier,r.quotient) == (5,6)
+assert (r.multiplier_step,r.quotient_step) == (15,17)
+</code></pre>
+<h2 id="वरगपरकत-srcchakravala">वर्गप्रकृति — <code>src.chakravala</code></h2>
+<p><code>State(x,y,k)</code> represents the exact equation <code>x*x-D*y*y=k</code>. <code>bhavana(D,p,q)</code> validates both operands and returns their composed state. <code>chakravala(D,max_steps=1000)</code> requires integer nonsquare D≥2; returns <code>CycleResult(solution,states,multipliers,composed_negative_one)</code>. A native integer root selects the starting square, कुट्टक finds the allowed multiplier residue and the minimum absolute new क्षेप is selected among the adjacent nonnegative candidates. Tie rule is smaller m (engineering choice). Repetition or step limit raises <code>RuntimeError</code>; invalid transition raises <code>ArithmeticError</code>. Stops at ±1 and composes −1. No general convergence or minimality claim. The textual ±2/±4 shortcuts remain unimplemented. <a href="/application/library/research/CHAKRAVALA.md.html">Source and examples</a>.</p>
+<pre><code class="language-python">from src.chakravala import chakravala
+r = chakravala(61)
+assert r.solution.x**2-61*r.solution.y**2 == 1
+</code></pre>
+<h2 id="करण-srckarani">करणी — <code>src.karani</code></h2>
+<p><code>Karani(radicand,sign=1)</code> holds a nonnegative exact <code>Fraction</code> and sign ±1; zero sign normalized. <code>negated()</code>, <code>multiply(other)</code> and <code>divide(other)</code> return exact root quantities, excluding zero divisor. <code>rational_root(value)</code> returns <code>Fraction</code> if both numerator and denominator are perfect squares, otherwise <code>None</code>. <code>add_roots(a,b)</code> returns a tuple with one term if the cross root is rational, otherwise two terms. Subtraction uses <code>negated()</code>. <code>square_pair(a,b)</code> returns a rational part and signed root cross term. <code>root_of_binomial_square(constant,cross)</code> reconstructs two rational radicands for a nonnegative result where possible; no general radical simplifier is claimed. <a href="/application/library/research/KARANI.md.html">Source and square construction</a>.</p>
+<pre><code class="language-python">from src.karani import Karani, add_roots
+assert add_roots(Karani(2),Karani(8)) == (Karani(18),)
+</code></pre>
+<h2 id="अङकपश-srccombinatorics">अङ्कपाश — <code>src.combinatorics</code></h2>
+<p><code>product_row(n)</code> is successive integer multiplication, with empty product one. <code>arrangement_count(n,r)</code> is the descending product; <code>choice_count(n,r)</code> divides it by the ascending product. Both return zero for r&gt;n; all counts must be nonnegative integers. Choice procedure has a provisional GSS witness and independent prosodic count checks. <code>fixed_digit_count(digits)</code> and <code>fixed_digit_sum(digits)</code> operate on a nonempty iterable of integer digits 1..9; repeated digits are permitted, zero is excluded to preserve fixed width. <code>positive_digit_sum_count(total,places)</code> requires positive places and total&lt;places+9; total&lt;places returns zero; outside upper bound raises <code>ValueError</code>. <a href="/application/library/research/COMBINATORICS.md.html">Source and arrangement examples</a>.</p>
+<pre><code class="language-python">from src.combinatorics import fixed_digit_count, fixed_digit_sum
+assert fixed_digit_count([3,9,8]) == 6
+assert fixed_digit_sum([3,9,8]) == 4440
+</code></pre>
+<h2 id="छनदगणत-srcprosody">छन्दोगणित — <code>src.prosody</code></h2>
+<p><code>pattern_count(n)</code> doubles one n times. <code>prastara(n)</code> lazily enumerates G/L rows; all-G first and leftmost place changes fastest. <code>uddishta(pattern)</code> returns one-based row index and <code>nashta(n,row)</code> reconstructs it by parity and halving; invalid symbols or row bounds raise <code>ValueError</code>. <code>lagakriya(n)</code> returns counts for 0..n L places by adjacent accumulation (derived layout, not historical facsimile). <code>adhvayoga(n)</code> returns the numerical span 2×count−1. Nonnegative integer length, including an explicitly extended empty pattern. Enumeration takes time proportional to row count; rank/recovery do not enumerate rows. Not a Sanskrit linguistic metre recognizer. <a href="/application/library/research/PROSODY_MATHEMATICS.md.html">Source and pattern table</a>.</p>
+<pre><code class="language-python">from src.prosody import prastara, uddishta, nashta
+assert list(prastara(3)) == ['GGG','LGG','GLG','LLG','GGL','LGL','GLL','LLL']
+assert nashta(3,uddishta('GLG')) == 'GLG'
+</code></pre>
+<h2 id="additional-ललवत-mathematics-srclilavati_math">Additional लीलावती mathematics — <code>src.lilavati_math</code></h2>
+<ul>
+<li><code>progression_first(total,n,increment)</code> returns exact initial term for n&gt;0. <code>progression_increment(total,n,first)</code> requires n≥2; one term cannot identify the increment.</li>
+<li><code>geometric_power(r,n)</code> performs odd-decrement/even-halving operation recording followed by reversed multiplication/squaring; n nonnegative integer. <code>geometric_sum(first,r,n)</code> returns exact sum; r=1 has a separately derived constant-row branch.</li>
+<li><code>circle_measures(diameter,profile='sukshma')</code> returns circumference, plane area, globe surface, globe volume as fractions; nonnegative diameter; profiles <code>sukshma</code> (3927/1250) and <code>sthula</code> (22/7) remain separate. Invalid profile raises <code>KeyError</code>.</li>
+<li><code>full_chord(diameter,sagitta)</code> returns exact nonnegative <code>Karani</code>; diameter&gt;0 and 0≤sagitta≤diameter. <code>diameter_from_chord(chord,sagitta)</code> returns exact diameter; chord≥0 and sagitta&gt;0.</li>
+<li><code>brick_count(area,height,brick_volume)</code> returns exact quotient, not rounded procurement quantity; area and height nonnegative and brick volume positive. Dimensions must use consistent units.</li>
+</ul>
+<p><a href="/application/library/research/LILAVATI_ADDITIONAL_MATH.md.html">Source and worked examples</a>.</p>
+<h2 id="validation">Validation</h2>
+<p>Run <code>python -m unittest discover -s tests -v</code>. <code>tests/test_advanced_math.py</code> includes exhaustive bounded input sets and compares selected counting and arithmetic results against independent standard-library reference routines confined to tests. These checks verify mathematical behavior, not historical manuscript authenticity.</p>
+</article></body></html>

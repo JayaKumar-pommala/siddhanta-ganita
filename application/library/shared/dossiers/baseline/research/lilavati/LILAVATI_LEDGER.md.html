@@ -1,0 +1,4072 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>लीलावती — Research and completion ledger</title><link rel="stylesheet" href="/application/style.css"></head><body class="reader"><nav class="readerbar"><a href="/">← Research workbench</a><a href="/shared/dossiers/baseline/research/lilavati/LILAVATI_LEDGER.md">Original Markdown</a></nav><article><h1 id="ललवत-research-and-completion-ledger">लीलावती — Research and completion ledger</h1>
+<p><strong>Project:</strong> siddhanta-ganita v1 · <strong>Baseline:</strong> 2026-11-26</p>
+<p>272 consecutive reference slots based on the shared Āpaṭe/Śarma numbering (some slots are half-verses or grouped text); not a verified count of independently transcribed verses. Unnumbered prose, problems, subproblems and figures must be separately enumerated as found.</p>
+<p>Original Sanskrit primary; commentaries composed before 1500 eligible supplementary only; 1500–1600 and uncertain hold; after 1600 reference only. Modern mathematics comparison/reference/independent validation only. No completion without evidence.</p>
+<p>The machine-readable <a href="/shared/dossiers/baseline/research/lilavati/ledger.json">ledger.json</a> is the source of truth. Edit it, add evidence and run <code>python tools/update_lilavati_ledger.py</code> from the repo. Markdown and CSV are generated views. Do not manually promote an entire subject or milestone merely because a kernel works.</p>
+<h2 id="progress">Progress</h2>
+<table>
+<thead>
+<tr>
+<th>Inventory</th>
+<th>Count</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Numbered reference slots</td>
+<td>272</td>
+</tr>
+<tr>
+<td>Existing local passage groups</td>
+<td>38</td>
+</tr>
+<tr>
+<td>Subject workstreams</td>
+<td>19</td>
+</tr>
+<tr>
+<td>Detailed remaining subject tasks</td>
+<td>58</td>
+</tr>
+<tr>
+<td>Known example groups/subcases (inventory leads)</td>
+<td>136</td>
+</tr>
+<tr>
+<td>Milestones</td>
+<td>12</td>
+</tr>
+<tr>
+<td>Commentary candidates</td>
+<td>5</td>
+</tr>
+<tr>
+<td>Fully complete numbered slots</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Partial numbered slots</td>
+<td>90</td>
+</tr>
+<tr>
+<td>Pending numbered slots</td>
+<td>182</td>
+</tr>
+<tr>
+<td>Blocked numbered slots</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Completed individual example records</td>
+<td>55</td>
+</tr>
+<tr>
+<td>Completed individual research gates</td>
+<td>48</td>
+</tr>
+</tbody>
+</table>
+<h2 id="status-and-completion-policy">Status and completion policy</h2>
+<ul>
+<li><code>PENDING</code>: no item-level completion evidence. <code>PARTIAL</code>: existing material is incomplete or not yet audited. <code>IN_PROGRESS</code>: active research in a current pass. <code>BLOCKED</code>: named access or evidence blocker. <code>COMPLETE</code>: all applicable gates and descendants closed with evidence. <code>N/A</code>: gate only; requires an explicit reason.</li>
+<li>For each numbered slot, preserve the exact Sanskrit, witness locator, text layers and variants. Register every original example, subproblem, unnumbered passage, figure and table as a child item before closing its parent. No inferred source reading is counted as verified.</li>
+<li>A completed computational procedure is not a completed manuscript collation. Date uncertain commentary remains on hold, not authority. A blocked source cannot be marked N/A.</li>
+<li>In each completion update record the evidence path/URL, exact verse/page/folio, findings and test result where appropriate; append a dated change-log entry. Reopen an item when new evidence challenges its reading or computation.</li>
+</ul>
+<h2 id="milestones-l01l12">Milestones L01–L12</h2>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Milestone</th>
+<th>Acceptance</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>L01</td>
+<td>Complete original Sanskrit text inventory</td>
+<td>All numbered loci and additional unnumbered material identified; edition concordance and explicit scope</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>L02</td>
+<td>Every verse and mathematical example extracted</td>
+<td>Every root locus plus every distinct problem, subproblem, prose solution and figure entered and transcribed</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>L03</td>
+<td>पदच्छेद, पदार्थ and अन्वय</td>
+<td>Word separation, gloss and appropriate prose/procedural reading per locus; reviewed</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>L04</td>
+<td>Translation and detailed भावार्थ</td>
+<td>Independent complete translations and detailed meanings with native definitions</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>L05</td>
+<td>Complete mathematical formula register</td>
+<td>All source rules, constants, conditions, variants and references indexed</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>L06</td>
+<td>उपपत्ति — mathematical reasoning</td>
+<td>Proof/derivation or source rationale for every applicable rule; distinguish derived</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>L07</td>
+<td>Reproduce every original numerical example</td>
+<td>Each original problem/subproblem and expected result checked; errors/variants separate</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>L08</td>
+<td>Geometrical constructions and illustrations</td>
+<td>Every applicable construction illustrated and linked; inspect source diagrams</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>L09</td>
+<td>Native Python implementation of applicable procedures</td>
+<td>Native source-led procedures documented and tested with domains and boundary cases</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>L10</td>
+<td>Pre-1500 Sanskrit commentary collation</td>
+<td>Eligible commentary witnesses acquired, passages checked; uncertainty recorded; no later authority</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>L11</td>
+<td>Direct manuscript collation</td>
+<td>Readable folios with exact locations, diplomatic readings, comparison and variants</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>L12</td>
+<td>Cross-text mathematical comparison</td>
+<td>Independent source profiles compared without silent harmonization; modern comparison isolated</td>
+<td>PARTIAL</td>
+</tr>
+</tbody>
+</table>
+<h2 id="subject-survey-and-specific-backlog">Subject survey and specific backlog</h2>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Subject</th>
+<th>Existing coverage</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>S01</td>
+<td>परिभाषा and संख्या</td>
+<td>Decimal place values in AB; LIL unit/number headings located</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>S02</td>
+<td>परिकर्म</td>
+<td>Square offset, prior arithmetic and native roots</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>S03</td>
+<td>भिन्नपरिकर्म</td>
+<td>Self-share addition/subtraction and prior fraction operations</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>S04</td>
+<td>शून्यपरिकर्म</td>
+<td>Root-text section located; prior BSS profile separate</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>S05</td>
+<td>व्यस्तविधि, इष्टकर्म, शेषजाति</td>
+<td>Inversion and proportional trial</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>S06</td>
+<td>संक्रमण, वर्गकर्म, मूलगुणक</td>
+<td>Difference reconstruction, root equation</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>S07</td>
+<td>त्रैराशिक, पञ्चराशिकादि</td>
+<td>Direct/inverse and compound proportionality</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>S08</td>
+<td>मिश्रव्यवहार</td>
+<td>Allocation, filling and two-grade mixing</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>S09</td>
+<td>छन्दश्चिति</td>
+<td>Prior choice/counting kernels from other sources</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>S10</td>
+<td>श्रेढी</td>
+<td>Progressions and successive accumulations</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>S11</td>
+<td>क्षेत्रव्यवहार</td>
+<td>Triangle construction, measurement and quadrilateral warning</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>S12</td>
+<td>वृत्तव्यवहार</td>
+<td>Prior circumference, sphere and chords; direct rough chord</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>S13</td>
+<td>खात</td>
+<td>Linearly varying rectangular excavation</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>S14</td>
+<td>चिति</td>
+<td>Prior volume/brick count</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>S15</td>
+<td>क्रकच</td>
+<td>Section located</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>S16</td>
+<td>राशि</td>
+<td>Section located</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>S17</td>
+<td>छाया</td>
+<td>Lamp and shadow</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>S18</td>
+<td>कुट्टक</td>
+<td>Prior five-locus quotient method</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>S19</td>
+<td>अङ्कपाश</td>
+<td>Prior arrangements, repeated digits, digit sums</td>
+<td>PARTIAL</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Task</th>
+<th>Parent</th>
+<th>Remaining work</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>S01-01</td>
+<td>S01</td>
+<td>LIL unit definitions</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>S01-02</td>
+<td>S01</td>
+<td>Alternate unit lists</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>S01-03</td>
+<td>S01</td>
+<td>Interpolated/later unit passages and dating</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>S02-01</td>
+<td>S02</td>
+<td>All multiplication layouts</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>S02-02</td>
+<td>S02</td>
+<td>All division layouts</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>S02-03</td>
+<td>S02</td>
+<td>Root extraction variants</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>S02-04</td>
+<td>S02</td>
+<td>Square/cube variants</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>S03-01</td>
+<td>S03</td>
+<td>Mixed fractions</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>S03-02</td>
+<td>S03</td>
+<td>Nested fractions</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>S03-03</td>
+<td>S03</td>
+<td>Fractional powers and roots</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>S04-01</td>
+<td>S04</td>
+<td>All zero rules</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>S04-02</td>
+<td>S04</td>
+<td>Native symbolic treatment and exceptional cases</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>S05-01</td>
+<td>S05</td>
+<td>All inverse-operation examples</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>S05-02</td>
+<td>S05</td>
+<td>All trial examples</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>S05-03</td>
+<td>S05</td>
+<td>Nonproportional cases</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>S05-04</td>
+<td>S05</td>
+<td>Remaining-portion problems</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>S06-01</td>
+<td>S06</td>
+<td>Special square constructions</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>S06-02</td>
+<td>S06</td>
+<td>Mixed-root equations</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>S06-03</td>
+<td>S06</td>
+<td>All paired-quantity examples</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>S07-01</td>
+<td>S07</td>
+<td>Exchange calculations</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>S07-02</td>
+<td>S07</td>
+<td>All higher-order historical layouts</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>S08-01</td>
+<td>S08</td>
+<td>Interest</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>S08-02</td>
+<td>S08</td>
+<td>Equal-profit capital</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>S08-03</td>
+<td>S08</td>
+<td>Exchange</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>S08-04</td>
+<td>S08</td>
+<td>Gem mixtures</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>S08-05</td>
+<td>S08</td>
+<td>Other alloy rules</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>S08-06</td>
+<td>S08</td>
+<td>Allocation and filling examples</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>S09-01</td>
+<td>S09</td>
+<td>Independent LIL 47–49 local collation</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>S09-02</td>
+<td>S09</td>
+<td>All original counting examples</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>S10-01</td>
+<td>S10</td>
+<td>Inverse count</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>S10-02</td>
+<td>S10</td>
+<td>Special series examples</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>S10-03</td>
+<td>S10</td>
+<td>Arithmetic and geometric progression variants</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>S11-01</td>
+<td>S11</td>
+<td>All field configurations</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>S11-02</td>
+<td>S11</td>
+<td>Polygon constants</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>S11-03</td>
+<td>S11</td>
+<td>Diagonals</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>S11-04</td>
+<td>S11</td>
+<td>सूचीक्षेत्र</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>S11-05</td>
+<td>S11</td>
+<td>All geometric examples</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>S12-01</td>
+<td>S12</td>
+<td>Inverse arc</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>S12-02</td>
+<td>S12</td>
+<td>Alternative circle formulas</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>S12-03</td>
+<td>S12</td>
+<td>Full example collation</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>S13-01</td>
+<td>S13</td>
+<td>Irregular mean-measure rule</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>S13-02</td>
+<td>S13</td>
+<td>All excavation examples</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>S14-01</td>
+<td>S14</td>
+<td>Courses</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>S14-02</td>
+<td>S14</td>
+<td>Varied brick/stone constructions</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>S15-01</td>
+<td>S15</td>
+<td>Sawing rules</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>S15-02</td>
+<td>S15</td>
+<td>Historical measurement units</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>S15-03</td>
+<td>S15</td>
+<td>All sawing examples</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>S16-01</td>
+<td>S16</td>
+<td>Heap measures</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>S16-02</td>
+<td>S16</td>
+<td>Material-specific profiles</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>S16-03</td>
+<td>S16</td>
+<td>Wall/corner heaps</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>S17-01</td>
+<td>S17</td>
+<td>Two-position measurement</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>S17-02</td>
+<td>S17</td>
+<td>Other shadow rules</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>S17-03</td>
+<td>S17</td>
+<td>All source examples</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>S18-01</td>
+<td>S18</td>
+<td>Alternative LIL procedures</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>S18-02</td>
+<td>S18</td>
+<td>All original कुट्टक examples</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>S19-01</td>
+<td>S19</td>
+<td>Additional arrangements and examples</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>S19-02</td>
+<td>S19</td>
+<td>Independent witnesses</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>S19-03</td>
+<td>S19</td>
+<td>Applicability and counting boundaries</td>
+<td>PENDING</td>
+</tr>
+</tbody>
+</table>
+<h2 id="numbered-passage-ledger-every-slot-from-1-to-272">Numbered passage ledger — every slot from 1 to 272</h2>
+<p>The ranges below are a planning crosswalk, not a claim that every line has been read. The source uses numbered half-verses and grouped material in addition to complete ślokas. Existing-group references are candidate correspondences, not proof of full textual coverage. Source examples not yet classified remain open for audit.</p>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Edition locator</th>
+<th>Subject</th>
+<th>Role</th>
+<th>Existing groups</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>LIL-001</td>
+<td>Lil_1</td>
+<td>परिभाषा</td>
+<td>definition / invocation</td>
+<td>—</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-002</td>
+<td>Lil_2</td>
+<td>परिभाषा</td>
+<td>definition / invocation</td>
+<td>—</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-003</td>
+<td>Lil_3</td>
+<td>परिभाषा</td>
+<td>definition / invocation</td>
+<td>—</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-004</td>
+<td>Lil_4</td>
+<td>परिभाषा</td>
+<td>definition / invocation</td>
+<td>—</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-005</td>
+<td>Lil_5</td>
+<td>परिभाषा</td>
+<td>definition / invocation</td>
+<td>—</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-006</td>
+<td>Lil_6</td>
+<td>परिभाषा</td>
+<td>definition / invocation</td>
+<td>—</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-007</td>
+<td>Lil_7</td>
+<td>परिभाषा</td>
+<td>definition / invocation</td>
+<td>—</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-008</td>
+<td>Lil_8</td>
+<td>परिभाषा</td>
+<td>definition / invocation</td>
+<td>—</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-009</td>
+<td>Lil_9</td>
+<td>संख्या</td>
+<td>definition / invocation</td>
+<td>—</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-010</td>
+<td>Lil_10</td>
+<td>संख्या</td>
+<td>definition / invocation</td>
+<td>—</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-011</td>
+<td>Lil_11</td>
+<td>संख्या</td>
+<td>definition / invocation</td>
+<td>—</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-012</td>
+<td>Lil_12</td>
+<td>परिकर्म</td>
+<td>mathematical rule</td>
+<td>—</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-013</td>
+<td>Lil_13</td>
+<td>परिकर्म</td>
+<td>example / associated solution</td>
+<td>—</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-014</td>
+<td>Lil_14</td>
+<td>परिकर्म</td>
+<td>mathematical rule</td>
+<td>—</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-015</td>
+<td>Lil_15</td>
+<td>परिकर्म</td>
+<td>mathematical rule</td>
+<td>—</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-016</td>
+<td>Lil_16</td>
+<td>परिकर्म</td>
+<td>mathematical rule</td>
+<td>—</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-017</td>
+<td>Lil_17</td>
+<td>परिकर्म</td>
+<td>example / associated solution</td>
+<td>—</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-018</td>
+<td>Lil_18</td>
+<td>परिकर्म</td>
+<td>mathematical rule</td>
+<td>—</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-019</td>
+<td>Lil_19</td>
+<td>परिकर्म</td>
+<td>mathematical rule</td>
+<td>—</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-020</td>
+<td>Lil_20</td>
+<td>परिकर्म</td>
+<td>mathematical rule</td>
+<td>G001</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-021</td>
+<td>Lil_21</td>
+<td>परिकर्म</td>
+<td>example / associated solution</td>
+<td>—</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-022</td>
+<td>Lil_22</td>
+<td>परिकर्म</td>
+<td>mathematical rule</td>
+<td>—</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-023</td>
+<td>Lil_23</td>
+<td>परिकर्म</td>
+<td>example / associated solution</td>
+<td>—</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-024</td>
+<td>Lil_24</td>
+<td>परिकर्म</td>
+<td>mathematical rule</td>
+<td>—</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-025</td>
+<td>Lil_25</td>
+<td>परिकर्म</td>
+<td>mathematical rule</td>
+<td>—</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-026</td>
+<td>Lil_26</td>
+<td>परिकर्म</td>
+<td>mathematical rule</td>
+<td>—</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-027</td>
+<td>Lil_27</td>
+<td>परिकर्म</td>
+<td>example / associated solution</td>
+<td>—</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-028</td>
+<td>Lil_28</td>
+<td>परिकर्म</td>
+<td>mathematical rule</td>
+<td>—</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-029</td>
+<td>Lil_29</td>
+<td>परिकर्म</td>
+<td>example / associated solution</td>
+<td>—</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-030</td>
+<td>Lil_30</td>
+<td>भिन्नपरिकर्म</td>
+<td>mathematical rule</td>
+<td>—</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-031</td>
+<td>Lil_31</td>
+<td>भिन्नपरिकर्म</td>
+<td>example / associated solution</td>
+<td>—</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-032</td>
+<td>Lil_32</td>
+<td>भिन्नपरिकर्म</td>
+<td>mathematical rule</td>
+<td>—</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-033</td>
+<td>Lil_33</td>
+<td>भिन्नपरिकर्म</td>
+<td>example / associated solution</td>
+<td>—</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-034</td>
+<td>Lil_34</td>
+<td>भिन्नपरिकर्म</td>
+<td>mathematical rule</td>
+<td>G002</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-035</td>
+<td>Lil_35</td>
+<td>भिन्नपरिकर्म</td>
+<td>example / associated solution</td>
+<td>—</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-036</td>
+<td>Lil_36</td>
+<td>भिन्नपरिकर्म</td>
+<td>example / associated solution</td>
+<td>—</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-037</td>
+<td>Lil_37</td>
+<td>भिन्नपरिकर्म</td>
+<td>mathematical rule</td>
+<td>—</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-038</td>
+<td>Lil_38</td>
+<td>भिन्नपरिकर्म</td>
+<td>example / associated solution</td>
+<td>—</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-039</td>
+<td>Lil_39</td>
+<td>भिन्नपरिकर्म</td>
+<td>mathematical rule</td>
+<td>—</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-040</td>
+<td>Lil_40</td>
+<td>भिन्नपरिकर्म</td>
+<td>example / associated solution</td>
+<td>—</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-041</td>
+<td>Lil_41</td>
+<td>भिन्नपरिकर्म</td>
+<td>mathematical rule</td>
+<td>—</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-042</td>
+<td>Lil_42</td>
+<td>भिन्नपरिकर्म</td>
+<td>example / associated solution</td>
+<td>—</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-043</td>
+<td>Lil_43</td>
+<td>भिन्नपरिकर्म</td>
+<td>mathematical rule</td>
+<td>—</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-044</td>
+<td>Lil_44</td>
+<td>भिन्नपरिकर्म</td>
+<td>example / associated solution</td>
+<td>—</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-045</td>
+<td>Lil_45</td>
+<td>शून्यपरिकर्म</td>
+<td>mathematical rule</td>
+<td>—</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-046</td>
+<td>Lil_46</td>
+<td>शून्यपरिकर्म</td>
+<td>mathematical rule</td>
+<td>—</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-047</td>
+<td>Lil_47</td>
+<td>शून्यपरिकर्म</td>
+<td>example / associated solution</td>
+<td>—</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-048</td>
+<td>Lil_48</td>
+<td>व्यस्तविधि / इष्टकर्म</td>
+<td>mathematical rule</td>
+<td>G003</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-049</td>
+<td>Lil_49</td>
+<td>व्यस्तविधि / इष्टकर्म</td>
+<td>mathematical rule</td>
+<td>G003</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-050</td>
+<td>Lil_50</td>
+<td>व्यस्तविधि / इष्टकर्म</td>
+<td>example / associated solution</td>
+<td>—</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-051</td>
+<td>Lil_51</td>
+<td>व्यस्तविधि / इष्टकर्म</td>
+<td>mathematical rule</td>
+<td>G004</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-052</td>
+<td>Lil_52</td>
+<td>व्यस्तविधि / इष्टकर्म</td>
+<td>example / associated solution</td>
+<td>—</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-053</td>
+<td>Lil_53</td>
+<td>व्यस्तविधि / इष्टकर्म</td>
+<td>example / associated solution</td>
+<td>—</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-054</td>
+<td>Lil_54</td>
+<td>व्यस्तविधि / इष्टकर्म</td>
+<td>example / associated solution</td>
+<td>—</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-055</td>
+<td>Lil_55</td>
+<td>व्यस्तविधि / इष्टकर्म</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-056</td>
+<td>Lil_56</td>
+<td>संक्रमण / वर्गकर्म</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-057</td>
+<td>Lil_57</td>
+<td>संक्रमण / वर्गकर्म</td>
+<td>example/problem observed; audit subparts</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-058</td>
+<td>Lil_58</td>
+<td>संक्रमण / वर्गकर्म</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>G005</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-059</td>
+<td>Lil_59</td>
+<td>संक्रमण / वर्गकर्म</td>
+<td>example/problem observed; audit subparts</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-060</td>
+<td>Lil_60</td>
+<td>संक्रमण / वर्गकर्म</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-061</td>
+<td>Lil_61</td>
+<td>संक्रमण / वर्गकर्म</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-062</td>
+<td>Lil_62</td>
+<td>संक्रमण / वर्गकर्म</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-063</td>
+<td>Lil_63</td>
+<td>संक्रमण / वर्गकर्म</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-064</td>
+<td>Lil_64</td>
+<td>संक्रमण / वर्गकर्म</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-065</td>
+<td>Lil_65</td>
+<td>मूलगुणक</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>G006</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-066</td>
+<td>Lil_66</td>
+<td>मूलगुणक</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-067</td>
+<td>Lil_67</td>
+<td>मूलगुणक</td>
+<td>example/problem observed; audit subparts</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-068</td>
+<td>Lil_68</td>
+<td>मूलगुणक</td>
+<td>example/problem observed; audit subparts</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-069</td>
+<td>Lil_69</td>
+<td>मूलगुणक</td>
+<td>example/problem observed; audit subparts</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-070</td>
+<td>Lil_70</td>
+<td>मूलगुणक</td>
+<td>example/problem observed; audit subparts</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-071</td>
+<td>Lil_71</td>
+<td>मूलगुणक</td>
+<td>example/problem observed; audit subparts</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-072</td>
+<td>Lil_72</td>
+<td>मूलगुणक</td>
+<td>example/problem observed; audit subparts</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-073</td>
+<td>Lil_73</td>
+<td>त्रैराशिक / पञ्चराशिकादि</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>G007</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-074</td>
+<td>Lil_74</td>
+<td>त्रैराशिक / पञ्चराशिकादि</td>
+<td>example/problem observed; audit subparts</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-075</td>
+<td>Lil_75</td>
+<td>त्रैराशिक / पञ्चराशिकादि</td>
+<td>example/problem observed; audit subparts</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-076</td>
+<td>Lil_76</td>
+<td>त्रैराशिक / पञ्चराशिकादि</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-077</td>
+<td>Lil_77</td>
+<td>त्रैराशिक / पञ्चराशिकादि</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>G008</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-078</td>
+<td>Lil_78</td>
+<td>त्रैराशिक / पञ्चराशिकादि</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-079</td>
+<td>Lil_79</td>
+<td>त्रैराशिक / पञ्चराशिकादि</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-080</td>
+<td>Lil_80</td>
+<td>त्रैराशिक / पञ्चराशिकादि</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-081</td>
+<td>Lil_81</td>
+<td>त्रैराशिक / पञ्चराशिकादि</td>
+<td>example/problem observed; audit subparts</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-082</td>
+<td>Lil_82</td>
+<td>त्रैराशिक / पञ्चराशिकादि</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>G009</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-083</td>
+<td>Lil_83</td>
+<td>त्रैराशिक / पञ्चराशिकादि</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-084</td>
+<td>Lil_84</td>
+<td>त्रैराशिक / पञ्चराशिकादि</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-085</td>
+<td>Lil_85</td>
+<td>त्रैराशिक / पञ्चराशिकादि</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-086</td>
+<td>Lil_86</td>
+<td>त्रैराशिक / पञ्चराशिकादि</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-087</td>
+<td>Lil_87</td>
+<td>त्रैराशिक / पञ्चराशिकादि</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-088</td>
+<td>Lil_88</td>
+<td>त्रैराशिक / पञ्चराशिकादि</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-089</td>
+<td>Lil_89</td>
+<td>त्रैराशिक / पञ्चराशिकादि</td>
+<td>example/problem observed; audit subparts</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-090</td>
+<td>Lil_90</td>
+<td>मिश्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-091</td>
+<td>Lil_91</td>
+<td>मिश्रव्यवहार</td>
+<td>example/problem observed; audit subparts</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-092</td>
+<td>Lil_92</td>
+<td>मिश्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-093</td>
+<td>Lil_93</td>
+<td>मिश्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-094</td>
+<td>Lil_94</td>
+<td>मिश्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>G010</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-095</td>
+<td>Lil_95</td>
+<td>मिश्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-096</td>
+<td>Lil_96</td>
+<td>मिश्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>G011</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-097</td>
+<td>Lil_97</td>
+<td>मिश्रव्यवहार</td>
+<td>example/problem observed; audit subparts</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-098</td>
+<td>Lil_98</td>
+<td>मिश्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-099</td>
+<td>Lil_99</td>
+<td>मिश्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-100</td>
+<td>Lil_100</td>
+<td>मिश्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-101</td>
+<td>Lil_101</td>
+<td>मिश्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-102</td>
+<td>Lil_102</td>
+<td>मिश्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-103</td>
+<td>Lil_103</td>
+<td>मिश्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-104</td>
+<td>Lil_104</td>
+<td>मिश्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-105</td>
+<td>Lil_105</td>
+<td>मिश्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-106</td>
+<td>Lil_106</td>
+<td>मिश्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-107</td>
+<td>Lil_107</td>
+<td>मिश्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-108</td>
+<td>Lil_108</td>
+<td>मिश्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-109</td>
+<td>Lil_109</td>
+<td>मिश्रव्यवहार</td>
+<td>example/problem observed; audit subparts</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-110</td>
+<td>Lil_110</td>
+<td>मिश्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>G012</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-111</td>
+<td>Lil_111</td>
+<td>मिश्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-112</td>
+<td>Lil_112</td>
+<td>छन्दश्चिति</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-113</td>
+<td>Lil_113</td>
+<td>छन्दश्चिति</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-114</td>
+<td>Lil_114</td>
+<td>छन्दश्चिति</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-115</td>
+<td>Lil_115</td>
+<td>छन्दश्चिति</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-116</td>
+<td>Lil_116</td>
+<td>छन्दश्चिति</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-117</td>
+<td>Lil_117</td>
+<td>श्रेढी</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>G013</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-118</td>
+<td>Lil_118</td>
+<td>श्रेढी</td>
+<td>example/problem observed; audit subparts</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-119</td>
+<td>Lil_119</td>
+<td>श्रेढी</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-120</td>
+<td>Lil_120</td>
+<td>श्रेढी</td>
+<td>example/problem observed; audit subparts</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-121</td>
+<td>Lil_121</td>
+<td>श्रेढी</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>G031</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-122</td>
+<td>Lil_122</td>
+<td>श्रेढी</td>
+<td>example/problem observed; audit subparts</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-123</td>
+<td>Lil_123</td>
+<td>श्रेढी</td>
+<td>example/problem observed; audit subparts</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-124</td>
+<td>Lil_124</td>
+<td>श्रेढी</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-125</td>
+<td>Lil_125</td>
+<td>श्रेढी</td>
+<td>example/problem observed; audit subparts</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-126</td>
+<td>Lil_126</td>
+<td>श्रेढी</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>G032</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-127</td>
+<td>Lil_127</td>
+<td>श्रेढी</td>
+<td>example/problem observed; audit subparts</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-128</td>
+<td>Lil_128</td>
+<td>श्रेढी</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-129</td>
+<td>Lil_129</td>
+<td>श्रेढी</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-130</td>
+<td>Lil_130</td>
+<td>श्रेढी</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>G033</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-131</td>
+<td>Lil_131</td>
+<td>श्रेढी</td>
+<td>example/problem observed; audit subparts</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-132</td>
+<td>Lil_132</td>
+<td>श्रेढी</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-133</td>
+<td>Lil_133</td>
+<td>श्रेढी</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-134</td>
+<td>Lil_134</td>
+<td>श्रेढी</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-135</td>
+<td>Lil_135</td>
+<td>क्षेत्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-136</td>
+<td>Lil_136</td>
+<td>क्षेत्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-137</td>
+<td>Lil_137</td>
+<td>क्षेत्रव्यवहार</td>
+<td>example/problem observed; audit subparts</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-138</td>
+<td>Lil_138</td>
+<td>क्षेत्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-139</td>
+<td>Lil_139</td>
+<td>क्षेत्रव्यवहार</td>
+<td>example/problem observed; audit subparts</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-140</td>
+<td>Lil_140</td>
+<td>क्षेत्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-141</td>
+<td>Lil_141</td>
+<td>क्षेत्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-142</td>
+<td>Lil_142</td>
+<td>क्षेत्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-143</td>
+<td>Lil_143</td>
+<td>क्षेत्रव्यवहार</td>
+<td>example/problem observed; audit subparts</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-144</td>
+<td>Lil_144</td>
+<td>क्षेत्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-145</td>
+<td>Lil_145</td>
+<td>क्षेत्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-146</td>
+<td>Lil_146</td>
+<td>क्षेत्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-147</td>
+<td>Lil_147</td>
+<td>क्षेत्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>G014</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-148</td>
+<td>Lil_148</td>
+<td>क्षेत्रव्यवहार</td>
+<td>example/problem observed; audit subparts</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-149</td>
+<td>Lil_149</td>
+<td>क्षेत्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-150</td>
+<td>Lil_150</td>
+<td>क्षेत्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-151</td>
+<td>Lil_151</td>
+<td>क्षेत्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-152</td>
+<td>Lil_152</td>
+<td>क्षेत्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-153</td>
+<td>Lil_153</td>
+<td>क्षेत्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-154</td>
+<td>Lil_154</td>
+<td>क्षेत्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-155</td>
+<td>Lil_155</td>
+<td>क्षेत्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-156</td>
+<td>Lil_156</td>
+<td>क्षेत्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-157</td>
+<td>Lil_157</td>
+<td>क्षेत्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-158</td>
+<td>Lil_158</td>
+<td>क्षेत्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-159</td>
+<td>Lil_159</td>
+<td>क्षेत्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-160</td>
+<td>Lil_160</td>
+<td>क्षेत्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-161</td>
+<td>Lil_161</td>
+<td>क्षेत्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-162</td>
+<td>Lil_162</td>
+<td>क्षेत्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-163</td>
+<td>Lil_163</td>
+<td>क्षेत्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-164</td>
+<td>Lil_164</td>
+<td>क्षेत्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-165</td>
+<td>Lil_165</td>
+<td>क्षेत्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>G015</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-166</td>
+<td>Lil_166</td>
+<td>क्षेत्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>G015</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-167</td>
+<td>Lil_167</td>
+<td>क्षेत्रव्यवहार</td>
+<td>example/problem observed; audit subparts</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-168</td>
+<td>Lil_168</td>
+<td>क्षेत्रव्यवहार</td>
+<td>example/problem observed; audit subparts</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-169</td>
+<td>Lil_169</td>
+<td>क्षेत्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>G016</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-170</td>
+<td>Lil_170</td>
+<td>क्षेत्रव्यवहार</td>
+<td>example/problem observed; audit subparts</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-171</td>
+<td>Lil_171</td>
+<td>क्षेत्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>G016</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-172</td>
+<td>Lil_172</td>
+<td>क्षेत्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-173</td>
+<td>Lil_173</td>
+<td>क्षेत्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-174</td>
+<td>Lil_174</td>
+<td>क्षेत्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-175</td>
+<td>Lil_175</td>
+<td>क्षेत्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-176</td>
+<td>Lil_176</td>
+<td>क्षेत्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-177</td>
+<td>Lil_177</td>
+<td>क्षेत्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-178</td>
+<td>Lil_178</td>
+<td>क्षेत्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-179</td>
+<td>Lil_179</td>
+<td>क्षेत्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-180</td>
+<td>Lil_180</td>
+<td>क्षेत्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-181</td>
+<td>Lil_181</td>
+<td>क्षेत्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-182</td>
+<td>Lil_182</td>
+<td>क्षेत्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-183</td>
+<td>Lil_183</td>
+<td>क्षेत्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-184</td>
+<td>Lil_184</td>
+<td>क्षेत्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-185</td>
+<td>Lil_185</td>
+<td>क्षेत्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-186</td>
+<td>Lil_186</td>
+<td>क्षेत्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-187</td>
+<td>Lil_187</td>
+<td>क्षेत्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-188</td>
+<td>Lil_188</td>
+<td>क्षेत्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-189</td>
+<td>Lil_189</td>
+<td>क्षेत्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-190</td>
+<td>Lil_190</td>
+<td>क्षेत्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-191</td>
+<td>Lil_191</td>
+<td>क्षेत्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-192</td>
+<td>Lil_192</td>
+<td>क्षेत्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-193</td>
+<td>Lil_193</td>
+<td>क्षेत्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-194</td>
+<td>Lil_194</td>
+<td>क्षेत्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-195</td>
+<td>Lil_195</td>
+<td>क्षेत्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-196</td>
+<td>Lil_196</td>
+<td>क्षेत्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-197</td>
+<td>Lil_197</td>
+<td>क्षेत्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-198</td>
+<td>Lil_198</td>
+<td>क्षेत्रव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-199</td>
+<td>Lil_199</td>
+<td>वृत्तव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>G034</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-200</td>
+<td>Lil_200</td>
+<td>वृत्तव्यवहार</td>
+<td>example/problem observed; audit subparts</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-201</td>
+<td>Lil_201</td>
+<td>वृत्तव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>G035</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-202</td>
+<td>Lil_202</td>
+<td>वृत्तव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-203</td>
+<td>Lil_203</td>
+<td>वृत्तव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-204</td>
+<td>Lil_204</td>
+<td>वृत्तव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>G036, G037</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-205</td>
+<td>Lil_205</td>
+<td>वृत्तव्यवहार</td>
+<td>example/problem observed; audit subparts</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-206</td>
+<td>Lil_206</td>
+<td>वृत्तव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-207</td>
+<td>Lil_207</td>
+<td>वृत्तव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-208</td>
+<td>Lil_208</td>
+<td>वृत्तव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-209</td>
+<td>Lil_209</td>
+<td>वृत्तव्यवहार</td>
+<td>example/problem observed; audit subparts</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-210</td>
+<td>Lil_210</td>
+<td>वृत्तव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>G017</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-211</td>
+<td>Lil_211</td>
+<td>वृत्तव्यवहार</td>
+<td>example/problem observed; audit subparts</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-212</td>
+<td>Lil_212</td>
+<td>वृत्तव्यवहार</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-213</td>
+<td>Lil_213</td>
+<td>वृत्तव्यवहार</td>
+<td>example/problem observed; audit subparts</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-214</td>
+<td>Lil_214</td>
+<td>खात</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-215</td>
+<td>Lil_215</td>
+<td>खात</td>
+<td>example/problem observed; audit subparts</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-216</td>
+<td>Lil_216</td>
+<td>खात</td>
+<td>example/problem observed; audit subparts</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-217</td>
+<td>Lil_217</td>
+<td>खात</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>G018</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-218</td>
+<td>Lil_218</td>
+<td>खात</td>
+<td>example/problem observed; audit subparts</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-219</td>
+<td>Lil_219</td>
+<td>खात</td>
+<td>example/problem observed; audit subparts</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-220</td>
+<td>Lil_220</td>
+<td>चिति</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>G038</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-221</td>
+<td>Lil_221</td>
+<td>चिति</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-222</td>
+<td>Lil_222</td>
+<td>चिति</td>
+<td>example/problem observed; audit subparts</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-223</td>
+<td>Lil_223</td>
+<td>क्रकच</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-224</td>
+<td>Lil_224</td>
+<td>क्रकच</td>
+<td>example/problem observed; audit subparts</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-225</td>
+<td>Lil_225</td>
+<td>क्रकच</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-226</td>
+<td>Lil_226</td>
+<td>क्रकच</td>
+<td>example/problem observed; audit subparts</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-227</td>
+<td>Lil_227</td>
+<td>राशि</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-228</td>
+<td>Lil_228</td>
+<td>राशि</td>
+<td>example/problem observed; audit subparts</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-229</td>
+<td>Lil_229</td>
+<td>राशि</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-230</td>
+<td>Lil_230</td>
+<td>राशि</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-231</td>
+<td>Lil_231</td>
+<td>राशि</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-232</td>
+<td>Lil_232</td>
+<td>छाया</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-233</td>
+<td>Lil_233</td>
+<td>छाया</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-234</td>
+<td>Lil_234</td>
+<td>छाया</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>G019</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-235</td>
+<td>Lil_235</td>
+<td>छाया</td>
+<td>example/problem observed; audit subparts</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-236</td>
+<td>Lil_236</td>
+<td>छाया</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>G020</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-237</td>
+<td>Lil_237</td>
+<td>छाया</td>
+<td>example/problem observed; audit subparts</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-238</td>
+<td>Lil_238</td>
+<td>छाया</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-239</td>
+<td>Lil_239</td>
+<td>छाया</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-240</td>
+<td>Lil_240</td>
+<td>छाया</td>
+<td>example/problem observed; audit subparts</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-241</td>
+<td>Lil_241</td>
+<td>छाया</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-242</td>
+<td>Lil_242</td>
+<td>कुट्टक</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>G021</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-243</td>
+<td>Lil_243</td>
+<td>कुट्टक</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>G022</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-244</td>
+<td>Lil_244</td>
+<td>कुट्टक</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>G023</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-245</td>
+<td>Lil_245</td>
+<td>कुट्टक</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>G024</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-246</td>
+<td>Lil_246</td>
+<td>कुट्टक</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>G025</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-247</td>
+<td>Lil_247</td>
+<td>कुट्टक</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-248</td>
+<td>Lil_248</td>
+<td>कुट्टक</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-249</td>
+<td>Lil_249</td>
+<td>कुट्टक</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-250</td>
+<td>Lil_250</td>
+<td>कुट्टक</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-251</td>
+<td>Lil_251</td>
+<td>कुट्टक</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-252</td>
+<td>Lil_252</td>
+<td>कुट्टक</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-253</td>
+<td>Lil_253</td>
+<td>कुट्टक</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-254</td>
+<td>Lil_254</td>
+<td>कुट्टक</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-255</td>
+<td>Lil_255</td>
+<td>कुट्टक</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-256</td>
+<td>Lil_256</td>
+<td>कुट्टक</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-257</td>
+<td>Lil_257</td>
+<td>कुट्टक</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-258</td>
+<td>Lil_258</td>
+<td>कुट्टक</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-259</td>
+<td>Lil_259</td>
+<td>कुट्टक</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-260</td>
+<td>Lil_260</td>
+<td>कुट्टक</td>
+<td>example/problem observed; audit subparts</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-261</td>
+<td>Lil_261</td>
+<td>अङ्कपाश</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>G026</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-262</td>
+<td>Lil_262</td>
+<td>अङ्कपाश</td>
+<td>example/problem observed; audit subparts</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-263</td>
+<td>Lil_263</td>
+<td>अङ्कपाश</td>
+<td>example/problem observed; audit subparts</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-264</td>
+<td>Lil_264</td>
+<td>अङ्कपाश</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>G027</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-265</td>
+<td>Lil_265</td>
+<td>अङ्कपाश</td>
+<td>example/problem observed; audit subparts</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-266</td>
+<td>Lil_266</td>
+<td>अङ्कपाश</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>G028</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-267</td>
+<td>Lil_267</td>
+<td>अङ्कपाश</td>
+<td>example/problem observed; audit subparts</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-268</td>
+<td>Lil_268</td>
+<td>अङ्कपाश</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>G029</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-269</td>
+<td>Lil_269</td>
+<td>अङ्कपाश</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>G030</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>LIL-270</td>
+<td>Lil_270</td>
+<td>अङ्कपाश</td>
+<td>example/problem observed; audit subparts</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-271</td>
+<td>Lil_271</td>
+<td>अङ्कपाश</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>LIL-272</td>
+<td>Lil_272</td>
+<td>ग्रन्थसमाप्ति</td>
+<td>classify rule/example/definition/closing in source audit</td>
+<td>—</td>
+<td>PENDING</td>
+</tr>
+</tbody>
+</table>
+<h2 id="all-38-earlier-passage-groups">All 38 earlier passage groups</h2>
+<p>These entries preserve the original witness-local references and links; their candidate concordances require exact clause checking.</p>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Local reference</th>
+<th>Existing document</th>
+<th>Numbered candidates</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>G001</td>
+<td>parikarma 9</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/LILAVATI_STUDY.md.html#lil-study-parikarma-9">वर्ग — square by chosen offset</a></td>
+<td>20</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>G002</td>
+<td>fractions 17–18</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/LILAVATI_STUDY.md.html#lil-study-fractions-17-18">भागानुबन्ध / भागापवाह</a></td>
+<td>34</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>G003</td>
+<td>reverse 23–24</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/LILAVATI_STUDY.md.html#lil-study-reverse-23-24">व्यस्तविधि — inverse operations</a></td>
+<td>48, 49</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>G004</td>
+<td>ishta 25</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/LILAVATI_STUDY.md.html#lil-study-ishta-25">इष्टकर्म — chosen trial</a></td>
+<td>51</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>G005</td>
+<td>sankramana 26</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/LILAVATI_STUDY.md.html#lil-study-sankramana-26">वर्गसंक्रमण — recover from differences</a></td>
+<td>58</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>G006</td>
+<td>mulagunaka 31</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/LILAVATI_STUDY.md.html#lil-study-mulagunaka-31">मूलगुणक — quantity and its root</a></td>
+<td>65</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>G007</td>
+<td>proportion 33</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/LILAVATI_STUDY.md.html#lil-study-proportion-33">त्रैराशिक — three quantities</a></td>
+<td>73</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>G008</td>
+<td>proportion 34</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/LILAVATI_STUDY.md.html#lil-study-proportion-34">व्यस्तत्रैराशिक — inverse proportion</a></td>
+<td>77</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>G009</td>
+<td>proportion 35</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/LILAVATI_STUDY.md.html#lil-study-proportion-35">पञ्चराशिकादि — compound proportion</a></td>
+<td>82</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>G010</td>
+<td>mishra unnumbered-after-36</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/LILAVATI_STUDY.md.html#lil-study-mishra-unnumbered-after-36">प्रक्षेपक — proportional allocation</a></td>
+<td>94</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>G011</td>
+<td>mishra 40</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/LILAVATI_STUDY.md.html#lil-study-mishra-40">वापीपरिपूर्ति — simultaneous filling</a></td>
+<td>96</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>G012</td>
+<td>suvarna 46</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/LILAVATI_STUDY.md.html#lil-study-suvarna-46">सुवर्ण — mixing two grades</a></td>
+<td>110</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>G013</td>
+<td>shredhi 50</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/LILAVATI_STUDY.md.html#lil-study-shredhi-50">सङ्कलितैक्य — sum of successive sums</a></td>
+<td>117</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>G014</td>
+<td>kshetra 7</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/LILAVATI_STUDY.md.html#lil-study-kshetra-7">जात्यत्रिभुज — construction of three sides</a></td>
+<td>147</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>G015</td>
+<td>kshetra 16–17</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/LILAVATI_STUDY.md.html#lil-study-kshetra-16-17">आबाधा / लम्ब — triangle measurement</a></td>
+<td>165, 166</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>G016</td>
+<td>kshetra 18–19</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/LILAVATI_STUDY.md.html#lil-study-kshetra-18-19">चतुर्भुज — limit of side-only area rules</a></td>
+<td>169, 171</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>G017</td>
+<td>kshetra 47 (arc rule)</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/LILAVATI_STUDY.md.html#lil-study-kshetra-47-arc-rule">स्थूलजीवा — direct approximate chord</a></td>
+<td>210</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>G018</td>
+<td>khata 50–51</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/LILAVATI_STUDY.md.html#lil-study-khata-50-51">खात — excavation and pointed volume</a></td>
+<td>217</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>G019</td>
+<td>chaya unnumbered-before-59</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/LILAVATI_STUDY.md.html#lil-study-chaya-unnumbered-before-59">छाया — lamp shadow</a></td>
+<td>234</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>G020</td>
+<td>chaya 59</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/LILAVATI_STUDY.md.html#lil-study-chaya-59">दीपौच्च — recover lamp height</a></td>
+<td>236</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>G021</td>
+<td>kuttaka 63</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/ADVANCED_MATHEMATICS.md.html#advanced-lil-kuttaka-63">KUTTAKA</a></td>
+<td>242</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>G022</td>
+<td>kuttaka 64</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/ADVANCED_MATHEMATICS.md.html#advanced-lil-kuttaka-64">KUTTAKA</a></td>
+<td>243</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>G023</td>
+<td>kuttaka 65</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/ADVANCED_MATHEMATICS.md.html#advanced-lil-kuttaka-65">KUTTAKA</a></td>
+<td>244</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>G024</td>
+<td>kuttaka 66</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/ADVANCED_MATHEMATICS.md.html#advanced-lil-kuttaka-66">KUTTAKA</a></td>
+<td>245</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>G025</td>
+<td>kuttaka 67</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/ADVANCED_MATHEMATICS.md.html#advanced-lil-kuttaka-67">KUTTAKA</a></td>
+<td>246</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>G026</td>
+<td>ankapasha 76</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/ADVANCED_MATHEMATICS.md.html#advanced-lil-ankapasha-76">COMBINATORICS</a></td>
+<td>261</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>G027</td>
+<td>ankapasha 77</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/ADVANCED_MATHEMATICS.md.html#advanced-lil-ankapasha-77">COMBINATORICS</a></td>
+<td>264</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>G028</td>
+<td>ankapasha unnumbered-before-78</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/ADVANCED_MATHEMATICS.md.html#advanced-lil-ankapasha-unnumbered-before-78">COMBINATORICS</a></td>
+<td>266</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>G029</td>
+<td>ankapasha 78</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/ADVANCED_MATHEMATICS.md.html#advanced-lil-ankapasha-78">COMBINATORICS</a></td>
+<td>268</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>G030</td>
+<td>ankapasha 79</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/ADVANCED_MATHEMATICS.md.html#advanced-lil-ankapasha-79">COMBINATORICS</a></td>
+<td>269</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>G031</td>
+<td>shredhi 52</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/ADVANCED_MATHEMATICS.md.html#advanced-lil-shredhi-52">LILAVATI_ADDITIONAL_MATH</a></td>
+<td>121</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>G032</td>
+<td>shredhi 53</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/ADVANCED_MATHEMATICS.md.html#advanced-lil-shredhi-53">LILAVATI_ADDITIONAL_MATH</a></td>
+<td>126</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>G033</td>
+<td>shredhi 55</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/ADVANCED_MATHEMATICS.md.html#advanced-lil-shredhi-55">LILAVATI_ADDITIONAL_MATH</a></td>
+<td>130</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>G034</td>
+<td>kshetra 39</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/ADVANCED_MATHEMATICS.md.html#advanced-lil-kshetra-39">LILAVATI_ADDITIONAL_MATH</a></td>
+<td>199</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>G035</td>
+<td>kshetra 40</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/ADVANCED_MATHEMATICS.md.html#advanced-lil-kshetra-40">LILAVATI_ADDITIONAL_MATH</a></td>
+<td>201</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>G036</td>
+<td>kshetra 42</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/ADVANCED_MATHEMATICS.md.html#advanced-lil-kshetra-42">LILAVATI_ADDITIONAL_MATH</a></td>
+<td>204</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>G037</td>
+<td>kshetra 43</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/ADVANCED_MATHEMATICS.md.html#advanced-lil-kshetra-43">LILAVATI_ADDITIONAL_MATH</a></td>
+<td>204</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>G038</td>
+<td>chiti 52</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/ADVANCED_MATHEMATICS.md.html#advanced-lil-chiti-52">LILAVATI_ADDITIONAL_MATH</a></td>
+<td>220</td>
+<td>PARTIAL</td>
+</tr>
+</tbody>
+</table>
+<h2 id="original-numerical-example-inventory-initial-not-exhaustive">Original numerical example inventory (initial, not exhaustive)</h2>
+<p>Each example group and known subcase is independently tracked. Add missing examples during the locus-by-locus audit.</p>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Parent</th>
+<th>Example or subcase</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>E-013-01</td>
+<td>LIL-013</td>
+<td>Addition and subtraction of listed quantities</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-031-01</td>
+<td>LIL-031</td>
+<td>Common denominators: addition and subtraction</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-033-01</td>
+<td>LIL-033</td>
+<td>Nested fractional gift</td>
+<td>COMPLETE</td>
+</tr>
+<tr>
+<td>E-035-01</td>
+<td>LIL-035</td>
+<td>Mixed unit with added or subtracted fraction</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-050-01</td>
+<td>LIL-050</td>
+<td>Reverse operation problem</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-057-01</td>
+<td>LIL-057</td>
+<td>Pair from sum 101 and difference 25</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-059-01</td>
+<td>LIL-059</td>
+<td>Pair from difference 8 and squared difference 400</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-067-01</td>
+<td>LIL-067</td>
+<td>Swan group, root-decrease problem</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-068-01</td>
+<td>LIL-068</td>
+<td>Quantity plus nine roots equals 1240</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-069-01</td>
+<td>LIL-069</td>
+<td>Swan group with root and fractional remainder</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-070-01</td>
+<td>LIL-070</td>
+<td>Arrow-count arithmetic problem</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-071-01</td>
+<td>LIL-071</td>
+<td>Bee-group fractional/root problem</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-072-01</td>
+<td>LIL-072</td>
+<td>Quantity with root and fractional increase</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-074-01</td>
+<td>LIL-074</td>
+<td>Saffron proportional purchase</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-075-01</td>
+<td>LIL-075</td>
+<td>Camphor proportional purchase</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-081-01</td>
+<td>LIL-081</td>
+<td>Grain measure with altered vessel</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-089-01</td>
+<td>LIL-089</td>
+<td>Exchange of mangoes and pomegranates</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-091-01</td>
+<td>LIL-091</td>
+<td>Capital and interest from total</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-097-01</td>
+<td>LIL-097</td>
+<td>Four streams filling a reservoir</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-109-01</td>
+<td>LIL-109</td>
+<td>Gold alloy grade example</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-118-01</td>
+<td>LIL-118</td>
+<td>Successive sums 1 through 9</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-120-01</td>
+<td>LIL-120</td>
+<td>Sums of squares and cubes 1 through 9</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-122-01</td>
+<td>LIL-122</td>
+<td>Fifteen-day gifts with increasing amount</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-123-01</td>
+<td>LIL-123</td>
+<td>Progression: initial 7, increment 5, count 8</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-125-01</td>
+<td>LIL-125</td>
+<td>Recover first term of progression</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-127-01</td>
+<td>LIL-127</td>
+<td>Recover common increment from journey</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-131-01</td>
+<td>LIL-131</td>
+<td>Geometric doubling gift</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-137-01</td>
+<td>LIL-137</td>
+<td>Triangle sides 3, 4, 5; recover each unknown</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-139-01</td>
+<td>LIL-139</td>
+<td>Approximate root for equal legs 13/4</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-143-01</td>
+<td>LIL-143</td>
+<td>Multiple right triangles with base 12</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-148-01</td>
+<td>LIL-148</td>
+<td>Construct all three sides of a right triangle</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-167-01</td>
+<td>LIL-167</td>
+<td>Triangle sides 13, 14, 15</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-168-01</td>
+<td>LIL-168</td>
+<td>Triangle with external perpendicular</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-170-01</td>
+<td>LIL-170</td>
+<td>Quadrilateral comparison of area methods</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-200-01</td>
+<td>LIL-200</td>
+<td>Diameter 7 and circumference 22; reverse calculation</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-205-01</td>
+<td>LIL-205</td>
+<td>Diameter 10 and chord 6; find sagitta and inverse quantities</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-209-01</td>
+<td>LIL-209</td>
+<td>Inscribed polygon sides with diameter 2000</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-211-01</td>
+<td>LIL-211</td>
+<td>Direct chord table using nine arcs</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-213-01</td>
+<td>LIL-213</td>
+<td>Inverse arc examples</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-215-01</td>
+<td>LIL-215</td>
+<td>Irregular excavation dimensions (continues at 216)</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-218-01</td>
+<td>LIL-218</td>
+<td>Excavation top 10×12, bottom 5×6, depth 7</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-219-01</td>
+<td>LIL-219</td>
+<td>Pointed square and circular excavation</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-222-01</td>
+<td>LIL-222</td>
+<td>Brick-count and courses example</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-224-01</td>
+<td>LIL-224</td>
+<td>Lengthwise sawing</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-226-01</td>
+<td>LIL-226</td>
+<td>Crosswise sawing</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-228-01</td>
+<td>LIL-228</td>
+<td>Material-dependent grain heaps</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-235-01</td>
+<td>LIL-235</td>
+<td>Lamp and gnomon shadow</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-237-01</td>
+<td>LIL-237</td>
+<td>Recover lamp height</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-240-01</td>
+<td>LIL-240</td>
+<td>Two-position shadow measurement</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-260-01</td>
+<td>LIL-260</td>
+<td>Combined remainder procedure</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-262-01</td>
+<td>LIL-262</td>
+<td>Distinct digits: three arrangements problems</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-263-01</td>
+<td>LIL-263</td>
+<td>Arrangements of attributes</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-265-01</td>
+<td>LIL-265</td>
+<td>Repeated digits: two problems</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-267-01</td>
+<td>LIL-267</td>
+<td>Six distinct nonzero digits</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-270-01</td>
+<td>LIL-270</td>
+<td>Five positive digits summing to 13</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-031-01-01</td>
+<td>E-031-01</td>
+<td>Addition of 3, 1/5, 1/3</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-031-01-02</td>
+<td>E-031-01</td>
+<td>Subtract 1/63 from 1/14</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-035-01-01</td>
+<td>E-035-01</td>
+<td>2 increased by 1/4</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-035-01-02</td>
+<td>E-035-01</td>
+<td>3 diminished by 1/4</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-137-01-01</td>
+<td>E-137-01</td>
+<td>Hypotenuse from two legs</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-137-01-02</td>
+<td>E-137-01</td>
+<td>Perpendicular from base and hypotenuse</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-137-01-03</td>
+<td>E-137-01</td>
+<td>Base from perpendicular and hypotenuse</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-200-01-01</td>
+<td>E-200-01</td>
+<td>Circumference from diameter</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-200-01-02</td>
+<td>E-200-01</td>
+<td>Diameter from circumference</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-205-01-01</td>
+<td>E-205-01</td>
+<td>Sagitta from diameter and chord</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-205-01-02</td>
+<td>E-205-01</td>
+<td>Chord from diameter and sagitta</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-205-01-03</td>
+<td>E-205-01</td>
+<td>Diameter from chord and sagitta</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-219-01-01</td>
+<td>E-219-01</td>
+<td>Square excavation</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-219-01-02</td>
+<td>E-219-01</td>
+<td>Circular excavation</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-228-01-01</td>
+<td>E-228-01</td>
+<td>Coarse grain</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-228-01-02</td>
+<td>E-228-01</td>
+<td>Fine grain</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-228-01-03</td>
+<td>E-228-01</td>
+<td>Bearded grain</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-262-01-01</td>
+<td>E-262-01</td>
+<td>Digits 2 and 8</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-262-01-02</td>
+<td>E-262-01</td>
+<td>Digits 3, 9 and 8</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-262-01-03</td>
+<td>E-262-01</td>
+<td>Digits 2 through 9</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-263-01-01</td>
+<td>E-263-01</td>
+<td>Ten attributes</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-263-01-02</td>
+<td>E-263-01</td>
+<td>Four attributes</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-265-01-01</td>
+<td>E-265-01</td>
+<td>Digits 2,2,1,1</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>E-265-01-02</td>
+<td>E-265-01</td>
+<td>Digits 4,8,5,5,5</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>P2-013-01</td>
+<td>LIL-013</td>
+<td>Sum of the seven quantities</td>
+<td>COMPLETE</td>
+</tr>
+<tr>
+<td>P2-013-02</td>
+<td>LIL-013</td>
+<td>Subtract total from 10000</td>
+<td>COMPLETE</td>
+</tr>
+<tr>
+<td>P2-017-01</td>
+<td>LIL-017</td>
+<td>Product</td>
+<td>COMPLETE</td>
+</tr>
+<tr>
+<td>P2-017-02</td>
+<td>LIL-017</td>
+<td>Additive split 4+8</td>
+<td>COMPLETE</td>
+</tr>
+<tr>
+<td>P2-017-03</td>
+<td>LIL-017</td>
+<td>Factor split 4×3</td>
+<td>COMPLETE</td>
+</tr>
+<tr>
+<td>P2-017-04</td>
+<td>LIL-017</td>
+<td>Place split 10+2</td>
+<td>COMPLETE</td>
+</tr>
+<tr>
+<td>P2-017-05</td>
+<td>LIL-017</td>
+<td>Decreased multiplier 10+2</td>
+<td>COMPLETE</td>
+</tr>
+<tr>
+<td>P2-017-06</td>
+<td>LIL-017</td>
+<td>Increased multiplier 20−8</td>
+<td>COMPLETE</td>
+</tr>
+<tr>
+<td>P2-018-01</td>
+<td>LIL-018</td>
+<td>1620/12</td>
+<td>COMPLETE</td>
+</tr>
+<tr>
+<td>P2-018-02</td>
+<td>LIL-018</td>
+<td>540/4</td>
+<td>COMPLETE</td>
+</tr>
+<tr>
+<td>P2-018-03</td>
+<td>LIL-018</td>
+<td>405/3</td>
+<td>COMPLETE</td>
+</tr>
+<tr>
+<td>P2-021-01</td>
+<td>LIL-021</td>
+<td>Square of 9</td>
+<td>COMPLETE</td>
+</tr>
+<tr>
+<td>P2-021-02</td>
+<td>LIL-021</td>
+<td>Square of 14</td>
+<td>COMPLETE</td>
+</tr>
+<tr>
+<td>P2-021-03</td>
+<td>LIL-021</td>
+<td>Square of 297</td>
+<td>COMPLETE</td>
+</tr>
+<tr>
+<td>P2-021-04</td>
+<td>LIL-021</td>
+<td>Square of 10005</td>
+<td>COMPLETE</td>
+</tr>
+<tr>
+<td>P2-023-01</td>
+<td>LIL-023</td>
+<td>Root of 4</td>
+<td>COMPLETE</td>
+</tr>
+<tr>
+<td>P2-023-02</td>
+<td>LIL-023</td>
+<td>Root of 9</td>
+<td>COMPLETE</td>
+</tr>
+<tr>
+<td>P2-023-03</td>
+<td>LIL-023</td>
+<td>Root of 81</td>
+<td>COMPLETE</td>
+</tr>
+<tr>
+<td>P2-023-04</td>
+<td>LIL-023</td>
+<td>Root of 196</td>
+<td>COMPLETE</td>
+</tr>
+<tr>
+<td>P2-023-05</td>
+<td>LIL-023</td>
+<td>Root of 88209</td>
+<td>COMPLETE</td>
+</tr>
+<tr>
+<td>P2-023-06</td>
+<td>LIL-023</td>
+<td>Root of 100100025</td>
+<td>COMPLETE</td>
+</tr>
+<tr>
+<td>P2-027-01</td>
+<td>LIL-027</td>
+<td>Cube of 9</td>
+<td>COMPLETE</td>
+</tr>
+<tr>
+<td>P2-027-02</td>
+<td>LIL-027</td>
+<td>Cube of 27</td>
+<td>COMPLETE</td>
+</tr>
+<tr>
+<td>P2-027-03</td>
+<td>LIL-027</td>
+<td>Cube of 125</td>
+<td>COMPLETE</td>
+</tr>
+<tr>
+<td>P2-029-01</td>
+<td>LIL-029</td>
+<td>Cube root of 729</td>
+<td>COMPLETE</td>
+</tr>
+<tr>
+<td>P2-029-02</td>
+<td>LIL-029</td>
+<td>Cube root of 19683</td>
+<td>COMPLETE</td>
+</tr>
+<tr>
+<td>P2-029-03</td>
+<td>LIL-029</td>
+<td>Cube root of 1953125</td>
+<td>COMPLETE</td>
+</tr>
+<tr>
+<td>P2-031-01</td>
+<td>LIL-031</td>
+<td>Addition of 3, 1/5, 1/3</td>
+<td>COMPLETE</td>
+</tr>
+<tr>
+<td>P2-031-02</td>
+<td>LIL-031</td>
+<td>Subtract 1/63 from 1/14</td>
+<td>COMPLETE</td>
+</tr>
+<tr>
+<td>P2-035-01</td>
+<td>LIL-035</td>
+<td>2 increased by 1/4</td>
+<td>COMPLETE</td>
+</tr>
+<tr>
+<td>P2-035-02</td>
+<td>LIL-035</td>
+<td>3 diminished by 1/4</td>
+<td>COMPLETE</td>
+</tr>
+<tr>
+<td>P2-036-01</td>
+<td>LIL-036</td>
+<td>Quarter increased by third and half</td>
+<td>COMPLETE</td>
+</tr>
+<tr>
+<td>P2-036-02</td>
+<td>LIL-036</td>
+<td>Two thirds decreased by eighth and three sevenths</td>
+<td>COMPLETE</td>
+</tr>
+<tr>
+<td>P2-036-03</td>
+<td>LIL-036</td>
+<td>Half decreased by eighth and increased by nine sevenths</td>
+<td>COMPLETE</td>
+</tr>
+<tr>
+<td>P2-038-01</td>
+<td>LIL-038</td>
+<td>Combine the five shares</td>
+<td>COMPLETE</td>
+</tr>
+<tr>
+<td>P2-038-02</td>
+<td>LIL-038</td>
+<td>Subtract from three</td>
+<td>COMPLETE</td>
+</tr>
+<tr>
+<td>P2-040-01</td>
+<td>LIL-040</td>
+<td>Mixed fraction product</td>
+<td>COMPLETE</td>
+</tr>
+<tr>
+<td>P2-040-02</td>
+<td>LIL-040</td>
+<td>Half times third</td>
+<td>COMPLETE</td>
+</tr>
+<tr>
+<td>P2-042-01</td>
+<td>LIL-042</td>
+<td>Five divided by 7/3</td>
+<td>COMPLETE</td>
+</tr>
+<tr>
+<td>P2-042-02</td>
+<td>LIL-042</td>
+<td>Sixth divided by third</td>
+<td>COMPLETE</td>
+</tr>
+<tr>
+<td>P2-044-01</td>
+<td>LIL-044</td>
+<td>Square of 7/2</td>
+<td>COMPLETE</td>
+</tr>
+<tr>
+<td>P2-044-02</td>
+<td>LIL-044</td>
+<td>Square root</td>
+<td>COMPLETE</td>
+</tr>
+<tr>
+<td>P2-044-03</td>
+<td>LIL-044</td>
+<td>Cube of 7/2</td>
+<td>COMPLETE</td>
+</tr>
+<tr>
+<td>P2-044-04</td>
+<td>LIL-044</td>
+<td>Cube root</td>
+<td>COMPLETE</td>
+</tr>
+<tr>
+<td>P2-047-01</td>
+<td>LIL-047</td>
+<td>Zero plus five</td>
+<td>COMPLETE</td>
+</tr>
+<tr>
+<td>P2-047-02</td>
+<td>LIL-047</td>
+<td>Square of zero</td>
+<td>COMPLETE</td>
+</tr>
+<tr>
+<td>P2-047-03</td>
+<td>LIL-047</td>
+<td>Square root of zero</td>
+<td>COMPLETE</td>
+</tr>
+<tr>
+<td>P2-047-04</td>
+<td>LIL-047</td>
+<td>Cube of zero</td>
+<td>COMPLETE</td>
+</tr>
+<tr>
+<td>P2-047-05</td>
+<td>LIL-047</td>
+<td>Cube root of zero</td>
+<td>COMPLETE</td>
+</tr>
+<tr>
+<td>P2-047-06</td>
+<td>LIL-047</td>
+<td>Five times zero</td>
+<td>COMPLETE</td>
+</tr>
+<tr>
+<td>P2-050-01</td>
+<td>LIL-050</td>
+<td>Inverse problem</td>
+<td>COMPLETE</td>
+</tr>
+<tr>
+<td>P2-052-01</td>
+<td>LIL-052</td>
+<td>Trial scale</td>
+<td>COMPLETE</td>
+</tr>
+<tr>
+<td>P2-053-01</td>
+<td>LIL-053</td>
+<td>Lotus allocation</td>
+<td>COMPLETE</td>
+</tr>
+<tr>
+<td>P2-054-01</td>
+<td>LIL-054</td>
+<td>Pilgrimage remainder</td>
+<td>COMPLETE</td>
+</tr>
+<tr>
+<td>Z47-1</td>
+<td>LIL-047</td>
+<td>Ten divided by zero: source symbol 10/0, not ordinary arithmetic</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>Z47-2</td>
+<td>LIL-047</td>
+<td>Special zero-multiplier sequence: recorded result 14; full symbolic scope pending</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>F-175-MS229-24</td>
+<td>LIL-175</td>
+<td>Leaf 24 trapezium and three constituent figures</td>
+<td>PARTIAL</td>
+</tr>
+</tbody>
+</table>
+<h2 id="additional-inventory-and-manuscript-gates">Additional inventory and manuscript gates</h2>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Task</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>X01</td>
+<td>Audit front matter and local-number-only units in W3 (including 9–10), distinguish source additions from root text</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>X02</td>
+<td>Audit every associated prose block and unnumbered example/solution; split into unique child records by witness and locator</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>X03</td>
+<td>Inventory every original figure, numerical layout and table; link image and source page/folio</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>X04</td>
+<td>Full Sanskrit manuscript witness discovery and folio register; request readable images and record access outcomes</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>X05</td>
+<td>Complete edition crosswalk W3, UoH, Āpaṭe 1937, Śarma 1975; record alternate half-verse and unnumbered numbering without harmonizing</td>
+<td>PARTIAL</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Commentary</th>
+<th>Author</th>
+<th>Date / eligibility</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>C01</td>
+<td>कर्मप्रदीपिका</td>
+<td>नारायण</td>
+<td>composition date not verified; hold pending dating</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>C02</td>
+<td>गणितामृतसागरी</td>
+<td>गङ्गाधर</td>
+<td>Śaka 1342 (~1420 CE), reported in Sanskrit bibliography; colophon not inspected; provisionally pre-1500; not authority until passage verified</td>
+<td>PARTIAL</td>
+</tr>
+<tr>
+<td>C03</td>
+<td>बुद्धिविलासिनी</td>
+<td>गणेशदैवज्ञ</td>
+<td>1545 CE, colophon reported; hold 1500–1600</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>C04</td>
+<td>लीलावतीविवरण</td>
+<td>unconfirmed identity in typed witness</td>
+<td>not independently verified; hold</td>
+<td>PENDING</td>
+</tr>
+<tr>
+<td>C05</td>
+<td>क्रियाक्रमकरी</td>
+<td>शङ्कर (and continuation attribution to verify)</td>
+<td>Śaka 1482 (~1560 CE), reported joint commentary; precise layer dates not verified; 1500–1600 hold; no rule adopted</td>
+<td>PARTIAL</td>
+</tr>
+</tbody>
+</table>
+<h2 id="per-locus-gates">Per-locus gates</h2>
+<ul>
+<li><code>root_transcription</code></li>
+<li><code>independent_witness_check</code></li>
+<li><code>padaccheda</code></li>
+<li><code>padartha</code></li>
+<li><code>anvaya_or_procedure</code></li>
+<li><code>translation</code></li>
+<li><code>detailed_meaning</code></li>
+<li><code>technical_terms</code></li>
+<li><code>formula_and_conditions</code></li>
+<li><code>proof_or_reasoning</code></li>
+<li><code>original_examples</code></li>
+<li><code>diagram_if_applicable</code></li>
+<li><code>native_algorithm</code></li>
+<li><code>documented_implementation</code></li>
+<li><code>tests_and_independent_validation</code></li>
+<li><code>early_commentary</code></li>
+<li><code>direct_manuscript</code></li>
+<li><code>variants</code></li>
+<li><code>associated_prose_audit</code></li>
+<li><code>independent_sanskrit_proofread</code></li>
+</ul>
+<p>The detailed gate matrix, evidence fields and candidate mappings are in <a href="/shared/dossiers/baseline/research/lilavati/ledger.json">ledger.json</a> and <a href="/shared/dossiers/baseline/research/lilavati/verse_ledger.csv">verse_ledger.csv</a>.</p>
+<h2 id="source-registry">Source registry</h2>
+<ul>
+<li><a href="https://sa.wikisource.org/wiki/%E0%A4%B2%E0%A5%80%E0%A4%B2%E0%A4%BE%E0%A4%B5%E0%A4%A4%E0%A5%80_%E0%A5%A9" rel="noopener noreferrer" target="_blank">LIL-W3</a>: root Sanskrit electronic witness; local numbering restarts.</li>
+<li><a href="https://sanskrit.uohyd.ac.in/Corpus/Typed-Texts/typed-books/lilavti2-5-09/lilavati.html" rel="noopener noreferrer" target="_blank">LIL-UOH</a>: Sanskrit typed edition; second-half continuous numbering; later commentary excluded as authority.</li>
+<li><a href="https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm" rel="noopener noreferrer" target="_blank">LIL-INDEX</a>: Sanskrit digital transcription of Āpaṭe 1937 and Śarma 1975 for locator numbering and provisional concordance only, not modern interpretation. T. Hayashi input; GRETIL 2020-07-31; CC BY-NC-SA 4.0; no full e-text redistributed</li>
+<li><a href="https://wellcomecollection.org/works/y4bqrd3j" rel="noopener noreferrer" target="_blank">LIL-MS229-L24</a>: Directly viewed geometry leaf 24; matching diagram identified, text not fully transcribed. Wellcome Collection, CC BY 4.0, image L0031247.</li>
+</ul>
+<h2 id="update-history">Update history</h2>
+<ul>
+<li>2026-11-26: Initialized ledger; carried forward 38 existing passage groups without marking any full textual research complete. No new direct folio or eligible commentary verification.</li>
+<li>2026-11-26: Audited opening 54 reference slots; reproduced individual examples with exact arithmetic; added partial direct geometry manuscript evidence at LIL-175. No whole locus or milestone promoted to COMPLETE. Root capture gates and numerical subcase gates updated separately.</li>
+</ul>
+</article></body></html>

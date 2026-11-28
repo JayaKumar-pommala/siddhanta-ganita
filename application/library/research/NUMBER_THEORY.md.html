@@ -1,0 +1,129 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>संख्या–गुणकार अनुसन्धानम् — Number theory and factorization</title><link rel="stylesheet" href="/application/style.css"></head><body class="reader"><nav class="readerbar"><a href="/">← Research workbench</a><a href="/research/NUMBER_THEORY.md">Original Markdown</a></nav><article><h1 id="सखयगणकर-अनसनधनम-number-theory-and-factorization">संख्या–गुणकार अनुसन्धानम् — Number theory and factorization</h1>
+<h2 id="scope-and-evidence">Scope and evidence</h2>
+<p>This living dossier collects native mathematical ingredients and separately labelled derived experiments. No primality algorithm is attributed to an ancient author without explicit source evidence.</p>
+<table>
+<thead>
+<tr>
+<th>Native rule</th>
+<th>Source and current dossier</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>वर्गमूल</td>
+<td><a href="/application/library/research/ROOT_EXTRACTION.md.html">Root extraction</a> (AB 2.4 and LIL 22–23)</td>
+</tr>
+<tr>
+<td>संवर्ग–अन्तर</td>
+<td><a href="/application/library/research/ALGEBRA.md.html">Algebra</a> (AB 2.24)</td>
+</tr>
+<tr>
+<td>वर्गकर्म</td>
+<td><a href="/application/library/research/ALGEBRA.md.html#living-03-lil-060">Three square constructions</a></td>
+</tr>
+<tr>
+<td>वर्गान्तर</td>
+<td><a href="/application/library/research/PLANE_GEOMETRY.md.html#living-09-lil-138">LIL-138</a></td>
+</tr>
+<tr>
+<td>गुण–वर्ग</td>
+<td><a href="/application/library/research/SERIES.md.html#living-08-lil-130">LIL-130</a></td>
+</tr>
+<tr>
+<td>अपवर्तन, कुट्टक</td>
+<td><a href="/application/library/research/KUTTAKA.md.html">Integer equations</a></td>
+</tr>
+<tr>
+<td>चक्रवाल</td>
+<td><a href="/application/library/research/CHAKRAVALA.md.html">Cyclic equation procedures</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="derived-experiment-cycle-09">Derived experiment — Cycle 09</h2>
+<p><strong>Research extension only.</strong> This is not a primality algorithm quoted from लीलावती. Original rules are authoritative in their own scope; the modern prime remainder theorem and sieve are separate comparison/validation tools. The experiment resembles the modern strong probable-prime screen; it is not presented as an independently discovered or historically attested prime algorithm.</p>
+<h2 id="native-mathematical-ingredients">Native mathematical ingredients</h2>
+<table>
+<thead>
+<tr>
+<th>Source</th>
+<th>Procedure</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="/application/library/research/lilavati/OPENING_LOCUS_AUDIT.md.html#lil-018">LIL-018</a></td>
+<td>भागहार and अपवर्तन</td>
+</tr>
+<tr>
+<td><a href="/application/library/research/lilavati/LILAVATI_CYCLE_08.md.html#lil-130">LIL-130</a></td>
+<td>Odd decrement, even halving and reverse गुण–वर्ग operation schedule</td>
+</tr>
+<tr>
+<td><a href="/application/library/research/lilavati/LILAVATI_CYCLE_09.md.html#lil-138">LIL-138</a></td>
+<td>योगान्तराहतिः, difference of squares</td>
+</tr>
+<tr>
+<td><a href="/application/library/research/KUTTAKA.md.html">कुट्टक dossier</a></td>
+<td>Mutual division to find common divisor</td>
+</tr>
+</tbody>
+</table>
+<p>LIL-138 explicitly supplies (a+b)(a−b)=a²−b². For an odd candidate n, if a remainder x has x²−1 divisible by n but x is neither 1 nor n−1, then n divides (x−1)(x+1). Since neither factor is divisible by n, n cannot be prime. The common divisor of x−1 and n provides a proper factor (for an odd n). This proof is a mathematical reconstruction, not a claim that LIL-138 addresses primes. The screening experiment also uses the standard prime remainder theorem as a modern reference condition; it is not promoted into the native source profile.</p>
+<h2 id="worked-case-341">Worked case: 341</h2>
+<p>n−1=4×85. The remainder of 2^85 on division by 341 is 32. Its square gives remainder 1. 32²−1=31×33=3×341; mutual division yields 31 and the other factor 11. Ordinary base-2 power gives 2^340 remainder 1, despite compositeness. By contrast, 2047=23×89 survives the strong screen; exact fallback is essential.</p>
+<h2 id="full-interval-independent-validation">Full interval independent validation</h2>
+<p>Executed <a href="/validation/prime_cycle09.py">validation/prime_cycle09.py</a>, full interval 2–1,000,000. A sieve independently supplies expected labels. Every survivor is checked with exhaustive odd divisors up to its square root; even numbers have a trivial factor. Rejecting a candidate with the remainder theorem does not necessarily reveal its factors. Timing is one local measurement, not a benchmark comparison with another algorithm.</p>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th style="text-align:right">Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Integers</td>
+<td style="text-align:right">999,999</td>
+</tr>
+<tr>
+<td>Primes</td>
+<td style="text-align:right">78,498</td>
+</tr>
+<tr>
+<td>Composites</td>
+<td style="text-align:right">921,501</td>
+</tr>
+<tr>
+<td>Odd composites passing ordinary base-2 test</td>
+<td style="text-align:right">245</td>
+</tr>
+<tr>
+<td>Odd composites passing strong base-2 screen</td>
+<td style="text-align:right">46</td>
+</tr>
+<tr>
+<td>Odd composites with a factor recovered from nontrivial square root of unity</td>
+<td style="text-align:right">199</td>
+</tr>
+<tr>
+<td>Screen false composite classifications</td>
+<td style="text-align:right">0</td>
+</tr>
+<tr>
+<td>Exact screen + trial fallback mismatches</td>
+<td style="text-align:right">0</td>
+</tr>
+<tr>
+<td>Invalid factors emitted</td>
+<td style="text-align:right">0</td>
+</tr>
+<tr>
+<td>Odd composites rejected without a recovered factor</td>
+<td style="text-align:right">421,257</td>
+</tr>
+</tbody>
+</table>
+<p>The screen cannot certify every prime without the exact fallback. It is not a new exact primality formula, and no speed superiority is claimed. A separate benchmark against the existing prime research algorithms remains needed. Full output: <a href="/data/cycle09_prime_experiment.json">JSON</a>. Reproduce with <code>python -m validation.prime_cycle09</code>.</p>
+<h2 id="open-research">Open research</h2>
+<p>No performance superiority established. Exact factor search remains necessary for the reported screen. Future experiments must retain independent baselines and distinguish source-derived ingredients from modern reference conditions.</p>
+</article></body></html>

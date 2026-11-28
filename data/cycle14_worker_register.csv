@@ -1,0 +1,7 @@
+worker_id,scope,output,status,execution
+C14-W01,LIL-152–164,7 electronic layout reviews,PARTIAL,Executed sequentially in current session; not independent agents
+C14-W02,LIL-167–175,7 electronic layout reviews,PARTIAL,Executed sequentially in current session; not independent agents
+C14-W03,LIL-224–237,6 electronic layout reviews,PARTIAL,Executed sequentially in current session; not independent agents
+C14-W04,Ledger reconciliation and crosswalk,272 mapped; 41 evidence updates,COMPLETE,Executed sequentially in current session; not independent agents
+C14-W05,Arithmetic checks and regression,Exact checks and test log,COMPLETE,Executed sequentially in current session; not independent agents
+C14-W06,Paramेश्वर प.50–51,Retained unresolved on existing evidence,PARTIAL,Executed sequentially in current session; not independent agents

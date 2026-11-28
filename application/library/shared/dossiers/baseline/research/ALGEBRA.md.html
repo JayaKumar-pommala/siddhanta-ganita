@@ -1,0 +1,28 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>बीजगणित — Elementary algebra</title><link rel="stylesheet" href="/application/style.css"></head><body class="reader"><nav class="readerbar"><a href="/">← Research workbench</a><a href="/shared/dossiers/baseline/research/ALGEBRA.md">Original Markdown</a></nav><article><h1 id="बजगणत-elementary-algebra">बीजगणित — Elementary algebra</h1>
+<p><a href="/application/library/shared/dossiers/baseline/research/GENERAL_MATHEMATICS.md.html">General Sanskrit source corpus</a> · <a href="/application/library/shared/dossiers/baseline/research/MATHEMATICS_ROADMAP.md.html">Research roadmap</a></p>
+<p>Selected source-based rules; not the complete historical domain.</p>
+<h2 id="सवरग-और-अनतर-two-unknown-magnitudes">संवर्ग और अन्तर — two unknown magnitudes</h2>
+<p><a href="/application/library/shared/dossiers/baseline/research/GENERAL_MATHEMATICS.md.html#general-ab-2-24">Original Sanskrit, translation and lexical notes — AB 2.24</a></p>
+<p>The sum of two magnitudes has square equal to four times their product plus the square of their difference. Once the sum is known, the halves give the two factors. This kernel returns exact rational results only.</p>
+<p><strong>Formula:</strong> t²=4P+D²; x=(t+D)/2; y=(t−D)/2.</p>
+<p><strong>Worked example:</strong> Product 48, difference 2: t²=196, t=14, factors 8 and 6.</p>
+<p><strong>Implementation:</strong> <code>src/algebra.py: product_difference</code>.</p>
+<h2 id="तररशक-proportional-procedure">त्रैराशिक — proportional procedure</h2>
+<p><a href="/application/library/shared/dossiers/baseline/research/GENERAL_MATHEMATICS.md.html#general-ab-2-26">Original Sanskrit, translation and lexical notes — AB 2.26</a></p>
+<p>Keep the three roles distinct: प्रमाण fixes the reference quantity, फल states its corresponding result, and इच्छा is the target quantity. The procedure presumes a constant proportional relation.</p>
+<p><strong>Formula:</strong> इच्छाफल = फल × इच्छा / प्रमाण.</p>
+<p><strong>Worked example:</strong> If 5 measures cost 12, 8 measures cost 96/5.</p>
+<p><strong>Implementation:</strong> <code>src/algebra.py: rule_of_three</code>.</p>
+<h2 id="सङकरमण-sum-and-difference">सङ्क्रमण — sum and difference</h2>
+<p><a href="/application/library/shared/dossiers/baseline/research/GENERAL_MATHEMATICS.md.html#general-bss-18-36">Original Sanskrit, translation and lexical notes — BSS 18.36</a></p>
+<p>The first case determines two quantities from their sum and difference. The second first recovers the sum by factoring the difference of squares and requires a nonzero difference. The implementation directly covers the first case.</p>
+<p><strong>Formula:</strong> x=(S+D)/2; y=(S−D)/2. If D≠0, S=(x²−y²)/D.</p>
+<p><strong>Worked example:</strong> S=14,D=2 gives 8,6. With square difference 28 and D=2, the same sum is recovered.</p>
+<p><strong>Implementation:</strong> <code>src/algebra.py: sum_difference</code>.</p>
+<h2 id="एकवरणसमकरण-equal-expressions">एकवर्णसमीकरण — equal expressions</h2>
+<p><a href="/application/library/shared/dossiers/baseline/research/GENERAL_MATHEMATICS.md.html#general-bss-18-43">Original Sanskrit, translation and lexical notes — BSS 18.43</a></p>
+<p>Only the linear first clause is implemented: moving terms from equal expressions leaves a single coefficient of the unknown. The second clause concerns arranging terms for further equation solving and does not by itself establish the full quadratic procedure.</p>
+<p><strong>Formula:</strong> a x+b=c x+d ⇒ x=(d−b)/(a−c), a≠c.</p>
+<p><strong>Worked example:</strong> 3x+2=x+10 → x=4. Equal coefficients are explicitly classified.</p>
+<p><strong>Implementation:</strong> <code>src/algebra.py: linear_equal (first clause)</code>.</p>
+</article></body></html>

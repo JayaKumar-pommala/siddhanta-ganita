@@ -1,0 +1,191 @@
+{
+  "revision": 8,
+  "prior_counts": {
+    "PARTIAL": 2542,
+    "COMPLETE": 465,
+    "N/A": 15,
+    "BLOCKED": 109,
+    "PENDING": 3142
+  },
+  "counts": {
+    "PARTIAL": 2682,
+    "COMPLETE": 483,
+    "N/A": 15,
+    "BLOCKED": 109,
+    "PENDING": 2984
+  },
+  "cycle15_counts": {
+    "PARTIAL": 859,
+    "N/A": 10,
+    "PENDING": 736,
+    "COMPLETE": 127
+  },
+  "changed_records": 162,
+  "new_formula_entries_checked": 141,
+  "new_formula_checks": 2671,
+  "cumulative_formula_entries_checked": 225,
+  "cumulative_formula_checks": 3101,
+  "remaining_formula_entries": [
+    {
+      "id": "FR-019",
+      "classification": "REFERENCE_ONLY",
+      "basis": "{\"Rule\": \"Modern radian equivalent\", \"Formula\": \"21600/(2π)≈3437.74677 कला\", \"Basis\": \"Separate reference only\"}",
+      "next_action": "Separate validation-only reference"
+    },
+    {
+      "id": "FR-021",
+      "classification": "REFERENCE_ONLY",
+      "basis": "{\"Rule\": \"Bow arc length\", \"Formula\": \"L = 2Rθ\", \"Basis\": \"Separate continuous-geometry comparison\"}",
+      "next_action": "Separate validation-only reference"
+    },
+    {
+      "id": "FR-044",
+      "classification": "REFERENCE_ONLY",
+      "basis": "{\"Rule\": \"Modern exact recurrence coefficient\", \"Formula\": \"2(1−cos(π/48))\", \"Basis\": \"Validation only\"}",
+      "next_action": "Separate validation-only reference"
+    },
+    {
+      "id": "FR-058",
+      "classification": "REFERENCE_ONLY",
+      "basis": "{\"Rule\": \"Modern comparison\", \"Formula\": \"Jref(A)=3438 sin(πA/10800)\", \"Basis\": \"Validation only\"}",
+      "next_action": "Separate validation-only reference"
+    },
+    {
+      "id": "FR-059",
+      "classification": "REFERENCE_ONLY",
+      "basis": "{\"Rule\": \"Node or sampled error\", \"Formula\": \"Jnative−Jref; max absolute error\", \"Basis\": \"Validation only\"}",
+      "next_action": "Separate validation-only reference"
+    },
+    {
+      "id": "FR-089",
+      "classification": "UNRESOLVED_PROCEDURE",
+      "basis": "{\"Rule\": \"Instrument ring construction\", \"Native arithmetic or scope\": \"scale, directional offsets, star and horizon circles; construction audit required\", \"Verse\": \"[SS 13.3–15](../research/SANSKRIT_VERSES.md#ss-13-3)\"}",
+      "next_action": "Acquire sufficient textual/construction evidence before implementation"
+    },
+    {
+      "id": "FR-151",
+      "classification": "TEXTUAL_PROFILE_ONLY",
+      "basis": "{\"Locus / rule\": \"45–47 शून्यपरिकर्म\", \"Native arithmetic realization\": \"Retained-multiplier sequence described in text/commentary\", \"Callable / scope\": \"Textual profile only; no unrestricted zero-division API\"}",
+      "next_action": "Retain textual profile, no unrestricted API"
+    },
+    {
+      "id": "FR-222",
+      "classification": "UNRESOLVED_PROCEDURE",
+      "basis": "{\"Locus\": \"PCL प.50–51\", \"Original or supplementary procedure\": \"आसन्नमूल supplements\", \"Formula / scope\": \"text and variants inspected, operation unresolved\", \"Callable\": \"None (hold)\"}",
+      "next_action": "Acquire sufficient textual/construction evidence before implementation"
+    }
+  ],
+  "example_groups_completed": 18,
+  "split_example_results": 50,
+  "regression_tests": 190,
+  "documentation_checks": 45,
+  "new_callable_functions": {
+    "FR-065": "astronomy_math.ksitijya",
+    "FR-066": "astronomy_math.chara_from_ksitijya",
+    "FR-076": "astronomy_math.manda_periphery",
+    "FR-112": "chakravala.bhavana_difference"
+  },
+  "historical_gate_promotions": 0,
+  "workers": [
+    {
+      "worker": "C15-P3-W01",
+      "scope": "Derived geometry and recurrence",
+      "execution": "COMPLETE",
+      "formula_entries": 6,
+      "checks": 28,
+      "research_scope": "PARTIAL",
+      "evidence": "data/cycle15_r8_formula_checks.csv",
+      "limitation": "Working arithmetic checks only; no new manuscript collation."
+    },
+    {
+      "worker": "C15-P3-W02",
+      "scope": "Astronomical arithmetic",
+      "execution": "COMPLETE",
+      "formula_entries": 20,
+      "checks": 54,
+      "research_scope": "PARTIAL",
+      "evidence": "data/cycle15_r8_formula_checks.csv",
+      "limitation": "Working arithmetic checks only; no new manuscript collation."
+    },
+    {
+      "worker": "C15-P3-W03",
+      "scope": "Algebra, kuttaka and chakravala",
+      "execution": "COMPLETE",
+      "formula_entries": 9,
+      "checks": 1684,
+      "research_scope": "PARTIAL",
+      "evidence": "data/cycle15_r8_formula_checks.csv",
+      "limitation": "Working arithmetic checks only; no new manuscript collation."
+    },
+    {
+      "worker": "C15-P3-W04",
+      "scope": "Karani, combinatorics, prosody and circle",
+      "execution": "COMPLETE",
+      "formula_entries": 13,
+      "checks": 798,
+      "research_scope": "PARTIAL",
+      "evidence": "data/cycle15_r8_formula_checks.csv",
+      "limitation": "Working arithmetic checks only; no new manuscript collation."
+    },
+    {
+      "worker": "C15-P3-W05",
+      "scope": "Lilavati procedures and shadows",
+      "execution": "COMPLETE",
+      "formula_entries": 26,
+      "checks": 30,
+      "research_scope": "PARTIAL",
+      "evidence": "data/cycle15_r8_formula_checks.csv",
+      "limitation": "Working arithmetic checks only; no new manuscript collation."
+    },
+    {
+      "worker": "C15-P3-W06",
+      "scope": "Square construction, remainder and proportion",
+      "execution": "COMPLETE",
+      "formula_entries": 17,
+      "checks": 24,
+      "research_scope": "PARTIAL",
+      "evidence": "data/cycle15_r8_formula_checks.csv",
+      "limitation": "Working arithmetic checks only; no new manuscript collation."
+    },
+    {
+      "worker": "C15-P3-W07",
+      "scope": "Mixtures and constructed geometry",
+      "execution": "COMPLETE",
+      "formula_entries": 17,
+      "checks": 18,
+      "research_scope": "PARTIAL",
+      "evidence": "data/cycle15_r8_formula_checks.csv",
+      "limitation": "Working arithmetic checks only; no new manuscript collation."
+    },
+    {
+      "worker": "C15-P3-W08",
+      "scope": "Series, circles and solids",
+      "execution": "COMPLETE",
+      "formula_entries": 20,
+      "checks": 22,
+      "research_scope": "PARTIAL",
+      "evidence": "data/cycle15_r8_formula_checks.csv",
+      "limitation": "Working arithmetic checks only; no new manuscript collation."
+    },
+    {
+      "worker": "C15-P3-W09",
+      "scope": "Triangle and field geometry",
+      "execution": "COMPLETE",
+      "formula_entries": 13,
+      "checks": 13,
+      "research_scope": "PARTIAL",
+      "evidence": "data/cycle15_r8_formula_checks.csv",
+      "limitation": "Working arithmetic checks only; no new manuscript collation."
+    },
+    {
+      "worker": "C15-P3-W10",
+      "scope": "Example groups, regression and ledger",
+      "execution": "COMPLETE",
+      "formula_entries": 0,
+      "checks": 50,
+      "research_scope": "PARTIAL",
+      "evidence": "data/cycle15_r8_example_subcases.csv; data/cycle15_r8_test_log.txt",
+      "limitation": "Historical gate status unchanged; local sequential work packages."
+    }
+  ]
+}

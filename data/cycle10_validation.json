@@ -1,0 +1,20 @@
+{
+  "baseline_tests": 136,
+  "cycle10_tests": 11,
+  "merged_tests": 147,
+  "all_passed": true,
+  "new_local_links_checked": 59,
+  "broken_links": 0,
+  "historical_ledger_files_unchanged": [
+    "research/lilavati/ledger.json",
+    "research/lilavati/verse_ledger.csv",
+    "research/lilavati/example_ledger.csv",
+    "research/lilavati/milestone_ledger.csv"
+  ],
+  "root_loci": 13,
+  "root_linked_functions": 6,
+  "commentary_functions": 1,
+  "append_patches": 14,
+  "append_script_idempotence": "verified",
+  "p50_51_status": "source located and visually reviewed; interpretation unresolved"
+}

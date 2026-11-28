@@ -1,0 +1,9 @@
+id,classification,basis,next_action
+FR-019,REFERENCE_ONLY,"{""Rule"": ""Modern radian equivalent"", ""Formula"": ""21600/(2π)≈3437.74677 कला"", ""Basis"": ""Separate reference only""}",Separate validation-only reference
+FR-021,REFERENCE_ONLY,"{""Rule"": ""Bow arc length"", ""Formula"": ""L = 2Rθ"", ""Basis"": ""Separate continuous-geometry comparison""}",Separate validation-only reference
+FR-044,REFERENCE_ONLY,"{""Rule"": ""Modern exact recurrence coefficient"", ""Formula"": ""2(1−cos(π/48))"", ""Basis"": ""Validation only""}",Separate validation-only reference
+FR-058,REFERENCE_ONLY,"{""Rule"": ""Modern comparison"", ""Formula"": ""Jref(A)=3438 sin(πA/10800)"", ""Basis"": ""Validation only""}",Separate validation-only reference
+FR-059,REFERENCE_ONLY,"{""Rule"": ""Node or sampled error"", ""Formula"": ""Jnative−Jref; max absolute error"", ""Basis"": ""Validation only""}",Separate validation-only reference
+FR-089,UNRESOLVED_PROCEDURE,"{""Rule"": ""Instrument ring construction"", ""Native arithmetic or scope"": ""scale, directional offsets, star and horizon circles; construction audit required"", ""Verse"": ""[SS 13.3–15](../research/SANSKRIT_VERSES.md#ss-13-3)""}",Acquire sufficient textual/construction evidence before implementation
+FR-151,TEXTUAL_PROFILE_ONLY,"{""Locus / rule"": ""45–47 शून्यपरिकर्म"", ""Native arithmetic realization"": ""Retained-multiplier sequence described in text/commentary"", ""Callable / scope"": ""Textual profile only; no unrestricted zero-division API""}","Retain textual profile, no unrestricted API"
+FR-222,UNRESOLVED_PROCEDURE,"{""Locus"": ""PCL प.50–51"", ""Original or supplementary procedure"": ""आसन्नमूल supplements"", ""Formula / scope"": ""text and variants inspected, operation unresolved"", ""Callable"": ""None (hold)""}",Acquire sufficient textual/construction evidence before implementation

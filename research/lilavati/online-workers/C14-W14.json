@@ -1,0 +1,14 @@
+{
+  "worker_id": "C14-W14",
+  "scope": "Srinagar ORL",
+  "online_review": "COMPLETE",
+  "historical_status": "PARTIAL",
+  "evidence": "IGNCA catalogue p.157: root 1553 ORLS_0340; 1640-3 ORLS_0347; 1695-3 ORLS_0353; 868 ORLS_0435; 2239 ORLS_0415; 1368-13 and 1370-1 ORLS_0326; टीका 1529 ORLS_0339; विलास 1180 ORLS_0310. Shared DVD is not proof of identical manuscripts.",
+  "remaining": "PDF screenshot timeout; no folio images; commentary author/date unconfirmed.",
+  "urls": [
+    "https://ignca.gov.in/mss/JK_ORL_Srinagar_Sanskrit.pdf",
+    "https://www.indiccat.org/collections/oriental-research-library-j-k/"
+  ],
+  "execution": "Sequential local work package, not independent agent",
+  "date": "2026-11-28"
+}

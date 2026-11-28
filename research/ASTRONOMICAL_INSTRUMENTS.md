@@ -30,3 +30,7 @@ SS 13.23 describes a copper vessel with a hole beneath it placed in clean water,
 ![Water vessel timing schematic](../assets/images/water-clock.svg)
 
 [`src/astronomy_math.py`](../src/astronomy_math.py) implements `water_clock_nadi`, which returns a calibrated count-to-duration relation only. Instrument construction and physical testing remain open. The [early manuscript registry](collation/MANUSCRIPT_COLLATION.md) lists historical witnesses that may provide further geometric explanations, without invented folio transcriptions.
+
+## Cycle 15 Revision 9 — structured construction inventory
+
+`src/instrument_plan.py` records six source-linked construction stages for a caller-selected globe scale. It is not a completed physical construction or fully specified ring geometry. See [Pass 4](lilavati/CYCLE15_PASS4.md).

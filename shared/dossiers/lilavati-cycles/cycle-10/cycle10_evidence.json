@@ -1,0 +1,202 @@
+{
+  "cycle": 10,
+  "baseline": "siddhanta-ganita-v1-dossiers-through-cycle09.zip",
+  "type": "working_review_proposal",
+  "historical_gate_promotions": 0,
+  "loci": [
+    {
+      "locus": "LIL-151",
+      "status": "PARTIAL",
+      "evidence": "research/lilavati/LILAVATI_CYCLE_10.md#lil-151",
+      "source_urls": [
+        "https://sa.wikisource.org/wiki/लीलावती_2",
+        "https://sanskrit.uohyd.ac.in/Corpus/Typed-Texts/typed-books/lilavti2-5-09/lilavati.html"
+      ],
+      "working_translation": true,
+      "full_transcription": false,
+      "independent_proofreading": false,
+      "direct_manuscript": false,
+      "implementation": "equal_path_meeting"
+    },
+    {
+      "locus": "LIL-152",
+      "status": "PARTIAL",
+      "evidence": "research/lilavati/LILAVATI_CYCLE_10.md#lil-152",
+      "source_urls": [
+        "https://sa.wikisource.org/wiki/लीलावती_2",
+        "https://sanskrit.uohyd.ac.in/Corpus/Typed-Texts/typed-books/lilavti2-5-09/lilavati.html"
+      ],
+      "working_translation": true,
+      "full_transcription": false,
+      "independent_proofreading": false,
+      "direct_manuscript": false,
+      "implementation": "equal_path_meeting"
+    },
+    {
+      "locus": "LIL-153",
+      "status": "PARTIAL",
+      "evidence": "research/lilavati/LILAVATI_CYCLE_10.md#lil-153",
+      "source_urls": [
+        "https://sa.wikisource.org/wiki/लीलावती_2",
+        "https://sanskrit.uohyd.ac.in/Corpus/Typed-Texts/typed-books/lilavti2-5-09/lilavati.html"
+      ],
+      "working_translation": true,
+      "full_transcription": false,
+      "independent_proofreading": false,
+      "direct_manuscript": false,
+      "implementation": "leg_and_hypotenuse_difference"
+    },
+    {
+      "locus": "LIL-154",
+      "status": "PARTIAL",
+      "evidence": "research/lilavati/LILAVATI_CYCLE_10.md#lil-154",
+      "source_urls": [
+        "https://sa.wikisource.org/wiki/लीलावती_2",
+        "https://sanskrit.uohyd.ac.in/Corpus/Typed-Texts/typed-books/lilavti2-5-09/lilavati.html"
+      ],
+      "working_translation": true,
+      "full_transcription": false,
+      "independent_proofreading": false,
+      "direct_manuscript": false,
+      "implementation": "leg_and_hypotenuse_difference"
+    },
+    {
+      "locus": "LIL-155",
+      "status": "PARTIAL",
+      "evidence": "research/lilavati/LILAVATI_CYCLE_10.md#lil-155",
+      "source_urls": [
+        "https://sa.wikisource.org/wiki/लीलावती_2",
+        "https://sanskrit.uohyd.ac.in/Corpus/Typed-Texts/typed-books/lilavti2-5-09/lilavati.html"
+      ],
+      "working_translation": true,
+      "full_transcription": false,
+      "independent_proofreading": false,
+      "direct_manuscript": false,
+      "implementation": "leg_and_hypotenuse_difference"
+    },
+    {
+      "locus": "LIL-156",
+      "status": "PARTIAL",
+      "evidence": "research/lilavati/LILAVATI_CYCLE_10.md#lil-156",
+      "source_urls": [
+        "https://sa.wikisource.org/wiki/लीलावती_2",
+        "https://sanskrit.uohyd.ac.in/Corpus/Typed-Texts/typed-books/lilavti2-5-09/lilavati.html"
+      ],
+      "working_translation": true,
+      "full_transcription": false,
+      "independent_proofreading": false,
+      "direct_manuscript": false,
+      "implementation": "equal_journey_rise"
+    },
+    {
+      "locus": "LIL-157",
+      "status": "PARTIAL",
+      "evidence": "research/lilavati/LILAVATI_CYCLE_10.md#lil-157",
+      "source_urls": [
+        "https://sa.wikisource.org/wiki/लीलावती_2",
+        "https://sanskrit.uohyd.ac.in/Corpus/Typed-Texts/typed-books/lilavti2-5-09/lilavati.html"
+      ],
+      "working_translation": true,
+      "full_transcription": false,
+      "independent_proofreading": false,
+      "direct_manuscript": false,
+      "implementation": "equal_journey_rise"
+    },
+    {
+      "locus": "LIL-158",
+      "status": "PARTIAL",
+      "evidence": "research/lilavati/LILAVATI_CYCLE_10.md#lil-158",
+      "source_urls": [
+        "https://sa.wikisource.org/wiki/लीलावती_2",
+        "https://sanskrit.uohyd.ac.in/Corpus/Typed-Texts/typed-books/lilavti2-5-09/lilavati.html"
+      ],
+      "working_translation": true,
+      "full_transcription": false,
+      "independent_proofreading": false,
+      "direct_manuscript": false,
+      "implementation": "legs_from_hypotenuse"
+    },
+    {
+      "locus": "LIL-159",
+      "status": "PARTIAL",
+      "evidence": "research/lilavati/LILAVATI_CYCLE_10.md#lil-159",
+      "source_urls": [
+        "https://sa.wikisource.org/wiki/लीलावती_2",
+        "https://sanskrit.uohyd.ac.in/Corpus/Typed-Texts/typed-books/lilavti2-5-09/lilavati.html"
+      ],
+      "working_translation": true,
+      "full_transcription": false,
+      "independent_proofreading": false,
+      "direct_manuscript": false,
+      "implementation": "legs_from_hypotenuse"
+    },
+    {
+      "locus": "LIL-160",
+      "status": "PARTIAL",
+      "evidence": "research/lilavati/LILAVATI_CYCLE_10.md#lil-160",
+      "source_urls": [
+        "https://sa.wikisource.org/wiki/लीलावती_2",
+        "https://sanskrit.uohyd.ac.in/Corpus/Typed-Texts/typed-books/lilavti2-5-09/lilavati.html"
+      ],
+      "working_translation": true,
+      "full_transcription": false,
+      "independent_proofreading": false,
+      "direct_manuscript": false,
+      "implementation": "legs_from_hypotenuse"
+    },
+    {
+      "locus": "LIL-161",
+      "status": "PARTIAL",
+      "evidence": "research/lilavati/LILAVATI_CYCLE_10.md#lil-161",
+      "source_urls": [
+        "https://sa.wikisource.org/wiki/लीलावती_2",
+        "https://sanskrit.uohyd.ac.in/Corpus/Typed-Texts/typed-books/lilavti2-5-09/lilavati.html"
+      ],
+      "working_translation": true,
+      "full_transcription": false,
+      "independent_proofreading": false,
+      "direct_manuscript": false,
+      "implementation": "crossed_cords"
+    },
+    {
+      "locus": "LIL-162",
+      "status": "PARTIAL",
+      "evidence": "research/lilavati/LILAVATI_CYCLE_10.md#lil-162",
+      "source_urls": [
+        "https://sa.wikisource.org/wiki/लीलावती_2",
+        "https://sanskrit.uohyd.ac.in/Corpus/Typed-Texts/typed-books/lilavti2-5-09/lilavati.html"
+      ],
+      "working_translation": true,
+      "full_transcription": false,
+      "independent_proofreading": false,
+      "direct_manuscript": false,
+      "implementation": "crossed_cords"
+    },
+    {
+      "locus": "LIL-163",
+      "status": "PARTIAL",
+      "evidence": "research/lilavati/LILAVATI_CYCLE_10.md#lil-163",
+      "source_urls": [
+        "https://sa.wikisource.org/wiki/लीलावती_2",
+        "https://sanskrit.uohyd.ac.in/Corpus/Typed-Texts/typed-books/lilavti2-5-09/lilavati.html"
+      ],
+      "working_translation": true,
+      "full_transcription": false,
+      "independent_proofreading": false,
+      "direct_manuscript": false,
+      "implementation": "admissible_straight_sides"
+    }
+  ],
+  "target_subject_dossiers": [
+    "PLANE_GEOMETRY.md",
+    "MATHEMATICAL_PROOFS.md"
+  ],
+  "test_scope": "136 baseline + 15 new methods across both cycle deltas = 151 passed",
+  "remaining": [
+    "full diplomatic Sanskrit transcription",
+    "independent linguistic proofreading",
+    "early commentary collation",
+    "direct manuscript collation",
+    "Paramesvara प.50–51"
+  ]
+}

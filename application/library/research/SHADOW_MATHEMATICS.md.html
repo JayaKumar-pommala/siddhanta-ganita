@@ -1,0 +1,141 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>छायागणितम् — Shadow mathematics</title><link rel="stylesheet" href="/application/style.css"></head><body class="reader"><nav class="readerbar"><a href="/">← Research workbench</a><a href="/research/SHADOW_MATHEMATICS.md">Original Markdown</a></nav><article><h1 id="छयगणतम-shadow-mathematics">छायागणितम् — Shadow mathematics</h1>
+<p><a href="/application/library/research/RESEARCH_INDEX.md.html">Research index</a> · <a href="/application/library/research/SANSKRIT_VERSES.md.html">Complete Sanskrit anthology</a> · <a href="/application/library/docs/FORMULAS.md.html">Formula register</a></p>
+<p><strong>Evidence policy.</strong> Original Sanskrit is primary. Pre-1500 Sanskrit commentary is supplementary when actually checked; uncertain and 1500–1600 dating is held, post-1600 is reference only. All derivations below distinguish the textual prescription from derived arithmetic and engineering. Figures are newly authored explanations, not manuscript illustrations. Modern comparisons are outside the native procedure.</p>
+<p><strong>Primary loci:</strong> <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-3-8">SS 3.8</a>, <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-3-20">SS 3.20</a>, <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-3-21">SS 3.21</a>, <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-3-22">SS 3.22</a>. See each linked मूलश्लोक for the full quotation, translation, lexical notes, working अन्वय or procedural sense and source status.</p>
+<h2 id="three-sides-of-the-shadow-construction">Three sides of the shadow construction</h2>
+<p>SS 3.8 explicitly states the square-root operation for the शङ्कु, छाया and कर्ण. On a plane with the upright gnomon perpendicular to the ground, the shadow forms the second side and the ray segment forms the hypotenuse. Define g&gt;0, s≥0, H≥g in one common length unit. H=√(g²+s²); s=√(H²−g²); g=√(H²−s²). For a signed shadow the sign belongs to direction, not to the length square.</p>
+<p><img alt="Gnomon shadow and hypotenuse" src="/assets/images/shadow-latitude.svg"/></p>
+<table>
+<thead>
+<tr>
+<th style="text-align:right">शङ्कु</th>
+<th style="text-align:right">छाया</th>
+<th style="text-align:right">कर्ण</th>
+<th>Verification</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:right">12</td>
+<td style="text-align:right">9</td>
+<td style="text-align:right">15</td>
+<td>144+81=225</td>
+</tr>
+<tr>
+<td style="text-align:right">5</td>
+<td style="text-align:right">12</td>
+<td style="text-align:right">13</td>
+<td>25+144=169</td>
+</tr>
+<tr>
+<td style="text-align:right">12</td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">12</td>
+<td>shadow vanishes in the ideal construction</td>
+</tr>
+</tbody>
+</table>
+<h2 id="noon-procedure">Noon procedure</h2>
+<p>SS 3.20–22 provide the calculation of नतांश and the proportional lengths. The former includes direction and a preceding correction context. In the bounded software implementation, latitude and declination use the explicit signed convention z=φ−δ; z is the supplied departure of the Sun from the zenith at noon. Compute j=J(z), k=K(z); the two numerators are g j and g R. Divide each by k to obtain signed shadow s and hypotenuse H. With φ=1800, δ=0 and g=12, the ordinates are 1719 and 2978: s=10314/1489≈6.926797, H=20628/1489≈13.853593. These are tabular proportional outputs, not a separate square-root closure guarantee. The exact geometry identity and rounded table arithmetic must remain distinct.</p>
+<p>When the prescribed noon object is on or below the horizon, no finite illuminated noon shadow is returned. The iterative solar correction mentioned in 3.20 is not implemented by this shadow kernel. The second clause of 3.22 belongs to a following calculation and is not treated as an independent implemented formula.</p>
+<h2 id="observation-requirements">Observation requirements</h2>
+<p>An actual measurement needs a level surface, a vertical gnomon, consistent units, true noon for the procedure and a direction observation. Off-noon or tilted-shadow inversion is not inferred from this limited chapter selection. The <a href="/application/library/research/LATITUDE_CALCULATIONS.md.html">latitude chapter</a> applies the special equinoctial construction.</p>
+<p><strong>API:</strong> <a href="/src/astronomy_math.py"><code>src/astronomy_math.py</code></a> <code>shadow_triangle</code>, <code>noon_shadow</code>. Tests check a perfect square, sign behaviour, and invalid geometric inputs.</p>
+<h2 id="living-dossier-update-through-cycle-09">Living dossier update — through Cycle 09</h2>
+<p>Documentation-only consolidation of the accessible opening audit and manual cycles 01–09. <strong>Evidence status remains working review:</strong> Sanskrit quotations, translations, numerical layouts and procedural explanations are carried over from the cited reports. Where a report contains only a key phrase or procedural reading, it is not expanded into an invented complete verse. Earlier source profiles are retained above; repeated reviews below remain independent. No new textual authority, manuscript reading, or completion promotion is asserted.</p>
+<p>Use the prescribed proportional geometry and distinguish shadow difference, hypotenuse difference and lamp-to-tip separation. The variable gnomon version is derived; 576 belongs to the standard 12-aṅgula example.</p>
+<p><a href="/application/library/research/collation/LILAVATI_CYCLE_SOURCE_AUDIT.md.html">Source and variant dossier</a> · <a href="/application/library/docs/FORMULAS.md.html">Formula register</a> · <a href="/application/library/docs/IMPLEMENTATION_REGISTER.md.html">Implementation register</a> · <a href="/application/library/docs/VALIDATION.md.html">Validation</a>.</p>
+<p><strong>Relevant executable modules:</strong> <a href="/src/lilavati_procedures.py">lilavati_procedures</a> · <a href="/src/lilavati_two_shadow.py">lilavati_two_shadow</a>. The module may include other procedures; follow the individual locus conditions and implementation register.</p>
+<h3 id="consolidated-formula-rows">Consolidated formula rows</h3>
+<p>Copied from the <a href="/application/library/docs/LILAVATI_CYCLE_FORMULAS.md.html">cycle formula register</a>, retaining its source-specific conditions. The Cycle 09 table has a different third-column meaning (formula/condition rather than callable).</p>
+<p><strong>01–02 · छायाव्यवहार and fractional arithmetic</strong></p>
+<table>
+<thead>
+<tr>
+<th>Locus / rule</th>
+<th>Native arithmetic realization</th>
+<th>Callable / scope</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>232–233 छायान्तर</td>
+<td><code>S=e√(1+4h²/(d²−e²)); s1=(S−d)/2; s2=(S+d)/2; K=Sd/e; k1=(K−e)/2; k2=(K+e)/2</code></td>
+<td><code>shadow_pair</code>; d&gt;e&gt;0; nonnegative shadows, exact rational branch; h=12 in root, variable h derived</td>
+</tr>
+<tr>
+<td>234–238 छाया</td>
+<td><code>s=gb/(H−g); H=g+gb/s</code></td>
+<td><code>lamp_shadow</code>, <code>lamp_height</code>; common units, lamp higher than gnomon</td>
+</tr>
+<tr>
+<td>239–240 दीपौच्च</td>
+<td><code>d=abs(s2−s1); T_i=t s_i/d; H=g T_i/s_i; b_i=T_i−s_i</code></td>
+<td><code>two_shadow_height</code>; same ray and positive unequal shadows, t is tip separation</td>
+</tr>
+</tbody>
+</table>
+<h3 id="linked-constructions">Linked constructions</h3>
+<p><img alt="two shadow" src="/assets/images/two-shadow.svg"/></p>
+<p><img alt="lilavati lamp" src="/assets/images/lilavati-lamp.svg"/></p>
+<h3 id="sanskrit-locus-studies-examples-and-reasoning">Sanskrit locus studies, examples and reasoning</h3>
+<p><a id="living-01-lil-232"></a></p>
+<h4 id="lil-232-द-छयय-पनरनयनम-cycle-01">LIL-232 — दोः छाययोः पुनरानयनम् · Cycle 01</h4>
+<p><strong>Evidence:</strong> <a href="/application/library/shared/dossiers/lilavati-cycles/cycle-01-manual/B-manual-20261127.md.html">Cycle 01 — original report</a>; continuous locus 232. Read the report introduction for source URLs, edition concordance, composition dates and witness status.</p>
+<p>Key reading: रसाद्रीषवः (576), वर्गविश्लेष (difference of squares), कर्णान्तर (hypotenuse difference), भान्तर (shadow difference), दले (halves). रस=6, अद्रि=7, इषु=5, positional order 576. Working procedural translation: divide 576 by the difference of squares of the shadow and hypotenuse differences; add one, take the root, multiply by the hypotenuse difference; subtract and add the shadow difference, respectively, and halve to obtain the two shadows. The standard gnomon is 12 अङ्गुल; 576 = 4×12². The generalization to another gnomon is derived, not a root-text prescription. Edition report: GRETIL records a Śarma ending stambha-bhe versus stas prabhe; preserve as reported until scanned editions are compared.</p>
+<p>Let d be the positive shadow difference, e the positive hypotenuse difference, h the common gnomon, S the sum of shadows, K the sum of hypotenuses. The right-triangle relationships give K e=S d. Adding the two individual squared-hypotenuse equations yields (K²+e²-S²-d²)/2=2h². Substitute K=Sd/e, giving S=e√(1+4h²/(d²-e²)). Thus shadows are (S−d)/2 and (S+d)/2. Both must be nonnegative; require d&gt;e&gt;0. Zero differences are degenerate and not covered. For the exact rational branch a rational square root must exist. No modern comparison formula substituted.</p>
+<p><a id="living-01-lil-233"></a></p>
+<h4 id="lil-233-original-example-cycle-01">LIL-233 — original example · Cycle 01</h4>
+<p><strong>Evidence:</strong> <a href="/application/library/shared/dossiers/lilavati-cycles/cycle-01-manual/B-manual-20261127.md.html">Cycle 01 — original report</a>; continuous locus 233. Read the report introduction for source URLs, edition concordance, composition dates and witness status.</p>
+<p>The numeral expressions नन्दचन्द्र (19) and विश्व (13) give d=19 and e=13. Difference of squares =192. 576/192=3, add one =4, root=2, multiply by 13 =26; halves of 26−19 and 26+19 are 7/2 and 45/2. Their hypotenuses are 25/2 and 51/2; differences and common gnomon square check exactly. The numerical prose confirms all four quantities. The concluding praise of the solver invokes व्यक्त and अव्यक्त computation; the translation is not a claim of a named modern algebraic method. The two edition-based endings of the praise differ; preserve rather than harmonize. The later commentary also gives a distinct sum-based example; do not treat it as a root-text rule.</p>
+<p><a id="living-01-lil-234"></a></p>
+<h4 id="lil-234-cycle-01">LIL-234 · Cycle 01</h4>
+<p><strong>Evidence:</strong> <a href="/application/library/shared/dossiers/lilavati-cycles/cycle-01-manual/B-manual-20261127.md.html">Cycle 01 — original report</a>; continuous locus 234. Read the report introduction for source URLs, edition concordance, composition dates and witness status.</p>
+<p>Key terms: शङ्कु (gnomon), प्रदीपतल (lamp base), अन्तर (distance), विनरदीपशिखौच्च्य (lamp flame height less gnomon height), छाया (shadow). Multiply gnomon height g by base separation b and divide by excess height H−g: s=gb/(H−g). This follows from proportional sides of two right triangles sharing the same ray. Requires level base, vertical gnomon, lamp higher than gnomon, and shadow pointing away from lamp. All lengths must be in the same unit. Preserve the prior implementation lamp_shadow without modification.</p>
+<p><a id="living-01-lil-235"></a></p>
+<h4 id="lil-235-cycle-01">LIL-235 · Cycle 01</h4>
+<p><strong>Evidence:</strong> <a href="/application/library/shared/dossiers/lilavati-cycles/cycle-01-manual/B-manual-20261127.md.html">Cycle 01 — original report</a>; continuous locus 235. Read the report introduction for source URLs, edition concordance, composition dates and witness status.</p>
+<p>Original data: base separation 3 हस्त, flame 3½ हस्त, gnomon 12 अङ्गुल = ½ हस्त. Result s=(½×3)/(3½−½)=½ हस्त=12 अङ्गुल. The edition's numerical layout confirms the answer. The diagram should use the same scale horizontally and vertically; do not conflate lamp-to-gnomon distance with lamp-to-shadow-tip distance.</p>
+<p><a id="living-01-lil-236"></a></p>
+<h4 id="lil-236-cycle-01">LIL-236 · Cycle 01</h4>
+<p><strong>Evidence:</strong> <a href="/application/library/shared/dossiers/lilavati-cycles/cycle-01-manual/B-manual-20261127.md.html">Cycle 01 — original report</a>; continuous locus 236. Read the report introduction for source URLs, edition concordance, composition dates and witness status.</p>
+<p>Reverse procedure: multiply gnomon by separation, divide by its shadow, then add gnomon height. H=g+gb/s. GRETIL reports छायाहृते / छायोद्धृते and an ending variation; do not harmonize. Conditions s&gt;0 and g,b&gt;0. Linked LIL-237 gives s=16 अङ्गुल=2/3 हस्त, b=3 हस्त, g=½ हस्त: H=11/4 हस्त. LIL-238 returns separation 3 by reversing the rule. Existing lamp_height verified.</p>
+<p><a id="living-02-lil-239"></a></p>
+<h4 id="lil-239-two-shadow-tips-cycle-02">LIL-239 — two shadow tips · Cycle 02</h4>
+<p><strong>Evidence:</strong> <a href="/application/library/shared/dossiers/lilavati-cycles/cycle-02/B-ondemand-02.md.html">Cycle 02 — original report</a>; continuous locus 239. Read the report introduction for source URLs, edition concordance, composition dates and witness status.</p>
+<p>छायाग्र = shadow tip; अन्तर = separation; भा = shadow; प्रमाणान्तर = difference in measured lengths; भूः = ground distance in this procedure; शङ्कु = gnomon; दीपशिखौच्च्य = flame height. The text requires multiplying each shadow by tip separation and dividing by the difference of shadows, then multiplying the resulting ground distance by gnomon height and dividing by that shadow. Let positive unequal shadows s1,s2 lie on the same ray from a fixed lamp on level ground, with gnomon height g; tip separation t&gt;0. Then T_i=t<em>s_i/|s2-s1| and H=g</em>T_i/s_i. The native proportions express equal height-to-shadow ratios. T_i measures lamp base to <strong>tip</strong>, not gnomon base; gnomon base distance is T_i-s_i. Require H&gt;g and a consistent common unit. परमेश्वर p.103 explicitly distinguishes tip-to-lamp-ground distance and gives two त्रैराशिक steps. The apparatus n.558 reports A's additional explanation involving decrease/increase of shadow. Preserve the additional passage as commentary apparatus, not root text. See <a href="/shared/dossiers/lilavati-cycles/cycle-02/two-shadow.svg">diagram</a>.</p>
+<p><a id="living-02-lil-240"></a></p>
+<h4 id="lil-240-original-numerical-example-cycle-02">LIL-240 — original numerical example · Cycle 02</h4>
+<p><strong>Evidence:</strong> <a href="/application/library/shared/dossiers/lilavati-cycles/cycle-02/B-ondemand-02.md.html">Cycle 02 — original report</a>; continuous locus 240. Read the report introduction for source URLs, edition concordance, composition dates and witness status.</p>
+<p>Gnomon 12 अङ्गुल, shadows 8 and 12 अङ्गुल, moving the gnomon by 2 हस्त=48 अङ्गुल along the shadow direction. Tip separation is 48+4=52. Distances to tips 104 and 156; distances to gnomon bases 96 and 144; lamp height 156 अङ्गुल=6½ हस्त. Both root numerical layouts support the result. The independent reconstruction uses the already implemented single-shadow rule to check both configurations. In <code>check_cycle.py</code>, 1,600 positive input configurations additionally reproduce the two-shadow relation exactly. Equal shadows cannot determine the height by this rule. Code in the patch is an isolated documented function, not yet merged.</p>
+<h3 id="remaining-accessible-dossier-gaps">Remaining accessible-dossier gaps</h3>
+<p>LIL-237–238 are explicitly discussed in the <a href="#living-01-lil-236">LIL-236 Cycle 01 note</a>, including the 11/4 lamp height and recovery of separation 3. Independent standalone verse reviews are pending. Existing selected earlier passages, figure evidence, and any inaccessible scheduled findings are not erased; consult the historical ledger and crosswalk. Do not mark these complete.</p>
+<h2 id="cycle-12-consolidated-working-research">Cycle 12 — consolidated working research</h2>
+<p>Source and apparatus: <a href="/application/library/research/lilavati/LILAVATI_CYCLE_12.md.html">Cycle 12 dossier</a>. Historical gates remain open.</p>
+<p><a id="living-12-lil-237"></a></p>
+<h2 id="lil-237-परदपशङकवनतरभ">LIL-237 — प्रदीपशङ्क्वन्तरभूः</h2>
+<p><strong>मूलपाठ — working normalized reading</strong> (printed p. 245; UOH 2165–2169; indexed 1018–1020):</p>
+<blockquote>
+<p>प्रदीपशङ्क्वन्तरभूस्त्रिहस्ता छायाङ्गुलैः षोडशभिः समा चेत् ।<br/>
+दीपोच्छ्रितिः स्यात् कियती वदाशु प्रदीपशङ्क्वन्तरमुच्यतां मे ॥</p>
+</blockquote>
+<p><strong>Selected पदच्छेद / पदार्थ:</strong> प्रदीप-शङ्कु-अन्तर-भूः — ground separation; त्रिहस्ता — three hasta; छाया — shadow; षोडशभिः — sixteen; दीपोच्छ्रितिः — lamp height.</p>
+<p><strong>Selected Sanskrit terms:</strong> प्रदीप, शङ्कु, छाया, दीपोच्छ्रिति. These are lexical signposts, not a complete word-by-word gloss.</p>
+<p><strong>Independent working translation / procedural reading:</strong> Given ground separation three hasta and shadow sixteen angula, determine lamp height; then recover the ground separation. The supplied gnomon is twelve angula.</p>
+<p><strong>भावार्थ and mathematical realization:</strong> Using g=12, d=72, s=16 in angula, H=g+gd/s=66 angula=11/4 hasta. Existing lamp_height implements 236; 238 reverses it.</p>
+<p><strong>Implementation:</strong> <code>lamp_height / lamp_ground_distance</code> (see module <code>lilavati_timber_heaps.py</code> and <code>tests/test_cycle12.py</code>; <code>lamp_height</code> is an existing function).</p>
+<p><strong>Evidence status:</strong> working root-text review, numerical reasoning and test coverage where applicable. Normalized root reading supplied; independent proofreading, manuscript and eligible commentary gates not certified.</p>
+<p><a id="living-12-lil-238"></a></p>
+<h2 id="lil-238-वशङकदपचछरयसगण-भ">LIL-238 — विशङ्कुदीपोच्छ्रयसंगुणा भा</h2>
+<p><strong>मूलपाठ — working normalized reading</strong> (printed p. 245–246; UOH 2171,2184–2186; indexed 1021–1022):</p>
+<blockquote>
+<p>विशङ्कुदीपोच्छ्रयसंगुणा भा शङ्कूद्धृता दीपनरान्तरं स्यात् ॥</p>
+</blockquote>
+<p><strong>Selected पदच्छेद / पदार्थ:</strong> वि-शङ्कु-दीप-उच्छ्रय — lamp height minus gnomon height; संगुणा भा — multiply shadow; शङ्कु-उद्धृता — divide by gnomon; दीप-नर-अन्तर — ground interval.</p>
+<p><strong>Selected Sanskrit terms:</strong> विशङ्कु, दीपोच्छ्रय, भा, दीपनरान्तर. These are lexical signposts, not a complete word-by-word gloss.</p>
+<p><strong>Independent working translation / procedural reading:</strong> Multiply the shadow by the lamp height diminished by gnomon height, and divide by the gnomon height to recover separation.</p>
+<p><strong>भावार्थ and mathematical realization:</strong> d=s(H−g)/g=16(66−12)/12=72 angula=3 hasta. Straight-ray model, same units, lamp higher than gnomon.</p>
+<p><strong>Implementation:</strong> <code>lamp_ground_distance</code> (see module <code>lilavati_timber_heaps.py</code> and <code>tests/test_cycle12.py</code>; <code>lamp_height</code> is an existing function).</p>
+<p><strong>Evidence status:</strong> working root-text review, numerical reasoning and test coverage where applicable. Normalized root reading supplied; independent proofreading, manuscript and eligible commentary gates not certified.</p>
+<p><strong>Eligible supplementary commentary:</strong> परमेश्वर’s pratīkas 142–144 (p. 102) explain the straight-line proportional procedure and inverse rule; the 237 example is not separately quoted in this selected passage. <a href="/application/library/research/lilavati/LILAVATI_CYCLE_12.md.html#cycle12-paramesvara">Detailed Sanskrit evidence and apparatus</a>. No direct manuscript or exhaustive collation claimed.</p>
+</article></body></html>

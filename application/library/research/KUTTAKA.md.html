@@ -1,0 +1,252 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>कुट्टक — integer equations</title><link rel="stylesheet" href="/application/style.css"></head><body class="reader"><nav class="readerbar"><a href="/">← Research workbench</a><a href="/research/KUTTAKA.md">Original Markdown</a></nav><article><h1 id="कटटक-integer-equations">कुट्टक — integer equations</h1>
+<p>Original Sanskrit is primary. Eligible pre-1500 CE Sanskrit commentary supplements it; 1500–1600 and uncertain compositions are on hold; post-1600 reference only. Modern notation is an editorial representation of the arithmetic; modern methods are isolated to comparison and validation. All translations here are independent working renderings, not a critical edition. Textually stated, derived, and engineering decisions remain distinct. No new direct manuscript transcriptions or early commentary collation are claimed. OCR is not frozen as a verified reading. Sanskrit public-domain root passages only are reproduced, not modern commentary or translations.</p>
+<p><img alt="Technical diagram" src="/assets/images/kuttaka-ladder.svg"/></p>
+<p><a id="advanced-lil-kuttaka-63"></a></p>
+<h3 id="ललवत-kuttaka-63-common-divisor-and-feasibility">लीलावती — kuttaka 63 — Common divisor and feasibility</h3>
+<p><strong>मूलपाठः</strong> (as retrieved; witness-local numbering)</p>
+<blockquote>
+<p>भाज्यो हारः क्षेपकश्चापवर्त्त्यः केनाऽप्यादौ सम्भवे कुट्टकार्थम् ।
+येनच्छिन्नौ भाज्य हारौ न तेन क्षेपकश्चेद् दुष्टमुद्दिष्टमेव ॥६३॥</p>
+</blockquote>
+<p><strong>पदविभाग / पदार्थ (selected):</strong> भाज्य — dividend; हार — divisor; क्षेपक — added quantity; अपवर्त्य — reduce by a common divisor; दुष्ट — unsatisfiable specification.</p>
+<p><strong>अनुवादः — working translation:</strong> For कुट्टक, reduce the dividend, divisor and offset by a common factor if possible. If the offset is not divisible by the factor dividing the dividend and divisor, the proposed problem is defective.</p>
+<p><strong>भावार्थः / प्रक्रियार्थः:</strong> A shared divisor of both coefficients necessarily divides their difference or sum of multiples. This is a feasibility test before constructing a multiplier. Rejection is mathematical, not a failure of search.</p>
+<p><strong>गणितसूत्रम् / derived notation:</strong> a x + c = b y; if g divides both a,b but not c, no integer pair exists.</p>
+<p><strong>उदाहरणम्:</strong> 6x+5=9y is impossible because 3 does not divide 5.</p>
+<p><strong>Implementation:</strong> src/kuttaka.py: kuttaka</p>
+<p><strong>Source and evidence:</strong> <a href="https://sa.wikisource.org/wiki/%E0%A4%B2%E0%A5%80%E0%A4%B2%E0%A4%BE%E0%A4%B5%E0%A4%A4%E0%A5%80_%E0%A5%A9" rel="noopener noreferrer" target="_blank">Sanskrit witness</a>; Electronic root reading; selected lexical notes are editorial, not critical. No new eligible commentary or direct handwritten folio verified.</p>
+<p><a id="advanced-lil-kuttaka-64"></a></p>
+<h3 id="ललवत-kuttaka-64-mutual-division">लीलावती — kuttaka 64 — Mutual division</h3>
+<p><strong>मूलपाठः</strong> (as retrieved; witness-local numbering)</p>
+<blockquote>
+<p>परस्परं भाजितयोर्ययोर्यः शेषस्तयोः स्यादपवर्त्तनं सः ।
+तेनापवर्त्तेन विभाजितौ यौ तौ भाज्यहारौ दृढसंज्ञितौ स्तः ॥६४॥</p>
+</blockquote>
+<p><strong>पदविभाग / पदार्थ (selected):</strong> परस्परम् — mutually; शेष — remainder; अपवर्तन — common divisor; दृढ — reduced quantities.</p>
+<p><strong>अनुवादः — working translation:</strong> The remainder reached through mutual division of the two is their common divisor. Divided by it, dividend and divisor receive the designation दृढ.</p>
+<p><strong>भावार्थः / प्रक्रियार्थः:</strong> Repeat division using the previous divisor and remainder until the final nonzero remainder. The reduced pair has no shared factor other than unity. The text is read together with the following instruction.</p>
+<p><strong>गणितसूत्रम् / derived notation:</strong> (a,b) → (b, a mod b); A=a/g, B=b/g.</p>
+<p><strong>उदाहरणम्:</strong> 221,195 → 195,26 → 26,13 → 13,0; reduce to 17,15.</p>
+<p><strong>Implementation:</strong> src/kuttaka.py: mutual_divisor</p>
+<p><strong>Source and evidence:</strong> <a href="https://sa.wikisource.org/wiki/%E0%A4%B2%E0%A5%80%E0%A4%B2%E0%A4%BE%E0%A4%B5%E0%A4%A4%E0%A5%80_%E0%A5%A9" rel="noopener noreferrer" target="_blank">Sanskrit witness</a>; Electronic root reading; selected lexical notes are editorial, not critical. No new eligible commentary or direct handwritten folio verified.</p>
+<p><a id="advanced-lil-kuttaka-65"></a></p>
+<h3 id="ललवत-kuttaka-65-quotient-ladder">लीलावती — kuttaka 65 — Quotient ladder</h3>
+<p><strong>मूलपाठः</strong> (as retrieved; witness-local numbering)</p>
+<blockquote>
+<p>मिथौ भजेत्तौ दृढ भाज्य हारौ यावद् विभाज्ये भवतीह रूपम् ।
+फलान्यधोऽधस्तदधो निवेश्यः क्षेपस्तथान्ते खमुपान्तिमेन ॥६५॥</p>
+</blockquote>
+<p><strong>पदविभाग / पदार्थ (selected):</strong> मिथः — mutually; रूपम् — one; फलानि — quotients; अधोऽधः — one below another; खम् — zero.</p>
+<p><strong>अनुवादः — working translation:</strong> Mutually divide the reduced dividend and divisor until unity is reached. Write the quotients one below another; beneath them set the offset, and finally zero, with the penultimate [entry used in the next operation].</p>
+<p><strong>भावार्थः / प्रक्रियार्थः:</strong> The quotient stack is a finite representation of the division history. Stop before the final division by unity in the implementation; verse 66 describes how to rebuild the quantities.</p>
+<p><strong>गणितसूत्रम् / derived notation:</strong> For A=17,B=15,C=5, stack is [1,7,5,0].</p>
+<p><strong>उदाहरणम्:</strong> 17=1×15+2; 15=7×2+1.</p>
+<p><strong>Implementation:</strong> src/kuttaka.py: kuttaka</p>
+<p><strong>Source and evidence:</strong> <a href="https://sa.wikisource.org/wiki/%E0%A4%B2%E0%A5%80%E0%A4%B2%E0%A4%BE%E0%A4%B5%E0%A4%A4%E0%A5%80_%E0%A5%A9" rel="noopener noreferrer" target="_blank">Sanskrit witness</a>; Electronic root reading; selected lexical notes are editorial, not critical. No new eligible commentary or direct handwritten folio verified.</p>
+<p><a id="advanced-lil-kuttaka-66"></a></p>
+<h3 id="ललवत-kuttaka-66-rebuild-the-pair">लीलावती — kuttaka 66 — Rebuild the pair</h3>
+<p><strong>मूलपाठः</strong> (as retrieved; witness-local numbering)</p>
+<blockquote>
+<p>स्वोर्द्धे हतेऽन्त्येन युते तदन्त्यं त्यजेन्मुहुः स्यादिति राशियुग्मम् ।
+ऊर्ध्वो विभाज्येन दृढेन तष्टः फलं गुणः स्यादधरो हरेण ॥६६॥</p>
+</blockquote>
+<p><strong>पदविभाग / पदार्थ (selected):</strong> ऊर्ध्व — above; अन्त्य — last; राशियुग्म — pair of quantities; तष्ट — reduced remainder; गुण — multiplier.</p>
+<p><strong>अनुवादः — working translation:</strong> Multiply the upper entry by its relevant neighbor and add the last; discard the last, repeatedly, until a pair remains. Reduce the upper by the reduced dividend and the lower by the divisor to obtain quotient and multiplier.</p>
+<p><strong>भावार्थः / प्रक्रियार्थः:</strong> The ascending operation uses the same quotients in reverse order. The stack representation stores (upper,lower) and does not silently swap their mathematical roles.</p>
+<p><strong>गणितसूत्रम् / derived notation:</strong> (u,v) ← (q u+v,u).</p>
+<p><strong>उदाहरणम्:</strong> (5,0) → (35,5) → (40,35); reduce to quotient 6, multiplier 5.</p>
+<p><strong>Implementation:</strong> src/kuttaka.py: kuttaka</p>
+<p><strong>Source and evidence:</strong> <a href="https://sa.wikisource.org/wiki/%E0%A4%B2%E0%A5%80%E0%A4%B2%E0%A4%BE%E0%A4%B5%E0%A4%A4%E0%A5%80_%E0%A5%A9" rel="noopener noreferrer" target="_blank">Sanskrit witness</a>; Electronic root reading; selected lexical notes are editorial, not critical. No new eligible commentary or direct handwritten folio verified.</p>
+<p><a id="advanced-lil-kuttaka-67"></a></p>
+<h3 id="ललवत-kuttaka-67-parity-reversal">लीलावती — kuttaka 67 — Parity reversal</h3>
+<p><strong>मूलपाठः</strong> (as retrieved; witness-local numbering)</p>
+<blockquote>
+<p>एवं तदैवात्र यदा समास्ताः स्युर्लब्धयश्चेद् विषमास्तदानीम् ।
+यथागतौ लब्धिगुणौ विशोध्यौ स्वतक्षणाच्छेषमितौ तु तौ स्तः ॥६७॥</p>
+</blockquote>
+<p><strong>पदविभाग / पदार्थ (selected):</strong> सम — even; विषम — odd; लब्धि — quotient; गुण — multiplier; विशोध्य — subtract.</p>
+<p><strong>अनुवादः — working translation:</strong> This holds directly when the number of quotients is even; if odd, subtract the obtained quotient and multiplier from their respective reducing quantities to obtain the required remainders.</p>
+<p><strong>भावार्थः / प्रक्रियार्थः:</strong> Parity controls the sign of the reconstructed offset. Software normalization uses the equivalent least nonnegative remainder and recomputes the exact quotient. It also supports signed offsets.</p>
+<p><strong>गणितसूत्रम् / derived notation:</strong> x ≡ v (even) or −v (odd) modulo B.</p>
+<p><strong>उदाहरणम्:</strong> 7x+1=3y: ladder [2], raw multiplier 1, reversed multiplier 2, quotient 5.</p>
+<p><strong>Implementation:</strong> src/kuttaka.py: kuttaka</p>
+<p><strong>Source and evidence:</strong> <a href="https://sa.wikisource.org/wiki/%E0%A4%B2%E0%A5%80%E0%A4%B2%E0%A4%BE%E0%A4%B5%E0%A4%A4%E0%A5%80_%E0%A5%A9" rel="noopener noreferrer" target="_blank">Sanskrit witness</a>; Electronic root reading; selected lexical notes are editorial, not critical. No new eligible commentary or direct handwritten folio verified.</p>
+<h2 id="उपपतत-and-solution-family">उपपत्ति and solution family</h2>
+<p>The quotient recurrence reverses each mutual-division equation. Once the common divisor g divides the offset, a reduced pair A,B has no shared divisor. The returned pair satisfies A x+C=B y. All pairs are (x+tB,y+tA), for integer t. Normalizing x to 0…B−1 yields the least nonnegative multiplier. For 221x+65=195y the full family is (5+15t,6+17t).</p>
+<h2 id="living-dossier-update-through-cycle-09">Living dossier update — through Cycle 09</h2>
+<p>Documentation-only consolidation of the accessible opening audit and manual cycles 01–09. <strong>Evidence status remains working review:</strong> Sanskrit quotations, translations, numerical layouts and procedural explanations are carried over from the cited reports. Where a report contains only a key phrase or procedural reading, it is not expanded into an invented complete verse. Earlier source profiles are retained above; repeated reviews below remain independent. No new textual authority, manuscript reading, or completion promotion is asserted.</p>
+<p>Mutual division, signed offsets, quotient/parity, cancellations and स्थिरकुट्टक form separate profiles. Combined remainder candidates require rechecking both original conditions; this safeguard is derived rather than quoted.</p>
+<p><a href="/application/library/research/collation/LILAVATI_CYCLE_SOURCE_AUDIT.md.html">Source and variant dossier</a> · <a href="/application/library/docs/FORMULAS.md.html">Formula register</a> · <a href="/application/library/docs/IMPLEMENTATION_REGISTER.md.html">Implementation register</a> · <a href="/application/library/docs/VALIDATION.md.html">Validation</a>.</p>
+<p><strong>Relevant executable modules:</strong> <a href="/src/kuttaka.py">kuttaka</a> · <a href="/src/lilavati_kuttaka_variants.py">lilavati_kuttaka_variants</a> · <a href="/src/lilavati_root_and_remainder.py">lilavati_root_and_remainder</a>. The module may include other procedures; follow the individual locus conditions and implementation register.</p>
+<h3 id="consolidated-formula-rows">Consolidated formula rows</h3>
+<p>Copied from the <a href="/application/library/docs/LILAVATI_CYCLE_FORMULAS.md.html">cycle formula register</a>, retaining its source-specific conditions. The Cycle 09 table has a different third-column meaning (formula/condition rather than callable).</p>
+<p><strong>03 · वर्गकर्म and स्थिरकुट्टक</strong></p>
+<table>
+<thead>
+<tr>
+<th>Locus</th>
+<th>Formula / operation</th>
+<th>Callable / domain</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>248–249 अपवर्तन</td>
+<td>For reduced <code>Ax+C=By</code>, divide A,C by d, B,C/d by e; solve <code>(A/d)x'+C/(de)=(B/e)y'</code>; restore <code>x=e x', y=d y'</code>, normalize together</td>
+<td><code>pair_cancel</code>; common divisibility and selected cancellation profiles</td>
+</tr>
+<tr>
+<td>250</td>
+<td><code>Ax−C=By</code> via <code>(B−x,A−y)</code> from positive offset solution</td>
+<td><code>complement_subtraction</code>; C≥0</td>
+</tr>
+<tr>
+<td>252–255</td>
+<td><code>C=sign(C)(qB+r)</code>; solve signed r, restore quotient by <code>sign(C)q</code></td>
+<td><code>offset_reduction</code></td>
+</tr>
+<tr>
+<td>257</td>
+<td>Unit-offset solution scaled by absolute reduced offset, then joint period reduction</td>
+<td><code>fixed_unit</code></td>
+</tr>
+<tr>
+<td>256</td>
+<td><code>(x,y)→(x+t B,y+t A)</code> with A,B reduced by common divisor</td>
+<td><code>shift_family</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>04 · मूलगुणक, unit subdivisions and combined remainders</strong></p>
+<table>
+<thead>
+<tr>
+<th>Locus</th>
+<th>Arithmetic</th>
+<th>Callable / scope</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>258</td>
+<td>Solve <code>factor*x−r=denominator*q</code> for each prescribed stage; carry x to next stage</td>
+<td><code>remainder_unfold</code>; editorial generic reconstruction, periods retained</td>
+</tr>
+<tr>
+<td>259–260</td>
+<td><code>(a+b)x−(r+s)=m y</code>; test both <code>ax mod m=r</code> and <code>bx mod m=s</code></td>
+<td><code>merged_remainder_candidates</code>; filtering is derived safeguard; summed equation alone may be insufficient</td>
+</tr>
+</tbody>
+</table>
+<h3 id="linked-constructions">Linked constructions</h3>
+<p><img alt="kuttaka ladder" src="/assets/images/kuttaka-ladder.svg"/></p>
+<p><img alt="kuttaka cancellation" src="/assets/images/kuttaka-cancellation.svg"/></p>
+<p><img alt="combined remainders" src="/assets/images/combined-remainders.svg"/></p>
+<h3 id="sanskrit-locus-studies-examples-and-reasoning">Sanskrit locus studies, examples and reasoning</h3>
+<p><a id="living-02-lil-242"></a></p>
+<h4 id="lil-242-admissibility-of-कटटक-cycle-02">LIL-242 — admissibility of कुट्टक · Cycle 02</h4>
+<p><strong>Evidence:</strong> <a href="/application/library/shared/dossiers/lilavati-cycles/cycle-02/B-ondemand-02.md.html">Cycle 02 — original report</a>; continuous locus 242. Read the report introduction for source URLs, edition concordance, composition dates and witness status.</p>
+<p>भाज्य = initial dividend a, हार = divisor b, क्षेपक = signed additive quantity c, अपवर्तन = common cancellation, दुष्ट = inadmissible problem. If a common divisor of a and b does not divide c, no integer solution exists. For a<em>x+c=b</em>y, subtraction gives c=b<em>y-a</em>x and every common divisor must divide c. The printed commentary p.104 introduces this as finding the multiplier yielding division without remainder. No generalized modern solver used.</p>
+<p><a id="living-02-lil-243"></a></p>
+<h4 id="lil-243-mutual-division-cycle-02">LIL-243 — mutual division · Cycle 02</h4>
+<p><strong>Evidence:</strong> <a href="/application/library/shared/dossiers/lilavati-cycles/cycle-02/B-ondemand-02.md.html">Cycle 02 — original report</a>; continuous locus 243. Read the report introduction for source URLs, edition concordance, composition dates and witness status.</p>
+<p>दृढ = reduced, परस्परभाजन = repeated mutual division, शेष = remainder. Common divisibility is preserved by replacing a pair (u,v) with (v,u-qv), since each common divisor divides their difference and the original u is recovered by addition. The last nonzero remainder supplies the common divisor. Divide all quantities by it, if permitted; reduced dividend and divisor are coprime. Existing <code>src/kuttaka.py::mutual_divisor</code> supplies the native computation.</p>
+<p><a id="living-02-lil-244"></a></p>
+<h4 id="lil-244246-quotient-ladder-and-parity-cycle-02">LIL-244–246 — quotient ladder and parity · Cycle 02</h4>
+<p><strong>Evidence:</strong> <a href="/application/library/shared/dossiers/lilavati-cycles/cycle-02/B-ondemand-02.md.html">Cycle 02 — original report</a>; continuous locus 244–246. Read the report introduction for source URLs, edition concordance, composition dates and witness status.</p>
+<p>फलानि अधः अधः = place quotients in descending order, क्षेप then zero below them; उपान्तिम = penultimate entry; तष्ट = remainder/reduction. Ascend by multiplying the upper entry by the bottom-adjacent entry, adding the last entry, and dropping the latter, repeatedly. Reduction uses the respective reduced quantities; odd quotient-count requires complementary residues. The existing API tracks the quotients and ascent independently. The proof of the parity operation uses each step's remainder equation: exchanging two successive entries reverses the sign of the residual relation; the accumulated reversal is odd/even with the number of quotient steps. The normalized multiplier is verified against the original divisibility equation; all integer solutions are obtained by adding reduced b and a to multiplier and quotient respectively. No new claims of textual proof or linguistic proofreading.</p>
+<p><a id="living-02-lil-247"></a></p>
+<h4 id="lil-247-original-quotient-ladder-cycle-02">LIL-247 — original quotient ladder · Cycle 02</h4>
+<p><strong>Evidence:</strong> <a href="/application/library/shared/dossiers/lilavati-cycles/cycle-02/B-ondemand-02.md.html">Cycle 02 — original report</a>; continuous locus 247. Read the report introduction for source URLs, edition concordance, composition dates and witness status.</p>
+<p>221,195,65 divide by 13 → 17,15,5. Quotients 1,7, then bottom entries 5,0. Ascent gives (40,35); reduction yields quotient 6 and multiplier 5. Verify 221×5+65=195×6=1170. General family x=5+15t, y=6+17t. The existing module already implements this rule; test rather than duplicate it. A new API implementation is unnecessary. <code>check_cycle.py</code> exhaustively validates a bounded grid including inadmissible examples, using explicit enumeration as independent check.</p>
+<p><a id="living-03-lil-248"></a></p>
+<h4 id="lil-248-pairwise-अपवरतन-cycle-03">LIL-248 — pairwise अपवर्तन · Cycle 03</h4>
+<p><strong>Evidence:</strong> <a href="/application/library/shared/dossiers/lilavati-cycles/cycle-03/B-ondemand-03.md.html">Cycle 03 — original report</a>; continuous locus 248. Read the report introduction for source URLs, edition concordance, composition dates and witness status.</p>
+<p><strong>Terms:</strong> युति — additive offset; भाज्य — dividend; भाजक — divisor; समपवर्तित — cancelled by a common factor. <strong>Translation:</strong> the multiplier obtained by the कुट्टक rule remains the multiplier when the additive offset and dividend are cancelled together; when the offset and divisor are cancelled, the resulting multiplier must be multiplied by the cancellation factor. <strong>Procedure and proof:</strong> after all-common cancellation, gcd(A,B)=1. If d divides A and C, solve (A/d)x+C/d=B y′; restore y=d y′. If e divides B and C, solve A x′+C/e=(B/e)y; restore x=e x′. These preserve the equation exactly; coprime reduced coefficients ensure the corresponding divisibility of the recovered variable. The two cancellations may be applied in sequence with explicit restoration. Commentary p.106 explains the separate reductions and the need to restore the multiplier or quotient correctly. Greatest common divisor is an implementation choice; valid smaller cancellation factors are not forbidden. <code>pair_cancel</code>.</p>
+<p><a id="living-03-lil-249"></a></p>
+<h4 id="lil-249-one-problem-four-procedures-cycle-03">LIL-249 — one problem, four procedures · Cycle 03</h4>
+<p><strong>Evidence:</strong> <a href="/application/library/shared/dossiers/lilavati-cycles/cycle-03/B-ondemand-03.md.html">Cycle 03 — original report</a>; continuous locus 249. Read the report introduction for source URLs, edition concordance, composition dates and witness status.</p>
+<p><strong>Translation:</strong> find the multiplier of 100 so that, after adding or removing 90, division by 63 leaves no remainder. The additive case is solved directly or by three reduced layouts. Original numerical prose gives:</p>
+<table>
+<thead>
+<tr>
+<th>Route</th>
+<th>Reduced a,b,c</th>
+<th>Reduced x,y</th>
+<th>Restored x,y</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Direct</td>
+<td>100,63,90</td>
+<td>18,30</td>
+<td>18,30</td>
+</tr>
+<tr>
+<td>Dividend and offset ÷10</td>
+<td>10,63,9</td>
+<td>18,3</td>
+<td>18,30</td>
+</tr>
+<tr>
+<td>Divisor and offset ÷9</td>
+<td>100,7,10</td>
+<td>2,30</td>
+<td>18,30</td>
+</tr>
+<tr>
+<td>Both in sequence</td>
+<td>10,7,1</td>
+<td>2,3</td>
+<td>18,30</td>
+</tr>
+</tbody>
+</table>
+<p>All satisfy 100×18+90=63×30=1890. See <a href="/shared/dossiers/lilavati-cycles/cycle-03/assets/kuttaka-cancellation.svg">the restoration diagram</a>. The subtractive case follows in 250. The UoH electronic layout contains an inconsistent क्षेप annotation at the end of p.258 (10 in a preliminary line versus 90 in the full numerical layout); preserve the source discrepancy as an annotation candidate, not a root variant. The index and actual stated problem support 90.</p>
+<p><a id="living-03-lil-250"></a></p>
+<h4 id="lil-250-change-addition-to-subtraction-cycle-03">LIL-250 — change addition to subtraction · Cycle 03</h4>
+<p><strong>Evidence:</strong> <a href="/application/library/shared/dossiers/lilavati-cycles/cycle-03/B-ondemand-03.md.html">Cycle 03 — original report</a>; continuous locus 250. Read the report introduction for source URLs, edition concordance, composition dates and witness status.</p>
+<p><strong>Key terms:</strong> योगज — obtained for addition; वियोगज — obtained for subtraction; तक्षण — respective modulus/period. <strong>Translation:</strong> subtract the addition-derived multiplier and quotient from their respective periods to obtain the subtraction-derived pair. From Ax+C=By, A(B−x)−C=B(A−y). For example (18,30)→(45,70) for 100x−90=63y. The periods are B and A after common cancellation. If x=0, the complementary representative B is valid but can be shifted to 0 by the same period adjustment on both variables. Commentary p.106–107 explicitly explains complementing both, not just the multiplier. <code>complement_subtraction</code>.</p>
+<p><a id="living-03-lil-251"></a></p>
+<h4 id="lil-251-second-additionsubtraction-example-cycle-03">LIL-251 — second addition/subtraction example · Cycle 03</h4>
+<p><strong>Evidence:</strong> <a href="/application/library/shared/dossiers/lilavati-cycles/cycle-03/B-ondemand-03.md.html">Cycle 03 — original report</a>; continuous locus 251. Read the report introduction for source URLs, edition concordance, composition dates and witness status.</p>
+<p><strong>Translation:</strong> find separately the multiplier of sixty so that adding or removing sixteen gives a quantity exactly divisible by thirteen. Addition: x=11,y=52. Subtraction: x=2,y=8. Check 660+16=676=13×52 and 120−16=104=13×8. The quoted numerical prose contains an intermediate parity-dependent pair; the final results are not interchanged. Both verified.</p>
+<p><a id="living-03-lil-252"></a></p>
+<h4 id="lil-252-coupled-reduction-and-offset-division-cycle-03">LIL-252 — coupled reduction and offset division · Cycle 03</h4>
+<p><strong>Evidence:</strong> <a href="/application/library/shared/dossiers/lilavati-cycles/cycle-03/B-ondemand-03.md.html">Cycle 03 — original report</a>; continuous locus 252. Read the report introduction for source URLs, edition concordance, composition dates and witness status.</p>
+<p><strong>Terms:</strong> गुणलब्ध्योः — of multiplier and quotient; समं — equal; हरतष्ट — reduced by divisor; धनक्षेप — positive offset; शुद्धि — subtractive quantity. <strong>Translation:</strong> use the same reduction count in the two quantities; when the positive offset has been reduced by the divisor, obtain multiplier and quotient as before, adding the quotient from offset division to the resulting quotient; in subtraction remove that amount. Commentary p.107 (local 150) explains explicitly that the same multiple of each respective period must be subtracted. This prevents a common implementation error: from (23,46) in the equation 5x+23=3y, subtract seven copies of (3,5) to obtain (2,11). Independent residues (2,1) would violate the equation. With |C|=qB+r, first solve Ax±r=B y′, then y=y′±q. <code>offset_reduction</code> and shared <code>_normalize</code>.</p>
+<p><a id="living-03-lil-253"></a></p>
+<h4 id="lil-253-original-large-offset-example-cycle-03">LIL-253 — original large-offset example · Cycle 03</h4>
+<p><strong>Evidence:</strong> <a href="/application/library/shared/dossiers/lilavati-cycles/cycle-03/B-ondemand-03.md.html">Cycle 03 — original report</a>; continuous locus 253. Read the report introduction for source URLs, edition concordance, composition dates and witness status.</p>
+<p><strong>Translation:</strong> determine the multiplier of five for which adding or subtracting twenty-three leaves no remainder on division by three. 23=7×3+2. Solve plus two: (2,4); restore y=4+7=11. Solve minus two: (1,1); restore y=1−7=−6. Thus the signed pair for subtraction is (1,−6), with positive solution (7,4) obtained by adding two periods (3,5). The root numerical prose explicitly includes the negative quotient and subsequent positive adjustment. This is not a contradictory arithmetic result. Check 5×2+23=33; 5×7−23=12.</p>
+<p><a id="living-03-lil-254"></a></p>
+<h4 id="lil-254-zero-or-divisible-offset-cycle-03">LIL-254 — zero or divisible offset · Cycle 03</h4>
+<p><strong>Evidence:</strong> <a href="/application/library/shared/dossiers/lilavati-cycles/cycle-03/B-ondemand-03.md.html">Cycle 03 — original report</a>; continuous locus 254. Read the report introduction for source URLs, edition concordance, composition dates and witness status.</p>
+<p><strong>Terms:</strong> क्षेपाभाव — absence of offset; हरोद्धृत — divided by divisor; शून्य — zero. <strong>Translation:</strong> if the offset is absent or exactly divisible by the divisor, take zero as the multiplier and the offset divided by the divisor as the quotient. Verify x=0, y=c/b. This is a zero multiplier in a divisible integer equation, not a division by zero. Commentary p.107 local 151 confirms the distinction.</p>
+<p><a id="living-03-lil-255"></a></p>
+<h4 id="lil-255-original-zero-offset-examples-cycle-03">LIL-255 — original zero-offset examples · Cycle 03</h4>
+<p><strong>Evidence:</strong> <a href="/application/library/shared/dossiers/lilavati-cycles/cycle-03/B-ondemand-03.md.html">Cycle 03 — original report</a>; continuous locus 255. Read the report introduction for source URLs, edition concordance, composition dates and witness status.</p>
+<p><strong>Translation:</strong> find a multiplier of five such that adding zero, or sixty-five, yields a quantity divisible by thirteen. With c=0: (0,0),(13,5),(26,10). With c=65: (0,5),(13,10),(26,15). Source explicitly accepts zero and also gives positive alternatives. No need to force a positive multiplier in the normalization function.</p>
+<p><a id="living-03-lil-256"></a></p>
+<h4 id="lil-256-many-solution-pairs-cycle-03">LIL-256 — many solution pairs · Cycle 03</h4>
+<p><strong>Evidence:</strong> <a href="/application/library/shared/dossiers/lilavati-cycles/cycle-03/B-ondemand-03.md.html">Cycle 03 — original report</a>; continuous locus 256. Read the report introduction for source URLs, edition concordance, composition dates and witness status.</p>
+<p><strong>Terms:</strong> इष्टाहत — multiplied by a chosen quantity; स्वस्वहर — each respective divisor/period. <strong>Translation:</strong> add the desired multiple of the respective periods to multiplier and quotient to obtain many such pairs. For a reduced equation, (x+B t,y+A t) is a solution for integer t; direct substitution verifies the property. The formula is editorial notation for the source rule. Existing <code>KuttakaResult</code> exposes both periods; new <code>shift_family</code> supplies a separate explicit operation. Commentary p.107 local 153 names the procedure.</p>
+<p><a id="living-03-lil-257"></a></p>
+<h4 id="lil-257-सथरकटटक-cycle-03">LIL-257 — स्थिरकुट्टक · Cycle 03</h4>
+<p><strong>Evidence:</strong> <a href="/application/library/shared/dossiers/lilavati-cycles/cycle-03/B-ondemand-03.md.html">Cycle 03 — original report</a>; continuous locus 257. Read the report introduction for source URLs, edition concordance, composition dates and witness status.</p>
+<p><strong>Terms:</strong> रूपक्षेप — unit addition; रूपविशुद्धि — unit subtraction; अभीप्सित — desired; स्वहारतष्ट — reduction by own respective periods. <strong>Translation:</strong> obtain multiplier and quotient for a unit addition or unit subtraction; multiply both by the desired offset magnitude, and reduce by their respective periods. Commentary p.107 local 154 and p.108 explicitly treats this as reusing the unit procedure, with proportional scaling. The matched subtraction counts must remain equal, as established in 252. For 17x+1=15y the pair (7,8) gives for offset +5 the scaled pair (35,40) and reduced pair (5,6). For 17x−1=15y the pair (8,9), scaling by five gives (40,45), reduced to (10,11). The same base ladder is used; no modular inverse library replaces it. New <code>fixed_unit</code> function. The subsequent astronomical application at 258 is left for later contextual study rather than making it the project priority.</p>
+<p><a id="living-04-lil-258"></a></p>
+<h4 id="lil-258-वकलवशष-and-the-remainder-ladder-cycle-04">LIL-258 — विकलावशेष and the remainder ladder · Cycle 04</h4>
+<p><strong>Evidence:</strong> <a href="/application/library/shared/dossiers/lilavati-cycles/cycle-04/B-ondemand-04.md.html">Cycle 04 — original report</a>; continuous locus 258. Read the report introduction for source URLs, edition concordance, composition dates and witness status.</p>
+<p>The text applies कुट्टक to reverse successive subdivisions: use the remainder as शुद्धि (subtracting offset), 60 as भाज्य, terrestrial days as हार; the quotient gives the unit at the current level and multiplier supplies the remainder for the next. Repeat with 60, 30, 12, then the supplied revolution parameter. It also describes related intercalary and lost-day applications. The mathematical core is the repeated equation f<em>x−r=M</em>q, without requiring a new planetary model. If f and M share a divisor, multiple residue representatives or no solution may occur; branch and range selection require additional evidence. New <code>remainder_unfold</code> is explicitly only a least-residue mathematical demonstration preserving periods, not a full inverse of historical astronomy. Commentary p.108 explains this chain and points to other examples rather than presenting them here. No dates or planetary constants introduced.</p>
+<p><a id="living-04-lil-259"></a></p>
+<h4 id="lil-259-सशलषटकटटक-cycle-04">LIL-259 — संशलिष्टकुट्टक · Cycle 04</h4>
+<p><strong>Evidence:</strong> <a href="/application/library/shared/dossiers/lilavati-cycles/cycle-04/B-ondemand-04.md.html">Cycle 04 — original report</a>; continuous locus 259. Read the report introduction for source URLs, edition concordance, composition dates and witness status.</p>
+<p><strong>Terms:</strong> एक हर — same divisor; गुणैक्य — sum of multipliers; अग्रैक्य — sum of remainders. Where two multipliers differ but divisor is common, use their sum as dividend and sum of remainders as offset (with subtraction sign for remainder equations). Given a<em>x≡r and b</em>x≡s modulo M, the derived combined equation is (a+b)x≡r+s. Summation follows directly from the Sanskrit instruction, but converse need not hold. The native combined solution is kept, then independently checked against the two original conditions. The filter is editorial validation, not asserted to be an extra Sanskrit rule. Commentary pp.108–109 discusses same divisor and same unknown; different divisors are referred to a different method, not introduced here. See <a href="/shared/dossiers/lilavati-cycles/cycle-04/assets/combined-remainders.svg">candidate filter diagram</a>.</p>
+<p><a id="living-04-lil-260"></a></p>
+<h4 id="lil-260-original-example-cycle-04">LIL-260 — original example · Cycle 04</h4>
+<p><strong>Evidence:</strong> <a href="/application/library/shared/dossiers/lilavati-cycles/cycle-04/B-ondemand-04.md.html">Cycle 04 — original report</a>; continuous locus 260. Read the report introduction for source URLs, edition concordance, composition dates and witness status.</p>
+<p>Multipliers 5 and 10, divisor 63, remainders 7 and 14. Summed equation 15x−21=63y gives x=14, period 21. In one original modulus cycle candidates 14,35,56 have pairs of remainders (7,14),(49,35),(28,56). Only 14 satisfies both. Therefore all positive solutions x=14+63t with t≥0, and 14 is the text's example result. Distinction: the sum of raw remainders may exceed divisor; the exact summed offset is used, without silently changing the original values. Test <code>merged_remainder_candidates</code> exhaustively against direct enumeration for small positive integers.</p>
+</article></body></html>

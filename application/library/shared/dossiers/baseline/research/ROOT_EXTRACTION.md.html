@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>वर्गमूल एवं घनमूल — Root extraction</title><link rel="stylesheet" href="/application/style.css"></head><body class="reader"><nav class="readerbar"><a href="/">← Research workbench</a><a href="/shared/dossiers/baseline/research/ROOT_EXTRACTION.md">Original Markdown</a></nav><article><h1 id="वरगमल-एव-घनमल-root-extraction">वर्गमूल एवं घनमूल — Root extraction</h1>
+<p><a href="/application/library/shared/dossiers/baseline/research/GENERAL_MATHEMATICS.md.html">General Sanskrit source corpus</a> · <a href="/application/library/shared/dossiers/baseline/research/MATHEMATICS_ROADMAP.md.html">Research roadmap</a></p>
+<p>Selected source-based rules; not the complete historical domain.</p>
+<h2 id="वरगमल-square-root">वर्गमूल — square root</h2>
+<p><a href="/application/library/shared/dossiers/baseline/research/GENERAL_MATHEMATICS.md.html#general-ab-2-4">Original Sanskrit, translation and lexical notes — AB 2.4</a></p>
+<p>The division and subtraction clauses describe a place-wise extraction, not a numerical approximation chosen by a modern library. If the accumulated root is extended by a digit, the next square consists of the previous scaled square, a doubled cross-product and the square of the digit. The trial digit must fit the available remainder.</p>
+<p><strong>Formula:</strong> For base b=10r and new digit d, subtract 2bd+d² from the brought-down remainder.</p>
+<p><strong>Worked example:</strong> 15625 → groups 1|56|25; digits 1,2,5. Remainders 0,12,0. Final 125.</p>
+<p><strong>Implementation:</strong> <code>src/roots.py: square_root</code>.</p>
+<h2 id="घनमल-cube-root">घनमूल — cube root</h2>
+<p><a href="/application/library/shared/dossiers/baseline/research/GENERAL_MATHEMATICS.md.html#general-ab-2-5">Original Sanskrit, translation and lexical notes — AB 2.5</a></p>
+<p>The three subtractions correspond to extending a cube by one decimal digit. Grouping places in threes implements the place structure. The source describes the terms; maximal digit search and the explicit leftover are the software realization.</p>
+<p><strong>Formula:</strong> With b=10r, subtract 3b²d+3bd²+d³.</p>
+<p><strong>Worked example:</strong> 1953125 → 1|953|125; digits 1,2,5; remainders 0,225,0; cube 125³=1953125.</p>
+<p><strong>Implementation:</strong> <code>src/roots.py: cube_root</code>.</p>
+<p><img alt="Technical construction" src="/shared/dossiers/baseline/assets/images/root-extraction.svg"/></p>
+</article></body></html>

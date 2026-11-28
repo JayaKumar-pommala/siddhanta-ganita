@@ -1,0 +1,284 @@
+{
+  "batch_id": "ONDEMAND-09-S",
+  "worker": "S",
+  "mode": "proposal_only",
+  "visible_baseline_ledger_sha256": "6930b0237aeb1523887b0ffdd9beb89dda1796c0166cfa4556758042ff91b0a8",
+  "candidate_gate_reviews": [
+    {
+      "locus_id": "LIL-002",
+      "gate_names": [
+        "early_commentary",
+        "variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-09.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "continuous locus 2; PCL pages 30–31,77–80 as relevant",
+      "note": "Working review only; original ledger unchanged; no independent linguistic proofreading or direct folio claim."
+    },
+    {
+      "locus_id": "LIL-003",
+      "gate_names": [
+        "early_commentary",
+        "variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-09.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "continuous locus 3; PCL pages 30–31,77–80 as relevant",
+      "note": "Working review only; original ledger unchanged; no independent linguistic proofreading or direct folio claim."
+    },
+    {
+      "locus_id": "LIL-004",
+      "gate_names": [
+        "early_commentary",
+        "variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-09.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "continuous locus 4; PCL pages 30–31,77–80 as relevant",
+      "note": "Working review only; original ledger unchanged; no independent linguistic proofreading or direct folio claim."
+    },
+    {
+      "locus_id": "LIL-005",
+      "gate_names": [
+        "early_commentary",
+        "variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-09.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "continuous locus 5; PCL pages 30–31,77–80 as relevant",
+      "note": "Working review only; original ledger unchanged; no independent linguistic proofreading or direct folio claim."
+    },
+    {
+      "locus_id": "LIL-006",
+      "gate_names": [
+        "early_commentary",
+        "variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-09.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "continuous locus 6; PCL pages 30–31,77–80 as relevant",
+      "note": "Working review only; original ledger unchanged; no independent linguistic proofreading or direct folio claim."
+    },
+    {
+      "locus_id": "LIL-007",
+      "gate_names": [
+        "early_commentary",
+        "variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-09.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "continuous locus 7; PCL pages 30–31,77–80 as relevant",
+      "note": "Working review only; original ledger unchanged; no independent linguistic proofreading or direct folio claim."
+    },
+    {
+      "locus_id": "LIL-008",
+      "gate_names": [
+        "early_commentary",
+        "variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-09.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "continuous locus 8; PCL pages 30–31,77–80 as relevant",
+      "note": "Working review only; original ledger unchanged; no independent linguistic proofreading or direct folio claim."
+    },
+    {
+      "locus_id": "LIL-012",
+      "gate_names": [
+        "early_commentary",
+        "variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-09.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "continuous locus 12; PCL pages 30–31,77–80 as relevant",
+      "note": "Working review only; original ledger unchanged; no independent linguistic proofreading or direct folio claim."
+    },
+    {
+      "locus_id": "LIL-013",
+      "gate_names": [
+        "early_commentary",
+        "variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-09.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "continuous locus 13; PCL pages 30–31,77–80 as relevant",
+      "note": "Working review only; original ledger unchanged; no independent linguistic proofreading or direct folio claim."
+    },
+    {
+      "locus_id": "LIL-137",
+      "gate_names": [
+        "early_commentary",
+        "variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-09.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "continuous locus 137; PCL pages 30–31,77–80 as relevant",
+      "note": "Working review only; original ledger unchanged; no independent linguistic proofreading or direct folio claim."
+    },
+    {
+      "locus_id": "LIL-138",
+      "gate_names": [
+        "early_commentary",
+        "variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-09.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "continuous locus 138; PCL pages 30–31,77–80 as relevant",
+      "note": "Working review only; original ledger unchanged; no independent linguistic proofreading or direct folio claim."
+    },
+    {
+      "locus_id": "LIL-139",
+      "gate_names": [
+        "early_commentary",
+        "variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-09.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "continuous locus 139; PCL pages 30–31,77–80 as relevant",
+      "note": "Working review only; original ledger unchanged; no independent linguistic proofreading or direct folio claim."
+    },
+    {
+      "locus_id": "LIL-140",
+      "gate_names": [
+        "early_commentary",
+        "variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-09.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "continuous locus 140; PCL pages 30–31,77–80 as relevant",
+      "note": "Working review only; original ledger unchanged; no independent linguistic proofreading or direct folio claim."
+    },
+    {
+      "locus_id": "LIL-141",
+      "gate_names": [
+        "early_commentary",
+        "variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-09.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "continuous locus 141; PCL pages 30–31,77–80 as relevant",
+      "note": "Working review only; original ledger unchanged; no independent linguistic proofreading or direct folio claim."
+    },
+    {
+      "locus_id": "LIL-142",
+      "gate_names": [
+        "early_commentary",
+        "variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-09.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "continuous locus 142; PCL pages 30–31,77–80 as relevant",
+      "note": "Working review only; original ledger unchanged; no independent linguistic proofreading or direct folio claim."
+    },
+    {
+      "locus_id": "LIL-143",
+      "gate_names": [
+        "early_commentary",
+        "variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-09.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "continuous locus 143; PCL pages 30–31,77–80 as relevant",
+      "note": "Working review only; original ledger unchanged; no independent linguistic proofreading or direct folio claim."
+    },
+    {
+      "locus_id": "LIL-144",
+      "gate_names": [
+        "early_commentary",
+        "variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-09.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "continuous locus 144; PCL pages 30–31,77–80 as relevant",
+      "note": "Working review only; original ledger unchanged; no independent linguistic proofreading or direct folio claim."
+    },
+    {
+      "locus_id": "LIL-145",
+      "gate_names": [
+        "early_commentary",
+        "variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-09.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "continuous locus 145; PCL pages 30–31,77–80 as relevant",
+      "note": "Working review only; original ledger unchanged; no independent linguistic proofreading or direct folio claim."
+    },
+    {
+      "locus_id": "LIL-146",
+      "gate_names": [
+        "early_commentary",
+        "variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-09.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "continuous locus 146; PCL pages 30–31,77–80 as relevant",
+      "note": "Working review only; original ledger unchanged; no independent linguistic proofreading or direct folio claim."
+    },
+    {
+      "locus_id": "LIL-147",
+      "gate_names": [
+        "early_commentary",
+        "variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-09.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "continuous locus 147; PCL pages 30–31,77–80 as relevant",
+      "note": "Working review only; original ledger unchanged; no independent linguistic proofreading or direct folio claim."
+    },
+    {
+      "locus_id": "LIL-148",
+      "gate_names": [
+        "early_commentary",
+        "variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-09.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "continuous locus 148; PCL pages 30–31,77–80 as relevant",
+      "note": "Working review only; original ledger unchanged; no independent linguistic proofreading or direct folio claim."
+    },
+    {
+      "locus_id": "LIL-149",
+      "gate_names": [
+        "early_commentary",
+        "variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-09.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "continuous locus 149; PCL pages 30–31,77–80 as relevant",
+      "note": "Working review only; original ledger unchanged; no independent linguistic proofreading or direct folio claim."
+    },
+    {
+      "locus_id": "LIL-150",
+      "gate_names": [
+        "early_commentary",
+        "variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-09.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "continuous locus 150; PCL pages 30–31,77–80 as relevant",
+      "note": "Working review only; original ledger unchanged; no independent linguistic proofreading or direct folio claim."
+    }
+  ]
+}

@@ -55,3 +55,13 @@ def kala_to_degrees(kala: Number) -> Fraction:
 def normalize_kala(kala: Number) -> Fraction:
     """Return the unique cyclic representative in [0, 21600)."""
     return rational(kala) % TURN
+
+
+def vikala_to_kala(vikala: Number) -> Fraction:
+    """SS 1.28: sixty विकला per कला; preserve signed unwrapped measure."""
+    return rational(vikala)/VIKALA_PER_KALA
+
+
+def kala_to_vikala(kala: Number) -> Fraction:
+    """SS 1.28: inverse subdivision conversion."""
+    return rational(kala)*VIKALA_PER_KALA

@@ -1,0 +1,27 @@
+{
+  "ledger": 6273,
+  "counts": {
+    "PARTIAL": 3177,
+    "COMPLETE": 727,
+    "N/A": 15,
+    "BLOCKED": 109,
+    "PENDING": 2245
+  },
+  "loci": 272,
+  "formulas": 233,
+  "examples": 136,
+  "example_complete": 132,
+  "documents": 180,
+  "calculators": 48,
+  "callables": 220,
+  "files": 690,
+  "original_files_preserved_byte_for_byte": 687,
+  "regression_tests": 204,
+  "documentation_checks": 45,
+  "calculator_examples_passed": 48,
+  "http_smoke_test": "PASS",
+  "javascript_syntax_check": "PASS",
+  "visual_browser_test": "BLOCKED: environment Chromium policy prevents localhost navigation",
+  "example_records_with_linked_check_rows": 52,
+  "release_scope": "Application layer; no historical ledger changes."
+}

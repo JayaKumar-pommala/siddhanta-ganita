@@ -1,0 +1,130 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Expanded native astronomical API</title><link rel="stylesheet" href="/application/style.css"></head><body class="reader"><nav class="readerbar"><a href="/">← Research workbench</a><a href="/shared/dossiers/baseline/docs/ASTRONOMICAL_API.md">Original Markdown</a></nav><article><h1 id="expanded-native-astronomical-api">Expanded native astronomical API</h1>
+<p>The <a href="/application/library/shared/dossiers/baseline/research/SANSKRIT_VERSES.md.html">consolidated 102-locus anthology</a> contains individually translated Sanskrit verses, and the <a href="/application/library/shared/dossiers/baseline/research/ASTRONOMICAL_MATHEMATICS.md.html">Sanskrit source supplement</a> gives the original root-text excerpts, English translations, conceptual meaning, formulas and limitations. The functions below implement only the listed subproblems. Import from <code>src.astronomy_math</code>, retaining the existing <code>src</code> package. All angular inputs are कला unless otherwise stated. All time inputs and outputs are labelled प्राण, नाडी or days. Scaled ordinates use त्रिज्या=3438 and are not angles. Fractions are exact for rational arithmetic; irrational square roots are evaluated at 40-digit Decimal precision, then may be converted to a rational representation of that finite approximation. Float and bool inputs are rejected by the existing <code>rational</code> boundary. No modern trigonometric functions or external astronomy libraries are used.</p>
+<table>
+<thead>
+<tr>
+<th>API</th>
+<th>Arguments</th>
+<th>Output and limits</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>shadow_triangle(g,s)</code></td>
+<td>Positive gnomon, nonnegative shadow, same units</td>
+<td>Hypotenuse, exact fraction or Decimal</td>
+</tr>
+<tr>
+<td><code>equinox_latitude(g,s)</code></td>
+<td>Positive gnomon, signed equinoctial noon shadow</td>
+<td>Tuple (signed अक्ष in कला, अक्षज्या, लम्बज्या)</td>
+</tr>
+<tr>
+<td><code>noon_shadow(phi,delta,g=12)</code></td>
+<td>Signed latitude/declination and gnomon; actual parameter name <code>gnomon</code></td>
+<td>(signed shadow, hypotenuse); rejects nonilluminated noon</td>
+</tr>
+<tr>
+<td><code>day_circle(delta)</code></td>
+<td>Signed declination within quadrant</td>
+<td>Radius in scaled units</td>
+</tr>
+<tr>
+<td><code>day_night(phi,delta,ahoratra=21600)</code></td>
+<td>Signed latitude and declination, explicit cycle duration in प्राण</td>
+<td><code>DayNight(day,night,state)</code>; fixed-cycle default; polar boundary convention</td>
+</tr>
+<tr>
+<td><code>rising_periods(c)</code></td>
+<td>Three signed चर increments in प्राण</td>
+<td>12 positive local durations; cycle 21600</td>
+</tr>
+<tr>
+<td><code>local_rising_periods(phi)</code></td>
+<td>Signed latitude in कला</td>
+<td>Native composed चर increments and local rising periods; non-rising rejected</td>
+</tr>
+<tr>
+<td><code>rising_advance(start,t,p)</code></td>
+<td>Reference longitude, elapsed signed प्राण, 12 validated durations</td>
+<td>Normalized longitude in कला; no civil clock</td>
+</tr>
+<tr>
+<td><code>visibility_threshold(body,branch=None)</code></td>
+<td>Named body and, when required, its textual branch</td>
+<td>Threshold in कला-equivalent प्राण, not a raw elongation</td>
+</tr>
+<tr>
+<td><code>visibility_by_kalamsa(body,t,branch=None)</code></td>
+<td>Supplied lagna interval in प्राण</td>
+<td>Above/below/boundary; not physical visibility</td>
+</tr>
+<tr>
+<td><code>eclipse_geometry(a,b,x,v)</code></td>
+<td>Obscured/obscurer diameters, offset in कला, positive relative daily motion in कला/day</td>
+<td><code>EclipseGeometry(state,grasp,outer_half_nadi,inner_half_nadi)</code>; fixed geometry only; optional inner time</td>
+</tr>
+<tr>
+<td><code>solar_nati(X,v)</code></td>
+<td>Nonnegative दृक्क्षेप ≤3438, positive mean relative daily motion</td>
+<td>Three alternative magnitude values, कला; no sign or averaging</td>
+</tr>
+<tr>
+<td><code>mean_position(body,d,origin=0)</code></td>
+<td>Named received-text profile, elapsed days, explicitly declared origin</td>
+<td>Cyclic mean position, कला; no epoch conversion</td>
+</tr>
+<tr>
+<td><code>manda_magnitude(anomaly,e,o)</code></td>
+<td>Anomaly in कला; even and odd peripheries in भाग</td>
+<td>Nonnegative correction magnitude in कला; no sign/sequence</td>
+</tr>
+<tr>
+<td><code>water_clock_nadi(n)</code></td>
+<td>Nonnegative count of calibrated sinkings</td>
+<td>Duration in नाडी; not a hydraulic model</td>
+</tr>
+<tr>
+<td><code>projection_circles(a,b,scale=1)</code></td>
+<td>Positive diameters and drawing scale</td>
+<td>Three radii in drawing units (49, combined half-diameter, obscured half-diameter)</td>
+</tr>
+<tr>
+<td><code>three_point_circle(points)</code></td>
+<td>Three distinct non-collinear planar points</td>
+<td>Center x,y and radius squared; exact rational solution</td>
+</tr>
+</tbody>
+</table>
+<h2 id="worked-calls">Worked calls</h2>
+<pre><code class="language-python">from src.astronomy_math import (
+    shadow_triangle, equinox_latitude, day_night, local_rising_periods,
+    rising_advance, eclipse_geometry, solar_nati, mean_position,
+    visibility_by_kalamsa, water_clock_nadi, projection_circles,
+    three_point_circle,
+)
+
+assert shadow_triangle(12, 9) == 15
+latitude, axa_jya, lamba_jya = equinox_latitude(12, 9)
+lengths = day_night(1800, 1440)
+assert lengths.day + lengths.night == 21600
+periods = local_rising_periods(1800)
+assert sum(periods) == 21600
+assert rising_advance(0, periods[0], periods) == 1800
+contact = eclipse_geometry(30, 50, 0, 720)
+assert contact.grasp == 30
+assert contact.state == 'total'
+assert solar_nati(3438, 720)[2] == 49
+assert mean_position('sun', 0, 500) == 500
+assert visibility_by_kalamsa('jupiter', 660) == 'boundary'
+assert water_clock_nadi(60) == 60
+assert projection_circles(30, 50) == (49, 40, 15)
+assert three_point_circle([(0,1),(1,0),(0,-1)]) == (0,0,1)
+</code></pre>
+<p>The accepted body identifiers for <code>mean_position</code> are <code>sun</code>, <code>moon</code>, <code>mars</code>, <code>mercury_mean</code>, <code>mercury_sighra</code>, <code>jupiter</code>, <code>venus_mean</code>, <code>venus_sighra</code>, <code>saturn</code>, <code>moon_apogee</code>, and <code>moon_node</code>. The accepted visibility branches are Venus <code>larger</code>/<code>smaller</code>, Mercury <code>retrograde</code>/<code>swift</code>; Jupiter, Mars and Saturn do not require a branch. Unknown body keys for <code>mean_position</code> raise KeyError. Invalid geometry or domain arguments raise ValueError. The test suite is internal mathematical verification, not observational certification.</p>
+<h2 id="acceptance-and-remaining-work">Acceptance and remaining work</h2>
+<p>See the <a href="/shared/dossiers/baseline/data/milestone_status.csv">milestone ledger</a>. Do not integrate these bounded routines as a complete calendar, eclipse or planetary engine. The missing epoch, correction sequence and local-contact procedures remain explicit. Manuscript and early-commentary collation are independent historical acceptance gates.</p>
+<p>The contextual verse additions (cycle month counts, moving-body अहोरात्र, scope anchors and ring construction) do not add APIs or close any full-domain milestone. The <a href="/shared/dossiers/baseline/data/verse_inventory.csv">corpus inventory</a> distinguishes electronic source coverage from manuscript evidence.</p>
+<h2 id="further-source-specific-explanations">Further source-specific explanations</h2>
+<p><a href="/application/library/shared/dossiers/baseline/research/RESEARCH_INDEX.md.html">Research index</a> · <a href="/application/library/shared/dossiers/baseline/research/NATIVE_ALGORITHMS.md.html">Algorithm register</a> · <a href="/application/library/shared/dossiers/baseline/research/NUMERICAL_EXAMPLES.md.html">Worked examples</a>. In <code>projection_circles(a,b,scale)</code>, radius 49 is fixed in अङ्गुल; scale converts only the two diameter-based radii. For inputs (30,50,2), the result is (49,80,30).</p>
+</article></body></html>

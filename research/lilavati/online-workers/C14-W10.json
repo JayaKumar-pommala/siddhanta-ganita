@@ -1,0 +1,14 @@
+{
+  "worker_id": "C14-W10",
+  "scope": "Kerala 5783",
+  "online_review": "COMPLETE",
+  "historical_status": "PARTIAL",
+  "evidence": "IGNCA pp.153–154: roll 484, Sanskrit Malayalam script. Duplicate 5783 entries not separate. Hayashi 2002 p.195 n.10 image inspected for inventory: R338,R5160,R5231(b), Adyar 40 C 20, Kerala T295,5783,10614B,18255,19963,22117. Bibliographic acquisition evidence only; Adyar identifier reconciliation pending.",
+  "remaining": "IGNCA screenshot timeout; no actual PCL प.५०–५१ folio; हत/युत unresolved; 5783 not newly discovered in scholarly literature.",
+  "urls": [
+    "https://ignca.gov.in/mss/Kerala_Oriental_R_I_n_MSS_Library_Trivendrum.pdf",
+    "https://www.sciamvs.org/files/SCIAMVS_03_193-230_Hayashi.pdf"
+  ],
+  "execution": "Sequential local work package, not independent agent",
+  "date": "2026-11-28"
+}

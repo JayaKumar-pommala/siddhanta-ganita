@@ -89,3 +89,23 @@ In the listed numeral verses, अश्विन=2, वसु=8, अग्नि
 ## Language and witness limits
 
 The prose arrangements and compound divisions in the anthology are original working editorial study aids. They are not verbatim commentaries, and they do not silently replace source spelling. For encoded numeral verses a numerical expansion replaces an artificial prose rearrangement. For clauses that span adjacent verses the notes indicate the continuation. Consult the [historical collation status](collation/MANUSCRIPT_COLLATION.md) before using an uncertain reading as a textual authority.
+
+## Additional contextual terms — Cycles 01–09
+
+| Term | Context-specific meaning | Dossier |
+|---|---|---|
+| खहर | Quantity with zero divisor, special textual context | [ZERO_OPERATIONS](ZERO_OPERATIONS.md) |
+| इष्टकर्म | Chosen trial and proportional restoration | [ALGEBRA](ALGEBRA.md) |
+| गच्छ | Term count | [SERIES](SERIES.md) |
+| चय | Increment | [SERIES](SERIES.md) |
+| सङ्कलितैक्य | Accumulation of cumulative sums | [SERIES](SERIES.md) |
+| समफल | Equal fruit / accrual | [MIXTURE_MATHEMATICS](MIXTURE_MATHEMATICS.md) |
+| वर्ण | Gold grade in the stated numerical model | [MIXTURE_MATHEMATICS](MIXTURE_MATHEMATICS.md) |
+| स्थिरकुट्टक | Reusable unit-offset calculation | [KUTTAKA](KUTTAKA.md) |
+| संशलिष्टकुट्टक | Combined remainder calculation | [KUTTAKA](KUTTAKA.md) |
+| समस्तजीवा | Full chord | [CIRCULAR_GEOMETRY](CIRCULAR_GEOMETRY.md) |
+| स्थूलधनुः | Approximate arc | [CIRCULAR_GEOMETRY](CIRCULAR_GEOMETRY.md) |
+| आसन्नमूल | Approximate root | [ROOT_EXTRACTION](ROOT_EXTRACTION.md) |
+| सूचीखात | Pointed excavation | [SOLID_GEOMETRY](SOLID_GEOMETRY.md) |
+| स्तर | Course / layer | [SOLID_GEOMETRY](SOLID_GEOMETRY.md) |
+| समवृत्त | Equal four-pāda formal pattern class | [PROSODY_MATHEMATICS](PROSODY_MATHEMATICS.md) |

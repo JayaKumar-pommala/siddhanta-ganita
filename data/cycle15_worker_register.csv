@@ -1,0 +1,17 @@
+worker,domain,assigned_tasks,exact_assertions,recorded_cases,status,scope
+C15-W01,परिकर्म,112,4224,1,PARTIAL,Sequential local work package; no independent human or remote agent claimed
+C15-W02,"वर्ग, घन, मूल",61,40006,4,PARTIAL,Sequential local work package; no independent human or remote agent claimed
+C15-W03,भिन्न,95,630,4,PARTIAL,Sequential local work package; no independent human or remote agent claimed
+C15-W04,"शून्य, विपरीतकरण, इष्टकर्म",161,204,3,PARTIAL,Sequential local work package; no independent human or remote agent claimed
+C15-W05,त्रैराशिक,89,1003,2,PARTIAL,Sequential local work package; no independent human or remote agent claimed
+C15-W06,मिश्रक,113,688,1,PARTIAL,Sequential local work package; no independent human or remote agent claimed
+C15-W07,श्रेढी,122,689,3,PARTIAL,Sequential local work package; no independent human or remote agent claimed
+C15-W08,क्षेत्रव्यवहार,408,909,8,PARTIAL,Sequential local work package; no independent human or remote agent claimed
+C15-W09,खातव्यवहार,33,629,4,PARTIAL,Sequential local work package; no independent human or remote agent claimed
+C15-W10,"चिति, क्रकच",38,346,3,PARTIAL,Sequential local work package; no independent human or remote agent claimed
+C15-W11,राशिव्यवहार,26,364,3,PARTIAL,Sequential local work package; no independent human or remote agent claimed
+C15-W12,छायाव्यवहार,53,689,2,PARTIAL,Sequential local work package; no independent human or remote agent claimed
+C15-W13,कुट्टक,96,4337,1,PARTIAL,Sequential local work package; no independent human or remote agent claimed
+C15-W14,अङ्कपाश,65,53,8,PARTIAL,Sequential local work package; no independent human or remote agent claimed
+C15-W15,सिद्धान्त गणित,257,1732,0,PARTIAL,Sequential local work package; no independent human or remote agent claimed
+C15-W16,Consolidation,3,0,0,CROSSWALK_COMPLETE,Sequential local work package; no independent human or remote agent claimed

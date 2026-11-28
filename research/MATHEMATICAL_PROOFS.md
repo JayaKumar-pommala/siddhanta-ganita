@@ -121,3 +121,155 @@ The two equations for i=2,3 determine u,v whenever their determinant is nonzero.
 ## Proof boundaries
 
 The original texts provide mathematical instructions, identities and parameters. This register gives derivations and geometric explanations of those instructions, not a claim that all these symbolic proofs occur verbatim in the sources. The [collation register](collation/MANUSCRIPT_COLLATION.md) governs which historical readings are accepted; this document does not close any manuscript or commentary acquisition gap. Independent modern comparison remains separate in the validation directory.
+
+## Upapatti register — Cycles 01–09
+
+These are explanatory reconstructions from the archived native procedures, not claims of verbatim historical proofs. For each full derivation and conditions, follow the linked locus.
+
+### Square and difference
+
+(a−b)²+2ab=a²+b²; (a+b)(a−b)=a²−b². LIL-138 states both relations; the prime experiment is derived.
+
+[Detailed source, reasoning and example](PLANE_GEOMETRY.md#living-09-lil-138).
+
+### Common denominator and fractional division
+
+After equalizing denominators, division is division of numerators. Exchanging numerator and denominator of the divisor yields the same arithmetic; nonzero divisor required.
+
+[Detailed source, reasoning and example](FRACTIONS.md#living-01-lil-041).
+
+### Trial scaling
+
+Scaling the trial value t by v/f(t) restores v when the calculation is proportional. Nonlinear procedures are excluded by the commentary.
+
+[Detailed source, reasoning and example](ALGEBRA.md#living-03-lil-051).
+
+### Square-pair constructions
+
+For a=8t³, b=8t⁴+1, b²±a²−1=(8t⁴±4t²)². Other two constructions remain documented separately.
+
+[Detailed source, reasoning and example](ALGEBRA.md#living-03-lil-063).
+
+### Root quantity
+
+Set u=√x; after division by nonzero s, complete the square of u+c/(2s). Check admissible nonnegative roots before squaring.
+
+[Detailed source, reasoning and example](ALGEBRA.md#living-04-lil-065).
+
+### Combined remainders
+
+Adding original equations gives a necessary condition, not generally sufficient; for 5x≡7 and 10x≡14 mod 63 the combined family has step 21, valid family step 63.
+
+[Detailed source, reasoning and example](KUTTAKA.md#living-04-lil-259).
+
+### Equal fruit
+
+Choose weights inversely proportional to each accrual coefficient. Scaling their sum to the capital total makes each product of capital and coefficient equal.
+
+[Detailed source, reasoning and example](MIXTURE_MATHEMATICS.md#living-05-lil-092).
+
+### Gem exchange
+
+Each merchant finishes with (N_i−ng)p_i+gΣp_j; choosing equal residual products makes all final holdings equal.
+
+[Detailed source, reasoning and example](MIXTURE_MATHEMATICS.md#living-06-lil-101).
+
+### Gold grade
+
+Within the stated model, P=Σm_i g_i and grade=P/Σm_i. Inverse unknowns follow from preserving the same product sum; do not infer experimental metallurgy.
+
+[Detailed source, reasoning and example](MIXTURE_MATHEMATICS.md#living-06-lil-103).
+
+### Second diagonal
+
+Two triangles with a shared base and opposite-side heights give second diagonal squared (p−q)²+(h+k)² and area b(h+k)/2.
+
+[Detailed source, reasoning and example](PLANE_GEOMETRY.md#living-05-lil-180).
+
+### Inverse progression
+
+2dS+(a−d/2)²=(dn+a−d/2)². The stated positive-increment domain makes the root restore n uniquely.
+
+[Detailed source, reasoning and example](SERIES.md#living-08-lil-128).
+
+### Four-pāda counting
+
+All m⁴ formal quadruples partition into m equal, m²−m alternating unequal pairs and m⁴−m² remaining quadruples.
+
+[Detailed source, reasoning and example](PROSODY_MATHEMATICS.md#living-08-lil-133).
+
+### Inverse chord
+
+Solve the rational approximation for P=a(C−a), then take the minor-arc root C/2−√(C²/4−P). Exact reversal only for unrounded inputs in this approximation.
+
+[Detailed source, reasoning and example](CIRCULAR_GEOMETRY.md#living-07-lil-212).
+
+### Broken bamboo
+
+With S=h+c and b²=c²−h², difference c−h=b²/S. Halves of sum plus/minus difference give c,h.
+
+[Detailed source, reasoning and example](PLANE_GEOMETRY.md#living-09-lil-149).
+
+### Three-area excavation
+
+The stated rectangular-section formula uses upper, lower and summed-dimension areas; exact only for the prescribed linear variation, separate from sampled excavation.
+
+[Detailed source, reasoning and example](SOLID_GEOMETRY.md#living-08-lil-217).
+
+### Two shadows
+
+Let sums S,K and differences d,e satisfy Ke=Sd; the right-triangle equations give S=e√(1+4h²/(d²−e²)). Exact rational branch only, with d>e>0.
+
+[Detailed source, reasoning and example](SHADOW_MATHEMATICS.md#living-01-lil-232).
+
+
+## Cycle 13 integration — working mathematical evidence
+
+All 272 numbered slots now have working reviews. This is not a complete critical edition or all-example audit.
+
+## Cycles 10–12: verified accessible procedures
+
+| Loci | Native arithmetic realization | Conditions and implementation |
+|---|---|---|
+| 151–152 | x=(D−h²/D)/2 | Equal paths, D>h>0; `equal_path_meeting` |
+| 153–155 | k=(b²/d−d)/2, c=(b²/d+d)/2 | 0<d<b; `leg_and_hypotenuse_difference` |
+| 156–157 | r=hb/(b+2h) | Positive height and horizontal length; `equal_journey_rise` |
+| 158–160 | Auxiliary square 2c²−s² or 2c²−d²; halve sum/difference | Positive legs, rational auxiliary root for this API; `legs_from_hypotenuse` |
+| 161–162 | h=ab/(a+b); segments aL/(a+b), bL/(a+b) | Uprights on level ground; `crossed_cords` |
+| 163–164 | longest side < sum of other sides | Positive lengths; `admissible_straight_sides` |
+| 165–168 | p=(b²+l²−r²)/(2b), q=b−p, h²=l²−p², A=bh/2 | Signed segments; `field_triangle` |
+| 169–170 | √[s(s−a)(s−b)(s−c)] (triangle); √∏(s−side) (four sides) | Three sides exact; four sides labelled अस्फुट in general; `side_product_area` |
+| 172–174 | e²=4a²−d²; A=de/2 | Equal sides and 0<d<2a; `equal_side_diagonals` |
+| 173–175 | A=h(b+t)/2 | Parallel sides and common perpendicular; `equal_height_area` |
+| 223–226 | Mean thickness × length × cuts /576; width × thickness × cuts /576 | Inputs angula; outputs square hasta; `longitudinal_saw_area`, `transverse_saw_area` |
+| 227–231 | h=C/k, Q=(C/6)²h; wall multipliers 2,4,4/3 | Source-specific heap estimate, not general volume; `grain_heap_estimate` |
+| 237–238 | D=s(H−g)/g | Level ground and H>g>0; `lamp_ground_distance` |
+
+Sources: [Cycle 10](lilavati/LILAVATI_CYCLE_10.md), [Cycle 11](lilavati/LILAVATI_CYCLE_11.md), [Cycle 12](lilavati/LILAVATI_CYCLE_12.md). Historical evidence remains partial; the enhanced scheduled commentary output is not present in this build.
+
+## Cycle 10 — derivation register (editorial, not attributed to root author)
+
+- 151–152: equal paths imply c+x=D and c²−x²=h². Thus (c−x)D=h² and संक्रामण yields x.
+- 153–155: कर्ण−कोटि=d and कर्ण²−कोटि²=b²; sum=b²/d. Half sum/difference gives both. Lotus depth is कोटि, not total stem.
+- 156–157: (h+b−r)²=(h+r)²+b². Cancel equal squares and divide 2: hb=r(b+2h). Positive h,b give 0<r<h and a positive diagonal.
+- 158–160: योगवर्ग+अन्तरवर्ग=2(भुजावर्ग+कोटिवर्ग)=2कर्णवर्ग. The sum and difference determine the two legs by halving. PCL प.53 uses the same identity at quarter scale, separate witness layer.
+- 161–162: the common लम्ब arises from two त्रैराशिक relations b·x/L=a·(L−x)/L. Solve for base parts and substitute; L cancels. Orientation of x is from the foot of first (a) pole. The source chooses arbitrary ground distance after finding height.
+- 163: the chain of remaining sides cannot span a longer side; equality collapses the straight-sided boundary. Only the length condition is checked, not area or shape.
+
+[Root proof and examples](lilavati/LILAVATI_CYCLE_10.md) · [Eligible commentary](collation/PCL_CYCLE_10.md).
+
+
+## Cycle 12 — procedural reasoning
+
+For a linear thickness along the saw path, partition the cut into a rectangle of the lesser thickness and a triangular excess: total thickness-equivalent is the mean of the two ends. Convert each of the two lengths from अङ्गुल to हस्त by 24; the combined divisor is 576. For transverse equal cuts the rectangle is पिण्ड × विस्तृति. Unequal cut dimensions require individually summing the areas (derived extension, not an additional root rule). Neither area determines volume or wage. In 225 the agreed price also depends on material hardness; no numeric rate is given.
+
+For heaps the prescribed वेध is C/k. The root directly prescribes the square of C/6 multiplied by वेध. For wall sectors the reconstructed C is shared, then the result is divided by the matching multiplier. This derivation uses only the source operations; it assumes the specified configurations and measured curved portion (not the arc plus wall edges). At equal reconstructed circumference the three sector quantities are half, quarter and three quarters of the open result. The approximate heap height is an input model, not a universal property of real grain. The cubic result also expresses the regional मागध खारी equivalence defined at LIL-007, not a mass or a contemporary conversion.
+
+| Configuration | Measured circumference (हस्त) | Reconstructed circumference | Coarse घनहस्त | Fine घनहस्त | Awned घनहस्त |
+|---|---:|---:|---:|---:|---:|
+| Open | 60 | 60 | 600 | 6000/11 | 2000/3 |
+| Wall | 30 | 60 | 300 | 3000/11 | 1000/3 |
+| Inner corner | 15 | 60 | 150 | 1500/11 | 500/3 |
+| Outer corner | 45 | 60 | 450 | 4500/11 | 500 |
+
+For the shadow example, the two perpendicular heights correspond to the two ground lengths in the same straight-ray construction. त्रैराशिक: g:s = (H−g):d. Thus H=g+gd/s and d=s(H−g)/g. The 12 अङ्गुल शङ्कु is supplied by the numerical layout, not by an explicit number in verse 237. All quantities must use the same linear unit. 237 invokes the earlier 236 rule; 238 gives its inverse. See the [shadow reconstruction](../assets/images/cycle12-shadow.svg).

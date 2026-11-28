@@ -1,0 +1,330 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>लीलावती — Cycle 12: mathematical review and normalized root text</title><link rel="stylesheet" href="/application/style.css"></head><body class="reader"><nav class="readerbar"><a href="/">← Research workbench</a><a href="/research/lilavati/LILAVATI_CYCLE_12.md">Original Markdown</a></nav><article><h1 id="ललवत-cycle-12-mathematical-review-and-normalized-root-text">लीलावती — Cycle 12: mathematical review and normalized root text</h1>
+<p><strong>Evidence:</strong> root text as represented in the two Sanskrit electronic witnesses below. Each locus now includes a complete working normalized root reading assembled from the two electronic carriers; this is not a diplomatic transcription, critical edition, or independently proofread final पदच्छेद/अन्वय. The continuous numbering is the existing repository convention; the UOH typed witness has corrupt characters and occasional mismatched numbers. No modern translation or later commentary is treated as authority. The commentary evidence below is supplementary only. Independent linguistic verification, direct manuscript verification and complete eligible commentary collation remain open. Selected परमेश्वर passages have been visually inspected in the printed critical edition. Original Sanskrit primary; pre-1500 commentary supplementary; 1500–1600 hold; post-1600 reference only. Mathematical reasoning below is an independently derived explanation of the textual rule, not a quotation from a commentator.</p>
+<ul>
+<li><a href="https://sa.wikisource.org/wiki/%E0%A4%B2%E0%A5%80%E0%A4%B2%E0%A4%BE%E0%A4%B5%E0%A4%A4%E0%A5%80_2" rel="noopener noreferrer" target="_blank">Indexed Sanskrit text</a> — indexed lines 960–998, 1016–1022; UOH root loci 223–231, 237–238, printed pagination 230–239, 245–246.</li>
+<li><a href="https://sanskrit.uohyd.ac.in/Corpus/Typed-Texts/typed-books/lilavti2-5-09/lilavati.html" rel="noopener noreferrer" target="_blank">University of Hyderabad Sanskrit typed edition</a> — compare root verses and numerical layouts; commentary date/identity not adjudicated here.</li>
+<li>Baseline: <code>siddhanta-ganita-v1-dossiers-through-cycle09.zip</code>, exact Library artifact; all 136 existing tests passed before changes.</li>
+</ul>
+<p><img alt="Technical reconstruction" src="/assets/images/cycle12-saw-and-heaps.svg"/></p>
+<p><a id="lil-223"></a></p>
+<h2 id="lil-223-पणडयगदलम">LIL-223 — पिण्डयोगदलम्</h2>
+<p><strong>मूलपाठ — working normalized reading</strong> (printed p. 230; UOH 1895–1905; indexed 962–963):</p>
+<blockquote>
+<p>पिण्डयोगदलमग्रमूलयोर्दैर्घ्यसंगुणितमङ्गुलात्मकम् ।<br/>
+दारुदारणपथैः समाहतं षट्स्वरेषु विहृतं करात्मकम् ॥</p>
+</blockquote>
+<p><strong>Selected पदच्छेद / पदार्थ:</strong> अग्रमूलयोः पिण्डयोगदलम् — अग्र and मूल thicknesses, their sum halved; दैर्घ्यसंगुणितम् — multiply by length; दारुदारणपथैः — by the cut-path count; षट्-स्वर-इषु — 576 (units first).</p>
+<p><strong>Selected Sanskrit terms:</strong> पिण्ड, अग्र-मूल, दैर्घ्य, दारुदारणपथ, षट्स्वरेषु. These are lexical signposts, not a complete word-by-word gloss.</p>
+<p><strong>Independent working translation / procedural reading:</strong> Take mean thickness at the ends, multiply by length and the number of sawing paths; divide by 576 to express the cut measurement in square hasta.</p>
+<p><strong>भावार्थ and mathematical realization:</strong> A=(t0+t1)Ln/(2×576); 24 angula per hasta implies 576 square angula per square hasta. Equal paths and linear thickness assumption. This is cut-face area, not timber volume.</p>
+<p><strong>Implementation:</strong> <code>longitudinal_saw_area</code> (see module <code>lilavati_timber_heaps.py</code> and <code>tests/test_cycle12.py</code>; <code>lamp_height</code> is an existing function).</p>
+<p><strong>Evidence status:</strong> normalized working root-text review; numerical reasoning and test coverage where applicable. Independent proofreading, manuscript and exhaustive commentary gates not certified.</p>
+<p><a id="lil-224"></a></p>
+<h2 id="lil-224-दरदरणपथष-चतरष">LIL-224 — दारुदारणपथेषु चतुर्षु</h2>
+<p><strong>मूलपाठ — working normalized reading</strong> (printed p. 231; UOH 1907–1925; indexed 967–969):</p>
+<blockquote>
+<p>मूले नखाङ्गुलमितोऽथ नृपाङ्गुलोऽग्रे<br/>
+पिण्डः शताङ्गुलमितं किल यस्य दैर्घ्यम् ।<br/>
+तद्दारुदारणपथेषु चतुर्षु किं स्याद्<br/>
+हस्तात्मकं वद सखे गणितं द्रुतं मे ॥</p>
+</blockquote>
+<p><strong>Selected पदच्छेद / पदार्थ:</strong> नख = 20, नृप = 16 (confirmed by numerical layout); चतुर्षु = four; दैर्घ्यम् = length.</p>
+<p><strong>Selected Sanskrit terms:</strong> मूल, अग्र, पिण्ड, चतुर्षु. These are lexical signposts, not a complete word-by-word gloss.</p>
+<p><strong>Independent working translation / procedural reading:</strong> The thicknesses at the root and tip are 20 and 16 angula, length 100, four cutting paths. Find the sawing measurement.</p>
+<p><strong>भावार्थ and mathematical realization:</strong> 18×100×4/576=25/2 square hasta.</p>
+<p><strong>Implementation:</strong> <code>longitudinal_saw_area</code> (see module <code>lilavati_timber_heaps.py</code> and <code>tests/test_cycle12.py</code>; <code>lamp_height</code> is an existing function).</p>
+<p><strong>Evidence status:</strong> normalized working root-text review; numerical reasoning and test coverage where applicable. Independent proofreading, manuscript and exhaustive commentary gates not certified.</p>
+<p><a id="lil-225"></a></p>
+<h2 id="lil-225-करमकरजनसपरतपततय">LIL-225 — कर्मकारजनसंप्रतिपत्त्या</h2>
+<p><strong>मूलपाठ — working normalized reading</strong> (printed p. 231–232; UOH 1916–1934; indexed 971–973):</p>
+<blockquote>
+<p>छिद्यते तु यदि तिर्यगुक्तवत्पिण्डविस्तृतिहतेः फलं तदा ।<br/>
+इष्टकाचितिदृषच्चितिखातकाकचव्यवहृतौ खलु मूल्यम् ।<br/>
+कर्मकारजनसंप्रतिपत्त्या तन्मृदुत्वकठिनत्ववशेन ॥</p>
+</blockquote>
+<p><strong>Selected पदच्छेद / पदार्थ:</strong> तिर्यक् — across; पिण्ड-विस्तृति-हतेः — from thickness times width; कर्मकारजनसंप्रतिपत्त्या — by agreement with workers; मृदुत्व-कठिनत्व — softness and hardness. इष्टका-चिति, दृषद्-चिति, खात, क्रकच — brickwork, stonework, excavation, sawing.</p>
+<p><strong>Selected Sanskrit terms:</strong> तिर्यक्, पिण्ड-विस्तृति-हति, मूल्यम्, मृदुत्व-कठिनत्व. These are lexical signposts, not a complete word-by-word gloss.</p>
+<p><strong>Independent working translation / procedural reading:</strong> For transverse cuts use the product of thickness and width with the stated measurement operation. Work prices are determined by agreement with workers and material softness/hardness.</p>
+<p><strong>भावार्थ and mathematical realization:</strong> Area per transverse cut w*t; total nwt/576. No fixed price or volume is inferred. The later commentary is not used as authority.</p>
+<p><strong>Implementation:</strong> <code>transverse_saw_area</code> (see module <code>lilavati_timber_heaps.py</code> and <code>tests/test_cycle12.py</code>; <code>lamp_height</code> is an existing function).</p>
+<p><strong>Evidence status:</strong> normalized working root-text review; numerical reasoning and test coverage where applicable. Independent proofreading, manuscript and exhaustive commentary gates not certified.</p>
+<p><a id="lil-226"></a></p>
+<h2 id="lil-226-छदष-तरयङ-नवस">LIL-226 — छेदेषु तिर्यङ् नवसु</h2>
+<p><strong>मूलपाठ — working normalized reading</strong> (printed p. 233; UOH 1944–1948; indexed 976–978):</p>
+<blockquote>
+<p>यद्विस्तृतिर्दन्तमिताङ्गुलानि पिण्डस्तथा षोडश यत्र काष्ठे ।<br/>
+छेदेषु तिर्यङ् नवसु प्रचक्ष्व किं स्यात्फलं तत्र करात्मकं मे ॥</p>
+</blockquote>
+<p><strong>Selected पदच्छेद / पदार्थ:</strong> दन्तमित = 32; षोडश = 16; नवसु छेदेषु = nine cuts.</p>
+<p><strong>Selected Sanskrit terms:</strong> विस्तृति, पिण्ड, छेद. These are lexical signposts, not a complete word-by-word gloss.</p>
+<p><strong>Independent working translation / procedural reading:</strong> Nine transverse cuts through timber of breadth 32 and thickness 16 angula. Find the measurement in hasta.</p>
+<p><strong>भावार्थ and mathematical realization:</strong> 32×16×9/576=8 square hasta.</p>
+<p><strong>Implementation:</strong> <code>transverse_saw_area</code> (see module <code>lilavati_timber_heaps.py</code> and <code>tests/test_cycle12.py</code>; <code>lamp_height</code> is an existing function).</p>
+<p><strong>Evidence status:</strong> normalized working root-text review; numerical reasoning and test coverage where applicable. Independent proofreading, manuscript and exhaustive commentary gates not certified.</p>
+<p><a id="lil-227"></a></p>
+<h2 id="lil-227-अनणष-दशमश">LIL-227 — अनणुषु दशमांशः</h2>
+<p><strong>मूलपाठ — working normalized reading</strong> (printed p. 233–234; UOH 1950–1951,1964–1965; indexed 981–982):</p>
+<blockquote>
+<p>अनणुषु दशमांशोऽणुष्वथैकादशांशः<br/>
+परिधिनवमभागः शूकिधान्येषु वेधः ।<br/>
+भवति परिधिषष्ठे वर्गिते वेधनिघ्ने<br/>
+घनगणितकराः स्युर्मागधास्ताश्च खार्यः ॥</p>
+</blockquote>
+<p><strong>Selected पदच्छेद / पदार्थ:</strong> अनणुषु — coarse grain; अणुषु — fine grain; शूकिधान्येषु — awned grain; वेधः — height; परिधि-षष्ठे वर्गिते — square one sixth of circumference; वेध-निघ्ने — multiply by height. घनगणितकराः — cubic hasta; मागधाः खार्यः — Magadha khari.</p>
+<p><strong>Selected Sanskrit terms:</strong> अनणु, अणु, शूकिधान्य, परिधि, वेध, षष्ठ. These are lexical signposts, not a complete word-by-word gloss.</p>
+<p><strong>Independent working translation / procedural reading:</strong> The source uses height equal to a tenth, eleventh, or ninth of the circumference for coarse, fine, or awned grain respectively. Square the sixth part of circumference and multiply by height.</p>
+<p><strong>भावार्थ and mathematical realization:</strong> With circumference C, height C/k, estimated quantity (C/6)²(C/k), k=10,11,9. The text gives cubic hasta and the stated Magadha khari equivalence in this model. No modern conversion or universal density assertion.</p>
+<p><strong>Implementation:</strong> <code>grain_heap_estimate</code> (see module <code>lilavati_timber_heaps.py</code> and <code>tests/test_cycle12.py</code>; <code>lamp_height</code> is an existing function).</p>
+<p><strong>Evidence status:</strong> normalized working root-text review; numerical reasoning and test coverage where applicable. Independent proofreading, manuscript and exhaustive commentary gates not certified.</p>
+<p><a id="lil-228"></a></p>
+<h2 id="lil-228-समभव-कल-रश">LIL-228 — समभुवि किल राशिः</h2>
+<p><strong>मूलपाठ — working normalized reading</strong> (printed p. 235–236; UOH 1974,1992–2008; indexed 985–987):</p>
+<blockquote>
+<p>समभुवि किल राशिर्यः स्थितः स्थूलधान्य-<br/>
+परिधिपरिमितिः स्याद्धस्तषष्टिर्यदीया ।<br/>
+प्रवद गणक खार्यः किंमिताः सन्ति तस्मिन्<br/>
+अथ पृथगणुधान्यैः शूकधान्यैश्च शीघ्रम् ॥</p>
+</blockquote>
+<p><strong>Selected पदच्छेद / पदार्थ:</strong> समभुवि — on level ground; हस्तषष्टि — sixty hasta; पृथक् — separately.</p>
+<p><strong>Selected Sanskrit terms:</strong> राशि, स्थूलधान्य, हस्तषष्टि, खारी. These are lexical signposts, not a complete word-by-word gloss.</p>
+<p><strong>Independent working translation / procedural reading:</strong> For a heap on level ground with circumference 60 hasta, find the three grain quantities.</p>
+<p><strong>भावार्थ and mathematical realization:</strong> Heights 6,60/11,20/3; quantities 600,6000/11=545 5/11,2000/3=666 2/3.</p>
+<p><strong>Implementation:</strong> <code>grain_heap_estimate</code> (see module <code>lilavati_timber_heaps.py</code> and <code>tests/test_cycle12.py</code>; <code>lamp_height</code> is an existing function).</p>
+<p><strong>Evidence status:</strong> normalized working root-text review; numerical reasoning and test coverage where applicable. Independent proofreading, manuscript and exhaustive commentary gates not certified.</p>
+<p><a id="lil-229"></a></p>
+<h2 id="lil-229-भततयनतरबहयकण">LIL-229 — भित्त्यन्तर्बाह्यकोण</h2>
+<p><strong>मूलपाठ — working normalized reading</strong> (printed p. 237; UOH 2015–2026; indexed 988–989):</p>
+<blockquote>
+<p>द्विवेदसत्रिभागैकनिघ्नात्तु परिधेः फलम् ।<br/>
+भित्त्यन्तर्बाह्यकोणस्थराशेः स्वगुणभाजितम् ॥</p>
+</blockquote>
+<p><strong>Selected पदच्छेद / पदार्थ:</strong> द्वि = 2, वेद = 4, सत्रिभागैक = 1+1/3; निघ्नात् परिधेः = from multiplied circumference; स्वगुणभाजितम् = divided by its own multiplier.</p>
+<p><strong>Selected Sanskrit terms:</strong> भित्ति, अन्तःकोण, बाह्यकोण, स्वगुण. These are lexical signposts, not a complete word-by-word gloss.</p>
+<p><strong>Independent working translation / procedural reading:</strong> For heaps against a wall, in an inner corner, or against an outer corner, multiply the measured circumference by the prescribed factors, use the full heap rule, then divide by the respective factor.</p>
+<p><strong>भावार्थ and mathematical realization:</strong> Factors m=2,4,4/3. For measured C use full C<em>m; quantity V(C</em>m)/m. This is the textual fixed sector arrangement, not arbitrary corner angles.</p>
+<p><strong>Implementation:</strong> <code>grain_heap_estimate</code> (see module <code>lilavati_timber_heaps.py</code> and <code>tests/test_cycle12.py</code>; <code>lamp_height</code> is an existing function).</p>
+<p><strong>Evidence status:</strong> normalized working root-text review; numerical reasoning and test coverage where applicable. Independent proofreading, manuscript and exhaustive commentary gates not certified.</p>
+<p><a id="lil-230"></a></p>
+<h2 id="lil-230-भततलगनसय-रश">LIL-230 — भित्तिलग्नस्य राशेः</h2>
+<p><strong>मूलपाठ — working normalized reading</strong> (printed p. 238; UOH 2029–2030; indexed 993–994):</p>
+<blockquote>
+<p>परिधिर्भित्तिलग्नस्य राशेस्त्रिंशत्करः किल ।<br/>
+अन्तःकोणस्थितस्यापि तिथितुल्यकरः सखे ॥</p>
+</blockquote>
+<p><strong>Selected पदच्छेद / पदार्थ:</strong> भित्तिलग्न — touching wall; त्रिंशत् = 30; तिथि = 15; अन्तःकोण — inner corner.</p>
+<p><strong>Selected Sanskrit terms:</strong> भित्ति, त्रिंशत्, अन्तःकोण. These are lexical signposts, not a complete word-by-word gloss.</p>
+<p><strong>Independent working translation / procedural reading:</strong> The wall heap circumference is 30 hasta, and the inner-corner circumference is 15.</p>
+<p><strong>भावार्थ and mathematical realization:</strong> Both correspond to the source model full circumference 60. Coarse: 300 and 150; fine: 3000/11 and 1500/11; awned: 1000/3 and 500/3.</p>
+<p><strong>Implementation:</strong> <code>grain_heap_estimate</code> (see module <code>lilavati_timber_heaps.py</code> and <code>tests/test_cycle12.py</code>; <code>lamp_height</code> is an existing function).</p>
+<p><strong>Evidence status:</strong> normalized working root-text review; numerical reasoning and test coverage where applicable. Independent proofreading, manuscript and exhaustive commentary gates not certified.</p>
+<p><a id="lil-231"></a></p>
+<h2 id="lil-231-बहरकणसथतसय">LIL-231 — बहिर्कोणस्थितस्य</h2>
+<p><strong>मूलपाठ — working normalized reading</strong> (printed p. 238–239; UOH 2031–2046,2050 onward; indexed 996–998):</p>
+<blockquote>
+<p>बहिष्कोणस्थितस्यापि पञ्चघ्ननवसंमितः ।<br/>
+तेषामाचक्ष्व मे क्षिप्रं घनहस्तान् पृथक् पृथक् ॥</p>
+</blockquote>
+<p><strong>Selected पदच्छेद / पदार्थ:</strong> बहिष्कोण — outer corner; पञ्चघ्ननव = 5×9=45; घनहस्तान् — cubic hasta.</p>
+<p><strong>Selected Sanskrit terms:</strong> बाह्यकोण, पञ्चघ्ननव, घनहस्त. These are lexical signposts, not a complete word-by-word gloss.</p>
+<p><strong>Independent working translation / procedural reading:</strong> Outer-corner circumference 45 hasta; calculate the separate cubic quantities of all three grain types.</p>
+<p><strong>भावार्थ and mathematical realization:</strong> Full circumference 45×4/3=60. Coarse 450; fine 4500/11=409 1/11; awned 500. The indexed fine inner-corner prose has a suspicious denominator; exact rule yields 136 4/11, not 136 4/1. Retain as provisional transcription inconsistency.</p>
+<p><strong>Implementation:</strong> <code>grain_heap_estimate</code> (see module <code>lilavati_timber_heaps.py</code> and <code>tests/test_cycle12.py</code>; <code>lamp_height</code> is an existing function).</p>
+<p><strong>Evidence status:</strong> normalized working root-text review; numerical reasoning and test coverage where applicable. Independent proofreading, manuscript and exhaustive commentary gates not certified.</p>
+<p><a id="lil-237"></a></p>
+<h2 id="lil-237-परदपशङकवनतरभ">LIL-237 — प्रदीपशङ्क्वन्तरभूः</h2>
+<p><strong>मूलपाठ — working normalized reading</strong> (printed p. 245; UOH 2165–2169; indexed 1018–1020):</p>
+<blockquote>
+<p>प्रदीपशङ्क्वन्तरभूस्त्रिहस्ता छायाङ्गुलैः षोडशभिः समा चेत् ।<br/>
+दीपोच्छ्रितिः स्यात् कियती वदाशु प्रदीपशङ्क्वन्तरमुच्यतां मे ॥</p>
+</blockquote>
+<p><strong>Selected पदच्छेद / पदार्थ:</strong> प्रदीप-शङ्कु-अन्तर-भूः — ground separation; त्रिहस्ता — three hasta; छाया — shadow; षोडशभिः — sixteen; दीपोच्छ्रितिः — lamp height.</p>
+<p><strong>Selected Sanskrit terms:</strong> प्रदीप, शङ्कु, छाया, दीपोच्छ्रिति. These are lexical signposts, not a complete word-by-word gloss.</p>
+<p><strong>Independent working translation / procedural reading:</strong> Given ground separation three hasta and shadow sixteen angula, determine lamp height; then recover the ground separation. The supplied gnomon is twelve angula.</p>
+<p><strong>भावार्थ and mathematical realization:</strong> Using g=12, d=72, s=16 in angula, H=g+gd/s=66 angula=11/4 hasta. Existing lamp_height implements 236; 238 reverses it.</p>
+<p><strong>Implementation:</strong> <code>lamp_height / lamp_ground_distance</code> (see module <code>lilavati_timber_heaps.py</code> and <code>tests/test_cycle12.py</code>; <code>lamp_height</code> is an existing function).</p>
+<p><strong>Evidence status:</strong> normalized working root-text review; numerical reasoning and test coverage where applicable. Independent proofreading, manuscript and exhaustive commentary gates not certified.</p>
+<p><a id="lil-238"></a></p>
+<h2 id="lil-238-वशङकदपचछरयसगण-भ">LIL-238 — विशङ्कुदीपोच्छ्रयसंगुणा भा</h2>
+<p><strong>मूलपाठ — working normalized reading</strong> (printed p. 245–246; UOH 2171,2184–2186; indexed 1021–1022):</p>
+<blockquote>
+<p>विशङ्कुदीपोच्छ्रयसंगुणा भा शङ्कूद्धृता दीपनरान्तरं स्यात् ॥</p>
+</blockquote>
+<p><strong>Selected पदच्छेद / पदार्थ:</strong> वि-शङ्कु-दीप-उच्छ्रय — lamp height minus gnomon height; संगुणा भा — multiply shadow; शङ्कु-उद्धृता — divide by gnomon; दीप-नर-अन्तर — ground interval.</p>
+<p><strong>Selected Sanskrit terms:</strong> विशङ्कु, दीपोच्छ्रय, भा, दीपनरान्तर. These are lexical signposts, not a complete word-by-word gloss.</p>
+<p><strong>Independent working translation / procedural reading:</strong> Multiply the shadow by the lamp height diminished by gnomon height, and divide by the gnomon height to recover separation.</p>
+<p><strong>भावार्थ and mathematical realization:</strong> d=s(H−g)/g=16(66−12)/12=72 angula=3 hasta. Straight-ray model, same units, lamp higher than gnomon.</p>
+<p><strong>Implementation:</strong> <code>lamp_ground_distance</code> (see module <code>lilavati_timber_heaps.py</code> and <code>tests/test_cycle12.py</code>; <code>lamp_height</code> is an existing function).</p>
+<p><strong>Evidence status:</strong> normalized working root-text review; numerical reasoning and test coverage where applicable. Independent proofreading, manuscript and exhaustive commentary gates not certified.</p>
+<h2 id="remaining-research">Remaining research</h2>
+<h3 id="numerical-and-textual-apparatus-not-manuscript-variants">Numerical and textual apparatus (not manuscript variants)</h3>
+<table>
+<thead>
+<tr>
+<th>Locus</th>
+<th>Indexed electronic carrier</th>
+<th>UOH typed carrier</th>
+<th>Treatment</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>223</td>
+<td>corrupt number word; numerical layout 576</td>
+<td>षटस्तरेषु in verse, षटस्वरेषु 576 in prose</td>
+<td>Working षट्स्वरेषु; 576 confirmed by both numerical layouts and 24².</td>
+</tr>
+<tr>
+<td>224</td>
+<td>corrupt encoded numerals; layout 20,16</td>
+<td>भूले / नखाङगुल / नृपाङगुल</td>
+<td>Working मूले; preserve 20,16 from layouts.</td>
+</tr>
+<tr>
+<td>225</td>
+<td>क्राकच / तद्</td>
+<td>काकच / तन्मृदुत्व</td>
+<td>Root reading remains provisional. No universal labour tariff inferred.</td>
+</tr>
+<tr>
+<td>226</td>
+<td>512</td>
+<td>512 in layout; 612 in typed commentary at line 1959</td>
+<td>32×16=512; preserve 612 as an electronic discrepancy.</td>
+</tr>
+<tr>
+<td>227</td>
+<td>शूकि, मागध</td>
+<td>षूकि, माहध in typed root</td>
+<td>Working शूकि, मागध, supported by context and other carrier.</td>
+</tr>
+<tr>
+<td>228</td>
+<td>शूकधान्यैः</td>
+<td>शकधान्यैः</td>
+<td>Working शूक; grain labels follow 227.</td>
+</tr>
+<tr>
+<td>229</td>
+<td>corrupt वेद encoding</td>
+<td>द्विवेदसत्रिभागैक</td>
+<td>Numeric layout and prose agree 2,4,4/3.</td>
+</tr>
+<tr>
+<td>230–231</td>
+<td>450; 136_4_1</td>
+<td>140 for coarse outer in line 2040; fine inner 136 4/11</td>
+<td>Formula and other layout support 450 and 136 4/11 respectively. No silent emendation of carrier.</td>
+</tr>
+<tr>
+<td>237–238</td>
+<td>segmented words, शङ्कु-उद्धृता</td>
+<td>corrupted conjuncts, स्याय्</td>
+<td>Normalize conjuncts and sandhi; exact example agrees.</td>
+</tr>
+</tbody>
+</table>
+<p>Other punctuation and obvious conjunct/visarga issues have been normalized for reading; this is not an exhaustive apparatus. The typed commentary बुद्धिविलासिनी is on hold (1545 date reported in baseline registry); लीलावतीविवरण identity and date unconfirmed. Neither is authority for the adopted formula. The two electronic carriers may descend from related editions; no independence asserted.</p>
+<h3 id="native-derivation-and-worked-table">Native derivation and worked table</h3>
+<p>For a linear thickness along the saw path, partition the cut into a rectangle of the lesser thickness and a triangular excess: total thickness-equivalent is the mean of the two ends. Convert each of the two lengths from अङ्गुल to हस्त by 24; the combined divisor is 576. For transverse equal cuts the rectangle is पिण्ड × विस्तृति. Unequal cut dimensions require individually summing the areas (derived extension, not an additional root rule). Neither area determines volume or wage. In 225 the agreed price also depends on material hardness; no numeric rate is given.</p>
+<p>For heaps the prescribed वेध is C/k. The root directly prescribes the square of C/6 multiplied by वेध. For wall sectors the reconstructed C is shared, then the result is divided by the matching multiplier. This derivation uses only the source operations; it assumes the specified configurations and measured curved portion (not the arc plus wall edges). At equal reconstructed circumference the three sector quantities are half, quarter and three quarters of the open result. The approximate heap height is an input model, not a universal property of real grain. The cubic result also expresses the regional मागध खारी equivalence defined at LIL-007, not a mass or a contemporary conversion.</p>
+<table>
+<thead>
+<tr>
+<th>Configuration</th>
+<th style="text-align:right">Measured circumference (हस्त)</th>
+<th style="text-align:right">Reconstructed circumference</th>
+<th style="text-align:right">Coarse घनहस्त</th>
+<th style="text-align:right">Fine घनहस्त</th>
+<th style="text-align:right">Awned घनहस्त</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Open</td>
+<td style="text-align:right">60</td>
+<td style="text-align:right">60</td>
+<td style="text-align:right">600</td>
+<td style="text-align:right">6000/11</td>
+<td style="text-align:right">2000/3</td>
+</tr>
+<tr>
+<td>Wall</td>
+<td style="text-align:right">30</td>
+<td style="text-align:right">60</td>
+<td style="text-align:right">300</td>
+<td style="text-align:right">3000/11</td>
+<td style="text-align:right">1000/3</td>
+</tr>
+<tr>
+<td>Inner corner</td>
+<td style="text-align:right">15</td>
+<td style="text-align:right">60</td>
+<td style="text-align:right">150</td>
+<td style="text-align:right">1500/11</td>
+<td style="text-align:right">500/3</td>
+</tr>
+<tr>
+<td>Outer corner</td>
+<td style="text-align:right">45</td>
+<td style="text-align:right">60</td>
+<td style="text-align:right">450</td>
+<td style="text-align:right">4500/11</td>
+<td style="text-align:right">500</td>
+</tr>
+</tbody>
+</table>
+<p>For the shadow example, the two perpendicular heights correspond to the two ground lengths in the same straight-ray construction. त्रैराशिक: g:s = (H−g):d. Thus H=g+gd/s and d=s(H−g)/g. The 12 अङ्गुल शङ्कु is supplied by the numerical layout, not by an explicit number in verse 237. All quantities must use the same linear unit. 237 invokes the earlier 236 rule; 238 gives its inverse. See the <a href="/assets/images/cycle12-shadow.svg">shadow reconstruction</a>.</p>
+<p>The fine-grain inner-corner and coarse outer-corner discrepancies remain electronic witness questions. No manuscript variant is asserted. The historical master ledger has not been updated.</p>
+<p><a id="cycle12-paramesvara"></a></p>
+<h2 id="eligible-supplementary-sanskrit-commentary-परमशवर">Eligible supplementary Sanskrit commentary — परमेश्वर</h2>
+<p><a href="https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content" rel="noopener noreferrer" target="_blank">Anil Narayanan N., <em>Critical Edition of Parameśvara’s Commentary on Līlāvatī</em>, University of Calicut, 2017</a>. The edition dates the composition approximately 1430 CE (printed p. 2, PDF index 10). This is an eligible early commentary in a modern printed carrier. Visually inspected PDF indices 107–109 and 111 (printed pp. 98–100 and 102). The numbers in that edition are commentary pratīka numbers, not the continuous LIL root numbering. The Sanskrit excerpts below are selected working readings; apparatus notes are separate from inspected manuscripts (no manuscript images were independently read).</p>
+<table>
+<thead>
+<tr>
+<th>Continuous locus</th>
+<th style="text-align:right">Commentary number</th>
+<th style="text-align:right">Printed page</th>
+<th>Selected Sanskrit and independently derived meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>223</td>
+<td style="text-align:right">136</td>
+<td style="text-align:right">98–99</td>
+<td>पिण्डयोगदलम्; षट्स्वरेषुभिर्विभजेत्. It specifies end thickness in अङ्गुल, half their sum, length, number of paths and the divisor. भिन्नभागस्य मानम्: the measure of the split portion.</td>
+</tr>
+<tr>
+<td>225</td>
+<td style="text-align:right">137</td>
+<td style="text-align:right">99</td>
+<td>छिद्यते; पिण्डमानं विस्तृतिहतम्. The cross-cut uses thickness times breadth, multiplied by the paths and divided by 576; agreement of workers and material properties determine price.</td>
+</tr>
+<tr>
+<td>227</td>
+<td style="text-align:right">138</td>
+<td style="text-align:right">99</td>
+<td>अनणुषु; परिधेर्दशमांशतुल्यो वेधः; परिधेरेकादशांशतुल्यो वेधः; परिधेर्नवांशतुल्यो वेधः. Confirms the three height rules, square of one sixth of perimeter, cubic hasta, and equivalent Magadha खारी. Grain examples in this commentary include व्रीहि, प्रियङ्गु and श्यामाक, and awned नीवार; keep these separate from the later commentaries’ examples.</td>
+</tr>
+<tr>
+<td>229</td>
+<td style="text-align:right">139</td>
+<td style="text-align:right">99–100</td>
+<td>द्विवेदेति. Reconstruct the whole circumference from the measured wall-adjacent arc: double and divide the result by two; inner corner quadruple and divide by four; outer corner multiply by one plus one third and divide by that same factor.</td>
+</tr>
+<tr>
+<td>236 (context for 237)</td>
+<td style="text-align:right">143</td>
+<td style="text-align:right">102</td>
+<td>छायोद्धृत. Product of gnomon and ground interval divided by shadow gives height above gnomon; the apparatus reports C explicitly adds the gnomon to obtain total lamp height (note 555). Keep this reported apparatus reading separate.</td>
+</tr>
+<tr>
+<td>238</td>
+<td style="text-align:right">144</td>
+<td style="text-align:right">102</td>
+<td>विशङ्कुदीपोच्छ्रयेति; शङ्कुहीनदीपोच्छ्रयनिहतां छायां शङ्कुना विभजेत्. Confirms inverse ground interval by multiplying shadow by the excess lamp height, then dividing by gnomon.</td>
+</tr>
+</tbody>
+</table>
+<p>The edition explains 234 by त्रैराशिक and a line through the lamp top, gnomon top and shadow end (pratīka 142, p.102); this supplies the original commentary's proportional reasoning for the inverse pair. Example loci 224, 226, 228, 230–231 and 237 are not independently attested as separately quoted examples in these selected commentary passages; their figures were checked in the two root-text carriers. The pre-1500 commentary gate is therefore <strong>partial</strong>, not a claim of exhaustive collation. Apparatus note 538 reports A adds मूल्यम्; 539 reports T कर्तव्यम् in place of कल्प्यम्. These are reported readings of the edition, not new direct folio evidence.</p>
+</article></body></html>

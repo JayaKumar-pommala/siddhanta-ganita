@@ -1,0 +1,148 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>लीलावती — श्रेढी, समवृत्त, क्षेत्र, खात and चिति (cycle 08)</title><link rel="stylesheet" href="/application/style.css"></head><body class="reader"><nav class="readerbar"><a href="/">← Research workbench</a><a href="/research/lilavati/LILAVATI_CYCLE_08.md">Original Markdown</a></nav><article><h1 id="ललवत-शरढ-समवतत-कषतर-खत-and-चत-cycle-08">लीलावती — श्रेढी, समवृत्त, क्षेत्र, खात and चिति (cycle 08)</h1>
+<p>v1 · Working research for LIL-127–136 and LIL-216–222. <strong>17 loci reviewed</strong>, including LIL-216 already investigated in cycle 07. The following text integrates the detailed worker reports, not a new critical edition. <a href="/application/library/shared/dossiers/lilavati-cycles/cycle-08/S-ondemand-08.md.html">Source audit</a> · <a href="/application/library/docs/FORMULAS.md.html">Formula register</a> · <a href="/src/lilavati_progression_and_solids.py">Code</a> · <a href="/tests/test_cycle08.py">Tests</a>.</p>
+<h2 id="worker-a-cycle-08-शरढ-समवतत-and-कषतर">Worker A — cycle 08: श्रेढी, समवृत्त and क्षेत्र</h2>
+<p><strong>LIL-127–136.</strong> Working source-first research, not a diplomatic edition. The continuous references are those of the <a href="https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm" rel="noopener noreferrer" target="_blank">GRETIL Hayashi electronic edition</a>, lines 547–601, and its <a href="https://sa.wikisource.org/wiki/%E0%A4%B2%E0%A5%80%E0%A4%B2%E0%A4%BE%E0%A4%B5%E0%A4%A4%E0%A5%80_2" rel="noopener noreferrer" target="_blank">Devanagari conversion</a>, lines 569–622. These are not independent manuscript witnesses. Sanskrit below is a working Devanagari sandhi reconstruction of the segmented electronic root text; minor orthography and exact verse boundaries are subject to independent proofreading. Original prose results are separately identified. Commentary evidence: <a href="https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content" rel="noopener noreferrer" target="_blank">परमेश्वर, Calicut critical edition, 2017</a>, printed pp.74–77 (PDF indices 83–86), visually inspected. The 2017 printing carries a commentary composed before 1500 CE; it is not an independent new rule authority. No modern method is substituted into the native algorithms.</p>
+<h2 id="lil-127">LIL-127</h2>
+<blockquote>
+<p>प्रथममगमदह्ना योजने यो जनेशस्तदनु ननु कयासौ ब्रूहि यातोऽध्ववृद्ध्या ।
+अरिकरिहरणार्थं योजनानामशीत्या रिपुनगरमवाप्तः सप्तरात्रेण धीमन् ॥</p>
+</blockquote>
+<p><strong>पदार्थ / पदच्छेद:</strong> प्रथमम् — initially; अह्ना — in a day; योजने — two yojanas (dual); अध्ववृद्ध्या — increase in travel distance; अशीत्या — with eighty; सप्तरात्रेण — in seven nights. <strong>प्रक्रियार्थ:</strong> The ruler travels two yojanas on the first day and reaches the destination eighty yojanas away in seven days; find the regular daily increment. The reference to the hostile city is the narrative setting, not a mathematical condition.</p>
+<p><strong>अनुवाद:</strong> A ruler first travelled two yojanas in a day. Tell by what regular increase in distance he travelled, reaching the enemy's city eighty yojanas away in seven nights.</p>
+<p><strong>भावार्थ:</strong> The unknown is चय, not the total. The mean daily distance is 80/7; subtract the initial 2 and divide by half of the count diminished by one. The context assumes a constant increment and the count is the number of daily terms.</p>
+<p><strong>गणित:</strong> <code>d=(80/7−2)/3=22/7</code>; final distance <code>2+6×22/7=146/7</code>. The exact sum of the seven daily quantities is 80. No conversion of योजन is made. The already implemented <code>progression_increment</code> is reused; commentary p.74 confirms the dual and the fractional result.</p>
+<h2 id="lil-128">LIL-128</h2>
+<blockquote>
+<p>श्रेढीफलादुत्तरलोचनघ्नाच्चयार्धवक्त्रान्तरवर्गयुक्तात् ।
+मूलं मुखोनं चयखण्डयुक्तं चयोद्धृतं गच्छमुदाहरन्ति ॥</p>
+</blockquote>
+<p><strong>पदार्थ:</strong> श्रेढीफल — aggregate; उत्तर — increment; लोचन — two eyes, encoding two; चयार्ध — half increment; वक्त्र/मुख — initial amount; अन्तरवर्ग — square of difference; मूल — root; गच्छ — term count.</p>
+<p><strong>अनुवाद:</strong> Multiply the total of the progression by twice its increment and add the square of the difference between half the increment and the initial term. Take the root, diminish it by the initial term, add half the increment, and divide by the increment; this is the count.</p>
+<p><strong>भावार्थ and गणित:</strong> Given <code>S,a,d</code>, first set <code>b=d/2</code>; compute <code>Q=2dS+(b−a)^2</code>; then <code>n=(√Q−a+b)/d</code>. This is a native reconstruction in the order of operations of the verse. For the executable profile, <code>S,a,d&gt;0</code> and n must be a positive integer. The square-root step is evaluated with the existing native integer extraction on numerator and denominator; no decimal approximation is imposed.</p>
+<p><strong>उपपत्ति (editorial derivation):</strong> From the earlier source rule <code>S=n[a+(n−1)d/2]</code>, multiplying by <code>2d</code> gives <code>2dS=(dn)^2+2dn(a−d/2)</code>. Completing the square gives <code>2dS+(a−d/2)^2=(dn+a−d/2)^2</code>. For positive first term, increment and integral n≥1 the latter linear quantity is positive, so the prescribed root restores n uniquely. The commentary p.74 explains the square relationship and gives a supplementary formulation (प.49); this derivation does not claim its editorial algebraic notation is a quotation.</p>
+<p><strong>Implementation:</strong> <code>progression_count()</code> in <a href="/src/lilavati_progression_and_solids.py">cycle 08 source</a>. Constant or decreasing rows are outside the newly implemented source-specific contract. A non-square discriminant or fractional count is explicitly rejected, not rounded.</p>
+<p><img alt="Inverse term-count construction" src="/assets/images/progression-count-18.svg"/></p>
+<h2 id="lil-129">LIL-129</h2>
+<blockquote>
+<p>द्रम्मत्रयं यः प्रथमेऽह्नि दत्त्वा दातुं प्रवृत्तो द्विचयेन तेन ।
+शतत्रयं षष्ट्यधिकं द्विजेभ्यो दत्तं कियद्भिर्दिवसैर्वदाशु ॥</p>
+</blockquote>
+<p><strong>पदार्थ:</strong> द्रम्मत्रय — three dramma; द्विचय — increment two; षष्ट्यधिकशतत्रय — 360; दिवस — day. <strong>अनुवाद:</strong> Having given three dramma on the first day and continuing to give with an increment of two, in how many days did he give 360 to the recipients?</p>
+<p><strong>उदाहरण:</strong> <code>S=360, a=3, d=2</code>. Half increment 1, difference from first term −2, square 4. Twice the increment times total 1440; radicand 1444. Root 38; <code>(38−3+1)/2=18</code>. The final term is 37 and the middle amount 20; their original layout agrees with <code>18×20=360</code>. The example checks both count and total.</p>
+<h2 id="lil-130">LIL-130</h2>
+<blockquote>
+<p>विषमे गच्छे व्येके गुणकः स्थाप्यः समेऽर्धिते वर्गः ।
+गच्छक्षयान्तमन्त्याद्व्यस्तं गुणवर्गजं फलं यत्तत् ।
+व्येकं व्येकगुणोद्धृतमादिगुणं स्याद्गुणोत्तरे गणितम् ॥</p>
+</blockquote>
+<p><strong>पदार्थ:</strong> विषम — odd; सम — even; व्येक — diminished by one; अर्धित — halved; वर्ग — square; अन्त्याद् व्यस्तम् — from the end in reversed order; गुणोत्तर — multiplicative progression.</p>
+<p><strong>अनुवाद:</strong> When the count is odd, subtract one and place a multiplication marker; when even, halve it and place a square marker. Continue until the count is exhausted, and execute the recorded operations in reverse order. Diminish the resulting power by one, divide by the multiplier diminished by one, and multiply by the initial amount to obtain the progression sum.</p>
+<p><strong>गणनाविधि:</strong> To compute the power of multiplier r, repeatedly replace odd n by n−1 and even n by n/2. Record multiplication by r or squaring, respectively. Starting with 1, replay the markers from last to first. The result <code>P</code> gives the sum <code>a(P−1)/(r−1)</code> for r≠1. The existing constant-row case r=1 is a separately derived software extension. No use of a modern power algorithm as textual authority. The exact <code>geometric_power</code> and <code>geometric_sum</code> functions already implement this procedure; avoid duplicate code. परमेश्वर pp.75–76 explicitly describes the marker sequence and reverse operations.</p>
+<h2 id="lil-131">LIL-131</h2>
+<blockquote>
+<p>पूर्वं वराटकयुगं येन द्विगुणोत्तरं प्रतिज्ञातम् ।
+प्रत्यहमर्थिजनाय स मासे निष्कान्ददाति कति ॥</p>
+</blockquote>
+<p><strong>पदार्थ:</strong> वराटकयुग — two varāṭakas; द्विगुणोत्तर — twice the previous term; प्रत्यहम् — each day; मास — month; निष्क — native larger currency denomination.</p>
+<p><strong>अनुवाद:</strong> One promises to give two varāṭakas initially, doubling the gift each day. How much, in niṣkas, does he give in a month?</p>
+<p><strong>उदाहरण:</strong> The source prose uses 30 days. <code>2(2^30−1)/(2−1)=2147483646</code> varāṭakas. Native unit ratios (LIL-2) are 20 varāṭakas per kākiṇī, 4 kākiṇīs per paṇa, 16 paṇas per dramma, 16 drammas per niṣka. Decompose with successive remainders: 104857 निष्क, 9 द्रम्म, 9 पण, 2 काकिणी, 6 वराटक. No modern currency equivalence is inferred. The existing <code>source_unit_parts</code> independently recovers the exact layout.</p>
+<h2 id="lil-132">LIL-132</h2>
+<blockquote>
+<p>आदिर्द्विकं सखे वृद्धिः प्रत्यहं त्रिगुणोत्तरा ।
+गच्छः सप्तदिनं यत्र गणितं तत्र किं वद ॥</p>
+</blockquote>
+<p><strong>पदार्थ:</strong> आदिः — initial amount; त्रिगुणोत्तरा — tripling; सप्तदिन — seven days; गणितम् — aggregate. <strong>अनुवाद:</strong> With an initial amount of two and each succeeding daily amount three times the preceding one, tell the total for seven days.</p>
+<p><strong>उदाहरण:</strong> <code>2+6+18+54+162+486+1458=2186</code>, or <code>2(3^7−1)/(3−1)=2186</code>. The sum and power procedures are checked separately.</p>
+<h2 id="lil-133">LIL-133</h2>
+<blockquote>
+<p>पादाक्षरमितगच्छे गुणवर्गफलं चये द्विगुणे ।
+समवृत्तानां संख्या तद्वर्गो वर्गवर्गश्च ।
+स्वस्वपदोनौ स्यातामर्धसमानां च विषमाणाम् ॥</p>
+</blockquote>
+<p><strong>पदार्थ:</strong> पादाक्षर — syllabic positions in a pāda; द्विगुण — multiplier two; गुणवर्गफल — power produced by the preceding multiplication/squaring sequence; सम — equal; अर्धसमान — half-equal; विषम — remaining class; पद — square root in this computational context.</p>
+<p><strong>अनुवाद:</strong> Use the pāda's syllabic count as the count and two as multiplier; the resulting power is the number of equal metres. Its square and the square of its square, each reduced by its own square root, give the half-equal and unequal counts respectively.</p>
+<p><strong>भावार्थ:</strong> Here the requested quantity is the power, not the geometric progression sum. With n positions and two choices, put <code>m=2^n</code> through the prescribed गुण-वर्ग procedure. Then <code>सम=m</code>, <code>अर्धसम=m²−m</code>, <code>विषम=m⁴−m²</code>. Commentary p.76 explicitly explains the square and fourth-power subtraction. Its reported manuscript A addition (fn.406) distinguishes the power from the progression total; see the separate source dossier.</p>
+<p><strong>उपपत्ति (editorial formal counting model):</strong> A four-pāda sequence is an ordered quadruple of m possible patterns. Equal patterns have form (A,A,A,A): m. Half-equal patterns in this realization have (A,B,A,B) with A≠B: m²−m. All other ordered quadruples: m⁴−m². The classes are disjoint and exhaustive for this formal binary model. This is not an assertion that all such syllable sequences are accepted by historical prosodists or that other metrical constraints are absent. <code>metre_class_counts()</code> uses the native power routine and returns exact integers.</p>
+<p><img alt="Three count classes" src="/assets/images/metre-classes.svg"/></p>
+<h2 id="lil-134">LIL-134</h2>
+<blockquote>
+<p>समानामर्धतुल्यानां विषमाणां पृथक्पृथक् ।
+वृत्तानां वद मे संख्यामनुष्टुप्छन्दसि द्रुतम् ॥</p>
+</blockquote>
+<p><strong>पदार्थ:</strong> पृथक् पृथक् — separately; अनुष्टुभ् — the named metre; संख्या — count. <strong>अनुवाद:</strong> Tell me separately the counts of equal, half-equal and unequal forms in the anuṣṭubh metre.</p>
+<p><strong>उदाहरण:</strong> The accompanying prose specifies 8 positions per pāda. The three counts are 256, 65,280, 4,294,901,760, exactly the transmitted numbers. Check: total 4,294,967,296 = 256⁴. The independent enumeration in the test suite explicitly classifies every quadruple for lengths 1–4. It does not enumerate four billion patterns for the original case; the exact formula gives that number.</p>
+<h2 id="lil-135">LIL-135</h2>
+<blockquote>
+<p>इष्टो बाहुर्यः स्यात्तत्स्पर्धिन्यां दिशीतरो बाहुः ।
+त्र्यस्रे चतुरस्रे वा सा कोटिः कीर्तिता तज्ज्ञैः ॥</p>
+</blockquote>
+<p><strong>पदार्थ:</strong> बाहु — chosen side; तत्स्पर्धिनी दिश् — transverse direction; त्र्यस्र — triangle; चतुरस्र — quadrilateral; कोटि — other perpendicular side. <strong>अनुवाद:</strong> The chosen side is the base; the other side in the transverse direction in a triangle or quadrilateral is termed the perpendicular by those versed in it.</p>
+<p><strong>भावार्थ:</strong> Defines the geometric roles before the numerical rule. परमेश्वर pp.76–77 illustrates the perpendicular directions as east–west and north–south and explicitly distinguishes the case where they are not perpendicular. These designations are relative to the chosen construction, not a requirement that every triangle be oriented geographically.</p>
+<h2 id="lil-136">LIL-136</h2>
+<blockquote>
+<p>तत्कृत्योर्योगपदं कर्णो दोःकर्णवर्गयोर्विवरात् ।
+मूलं कोटिः कोटिश्रुतिकृत्योरन्तरात्पदं बाहुः ॥</p>
+</blockquote>
+<p><strong>पदार्थ:</strong> कृति — square; योगपद — root of sum; कर्ण/श्रुति — hypotenuse; विवर/अन्तर — difference; दोः/बाहु — base; कोटि — perpendicular. <strong>अनुवाद:</strong> The root of the sum of the two squares is the hypotenuse. The root of the difference between the squares of the hypotenuse and base is the perpendicular; the root of the difference between the squares of the hypotenuse and perpendicular is the base.</p>
+<p><strong>गणित:</strong> <code>K²=B²+C²</code>, <code>C²=K²−B²</code>, <code>B²=K²−C²</code>. Positive perpendicular legs are assumed; a supplied hypotenuse must exceed the known leg. Return exact करणी for irrational roots. The adjacent original LIL-137 example (contextual only) uses 3,4,5 and all three directions. The <code>right_side_root</code> callable is a common interface for this verse. Earlier शुल्बसूत्र diagonal-area and आर्यभटीयम् 2.17 results remain separate source evidence; see <a href="/application/library/research/MATHEMATICAL_PROOFS.md.html">existing foundational proof dossier</a>. No historical priority inference from the common mathematical identity.</p>
+<p><strong>Evidence boundaries:</strong> Working root readings, translations and computational reasoning are present for the ten numbered loci. Independent Sanskrit proofreading, full padaccheda/anvaya in critical form, manuscript image collation and complete early-commentary comparison are not closed. Existing code for progressions and currency is reused. See <a href="/tests/test_cycle08.py">tests</a>.</p>
+<h2 id="worker-b-cycle-08-खत-and-चत">Worker B — cycle 08: खात and चिति</h2>
+<p><strong>LIL-216–222.</strong> Source: <a href="https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm" rel="noopener noreferrer" target="_blank">GRETIL Hayashi electronic root witness</a>, lines 907–946; <a href="https://sa.wikisource.org/wiki/%E0%A4%B2%E0%A5%80%E0%A4%B2%E0%A4%BE%E0%A4%B5%E0%A4%A4%E0%A5%80_2" rel="noopener noreferrer" target="_blank">Devanagari conversion</a>, lines 921–959. Working Sanskrit sandhi reconstruction of the segmented root reading; not a diplomatic manuscript transcript. The two websites do not count as independent manuscript witnesses. Early Sanskrit commentary: <a href="https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content" rel="noopener noreferrer" target="_blank">परमेश्वर, Calicut 2017</a>, printed p.98, PDF index 107, visually inspected. Only eligible commentary is used for interpretation. The old baseline and cycle 07 already cover some of these procedures; this batch verifies and extends without replacing them.</p>
+<h2 id="lil-216">LIL-216</h2>
+<blockquote>
+<p>यस्य खातस्य वेधोऽपि द्विचतुस्त्रिकरः सखे ।
+तत्र खाते कियन्तः स्युर्घनहस्ताः प्रचक्ष्व मे ॥</p>
+</blockquote>
+<p><strong>पदार्थ:</strong> खात — excavation; वेध — depth; द्वि-चतुर्-त्रि — two, four, three; कर/हस्त — native length unit; घनहस्त — cubic hasta. <strong>अनुवाद:</strong> The depths of this excavation are two, four and three hastas; tell me how many cubic hastas are in it.</p>
+<p><strong>भावार्थ:</strong> Continues LIL-215, which gives lengths 10,11,12 and widths 6,5,7 at three locations. The procedure from LIL-214 equalizes each dimension separately by averaging. Mean dimensions are 11,6,3; volume estimate 198. This is the specified native estimation rule, not exact for arbitrary geometry. The LIL-216 prose prints those values. Cycle 07 already checked the same example, so it is an overlapping confirmation rather than a new corpus locus.</p>
+<h2 id="lil-217">LIL-217</h2>
+<blockquote>
+<p>मुखजतलजतद्युतिजक्षेत्रफलैक्यं हृतं षड्भिः ।
+क्षेत्रफलं सममेवं वेधहतं घनफलं स्पष्टम् ॥
+समखातफलत्र्यंशः सूचीखाते फलं भवति ॥</p>
+</blockquote>
+<p><strong>पदार्थ:</strong> मुखज — arising from mouth dimensions; तलज — from bottom dimensions; तद्युतिज — formed from the sums of the corresponding dimensions; क्षेत्रफलैक्य — sum of areas; षड्भिः — by six; वेध — depth; समखात — uniform excavation; सूचीखात — pointed excavation.</p>
+<p><strong>अनुवाद:</strong> Add the areas generated by the mouth, the bottom and the sums of their corresponding dimensions, and divide by six. This is the equalized area; multiply by depth for the volume. The volume of the pointed excavation is one-third of the corresponding uniform excavation.</p>
+<p><strong>भावार्थ:</strong> For mouth rectangle <code>(w,l)</code> and bottom <code>(u,v)</code> of parallel sections, the third area is <code>(w+u)(l+v)</code>, not the sum of the two areas. For a pointed excavation, the reference uniform excavation is defined from the mouth area and full depth. Commentary p.98 confirms the separate computations of three areas and division by six, then the pointed-case division by three. No general formula for arbitrary side profiles follows from endpoint dimensions alone.</p>
+<p><strong>गणित:</strong> <code>V=h[wl+uv+(w+u)(l+v)]/6</code>; for a pointed solid of mouth area <code>A</code>, <code>V_uniform=A h</code>, <code>V_pointed=A h/3</code>. <strong>उपपत्ति (derived arithmetic):</strong> dividing the third area by four gives the area of the rectangle with averaged corresponding dimensions. Expanding the sum yields <code>h(2wl+2uv+wv+ul)/6</code>. For rectangular linear taper the construction can be decomposed into the bottom prism, two direction-dependent wedge parts and corner pointed contributions. In the limiting case <code>u=v=0</code>, the same expression becomes <code>hwl/3</code>, verifying native-to-native consistency. The square-mouth proof and numerical examples are independent editorial reasoning, not a historical claim about a particular manuscript diagram. The existing <code>excavation_volume()</code> is reused; the new <code>pointed_excavation()</code> accepts a mouth area, making square and circle profiles available without duplicating their computations.</p>
+<p><img alt="Tapered excavation" src="/assets/images/excavation-sections.svg"/></p>
+<h2 id="lil-218">LIL-218</h2>
+<blockquote>
+<p>मुखे दशद्वादशहस्ततुल्यं विस्तारदैर्घ्यं तु तले तदर्धम् ।
+यस्याः सखे सप्तकरश्च वेधः का खातसंख्या वद तत्र वाप्याम् ॥</p>
+</blockquote>
+<p><strong>पदार्थ:</strong> वापी — reservoir; मुख — top; तल — bottom; तदर्ध — half those dimensions; सप्तकर — seven hastas depth. <strong>अनुवाद:</strong> A reservoir is ten by twelve hastas at its mouth, half those dimensions at the bottom, and seven hastas deep. Tell its excavation volume.</p>
+<p><strong>उदाहरण:</strong> Mouth area 120, bottom area 30, sum-dimension area 15×18=270. Total 420; divide by six to obtain 70; multiply by seven to obtain <strong>490 cubic hastas</strong>. The companion diagram labels the three distinct area inputs, so the formula cannot be confused with an arithmetic mean of the two face areas. This repeats the earlier LIL study example without changing its value.</p>
+<h2 id="lil-219">LIL-219</h2>
+<blockquote>
+<p>खातेऽथ तिग्मकरतुल्यचतुर्भुजे च किं स्यात्फलं नवमितः किल यत्र वेधः ।
+वृत्ते तथैव दशविस्तृतिपञ्चवेधे सूचीफलं वद तयोश्च पृथक्पृथङ्मे ॥</p>
+</blockquote>
+<p><strong>पदार्थ:</strong> तिग्मकर — Sun, here twelve by the numerical context and accompanying prose; चतुर्भुज — four-sided field; नवमित — nine; वृत्त — circular field; दशविस्तृति — diameter ten; पञ्चवेध — depth five; सूचीफल — pointed volume.</p>
+<p><strong>अनुवाद:</strong> Give the volume for the stated square-sided excavation, nine deep, and likewise for a circular one ten across and five deep; state their pointed volumes separately.</p>
+<p><strong>उदाहरण and interpretation:</strong> The numerical layout clarifies the square side as twelve. Uniform square volume <code>12×12×9=1296</code>; pointed 432. For the circular excavation, keep the two earlier circumference profiles independent. With सूक्ष्म <code>C/D=3927/1250</code>, area <code>3927/50</code>, uniform <code>3927/10</code>, pointed <code>1309/10</code>. With स्थूल <code>22/7</code>, area <code>550/7</code>, uniform <code>2750/7</code>, pointed <code>2750/21</code>. These match the source prose. The labels refer to textual approximation profiles, not exact physical measurements. The same <code>pointed_excavation()</code> accepts either area; no modern circular constant is imported.</p>
+<h2 id="lil-220">LIL-220</h2>
+<blockquote>
+<p>उच्छ्रयेण गुणितं चितेः किल क्षेत्रसम्भवफलं घनं भवेत् ।
+इष्टकाघनहृते घने चितेरिष्टकापरिमितिश्च लभ्यते ॥
+इष्टकोच्छ्रयहृतोच्छ्रितेश्चितेः स्युः स्तराश्च दृषदां चितेरपि ॥</p>
+</blockquote>
+<p><strong>पदार्थ:</strong> चिति — built-up structure; उच्छ्रय/उच्छ्रिति — height; इष्टका — brick; घन — volume; परिमिति — count/measure; स्तर — course; दृषद् — stone. <strong>अनुवाद:</strong> Multiply the area of the structure by its height for the volume; dividing this by the volume of one brick gives the number of bricks. Divide structure height by brick height for the courses; likewise for a stone construction.</p>
+<p><strong>गणित:</strong> <code>V=LWH</code>, <code>v=bl×bw×bh</code>, <code>count=V/v</code>, <code>courses=H/bh</code> in consistent units. The commentary p.98 explicitly distinguishes individual brick volume and height and explains the rows called स्तर. For the source example brick dimensions are given in अङ्गुल and structure dimensions in हस्त: each dimension must be converted before volume multiplication. This is a volume quotient; it does not prove that a particular arrangement tiles the dimensions without cutting, gaps or mortar. Fractional count/course outputs are preserved as arithmetic quantities, not rounded to a construction procurement quantity. <code>brick_course_measure()</code> integrates the existing <code>brick_count()</code> calculation with explicit unit handling and course return.</p>
+<h2 id="lil-221">LIL-221</h2>
+<blockquote>
+<p>अष्टादशाङ्गुलं दैर्घ्यं विस्तारो द्वादशाङ्गुलः ।
+उच्छ्रितिस्त्र्यङ्गुला यासामिष्टकास्ताश्चितौ किल ॥</p>
+</blockquote>
+<p><strong>पदार्थ:</strong> अष्टादश — eighteen; द्वादश — twelve; त्रि — three; अङ्गुल — the smaller unit. <strong>अनुवाद:</strong> The bricks in the structure measure eighteen aṅgulas in length, twelve in width and three in height.</p>
+<p><strong>उदाहरण:</strong> <code>1 हस्त=24 अङ्गुल</code> under the earlier native unit definitions. Thus a brick measures <code>3/4 × 1/2 × 1/8</code> हस्त and occupies <code>3/64</code> cubic हस्त. Do not divide the brick volume by 24 just once; the conversion ratio is cubed because the three dimensions are independently converted. The statement continues into the next locus.</p>
+<h2 id="lil-222">LIL-222</h2>
+<blockquote>
+<p>यद्विस्तृतिः पञ्चकरा अष्टहस्तं दैर्घ्यं च यस्यां त्रिकरोच्छ्रितिश्च ।
+तस्यां चितौ किं फलमिष्टकानां संख्या च का ब्रूहि कति स्तराश्च ॥</p>
+</blockquote>
+<p><strong>पदार्थ:</strong> पञ्चकर — five hastas; अष्टहस्त — eight hastas; त्रिकरोच्छ्रिति — three hastas high; फल — measure; संख्या — count; स्तर — courses. <strong>अनुवाद:</strong> For this structure, five hastas wide, eight long and three high, tell the volume, how many bricks and how many courses.</p>
+<p><strong>उदाहरण:</strong> Ground area <code>5×8=40</code>, structure volume 120, brick volume <code>3/64</code>, count <code>120×64/3=2560</code>, courses <code>3/(1/8)=24</code>. All four quantities agree exactly with the transmitted numerical layout. The prose extends the method to stone structures. The diagram represents the unit conversion and volume quotient; it does not assert a physical brick placement plan.</p>
+<p><img alt="Brick and courses" src="/assets/images/brick-courses.svg"/></p>
+<p><strong>Evidence boundary:</strong> Seven loci reviewed (LIL-216 was previously reviewed at the example level). Independent root witnesses, full diplomatic manuscript transcriptions and independent grammatical proofing remain pending. Printed commentary p.98 has been inspected, not handwritten folios. <a href="/src/lilavati_progression_and_solids.py">Code</a> · <a href="/tests/test_cycle08.py">Tests</a>.</p>
+</article></body></html>

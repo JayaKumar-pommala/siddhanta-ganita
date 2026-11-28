@@ -1,0 +1,88 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>लीलावती — Cycle 12: working mathematical review</title><link rel="stylesheet" href="/application/style.css"></head><body class="reader"><nav class="readerbar"><a href="/">← Research workbench</a><a href="/shared/dossiers/lilavati-cycles/cycle-12/LILAVATI_CYCLE_12.md">Original Markdown</a></nav><article><h1 id="ललवत-cycle-12-working-mathematical-review">लीलावती — Cycle 12: working mathematical review</h1>
+<p><strong>Evidence:</strong> root text as represented in the two Sanskrit electronic witnesses below. Selected Sanskrit incipits/terms are editorial working readings, not a full diplomatic transcription or final पदच्छेद/अन्वय. The continuous numbering is the existing repository convention; the UOH typed witness has corrupt characters and occasional mismatched numbers. No modern translation or later commentary is treated as authority. Independent linguistic verification, direct manuscript verification and eligible commentary collation remain open. Original Sanskrit primary; pre-1500 commentary supplementary; 1500–1600 hold; post-1600 reference only. Mathematical reasoning below is an independently derived explanation of the textual rule, not a quotation from a commentator.</p>
+<ul>
+<li><a href="https://sa.wikisource.org/wiki/%E0%A4%B2%E0%A5%80%E0%A4%B2%E0%A4%BE%E0%A4%B5%E0%A4%A4%E0%A5%80_2" rel="noopener noreferrer" target="_blank">Indexed Sanskrit text</a> — indexed lines 960–998, 1016–1022; UOH root loci 223–231, 237–238, printed pagination approximately 230–236, 245–246.</li>
+<li><a href="https://sanskrit.uohyd.ac.in/Corpus/Typed-Texts/typed-books/lilavti2-5-09/lilavati.html" rel="noopener noreferrer" target="_blank">University of Hyderabad Sanskrit typed edition</a> — compare root verses and numerical layouts; commentary date/identity not adjudicated here.</li>
+<li>Baseline: <code>siddhanta-ganita-v1-dossiers-through-cycle09.zip</code>, exact Library artifact; all 136 existing tests passed before changes.</li>
+</ul>
+<p><img alt="Technical reconstruction" src="/assets/images/cycle12-saw-and-heaps.svg"/></p>
+<p><a id="lil-223"></a></p>
+<h2 id="lil-223-पणडयगदलम">LIL-223 — पिण्डयोगदलम्</h2>
+<p><strong>Selected Sanskrit terms:</strong> पिण्ड, अग्र-मूल, दैर्घ्य, दारुदारणपथ, षट्स्वरेषु. These are lexical signposts, not a complete word-by-word gloss.</p>
+<p><strong>Independent working translation / procedural reading:</strong> Take mean thickness at the ends, multiply by length and the number of sawing paths; divide by 576 to express the cut measurement in square hasta.</p>
+<p><strong>भावार्थ and mathematical realization:</strong> A=(t0+t1)Ln/(2×576); 24 angula per hasta implies 576 square angula per square hasta. Equal paths and linear thickness assumption. This is cut-face area, not timber volume.</p>
+<p><strong>Implementation:</strong> <code>longitudinal_saw_area</code> (see module <code>lilavati_timber_heaps.py</code> and <code>tests/test_cycle12.py</code>; <code>lamp_height</code> is an existing function).</p>
+<p><strong>Evidence status:</strong> working root-text review, numerical reasoning and test coverage where applicable. Full transcription, independent proofreading, manuscript and eligible commentary gates not certified.</p>
+<p><a id="lil-224"></a></p>
+<h2 id="lil-224-दरदरणपथष-चतरष">LIL-224 — दारुदारणपथेषु चतुर्षु</h2>
+<p><strong>Selected Sanskrit terms:</strong> मूल, अग्र, पिण्ड, चतुर्षु. These are lexical signposts, not a complete word-by-word gloss.</p>
+<p><strong>Independent working translation / procedural reading:</strong> The thicknesses at the root and tip are 20 and 16 angula, length 100, four cutting paths. Find the sawing measurement.</p>
+<p><strong>भावार्थ and mathematical realization:</strong> 18×100×4/576=25/2 square hasta.</p>
+<p><strong>Implementation:</strong> <code>longitudinal_saw_area</code> (see module <code>lilavati_timber_heaps.py</code> and <code>tests/test_cycle12.py</code>; <code>lamp_height</code> is an existing function).</p>
+<p><strong>Evidence status:</strong> working root-text review, numerical reasoning and test coverage where applicable. Full transcription, independent proofreading, manuscript and eligible commentary gates not certified.</p>
+<p><a id="lil-225"></a></p>
+<h2 id="lil-225-करमकरजनसपरतपततय">LIL-225 — कर्मकारजनसंप्रतिपत्त्या</h2>
+<p><strong>Selected Sanskrit terms:</strong> तिर्यक्, पिण्ड-विस्तृति-हति, मूल्यम्, मृदुत्व-कठिनत्व. These are lexical signposts, not a complete word-by-word gloss.</p>
+<p><strong>Independent working translation / procedural reading:</strong> For transverse cuts use the product of thickness and width with the stated measurement operation. Work prices are determined by agreement with workers and material softness/hardness.</p>
+<p><strong>भावार्थ and mathematical realization:</strong> Area per transverse cut w*t; total nwt/576. No fixed price or volume is inferred. The later commentary is not used as authority.</p>
+<p><strong>Implementation:</strong> <code>transverse_saw_area</code> (see module <code>lilavati_timber_heaps.py</code> and <code>tests/test_cycle12.py</code>; <code>lamp_height</code> is an existing function).</p>
+<p><strong>Evidence status:</strong> working root-text review, numerical reasoning and test coverage where applicable. Full transcription, independent proofreading, manuscript and eligible commentary gates not certified.</p>
+<p><a id="lil-226"></a></p>
+<h2 id="lil-226-छदष-तरयङ-नवस">LIL-226 — छेदेषु तिर्यङ् नवसु</h2>
+<p><strong>Selected Sanskrit terms:</strong> विस्तृति, पिण्ड, छेद. These are lexical signposts, not a complete word-by-word gloss.</p>
+<p><strong>Independent working translation / procedural reading:</strong> Nine transverse cuts through timber of breadth 32 and thickness 16 angula. Find the measurement in hasta.</p>
+<p><strong>भावार्थ and mathematical realization:</strong> 32×16×9/576=8 square hasta.</p>
+<p><strong>Implementation:</strong> <code>transverse_saw_area</code> (see module <code>lilavati_timber_heaps.py</code> and <code>tests/test_cycle12.py</code>; <code>lamp_height</code> is an existing function).</p>
+<p><strong>Evidence status:</strong> working root-text review, numerical reasoning and test coverage where applicable. Full transcription, independent proofreading, manuscript and eligible commentary gates not certified.</p>
+<p><a id="lil-227"></a></p>
+<h2 id="lil-227-अनणष-दशमश">LIL-227 — अनणुषु दशमांशः</h2>
+<p><strong>Selected Sanskrit terms:</strong> अनणु, अणु, शूकिधान्य, परिधि, वेध, षष्ठ. These are lexical signposts, not a complete word-by-word gloss.</p>
+<p><strong>Independent working translation / procedural reading:</strong> The source uses height equal to a tenth, eleventh, or ninth of the circumference for coarse, fine, or awned grain respectively. Square the sixth part of circumference and multiply by height.</p>
+<p><strong>भावार्थ and mathematical realization:</strong> With circumference C, height C/k, estimated quantity (C/6)²(C/k), k=10,11,9. The text gives cubic hasta and the stated Magadha khari equivalence in this model. No modern conversion or universal density assertion.</p>
+<p><strong>Implementation:</strong> <code>grain_heap_estimate</code> (see module <code>lilavati_timber_heaps.py</code> and <code>tests/test_cycle12.py</code>; <code>lamp_height</code> is an existing function).</p>
+<p><strong>Evidence status:</strong> working root-text review, numerical reasoning and test coverage where applicable. Full transcription, independent proofreading, manuscript and eligible commentary gates not certified.</p>
+<p><a id="lil-228"></a></p>
+<h2 id="lil-228-समभव-कल-रश">LIL-228 — समभुवि किल राशिः</h2>
+<p><strong>Selected Sanskrit terms:</strong> राशि, स्थूलधान्य, हस्तषष्टि, खारी. These are lexical signposts, not a complete word-by-word gloss.</p>
+<p><strong>Independent working translation / procedural reading:</strong> For a heap on level ground with circumference 60 hasta, find the three grain quantities.</p>
+<p><strong>भावार्थ and mathematical realization:</strong> Heights 6,60/11,20/3; quantities 600,6000/11=545 5/11,2000/3=666 2/3.</p>
+<p><strong>Implementation:</strong> <code>grain_heap_estimate</code> (see module <code>lilavati_timber_heaps.py</code> and <code>tests/test_cycle12.py</code>; <code>lamp_height</code> is an existing function).</p>
+<p><strong>Evidence status:</strong> working root-text review, numerical reasoning and test coverage where applicable. Full transcription, independent proofreading, manuscript and eligible commentary gates not certified.</p>
+<p><a id="lil-229"></a></p>
+<h2 id="lil-229-भततयनतरबहयकण">LIL-229 — भित्त्यन्तर्बाह्यकोण</h2>
+<p><strong>Selected Sanskrit terms:</strong> भित्ति, अन्तःकोण, बाह्यकोण, स्वगुण. These are lexical signposts, not a complete word-by-word gloss.</p>
+<p><strong>Independent working translation / procedural reading:</strong> For heaps against a wall, in an inner corner, or against an outer corner, multiply the measured circumference by the prescribed factors, use the full heap rule, then divide by the respective factor.</p>
+<p><strong>भावार्थ and mathematical realization:</strong> Factors m=2,4,4/3. For measured C use full C<em>m; quantity V(C</em>m)/m. This is the textual fixed sector arrangement, not arbitrary corner angles.</p>
+<p><strong>Implementation:</strong> <code>grain_heap_estimate</code> (see module <code>lilavati_timber_heaps.py</code> and <code>tests/test_cycle12.py</code>; <code>lamp_height</code> is an existing function).</p>
+<p><strong>Evidence status:</strong> working root-text review, numerical reasoning and test coverage where applicable. Full transcription, independent proofreading, manuscript and eligible commentary gates not certified.</p>
+<p><a id="lil-230"></a></p>
+<h2 id="lil-230-भततलगनसय-रश">LIL-230 — भित्तिलग्नस्य राशेः</h2>
+<p><strong>Selected Sanskrit terms:</strong> भित्ति, त्रिंशत्, अन्तःकोण. These are lexical signposts, not a complete word-by-word gloss.</p>
+<p><strong>Independent working translation / procedural reading:</strong> The wall heap circumference is 30 hasta, and the inner-corner circumference is 15.</p>
+<p><strong>भावार्थ and mathematical realization:</strong> Both correspond to the source model full circumference 60. Coarse: 300 and 150; fine: 3000/11 and 1500/11; awned: 1000/3 and 500/3.</p>
+<p><strong>Implementation:</strong> <code>grain_heap_estimate</code> (see module <code>lilavati_timber_heaps.py</code> and <code>tests/test_cycle12.py</code>; <code>lamp_height</code> is an existing function).</p>
+<p><strong>Evidence status:</strong> working root-text review, numerical reasoning and test coverage where applicable. Full transcription, independent proofreading, manuscript and eligible commentary gates not certified.</p>
+<p><a id="lil-231"></a></p>
+<h2 id="lil-231-बहरकणसथतसय">LIL-231 — बहिर्कोणस्थितस्य</h2>
+<p><strong>Selected Sanskrit terms:</strong> बाह्यकोण, पञ्चघ्ननव, घनहस्त. These are lexical signposts, not a complete word-by-word gloss.</p>
+<p><strong>Independent working translation / procedural reading:</strong> Outer-corner circumference 45 hasta; calculate the separate cubic quantities of all three grain types.</p>
+<p><strong>भावार्थ and mathematical realization:</strong> Full circumference 45×4/3=60. Coarse 450; fine 4500/11=409 1/11; awned 500. The indexed fine inner-corner prose has a suspicious denominator; exact rule yields 136 4/11, not 136 4/1. Retain as provisional transcription inconsistency.</p>
+<p><strong>Implementation:</strong> <code>grain_heap_estimate</code> (see module <code>lilavati_timber_heaps.py</code> and <code>tests/test_cycle12.py</code>; <code>lamp_height</code> is an existing function).</p>
+<p><strong>Evidence status:</strong> working root-text review, numerical reasoning and test coverage where applicable. Full transcription, independent proofreading, manuscript and eligible commentary gates not certified.</p>
+<p><a id="lil-237"></a></p>
+<h2 id="lil-237-परदपशङकवनतरभ">LIL-237 — प्रदीपशङ्क्वन्तरभूः</h2>
+<p><strong>Selected Sanskrit terms:</strong> प्रदीप, शङ्कु, छाया, दीपोच्छ्रिति. These are lexical signposts, not a complete word-by-word gloss.</p>
+<p><strong>Independent working translation / procedural reading:</strong> Given ground separation three hasta and shadow sixteen angula, determine lamp height; then recover the ground separation. The supplied gnomon is twelve angula.</p>
+<p><strong>भावार्थ and mathematical realization:</strong> Using g=12, d=72, s=16 in angula, H=g+gd/s=66 angula=11/4 hasta. Existing lamp_height implements 236; 238 reverses it.</p>
+<p><strong>Implementation:</strong> <code>lamp_height / lamp_ground_distance</code> (see module <code>lilavati_timber_heaps.py</code> and <code>tests/test_cycle12.py</code>; <code>lamp_height</code> is an existing function).</p>
+<p><strong>Evidence status:</strong> working root-text review, numerical reasoning and test coverage where applicable. Full transcription, independent proofreading, manuscript and eligible commentary gates not certified.</p>
+<p><a id="lil-238"></a></p>
+<h2 id="lil-238-वशङकदपचछरयसगण-भ">LIL-238 — विशङ्कुदीपोच्छ्रयसंगुणा भा</h2>
+<p><strong>Selected Sanskrit terms:</strong> विशङ्कु, दीपोच्छ्रय, भा, दीपनरान्तर. These are lexical signposts, not a complete word-by-word gloss.</p>
+<p><strong>Independent working translation / procedural reading:</strong> Multiply the shadow by the lamp height diminished by gnomon height, and divide by the gnomon height to recover separation.</p>
+<p><strong>भावार्थ and mathematical realization:</strong> d=s(H−g)/g=16(66−12)/12=72 angula=3 hasta. Straight-ray model, same units, lamp higher than gnomon.</p>
+<p><strong>Implementation:</strong> <code>lamp_ground_distance</code> (see module <code>lilavati_timber_heaps.py</code> and <code>tests/test_cycle12.py</code>; <code>lamp_height</code> is an existing function).</p>
+<p><strong>Evidence status:</strong> working root-text review, numerical reasoning and test coverage where applicable. Full transcription, independent proofreading, manuscript and eligible commentary gates not certified.</p>
+<h2 id="remaining-research">Remaining research</h2>
+<p>The fine-grain inner-corner numeral discrepancy remains an electronic witness question; no manuscript variant is asserted. The historical master ledger has not been updated.</p>
+</article></body></html>

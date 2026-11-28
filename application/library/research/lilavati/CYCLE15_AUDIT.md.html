@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Cycle 15 — first implementation and evidence audit (Revision 6)</title><link rel="stylesheet" href="/application/style.css"></head><body class="reader"><nav class="readerbar"><a href="/">← Research workbench</a><a href="/research/lilavati/CYCLE15_AUDIT.md">Original Markdown</a></nav><article><h1 id="cycle-15-first-implementation-and-evidence-audit-revision-6">Cycle 15 — first implementation and evidence audit (Revision 6)</h1>
+<p>Sixteen sequential local work packages, not independent human reviewers or asynchronous agents. All 1,732 tasks assigned and crosswalked; 233 formula entries indexed (70 have resolved callable candidates; remaining entries not assumed to lack implementations). W15 initially owns the cross-domain formula inventory; future domain-by-domain review is required. No modern method adopted as textual authority. Modern enumerations and exact integral comparisons are validation only.</p>
+<h2 id="new-native-layout-software">New native-layout software</h2>
+<p>LIL-012: कार्यः क्रमादुत्क्रमतोऽथवाङ्कयोगो यथास्थानकमन्तरं वा ॥</p>
+<p>Working Sanskrit reading from <code>research/ARITHMETIC.md#living-opening-lil-012</code>, W3 line 129; index Lil_12 line 81. The two procedures <code>addition_layout</code> and <code>subtraction_layout</code> in <code>src/lilavati_arithmetic.py</code> align decimal columns and record carry/borrow. These are explicit software realizations, not manuscript facsimiles. Nonnegative integer domain; subtraction requires minuend &gt;= subtrahend. LIL-013 original sum 360 and remainder 9640 verified. Previous signed arithmetic APIs unchanged.</p>
+<h2 id="evidence-and-execution">Evidence and execution</h2>
+<ul>
+<li><code>data/cycle15_task_crosswalk.csv</code>: all assigned records, original evidence and exact-case links (not 1,732 finished audits).</li>
+<li><code>data/cycle15_formula_crosswalk.csv</code>: structural mapping only, no historical formula promotion.</li>
+<li><code>data/cycle15_exact_examples.csv</code>: 47 source-linked results (43 ledger IDs and four root checks). Expected values drawn from existing working source dossiers; independent validation does not establish independent manuscripts.</li>
+<li><code>data/cycle15_worker_register.csv</code> and <code>research/lilavati/cycle15-workers/</code>: per-package records.</li>
+<li><code>data/cycle15_validation.json</code>: ledger changes and counts.</li>
+<li>Reproduce: <code>python tools/audit_cycle15.py</code> (crosswalk and bounded checks); <code>python -m unittest discover -s tests</code>; <code>python tools/check_documentation_examples.py</code>. <code>tools/reconcile_cycle15.py</code> is a guarded one-time Revision 5 to 6 migration; do not rerun on Revision 6. Crosswalk opening statuses were generated against Revision 5.</li>
+</ul>
+<p>All 15 mathematical scopes remain PARTIAL. W16 crosswalk and consolidation completed for this pass only. Unverified Sanskrit variants, unresolved परमेश्वर passage, full original examples, formula derivation and conditions remain open. No GitHub publication or Library upload.</p>
+</article></body></html>

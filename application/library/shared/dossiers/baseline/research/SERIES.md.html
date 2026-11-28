@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>श्रेढीगणित — Series</title><link rel="stylesheet" href="/application/style.css"></head><body class="reader"><nav class="readerbar"><a href="/">← Research workbench</a><a href="/shared/dossiers/baseline/research/SERIES.md">Original Markdown</a></nav><article><h1 id="शरढगणत-series">श्रेढीगणित — Series</h1>
+<p><a href="/application/library/shared/dossiers/baseline/research/GENERAL_MATHEMATICS.md.html">General Sanskrit source corpus</a> · <a href="/application/library/shared/dossiers/baseline/research/MATHEMATICS_ROADMAP.md.html">Research roadmap</a></p>
+<p>Selected source-based rules; not the complete historical domain.</p>
+<h2 id="शरढ-accumulated-progression">श्रेढी — accumulated progression</h2>
+<p><a href="/application/library/shared/dossiers/baseline/research/GENERAL_MATHEMATICS.md.html#general-ab-2-19">Original Sanskrit, translation and lexical notes — AB 2.19</a></p>
+<p>The rule can cover a block after preceding terms. The code exposes the contiguous block by passing its actual first term. Reversing the order pairs each term with a term whose sum is constant, giving the endpoint form independently of the compact wording.</p>
+<p><strong>Formula:</strong> S = n[a+(n−1)d/2] = n(a+last)/2. For p prior terms, a is replaced by a+pd.</p>
+<p><strong>Worked example:</strong> 3,7,11,15,19 sum to 55; mean 11. Starting after two terms gives 11,15,19 with sum 45.</p>
+<p><strong>Implementation:</strong> <code>src/series.py: progression_sum</code>.</p>
+<h2 id="वरगचत-एव-घनचत">वर्गचिति एवं घनचिति</h2>
+<p><a href="/application/library/shared/dossiers/baseline/research/GENERAL_MATHEMATICS.md.html#general-ab-2-22">Original Sanskrit, translation and lexical notes — AB 2.22</a></p>
+<p>For n consecutive integers beginning at one, the three factors are n, n+1 and 2n+1. Subtracting the expression for n−1 leaves n². Similarly the difference between successive squared triangular sums is n³. These are arithmetic derivations, not claims that the verse supplies a particular proof.</p>
+<p><strong>Formula:</strong> Σk² = n(n+1)(2n+1)/6; Σk³ = [n(n+1)/2]².</p>
+<p><strong>Worked example:</strong> n=5: squares 55, cubes 225.</p>
+<p><strong>Implementation:</strong> <code>src/series.py: square_sum, cube_sum</code>.</p>
+<h2 id="सवरग-pairwise-products">संवर्ग — pairwise products</h2>
+<p><a href="/application/library/shared/dossiers/baseline/research/GENERAL_MATHEMATICS.md.html#general-ab-2-23">Original Sanskrit, translation and lexical notes — AB 2.23</a></p>
+<p>Expansion of the square of a sum includes each product of distinct terms twice. The subtraction removes each individual square; halving counts each pair once.</p>
+<p><strong>Formula:</strong> Σ(i&lt;j) aᵢaⱼ = ((Σa)²−Σa²)/2.</p>
+<p><strong>Worked example:</strong> 2,3,4: (81−29)/2=26 = 6+8+12.</p>
+<p><strong>Implementation:</strong> <code>src/series.py: pair_product_sum</code>.</p>
+<p><img alt="Technical construction" src="/shared/dossiers/baseline/assets/images/progression.svg"/></p>
+</article></body></html>

@@ -1,0 +1,8 @@
+worker,scope,execution,checks,research_scope,evidence,limitation
+C15-P4-W01,Small-offset completion,COMPLETE,2467,PARTIAL,data/cycle15_r9_chakravala_comparison.csv,"Derived schedule, not complete historical proof"
+C15-P4-W02,Instrument construction,COMPLETE,2,PARTIAL,src/instrument_plan.py,Checklist only; physical geometry open
+C15-P4-W03,Reference rising,COMPLETE,6,PARTIAL,data/cycle15_r9_checks.json,Rounded received profile retained
+C15-P4-W04,Retained zero,COMPLETE,404,PARTIAL,src/zero_retained.py,"Bounded trace, no ordinary zero division"
+C15-P4-W05,Original example groups,COMPLETE,60,PARTIAL,data/cycle15_r9_examples.csv,19 groups; remaining special cases open
+C15-P4-W06,Formula conditions and consolidation,COMPLETE,0,PARTIAL,data/cycle15_r9_condition_review.csv,Five targeted entries; not full 233-entry historical audit
+C15-P4-W07,Paramesvara variant review,COMPLETE,0,PARTIAL,research/collation/PCL_CYCLE_10.md,Existing evidence reviewed; no new direct manuscript

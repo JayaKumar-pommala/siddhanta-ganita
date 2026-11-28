@@ -1,0 +1,161 @@
+{
+  "batch_id": "ONDEMAND-09-A",
+  "worker": "A",
+  "mode": "proposal_only",
+  "visible_baseline_ledger_sha256": "6930b0237aeb1523887b0ffdd9beb89dda1796c0166cfa4556758042ff91b0a8",
+  "candidate_gate_reviews": [
+    {
+      "locus_id": "LIL-002",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "detailed_meaning",
+        "anvaya_or_procedure",
+        "formula_and_conditions",
+        "proof_or_reasoning",
+        "tests_and_independent_validation"
+      ],
+      "status": "PARTIAL",
+      "evidence": "A-ondemand-09.md#lil-002",
+      "source": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm",
+      "locator": "continuous locus 2; PCL pages 30–31,77–80 as relevant",
+      "note": "Working review only; original ledger unchanged; no independent linguistic proofreading or direct folio claim."
+    },
+    {
+      "locus_id": "LIL-003",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "detailed_meaning",
+        "anvaya_or_procedure",
+        "formula_and_conditions",
+        "proof_or_reasoning",
+        "tests_and_independent_validation"
+      ],
+      "status": "PARTIAL",
+      "evidence": "A-ondemand-09.md#lil-003",
+      "source": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm",
+      "locator": "continuous locus 3; PCL pages 30–31,77–80 as relevant",
+      "note": "Working review only; original ledger unchanged; no independent linguistic proofreading or direct folio claim."
+    },
+    {
+      "locus_id": "LIL-004",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "detailed_meaning",
+        "anvaya_or_procedure",
+        "formula_and_conditions",
+        "proof_or_reasoning",
+        "tests_and_independent_validation"
+      ],
+      "status": "PARTIAL",
+      "evidence": "A-ondemand-09.md#lil-004",
+      "source": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm",
+      "locator": "continuous locus 4; PCL pages 30–31,77–80 as relevant",
+      "note": "Working review only; original ledger unchanged; no independent linguistic proofreading or direct folio claim."
+    },
+    {
+      "locus_id": "LIL-005",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "detailed_meaning",
+        "anvaya_or_procedure",
+        "formula_and_conditions",
+        "proof_or_reasoning",
+        "tests_and_independent_validation"
+      ],
+      "status": "PARTIAL",
+      "evidence": "A-ondemand-09.md#lil-005",
+      "source": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm",
+      "locator": "continuous locus 5; PCL pages 30–31,77–80 as relevant",
+      "note": "Working review only; original ledger unchanged; no independent linguistic proofreading or direct folio claim."
+    },
+    {
+      "locus_id": "LIL-006",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "detailed_meaning",
+        "anvaya_or_procedure",
+        "formula_and_conditions",
+        "proof_or_reasoning",
+        "tests_and_independent_validation"
+      ],
+      "status": "PARTIAL",
+      "evidence": "A-ondemand-09.md#lil-006",
+      "source": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm",
+      "locator": "continuous locus 6; PCL pages 30–31,77–80 as relevant",
+      "note": "Working review only; original ledger unchanged; no independent linguistic proofreading or direct folio claim."
+    },
+    {
+      "locus_id": "LIL-007",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "detailed_meaning",
+        "anvaya_or_procedure",
+        "formula_and_conditions",
+        "proof_or_reasoning",
+        "tests_and_independent_validation"
+      ],
+      "status": "PARTIAL",
+      "evidence": "A-ondemand-09.md#lil-007",
+      "source": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm",
+      "locator": "continuous locus 7; PCL pages 30–31,77–80 as relevant",
+      "note": "Working review only; original ledger unchanged; no independent linguistic proofreading or direct folio claim."
+    },
+    {
+      "locus_id": "LIL-008",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "detailed_meaning",
+        "anvaya_or_procedure",
+        "formula_and_conditions",
+        "proof_or_reasoning",
+        "tests_and_independent_validation"
+      ],
+      "status": "PARTIAL",
+      "evidence": "A-ondemand-09.md#lil-008",
+      "source": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm",
+      "locator": "continuous locus 8; PCL pages 30–31,77–80 as relevant",
+      "note": "Working review only; original ledger unchanged; no independent linguistic proofreading or direct folio claim."
+    },
+    {
+      "locus_id": "LIL-012",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "detailed_meaning",
+        "anvaya_or_procedure",
+        "formula_and_conditions",
+        "proof_or_reasoning",
+        "tests_and_independent_validation"
+      ],
+      "status": "PARTIAL",
+      "evidence": "A-ondemand-09.md#lil-012",
+      "source": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm",
+      "locator": "continuous locus 12; PCL pages 30–31,77–80 as relevant",
+      "note": "Working review only; original ledger unchanged; no independent linguistic proofreading or direct folio claim."
+    },
+    {
+      "locus_id": "LIL-013",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "detailed_meaning",
+        "anvaya_or_procedure",
+        "formula_and_conditions",
+        "proof_or_reasoning",
+        "tests_and_independent_validation"
+      ],
+      "status": "PARTIAL",
+      "evidence": "A-ondemand-09.md#lil-013",
+      "source": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm",
+      "locator": "continuous locus 13; PCL pages 30–31,77–80 as relevant",
+      "note": "Working review only; original ledger unchanged; no independent linguistic proofreading or direct folio claim."
+    }
+  ]
+}

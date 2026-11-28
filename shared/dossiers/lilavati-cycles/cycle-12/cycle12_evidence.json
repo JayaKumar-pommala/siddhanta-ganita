@@ -1,0 +1,174 @@
+{
+  "cycle": 12,
+  "baseline": "siddhanta-ganita-v1-dossiers-through-cycle09.zip",
+  "type": "working_review_proposal",
+  "historical_gate_promotions": 0,
+  "loci": [
+    {
+      "locus": "LIL-223",
+      "status": "PARTIAL",
+      "evidence": "research/lilavati/LILAVATI_CYCLE_12.md#lil-223",
+      "source_urls": [
+        "https://sa.wikisource.org/wiki/लीलावती_2",
+        "https://sanskrit.uohyd.ac.in/Corpus/Typed-Texts/typed-books/lilavti2-5-09/lilavati.html"
+      ],
+      "working_translation": true,
+      "full_transcription": false,
+      "independent_proofreading": false,
+      "direct_manuscript": false,
+      "implementation": "longitudinal_saw_area"
+    },
+    {
+      "locus": "LIL-224",
+      "status": "PARTIAL",
+      "evidence": "research/lilavati/LILAVATI_CYCLE_12.md#lil-224",
+      "source_urls": [
+        "https://sa.wikisource.org/wiki/लीलावती_2",
+        "https://sanskrit.uohyd.ac.in/Corpus/Typed-Texts/typed-books/lilavti2-5-09/lilavati.html"
+      ],
+      "working_translation": true,
+      "full_transcription": false,
+      "independent_proofreading": false,
+      "direct_manuscript": false,
+      "implementation": "longitudinal_saw_area"
+    },
+    {
+      "locus": "LIL-225",
+      "status": "PARTIAL",
+      "evidence": "research/lilavati/LILAVATI_CYCLE_12.md#lil-225",
+      "source_urls": [
+        "https://sa.wikisource.org/wiki/लीलावती_2",
+        "https://sanskrit.uohyd.ac.in/Corpus/Typed-Texts/typed-books/lilavti2-5-09/lilavati.html"
+      ],
+      "working_translation": true,
+      "full_transcription": false,
+      "independent_proofreading": false,
+      "direct_manuscript": false,
+      "implementation": "transverse_saw_area"
+    },
+    {
+      "locus": "LIL-226",
+      "status": "PARTIAL",
+      "evidence": "research/lilavati/LILAVATI_CYCLE_12.md#lil-226",
+      "source_urls": [
+        "https://sa.wikisource.org/wiki/लीलावती_2",
+        "https://sanskrit.uohyd.ac.in/Corpus/Typed-Texts/typed-books/lilavti2-5-09/lilavati.html"
+      ],
+      "working_translation": true,
+      "full_transcription": false,
+      "independent_proofreading": false,
+      "direct_manuscript": false,
+      "implementation": "transverse_saw_area"
+    },
+    {
+      "locus": "LIL-227",
+      "status": "PARTIAL",
+      "evidence": "research/lilavati/LILAVATI_CYCLE_12.md#lil-227",
+      "source_urls": [
+        "https://sa.wikisource.org/wiki/लीलावती_2",
+        "https://sanskrit.uohyd.ac.in/Corpus/Typed-Texts/typed-books/lilavti2-5-09/lilavati.html"
+      ],
+      "working_translation": true,
+      "full_transcription": false,
+      "independent_proofreading": false,
+      "direct_manuscript": false,
+      "implementation": "grain_heap_estimate"
+    },
+    {
+      "locus": "LIL-228",
+      "status": "PARTIAL",
+      "evidence": "research/lilavati/LILAVATI_CYCLE_12.md#lil-228",
+      "source_urls": [
+        "https://sa.wikisource.org/wiki/लीलावती_2",
+        "https://sanskrit.uohyd.ac.in/Corpus/Typed-Texts/typed-books/lilavti2-5-09/lilavati.html"
+      ],
+      "working_translation": true,
+      "full_transcription": false,
+      "independent_proofreading": false,
+      "direct_manuscript": false,
+      "implementation": "grain_heap_estimate"
+    },
+    {
+      "locus": "LIL-229",
+      "status": "PARTIAL",
+      "evidence": "research/lilavati/LILAVATI_CYCLE_12.md#lil-229",
+      "source_urls": [
+        "https://sa.wikisource.org/wiki/लीलावती_2",
+        "https://sanskrit.uohyd.ac.in/Corpus/Typed-Texts/typed-books/lilavti2-5-09/lilavati.html"
+      ],
+      "working_translation": true,
+      "full_transcription": false,
+      "independent_proofreading": false,
+      "direct_manuscript": false,
+      "implementation": "grain_heap_estimate"
+    },
+    {
+      "locus": "LIL-230",
+      "status": "PARTIAL",
+      "evidence": "research/lilavati/LILAVATI_CYCLE_12.md#lil-230",
+      "source_urls": [
+        "https://sa.wikisource.org/wiki/लीलावती_2",
+        "https://sanskrit.uohyd.ac.in/Corpus/Typed-Texts/typed-books/lilavti2-5-09/lilavati.html"
+      ],
+      "working_translation": true,
+      "full_transcription": false,
+      "independent_proofreading": false,
+      "direct_manuscript": false,
+      "implementation": "grain_heap_estimate"
+    },
+    {
+      "locus": "LIL-231",
+      "status": "PARTIAL",
+      "evidence": "research/lilavati/LILAVATI_CYCLE_12.md#lil-231",
+      "source_urls": [
+        "https://sa.wikisource.org/wiki/लीलावती_2",
+        "https://sanskrit.uohyd.ac.in/Corpus/Typed-Texts/typed-books/lilavti2-5-09/lilavati.html"
+      ],
+      "working_translation": true,
+      "full_transcription": false,
+      "independent_proofreading": false,
+      "direct_manuscript": false,
+      "implementation": "grain_heap_estimate"
+    },
+    {
+      "locus": "LIL-237",
+      "status": "PARTIAL",
+      "evidence": "research/lilavati/LILAVATI_CYCLE_12.md#lil-237",
+      "source_urls": [
+        "https://sa.wikisource.org/wiki/लीलावती_2",
+        "https://sanskrit.uohyd.ac.in/Corpus/Typed-Texts/typed-books/lilavti2-5-09/lilavati.html"
+      ],
+      "working_translation": true,
+      "full_transcription": false,
+      "independent_proofreading": false,
+      "direct_manuscript": false,
+      "implementation": "lamp_height / lamp_ground_distance"
+    },
+    {
+      "locus": "LIL-238",
+      "status": "PARTIAL",
+      "evidence": "research/lilavati/LILAVATI_CYCLE_12.md#lil-238",
+      "source_urls": [
+        "https://sa.wikisource.org/wiki/लीलावती_2",
+        "https://sanskrit.uohyd.ac.in/Corpus/Typed-Texts/typed-books/lilavti2-5-09/lilavati.html"
+      ],
+      "working_translation": true,
+      "full_transcription": false,
+      "independent_proofreading": false,
+      "direct_manuscript": false,
+      "implementation": "lamp_ground_distance"
+    }
+  ],
+  "target_subject_dossiers": [
+    "MEASUREMENT_SYSTEMS.md",
+    "SOLID_GEOMETRY.md",
+    "SHADOW_MATHEMATICS.md"
+  ],
+  "test_scope": "136 baseline + 15 new methods across both cycle deltas = 151 passed",
+  "remaining": [
+    "full diplomatic Sanskrit transcription",
+    "independent linguistic proofreading",
+    "early commentary collation",
+    "direct manuscript collation"
+  ]
+}

@@ -1,0 +1,102 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>लीलावती — Cycle 10: working mathematical review</title><link rel="stylesheet" href="/application/style.css"></head><body class="reader"><nav class="readerbar"><a href="/">← Research workbench</a><a href="/shared/dossiers/lilavati-cycles/cycle-10/LILAVATI_CYCLE_10.md">Original Markdown</a></nav><article><h1 id="ललवत-cycle-10-working-mathematical-review">लीलावती — Cycle 10: working mathematical review</h1>
+<p><strong>Evidence:</strong> root text as represented in the two Sanskrit electronic witnesses below. Selected Sanskrit incipits/terms are editorial working readings, not a full diplomatic transcription or final पदच्छेद/अन्वय. The continuous numbering is the existing repository convention; the UOH typed witness has corrupt characters and occasional mismatched numbers. No modern translation or later commentary is treated as authority. Independent linguistic verification, direct manuscript verification and eligible commentary collation remain open. Original Sanskrit primary; pre-1500 commentary supplementary; 1500–1600 hold; post-1600 reference only. Mathematical reasoning below is an independently derived explanation of the textual rule, not a quotation from a commentator.</p>
+<ul>
+<li><a href="https://sa.wikisource.org/wiki/%E0%A4%B2%E0%A5%80%E0%A4%B2%E0%A4%BE%E0%A4%B5%E0%A4%A4%E0%A5%80_2" rel="noopener noreferrer" target="_blank">Indexed Sanskrit text</a> — indexed lines 676–730; UOH root loci 151–163, printed pagination approximately 142–150.</li>
+<li><a href="https://sanskrit.uohyd.ac.in/Corpus/Typed-Texts/typed-books/lilavti2-5-09/lilavati.html" rel="noopener noreferrer" target="_blank">University of Hyderabad Sanskrit typed edition</a> — compare root verses and numerical layouts; commentary date/identity not adjudicated here.</li>
+<li>Baseline: <code>siddhanta-ganita-v1-dossiers-through-cycle09.zip</code>, exact Library artifact; all 136 existing tests passed before changes.</li>
+</ul>
+<p><img alt="Technical reconstruction" src="/assets/images/cycle10-crossed-cords.svg"/></p>
+<p><a id="lil-151"></a></p>
+<h2 id="lil-151-सतमभसय-वरग">LIL-151 — स्तम्भस्य वर्गः</h2>
+<p><strong>Selected Sanskrit terms:</strong> स्तम्भ, अहि-बिल-अन्तर, शोध्य. These are lexical signposts, not a complete word-by-word gloss.</p>
+<p><strong>Independent working translation / procedural reading:</strong> Divide the square of the pole height by the original horizontal distance to the hole; subtract the quotient from that distance and halve. The result locates the meeting point from the hole.</p>
+<p><strong>भावार्थ and mathematical realization:</strong> For height h and initial distance D, the horizontal meeting distance x obeys D−x = diagonal. Squaring gives h²+x²=(D−x)²; cancelling x² gives x=(D−h²/D)/2. Require D&gt;h&gt;0.</p>
+<p><strong>Implementation:</strong> <code>equal_path_meeting</code> (see module <code>lilavati_advanced_triangles.py</code> and <code>tests/test_cycle10.py</code>; <code>lamp_height</code> is an existing function).</p>
+<p><strong>Evidence status:</strong> working root-text review, numerical reasoning and test coverage where applicable. Full transcription, independent proofreading, manuscript and eligible commentary gates not certified.</p>
+<p><a id="lil-152"></a></p>
+<h2 id="lil-152-असत-सतमभतल-बलम">LIL-152 — अस्ति स्तम्भतले बिलम्</h2>
+<p><strong>Selected Sanskrit terms:</strong> स्तम्भ, शिखण्डी, अहि, साम्येन गत्योः. These are lexical signposts, not a complete word-by-word gloss.</p>
+<p><strong>Independent working translation / procedural reading:</strong> A peacock descends diagonally from a nine-hasta pole while a snake approaches the foot from 27 hasta away at equal speed. Find their meeting distance from the hole.</p>
+<p><strong>भावार्थ and mathematical realization:</strong> x=(27−81/27)/2=12; diagonal=15. Both travel 15; 9²+12²=15².</p>
+<p><strong>Implementation:</strong> <code>equal_path_meeting</code> (see module <code>lilavati_advanced_triangles.py</code> and <code>tests/test_cycle10.py</code>; <code>lamp_height</code> is an existing function).</p>
+<p><strong>Evidence status:</strong> working root-text review, numerical reasoning and test coverage where applicable. Full transcription, independent proofreading, manuscript and eligible commentary gates not certified.</p>
+<p><a id="lil-153"></a></p>
+<h2 id="lil-153-भजद-वरगतत">LIL-153 — भुजाद् वर्गितात्</h2>
+<p><strong>Selected Sanskrit terms:</strong> भुजा, कोटि-कर्ण-अन्तर, अर्ध. These are lexical signposts, not a complete word-by-word gloss.</p>
+<p><strong>Independent working translation / procedural reading:</strong> Divide the square of the supplied leg by the difference of the hypotenuse and other leg; add/subtract that difference and halve.</p>
+<p><strong>भावार्थ and mathematical realization:</strong> With known b and difference d, (c−k)(c+k)=b², so c+k=b²/d and k=(b²/d−d)/2, c=(b²/d+d)/2. Positive nondegenerate lengths require 0&lt;d&lt;b.</p>
+<p><strong>Implementation:</strong> <code>leg_and_hypotenuse_difference</code> (see module <code>lilavati_advanced_triangles.py</code> and <code>tests/test_cycle10.py</code>; <code>lamp_height</code> is an existing function).</p>
+<p><strong>Evidence status:</strong> working root-text review, numerical reasoning and test coverage where applicable. Full transcription, independent proofreading, manuscript and eligible commentary gates not certified.</p>
+<p><a id="lil-154"></a></p>
+<h2 id="lil-154-पदमतनमजजनसथनमधयम">LIL-154 — पद्मतन्मज्जनस्थानमध्यम्</h2>
+<p><strong>Selected Sanskrit terms:</strong> पद्म, मज्जनस्थान, नल, अम्भस्. These are lexical signposts, not a complete word-by-word gloss.</p>
+<p><strong>Independent working translation / procedural reading:</strong> In the lotus problem, the displacement of the tip is the horizontal leg, the visible portion is the difference of stem length and water depth, and the submerged vertical stem is the depth.</p>
+<p><strong>भावार्थ and mathematical realization:</strong> A straight inextensible stem in level water has c=k+d; apply 153. This is a geometric idealization, not a botanical bending model.</p>
+<p><strong>Implementation:</strong> <code>leg_and_hypotenuse_difference</code> (see module <code>lilavati_advanced_triangles.py</code> and <code>tests/test_cycle10.py</code>; <code>lamp_height</code> is an existing function).</p>
+<p><strong>Evidence status:</strong> working root-text review, numerical reasoning and test coverage where applicable. Full transcription, independent proofreading, manuscript and eligible commentary gates not certified.</p>
+<p><a id="lil-155"></a></p>
+<h2 id="lil-155-कमलकलकगरम">LIL-155 — कमलकलिकाग्रम्</h2>
+<p><strong>Selected Sanskrit terms:</strong> वितस्ति, हस्तयुग्म, जलगाम्भीर्य. These are lexical signposts, not a complete word-by-word gloss.</p>
+<p><strong>Independent working translation / procedural reading:</strong> The lotus projects one vitasti above the water and is submerged at a displacement of two hasta; find water depth.</p>
+<p><strong>भावार्थ and mathematical realization:</strong> Using 1 vitasti = 1/2 hasta, k=(4/(1/2)−1/2)/2=15/4 hasta; c=17/4.</p>
+<p><strong>Implementation:</strong> <code>leg_and_hypotenuse_difference</code> (see module <code>lilavati_advanced_triangles.py</code> and <code>tests/test_cycle10.py</code>; <code>lamp_height</code> is an existing function).</p>
+<p><strong>Evidence status:</strong> working root-text review, numerical reasoning and test coverage where applicable. Full transcription, independent proofreading, manuscript and eligible commentary gates not certified.</p>
+<p><a id="lil-156"></a></p>
+<h2 id="lil-156-तलचछरत">LIL-156 — तालोच्छ्रिति</h2>
+<p><strong>Selected Sanskrit terms:</strong> ताल, सरस्-अन्तर, उड्डीन. These are lexical signposts, not a complete word-by-word gloss.</p>
+<p><strong>Independent working translation / procedural reading:</strong> Multiply tree height by the horizontal separation; divide by the separation increased by twice the height. This gives the upward rise before the diagonal journey.</p>
+<p><strong>भावार्थ and mathematical realization:</strong> Equal lengths h+b=r+sqrt((h+r)²+b²). Cancelling terms after squaring yields r=hb/(b+2h). Require positive dimensions.</p>
+<p><strong>Implementation:</strong> <code>equal_journey_rise</code> (see module <code>lilavati_advanced_triangles.py</code> and <code>tests/test_cycle10.py</code>; <code>lamp_height</code> is an existing function).</p>
+<p><strong>Evidence status:</strong> working root-text review, numerical reasoning and test coverage where applicable. Full transcription, independent proofreading, manuscript and eligible commentary gates not certified.</p>
+<p><a id="lil-157"></a></p>
+<h2 id="lil-157-वकषदधसतशतचछरयत">LIL-157 — वृक्षाद्धस्तशतोच्छ्रयात्</h2>
+<p><strong>Selected Sanskrit terms:</strong> वृक्ष, वापी, कपि, उड्डीनमान. These are lexical signposts, not a complete word-by-word gloss.</p>
+<p><strong>Independent working translation / procedural reading:</strong> Two monkeys traverse equal total lengths to a pond: one descends and traverses the ground, the other first rises then takes a diagonal. Height 100, horizontal separation 200.</p>
+<p><strong>भावार्थ and mathematical realization:</strong> r=100×200/(200+200)=50; diagonal 250; vertical leg 150; both total journeys 300.</p>
+<p><strong>Implementation:</strong> <code>equal_journey_rise</code> (see module <code>lilavati_advanced_triangles.py</code> and <code>tests/test_cycle10.py</code>; <code>lamp_height</code> is an existing function).</p>
+<p><strong>Evidence status:</strong> working root-text review, numerical reasoning and test coverage where applicable. Full transcription, independent proofreading, manuscript and eligible commentary gates not certified.</p>
+<p><a id="lil-158"></a></p>
+<h2 id="lil-158-करणसय-वरगत-दवगणत">LIL-158 — कर्णस्य वर्गात् द्विगुणात्</h2>
+<p><strong>Selected Sanskrit terms:</strong> कर्ण, दोः-कोटि-योग, मूल. These are lexical signposts, not a complete word-by-word gloss.</p>
+<p><strong>Independent working translation / procedural reading:</strong> From twice the squared hypotenuse subtract the squared sum of the legs; take the root and use sum and difference halving to recover the legs.</p>
+<p><strong>भावार्थ and mathematical realization:</strong> (a−b)²=2c²−(a+b)². For difference input, exchange the sum and difference in the identity. Rational-output profile rejects irrational auxiliary root; exact karani extension remains open.</p>
+<p><strong>Implementation:</strong> <code>legs_from_hypotenuse</code> (see module <code>lilavati_advanced_triangles.py</code> and <code>tests/test_cycle10.py</code>; <code>lamp_height</code> is an existing function).</p>
+<p><strong>Evidence status:</strong> working root-text review, numerical reasoning and test coverage where applicable. Full transcription, independent proofreading, manuscript and eligible commentary gates not certified.</p>
+<p><a id="lil-159"></a></p>
+<h2 id="lil-159-दश-सपतधक-करण">LIL-159 — दश सप्ताधिकः कर्णः</h2>
+<p><strong>Selected Sanskrit terms:</strong> कर्ण, युति, पृथक्. These are lexical signposts, not a complete word-by-word gloss.</p>
+<p><strong>Independent working translation / procedural reading:</strong> Given hypotenuse 17 and sum 23, find both legs.</p>
+<p><strong>भावार्थ and mathematical realization:</strong> 2×289−529=49; root 7; legs (23−7)/2=8 and (23+7)/2=15.</p>
+<p><strong>Implementation:</strong> <code>legs_from_hypotenuse</code> (see module <code>lilavati_advanced_triangles.py</code> and <code>tests/test_cycle10.py</code>; <code>lamp_height</code> is an existing function).</p>
+<p><strong>Evidence status:</strong> working root-text review, numerical reasoning and test coverage where applicable. Full transcription, independent proofreading, manuscript and eligible commentary gates not certified.</p>
+<p><a id="lil-160"></a></p>
+<h2 id="lil-160-दकटयरनतरम">LIL-160 — दोःकोट्योरन्तरम्</h2>
+<p><strong>Selected Sanskrit terms:</strong> अन्तर, कर्ण, भुजकोटी. These are lexical signposts, not a complete word-by-word gloss.</p>
+<p><strong>Independent working translation / procedural reading:</strong> Given difference 7 and hypotenuse 13, recover both legs.</p>
+<p><strong>भावार्थ and mathematical realization:</strong> 2×169−49=289; root 17; legs (17−7)/2=5 and (17+7)/2=12. The difference-input arrangement is a working reconstruction supported by the original example.</p>
+<p><strong>Implementation:</strong> <code>legs_from_hypotenuse</code> (see module <code>lilavati_advanced_triangles.py</code> and <code>tests/test_cycle10.py</code>; <code>lamp_height</code> is an existing function).</p>
+<p><strong>Evidence status:</strong> working root-text review, numerical reasoning and test coverage where applicable. Full transcription, independent proofreading, manuscript and eligible commentary gates not certified.</p>
+<p><a id="lil-161"></a></p>
+<h2 id="lil-161-अनयनयमलगरगसतर">LIL-161 — अन्योन्यमूलाग्रगसूत्र</h2>
+<p><strong>Selected Sanskrit terms:</strong> वेणु, सूत्र, अवलम्ब, कुखण्ड. These are lexical signposts, not a complete word-by-word gloss.</p>
+<p><strong>Independent working translation / procedural reading:</strong> For cords drawn between the foot of each upright pole and the top of the other, divide the product of pole heights by their sum to get the crossing height. Multiply each height by ground separation and divide by the sum for the ground segments.</p>
+<p><strong>भावार्थ and mathematical realization:</strong> For a at left and b at right, the crossing height is h=ab/(a+b); base segments from the left and right feet are aL/(a+b) and bL/(a+b). Derived by equating the two proportional heights, b<em>x/L and a</em>(L−x)/L. Requires vertical poles, straight cords, level base.</p>
+<p><strong>Implementation:</strong> <code>crossed_cords</code> (see module <code>lilavati_advanced_triangles.py</code> and <code>tests/test_cycle10.py</code>; <code>lamp_height</code> is an existing function).</p>
+<p><strong>Evidence status:</strong> working root-text review, numerical reasoning and test coverage where applicable. Full transcription, independent proofreading, manuscript and eligible commentary gates not certified.</p>
+<p><a id="lil-162"></a></p>
+<h2 id="lil-162-पञचदशदशकरचछरयवणव">LIL-162 — पञ्चदशदशकरोच्छ्रयवेण्वोः</h2>
+<p><strong>Selected Sanskrit terms:</strong> वेणु, अज्ञात-मध्य-भूमि, लम्ब. These are lexical signposts, not a complete word-by-word gloss.</p>
+<p><strong>Independent working translation / procedural reading:</strong> Two poles of 15 and 10 hasta have unknown separation; find the perpendicular height of the crossing cords.</p>
+<p><strong>भावार्थ and mathematical realization:</strong> 15×10/25=6. The accompanying layout gives separations 5, 10, 15, 20 and segments (3,2),(6,4),(9,6),(12,8); height always 6.</p>
+<p><strong>Implementation:</strong> <code>crossed_cords</code> (see module <code>lilavati_advanced_triangles.py</code> and <code>tests/test_cycle10.py</code>; <code>lamp_height</code> is an existing function).</p>
+<p><strong>Evidence status:</strong> working root-text review, numerical reasoning and test coverage where applicable. Full transcription, independent proofreading, manuscript and eligible commentary gates not certified.</p>
+<p><a id="lil-163"></a></p>
+<h2 id="lil-163-अकषतरम">LIL-163 — अक्षेत्रम्</h2>
+<p><strong>Selected Sanskrit terms:</strong> ऋजु-भुज, इतर-भुज-युति, तुल्या. These are lexical signposts, not a complete word-by-word gloss.</p>
+<p><strong>Independent working translation / procedural reading:</strong> If the sum of all the other straight sides is less than or equal to one side, the proposed field is not a nondegenerate field.</p>
+<p><strong>भावार्थ and mathematical realization:</strong> A longest side L requires sum(other sides)&gt;L. Equality is a collapsed configuration. 3,6,9 fails; 3,4,5 passes. Example 164 belongs to Cycle 11; the criterion alone does not determine area or shape.</p>
+<p><strong>Implementation:</strong> <code>admissible_straight_sides</code> (see module <code>lilavati_advanced_triangles.py</code> and <code>tests/test_cycle10.py</code>; <code>lamp_height</code> is an existing function).</p>
+<p><strong>Evidence status:</strong> working root-text review, numerical reasoning and test coverage where applicable. Full transcription, independent proofreading, manuscript and eligible commentary gates not certified.</p>
+<h2 id="remaining-research">Remaining research</h2>
+<p>Supplementary परमेश्वर formulas प.50–51 were not retrieved in a verified readable edition during this inline run. They remain pending; no rule is invented. The historical master ledger has not been updated.</p>
+</article></body></html>

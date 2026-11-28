@@ -1,0 +1,118 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Native Python API — v1</title><link rel="stylesheet" href="/application/style.css"></head><body class="reader"><nav class="readerbar"><a href="/">← Research workbench</a><a href="/docs/API.md">Original Markdown</a></nav><article><h1 id="native-python-api-v1">Native Python API — v1</h1>
+<p>No runtime dependencies beyond the Python standard library. Run examples from the repository root or install the distribution with <code>python -m pip install .</code>. The import package is <code>src</code>. See the <a href="/application/library/research/SANSKRIT_TRIGONOMETRY.md.html">complete Sanskrit dossier</a> for exact verses, witness IDs, source links, derivations and limitations. See <a href="/application/library/docs/FORMULAS.md.html">formula register</a> for the equations. Python functions contain module-level source descriptions and detailed docstrings accessible with <code>help()</code>.</p>
+<h2 id="contracts">Contracts</h2>
+<ul>
+<li>Angular arguments are in कला (arcminutes), unless the CLI explicitly receives <code>--degrees</code>. <code>degrees_to_kala</code> and <code>kala_to_degrees</code> never wrap their input.</li>
+<li>Ordinary inputs accept integers, exact decimal/fraction strings, Decimal and Fraction. Binary floats and booleans are rejected to avoid implicit rounding. Results are <code>Fraction</code> except explicitly documented <code>Decimal</code> geometry and integer data.</li>
+<li>Radius is 3438 scaled linear units. The full revolution is 21600 angular units. Do not equate the units of an ordinate with an angular argument.</li>
+<li>SS and AB are independent immutable profiles. AB uses the SS interpolation rule as an explicit engineering policy, not an assertion that the AB verse quotes that rule.</li>
+<li>Native functions do not load ephemerides, modern sine or cosine. <code>validation/</code> is not part of the installed package.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Module</th>
+<th>Operations</th>
+<th>Result and domain</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="/src/units.py">units.py</a></td>
+<td>rational, degrees_to_kala, kala_to_degrees, normalize_kala</td>
+<td>Exact fractions; normalized angle in [0,21600)</td>
+</tr>
+<tr>
+<td><a href="/src/numerals.py">numerals.py</a></td>
+<td>decode_ab_word</td>
+<td>Integer; limited अ/इ letter-numeral grammar for selected witness</td>
+</tr>
+<tr>
+<td><a href="/src/profiles.py">profiles.py</a></td>
+<td>SS, AB, TableProfile, accumulate_differences</td>
+<td>Immutable 25-node profiles; strict monotonicity and endpoints</td>
+</tr>
+<tr>
+<td><a href="/src/jya.py">jya.py</a></td>
+<td>jya, koti_jya, utkrama_jya</td>
+<td>Full-circle fractions; signed sine/cosine ±3438, versed sine 0..6876</td>
+</tr>
+<tr>
+<td>jya.py</td>
+<td>quadrant_lookup, quadrant_versed_lookup</td>
+<td>0..5400 kala only; explicit endpoint</td>
+</tr>
+<tr>
+<td>jya.py</td>
+<td>inverse_jya</td>
+<td>±3438 ordinate to principal ±5400 kala; no silent clipping</td>
+</tr>
+<tr>
+<td><a href="/src/prana.py">prana.py</a></td>
+<td>sidereal_prana_to_rotation_kala, rotation_kala_to_sidereal_prana, prana_to_time_degrees</td>
+<td>Signed unwrapped duration/rotation mapping</td>
+</tr>
+<tr>
+<td>prana.py</td>
+<td>prana_to_seconds, seconds_to_prana</td>
+<td>Explicit positive day length required; exact duration, not civil instant</td>
+</tr>
+<tr>
+<td><a href="/src/declination.py">declination.py</a></td>
+<td>declination_ss</td>
+<td>Signed kala; equinoctial ecliptic longitude only; no latitude correction</td>
+</tr>
+<tr>
+<td><a href="/src/geometry.py">geometry.py</a></td>
+<td>jya_from_sagitta, sagitta_from_jya, half_angle_jya, geometric_table</td>
+<td>Decimal square-root reconstruction; precision ≥16; separate research profile</td>
+</tr>
+<tr>
+<td>geometry.py</td>
+<td>rotate_components</td>
+<td>Exact fractions for supplied components, no correction of input errors</td>
+</tr>
+<tr>
+<td><a href="/src/recurrence.py">recurrence.py</a></td>
+<td>recurrence_exact</td>
+<td>2..25 exact cumulative nodes; experimental noncanonical sequence</td>
+</tr>
+</tbody>
+</table>
+<h2 id="examples">Examples</h2>
+<pre><code class="language-python">from fractions import Fraction
+from src import jya, inverse_jya, declination_ss, AB
+from src.prana import prana_to_seconds
+assert jya(1440) == 1397
+assert jya(1440, AB) == 1397
+assert inverse_jya('698.5') == Fraction(675) + Fraction(225) * Fraction('27.5') / 219
+assert declination_ss(5400) == 1440
+assert prana_to_seconds(3438, 86400) == 13752
+</code></pre>
+<p>Any downstream adapter must carry the input unit, output unit, profile ID, source refs, coordinate frame, time model, and rounding policy. It must not silently fall back to Swiss, Dṛk, modern trig or another witness. The code is a reference library, not a complete calendar or planetary engine.</p>
+<h2 id="expanded-astronomy-and-sanskrit-cross-reference">Expanded astronomy and Sanskrit cross-reference</h2>
+<p>See <a href="/application/library/docs/ASTRONOMICAL_API.md.html">astronomical API</a> for the 17 expanded functions and their bounds, and <a href="/application/library/research/SANSKRIT_VERSES.md.html">Sanskrit verses</a> for the 102 root-text loci with independent translations and explanations.</p>
+<h2 id="research-companions">Research companions</h2>
+<p><a href="/application/library/research/NATIVE_ALGORITHMS.md.html">Native algorithms</a> · <a href="/application/library/research/MATHEMATICAL_PROOFS.md.html">Proofs</a> · <a href="/application/library/research/NUMERICAL_EXAMPLES.md.html">Checked numerical examples</a>. The documentation check is <code>python tools/check_documentation_examples.py</code>.</p>
+<h2 id="general-mathematics-extension">General mathematics extension</h2>
+<p><a href="/application/library/docs/GENERAL_MATH_API.md.html">22 public general mathematics functions, detailed API contracts and examples</a>. Existing functions remain unchanged.</p>
+<h2 id="advanced-mathematical-extension">Advanced mathematical extension</h2>
+<p>See <a href="/application/library/docs/ADVANCED_MATH_API.md.html">Advanced mathematics API</a> for कुट्टक, चक्रवाल, करणी, arrangements, prosody, series and geometry.</p>
+<p><a href="/application/library/docs/LILAVATI_API.md.html">Further LIL native mathematical procedures</a>.</p>
+<h2 id="integrated-manual-cycle-api">Integrated manual-cycle API</h2>
+<p>See the <a href="/application/library/docs/IMPLEMENTATION_REGISTER.md.html">complete implementation register</a> for exact callable signatures, docstrings, code lines and research dossiers across all root source modules. The <a href="/application/library/docs/LILAVATI_CYCLE_FORMULAS.md.html">cycle formula register</a> includes all added procedures and constraints.</p>
+<h2 id="cycle-09">Cycle 09</h2>
+<p><a href="/src/lilavati_triangle_constructions.py">Fixed triangle, root approximation, bamboo</a> · <a href="/application/library/research/lilavati/LILAVATI_CYCLE_09.md.html">Sanskrit and original examples</a>. See <a href="/application/library/docs/IMPLEMENTATION_REGISTER.md.html">implementation register</a> for signatures. The derived prime experiment is validation only.</p>
+<h2 id="living-dossier-and-source-navigation">Living dossier and source navigation</h2>
+<p><a href="/application/library/research/LIVING_DOSSIER_INDEX.md.html">Complete living dossier index and all 272 locus slots</a> · <a href="/data/living_dossier_evidence.csv">Evidence crosswalk</a> · <a href="/application/library/research/collation/LILAVATI_CYCLE_SOURCE_AUDIT.md.html">Commentary and variant audit</a> · <a href="/application/library/research/NUMBER_THEORY.md.html">Number theory (derived experiments separate)</a>.</p>
+<p>This documentation consolidation incorporates the actual available opening and cycle passage studies into permanent topics without changing the native formulas, source readings or master historical ledger. The original cycle archives remain available. See the index for explicitly uncovered loci.</p>
+<h2 id="cycle-1012-additions">Cycle 10–12 additions</h2>
+<ul>
+<li><a href="/application/library/research/lilavati/LILAVATI_CYCLE_10.md.html">Cycle 10</a> · <a href="/src/lilavati_advanced_triangles.py">Module</a> · <a href="/tests/test_cycle10.py">Tests</a></li>
+<li><a href="/application/library/research/lilavati/LILAVATI_CYCLE_11.md.html">Cycle 11</a> · <a href="/src/lilavati_field_areas.py">Module</a> · <a href="/tests/test_cycle11_reconstructed.py">Tests</a></li>
+<li><a href="/application/library/research/lilavati/LILAVATI_CYCLE_12.md.html">Cycle 12</a> · <a href="/src/lilavati_timber_heaps.py">Module</a> · <a href="/tests/test_cycle12.py">Tests</a></li>
+<li><a href="/assets/images/cycle10-crossed-cords.svg">Figure: cycle10-crossed-cords.svg</a> · <a href="/application/library/research/lilavati/LILAVATI_CYCLE_10.md.html">Cycle 10</a></li>
+<li><a href="/assets/images/cycle11-rhombi.svg">Figure: cycle11-rhombi.svg</a> · <a href="/application/library/research/lilavati/LILAVATI_CYCLE_11.md.html">Cycle 11</a></li>
+<li><a href="/assets/images/cycle12-saw-and-heaps.svg">Figure: cycle12-saw-and-heaps.svg</a> · <a href="/application/library/research/lilavati/LILAVATI_CYCLE_12.md.html">Cycle 12</a></li>
+</ul>
+</article></body></html>

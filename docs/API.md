@@ -48,3 +48,39 @@ See [astronomical API](ASTRONOMICAL_API.md) for the 17 expanded functions and th
 ## Research companions
 
 [Native algorithms](../research/NATIVE_ALGORITHMS.md) · [Proofs](../research/MATHEMATICAL_PROOFS.md) · [Checked numerical examples](../research/NUMERICAL_EXAMPLES.md). The documentation check is `python tools/check_documentation_examples.py`.
+
+## General mathematics extension
+
+[22 public general mathematics functions, detailed API contracts and examples](GENERAL_MATH_API.md). Existing functions remain unchanged.
+
+
+## Advanced mathematical extension
+
+See [Advanced mathematics API](ADVANCED_MATH_API.md) for कुट्टक, चक्रवाल, करणी, arrangements, prosody, series and geometry.
+
+[Further LIL native mathematical procedures](LILAVATI_API.md).
+
+
+## Integrated manual-cycle API
+
+See the [complete implementation register](IMPLEMENTATION_REGISTER.md) for exact callable signatures, docstrings, code lines and research dossiers across all root source modules. The [cycle formula register](LILAVATI_CYCLE_FORMULAS.md) includes all added procedures and constraints.
+
+## Cycle 09
+
+[Fixed triangle, root approximation, bamboo](../src/lilavati_triangle_constructions.py) · [Sanskrit and original examples](../research/lilavati/LILAVATI_CYCLE_09.md). See [implementation register](IMPLEMENTATION_REGISTER.md) for signatures. The derived prime experiment is validation only.
+
+## Living dossier and source navigation
+
+[Complete living dossier index and all 272 locus slots](../research/LIVING_DOSSIER_INDEX.md) · [Evidence crosswalk](../data/living_dossier_evidence.csv) · [Commentary and variant audit](../research/collation/LILAVATI_CYCLE_SOURCE_AUDIT.md) · [Number theory (derived experiments separate)](../research/NUMBER_THEORY.md).
+
+This documentation consolidation incorporates the actual available opening and cycle passage studies into permanent topics without changing the native formulas, source readings or master historical ledger. The original cycle archives remain available. See the index for explicitly uncovered loci.
+
+
+## Cycle 10–12 additions
+
+- [Cycle 10](../research/lilavati/LILAVATI_CYCLE_10.md) · [Module](../src/lilavati_advanced_triangles.py) · [Tests](../tests/test_cycle10.py)
+- [Cycle 11](../research/lilavati/LILAVATI_CYCLE_11.md) · [Module](../src/lilavati_field_areas.py) · [Tests](../tests/test_cycle11_reconstructed.py)
+- [Cycle 12](../research/lilavati/LILAVATI_CYCLE_12.md) · [Module](../src/lilavati_timber_heaps.py) · [Tests](../tests/test_cycle12.py)
+- [Figure: cycle10-crossed-cords.svg](../assets/images/cycle10-crossed-cords.svg) · [Cycle 10](../research/lilavati/LILAVATI_CYCLE_10.md)
+- [Figure: cycle11-rhombi.svg](../assets/images/cycle11-rhombi.svg) · [Cycle 11](../research/lilavati/LILAVATI_CYCLE_11.md)
+- [Figure: cycle12-saw-and-heaps.svg](../assets/images/cycle12-saw-and-heaps.svg) · [Cycle 12](../research/lilavati/LILAVATI_CYCLE_12.md)

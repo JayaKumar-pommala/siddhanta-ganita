@@ -1,0 +1,16 @@
+{
+  "worker": "C15-W16",
+  "domain": "Consolidation",
+  "assigned_tasks": 3,
+  "exact_assertions": 0,
+  "recorded_cases": 0,
+  "status": "CROSSWALK_COMPLETE",
+  "scope": "Sequential local work package; no independent human or remote agent claimed",
+  "task_ids": [
+    "P02",
+    "P03",
+    "P04"
+  ],
+  "case_records": [],
+  "remaining": "Full historical verification and case-by-case coverage not implied by crosswalk or test pass."
+}

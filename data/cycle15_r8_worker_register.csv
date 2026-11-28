@@ -1,0 +1,11 @@
+worker,scope,execution,formula_entries,checks,research_scope,evidence,limitation
+C15-P3-W01,Derived geometry and recurrence,COMPLETE,6,28,PARTIAL,data/cycle15_r8_formula_checks.csv,Working arithmetic checks only; no new manuscript collation.
+C15-P3-W02,Astronomical arithmetic,COMPLETE,20,54,PARTIAL,data/cycle15_r8_formula_checks.csv,Working arithmetic checks only; no new manuscript collation.
+C15-P3-W03,"Algebra, kuttaka and chakravala",COMPLETE,9,1684,PARTIAL,data/cycle15_r8_formula_checks.csv,Working arithmetic checks only; no new manuscript collation.
+C15-P3-W04,"Karani, combinatorics, prosody and circle",COMPLETE,13,798,PARTIAL,data/cycle15_r8_formula_checks.csv,Working arithmetic checks only; no new manuscript collation.
+C15-P3-W05,Lilavati procedures and shadows,COMPLETE,26,30,PARTIAL,data/cycle15_r8_formula_checks.csv,Working arithmetic checks only; no new manuscript collation.
+C15-P3-W06,"Square construction, remainder and proportion",COMPLETE,17,24,PARTIAL,data/cycle15_r8_formula_checks.csv,Working arithmetic checks only; no new manuscript collation.
+C15-P3-W07,Mixtures and constructed geometry,COMPLETE,17,18,PARTIAL,data/cycle15_r8_formula_checks.csv,Working arithmetic checks only; no new manuscript collation.
+C15-P3-W08,"Series, circles and solids",COMPLETE,20,22,PARTIAL,data/cycle15_r8_formula_checks.csv,Working arithmetic checks only; no new manuscript collation.
+C15-P3-W09,Triangle and field geometry,COMPLETE,13,13,PARTIAL,data/cycle15_r8_formula_checks.csv,Working arithmetic checks only; no new manuscript collation.
+C15-P3-W10,"Example groups, regression and ledger",COMPLETE,0,50,PARTIAL,data/cycle15_r8_example_subcases.csv; data/cycle15_r8_test_log.txt,Historical gate status unchanged; local sequential work packages.

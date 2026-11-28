@@ -1,0 +1,10 @@
+worker,scope,rules,checks,execution,research_scope,evidence
+LIL-MATH-R11-W01,"Filling, commodity mixtures and gem exchange",3,2251,COMPLETE,PARTIAL,data/lilavati_r11_proofs.csv; data/lilavati_r11_results.json
+LIL-MATH-R11-W02,Gold grade and inverse mixture quantities,3,4753,COMPLETE,PARTIAL,data/lilavati_r11_proofs.csv; data/lilavati_r11_results.json
+LIL-MATH-R11-W03,"Quadrilateral inverse, chosen diagonal and parallel-side geometry",3,895,COMPLETE,PARTIAL,data/lilavati_r11_proofs.csv; data/lilavati_r11_results.json
+LIL-MATH-R11-W04,Constructed quadrilaterals and extended fields,2,1231,COMPLETE,PARTIAL,data/lilavati_r11_proofs.csv; data/lilavati_r11_results.json
+LIL-MATH-R11-W05,Circle profiles and polygon coefficients,2,638,COMPLETE,PARTIAL,data/lilavati_r11_proofs.csv; data/lilavati_r11_results.json
+LIL-MATH-R11-W06,Mixed units and proportional examples,2,2876,COMPLETE,PARTIAL,data/lilavati_r11_proofs.csv; data/lilavati_r11_results.json
+LIL-MATH-R11-W07,Kuttaka and selection rows,2,11008,COMPLETE,PARTIAL,data/lilavati_r11_proofs.csv; data/lilavati_r11_results.json
+LIL-MATH-R11-W08,Sum and square-difference quantities,1,2552,COMPLETE,PARTIAL,data/lilavati_r11_proofs.csv; data/lilavati_r11_results.json
+LIL-MATH-R11-W09,"Regression, source crosswalk and ledger reconciliation",0,0,COMPLETE,PARTIAL,data/lilavati_r11_regression_log.txt; data/lilavati_r11_validation.json

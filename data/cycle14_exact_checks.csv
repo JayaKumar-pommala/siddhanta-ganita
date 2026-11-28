@@ -1,0 +1,63 @@
+case,computed,expected,passed
+152 meeting,12,12,True
+152 equal path,225,225,True
+155 depth,15/4,15/4,True
+155 stem,17/4,17/4,True
+157 rise,50,50,True
+157 equal path,62500,62500,True
+legs 17,289,289,True
+legs 13,169,169,True
+162 height gap 5,6,6,True
+162 parts gap 5,5,5,True
+162 height gap 10,6,6,True
+162 parts gap 10,10,10,True
+162 height gap 15,6,6,True
+162 parts gap 15,15,15,True
+162 height gap 20,6,6,True
+162 parts gap 20,20,20,True
+164 quadrilateral impossible,True,True,True
+164 triangle degenerate,True,True,True
+base 14,14,14,True
+height 13,144,144,True
+height 15,144,144,True
+area 14,84,84,True
+base 9,9,9,True
+height 10,64,64,True
+height 17,64,64,True
+area 9,36,36,True
+"radicand [14, 9, 13, 12]",19800,19800,True
+"radicand [11, 22, 13, 20]",62920,62920,True
+"radicand [14, 13, 15]",7056,7056,True
+170 area,138,138,True
+175 area,198,198,True
+175 parts,198,198,True
+174 diagonals 30,2500,2500,True
+174 area 30,600,600,True
+174 diagonals 14,2500,2500,True
+174 area 14,336,336,True
+174 square diagonal radicand,1250,1250,True
+174 square area,625,625,True
+174 rectangle,48,48,True
+224 saw,25/2,25/2,True
+226 saw,8,8,True
+heap 1 height 6,600,600,True
+heap 1 height 60/11,6000/11,6000/11,True
+heap 1 height 20/3,2000/3,2000/3,True
+heap 2 height 6,300,300,True
+heap 2 height 60/11,3000/11,3000/11,True
+heap 2 height 20/3,1000/3,1000/3,True
+heap 4 height 6,150,150,True
+heap 4 height 60/11,1500/11,1500/11,True
+heap 4 height 20/3,500/3,500/3,True
+heap 4/3 height 6,450,450,True
+heap 4/3 height 60/11,4500/11,4500/11,True
+heap 4/3 height 20/3,500,500,True
+237 lamp,11/4,11/4,True
+238 inverse,3,3,True
+13 sum,360,360,True
+13 remainder,9640,9640,True
+222 bricks,2560,2560,True
+222 layers,24,24,True
+233 first hypotenuse,625/4,625/4,True
+233 second hypotenuse,2601/4,2601/4,True
+240 lamp,13/2,13/2,True

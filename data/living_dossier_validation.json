@@ -1,0 +1,22 @@
+{
+  "scope": "Documentation-only through cycle 09",
+  "review_blocks": 259,
+  "standalone_or_grouped_loci": 236,
+  "additional_contextual_loci": 2,
+  "slots_without_standalone_review": 36,
+  "primary_subject_dossiers": 17,
+  "source_worker_reports": 9,
+  "unit_tests_passed": 136,
+  "documentation_checks_passed": 45,
+  "comparison_module_completed": true,
+  "local_markdown_targets_checked": 5973,
+  "invalid_targets": 0,
+  "living_explicit_anchor_links_checked": 315,
+  "invalid_living_anchors": 0,
+  "preserved_files_verified": 365,
+  "root_figures": 51,
+  "root_figures_without_markdown_reference": [],
+  "historical_gate_promotions": 0,
+  "native_code_changes": 0,
+  "git_push_permission": false
+}

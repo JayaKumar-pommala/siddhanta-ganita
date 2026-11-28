@@ -1,0 +1,619 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>लीलावती — Implemented formulas from manual cycles 01–09</title><link rel="stylesheet" href="/application/style.css"></head><body class="reader"><nav class="readerbar"><a href="/">← Research workbench</a><a href="/docs/LILAVATI_CYCLE_FORMULAS.md">Original Markdown</a></nav><article><h1 id="ललवत-implemented-formulas-from-manual-cycles-0109">लीलावती — Implemented formulas from manual cycles 01–09</h1>
+<p>This supplement records the actual integrated arithmetic and preserves the distinction between root text, eligible supplementary commentary, and editorial derivation or domain restriction. Continuous locus numbering follows the worker dossiers. Exact expressions and approximations remain separate; no modern mathematical rule is adopted as textual authority. The original reports include worked examples, Sanskrit phrases, source links, and the unresolved variants. See <a href="/application/library/research/lilavati/RESEARCH_CYCLE_INDEX.md.html">all cycle reports</a> and <a href="/application/library/docs/IMPLEMENTATION_REGISTER.md.html">public implementation register</a>.</p>
+<h2 id="0102-छयवयवहर-and-fractional-arithmetic">01–02 · छायाव्यवहार and fractional arithmetic</h2>
+<p><a href="/application/library/shared/dossiers/lilavati-cycles/cycle-01-manual/B-manual-20261127.md.html">Cycle 01 shadow report</a> · <a href="/application/library/shared/dossiers/lilavati-cycles/cycle-02/B-ondemand-02.md.html">Cycle 02 report</a> · <a href="/src/lilavati_two_shadow.py">Source</a> · <a href="/tests/test_manual_shadow_cycles.py">Tests</a>.</p>
+<table>
+<thead>
+<tr>
+<th>Locus / rule</th>
+<th>Native arithmetic realization</th>
+<th>Callable / scope</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>37–42 भिन्नपरिकर्म</td>
+<td>Common denominator, addition/subtraction, product and divisor exchange</td>
+<td>Existing fraction routines; see <a href="/application/library/docs/GENERAL_MATH_API.md.html">general API</a></td>
+</tr>
+<tr>
+<td>232–233 छायान्तर</td>
+<td><code>S=e√(1+4h²/(d²−e²)); s1=(S−d)/2; s2=(S+d)/2; K=Sd/e; k1=(K−e)/2; k2=(K+e)/2</code></td>
+<td><code>shadow_pair</code>; d&gt;e&gt;0; nonnegative shadows, exact rational branch; h=12 in root, variable h derived</td>
+</tr>
+<tr>
+<td>234–238 छाया</td>
+<td><code>s=gb/(H−g); H=g+gb/s</code></td>
+<td><code>lamp_shadow</code>, <code>lamp_height</code>; common units, lamp higher than gnomon</td>
+</tr>
+<tr>
+<td>239–240 दीपौच्च</td>
+<td><code>d=abs(s2−s1); T_i=t s_i/d; H=g T_i/s_i; b_i=T_i−s_i</code></td>
+<td><code>two_shadow_height</code>; same ray and positive unequal shadows, t is tip separation</td>
+</tr>
+<tr>
+<td>45–47 शून्यपरिकर्म</td>
+<td>Retained-multiplier sequence described in text/commentary</td>
+<td>Textual profile only; no unrestricted zero-division API</td>
+</tr>
+<tr>
+<td>48–50 व्यस्तविधि</td>
+<td>Reverse operations in reverse order</td>
+<td>Existing <code>reverse_operations</code>; principal admissible branch, no unrestricted inverse</td>
+</tr>
+</tbody>
+</table>
+<p><img alt="Two-shadow construction" src="/assets/images/two-shadow.svg"/></p>
+<p>Original examples: shadow pair <code>(7/2,45/2,25/2,51/2)</code> for differences 19,13; lamp height 156 for gnomon 12, shadows 8,12 and tip separation 52.</p>
+<h2 id="03-वरगकरम-and-सथरकटटक">03 · वर्गकर्म and स्थिरकुट्टक</h2>
+<p><a href="/application/library/shared/dossiers/lilavati-cycles/cycle-03/A-ondemand-03.md.html">Square constructions</a> · <a href="/application/library/shared/dossiers/lilavati-cycles/cycle-03/B-ondemand-03.md.html">Integer procedures</a> · <a href="/src/lilavati_square_constructions.py">Square code</a> · <a href="/src/lilavati_kuttaka_variants.py">Integer code</a> · <a href="/tests/test_cycle03.py">Tests</a>.</p>
+<table>
+<thead>
+<tr>
+<th>Locus</th>
+<th>Formula / operation</th>
+<th>Callable / domain</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>51–54 इष्टकर्म</td>
+<td><code>x=t v/f(t)</code></td>
+<td>Existing <code>ishta_scale</code>; only proportional procedure, nonzero f(t)</td>
+</tr>
+<tr>
+<td>60</td>
+<td><code>a=(8t²−1)/(2t); b=a²/2+1</code></td>
+<td><code>square_pair_first</code>; t&gt;0, 8t²&gt;1</td>
+</tr>
+<tr>
+<td>61</td>
+<td><code>a=1; b=t+1/(2t)</code></td>
+<td><code>square_pair_second</code>; t&gt;0</td>
+</tr>
+<tr>
+<td>63</td>
+<td><code>a=8t³; b=8t⁴+1</code></td>
+<td><code>square_pair_third</code>; t&gt;0</td>
+</tr>
+<tr>
+<td>248–249 अपवर्तन</td>
+<td>For reduced <code>Ax+C=By</code>, divide A,C by d, B,C/d by e; solve <code>(A/d)x'+C/(de)=(B/e)y'</code>; restore <code>x=e x', y=d y'</code>, normalize together</td>
+<td><code>pair_cancel</code>; common divisibility and selected cancellation profiles</td>
+</tr>
+<tr>
+<td>250</td>
+<td><code>Ax−C=By</code> via <code>(B−x,A−y)</code> from positive offset solution</td>
+<td><code>complement_subtraction</code>; C≥0</td>
+</tr>
+<tr>
+<td>252–255</td>
+<td><code>C=sign(C)(qB+r)</code>; solve signed r, restore quotient by <code>sign(C)q</code></td>
+<td><code>offset_reduction</code></td>
+</tr>
+<tr>
+<td>257</td>
+<td>Unit-offset solution scaled by absolute reduced offset, then joint period reduction</td>
+<td><code>fixed_unit</code></td>
+</tr>
+<tr>
+<td>256</td>
+<td><code>(x,y)→(x+t B,y+t A)</code> with A,B reduced by common divisor</td>
+<td><code>shift_family</code></td>
+</tr>
+</tbody>
+</table>
+<p>All three square constructions satisfy <code>b²±a²−1</code> rational-square conditions on the API domain. They are constructions, not a prime generator. Original integer equation <code>100x+90=63y</code> yields <code>(18,30)</code> through four cancellation routes.</p>
+<p><img alt="Cancellation paths" src="/assets/images/kuttaka-cancellation.svg"/></p>
+<h2 id="04-मलगणक-unit-subdivisions-and-combined-remainders">04 · मूलगुणक, unit subdivisions and combined remainders</h2>
+<p><a href="/application/library/shared/dossiers/lilavati-cycles/cycle-04/A-ondemand-04.md.html">Worker A</a> · <a href="/application/library/shared/dossiers/lilavati-cycles/cycle-04/B-ondemand-04.md.html">Worker B</a> · <a href="/application/library/shared/dossiers/lilavati-cycles/cycle-04/S-ondemand-04.md.html">Source audit</a> · <a href="/src/lilavati_root_and_remainder.py">Code</a> · <a href="/tests/test_cycle04.py">Tests</a>.</p>
+<table>
+<thead>
+<tr>
+<th>Locus</th>
+<th>Arithmetic</th>
+<th>Callable / scope</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>65–66</td>
+<td><code>sx+c√x=v; u=√x; (u+c/(2s))²=v/s+c²/(4s²)</code></td>
+<td><code>scaled_root_quantity</code>; s≠0; admissible rational roots; all-branches policy editorial</td>
+</tr>
+<tr>
+<td>74–76</td>
+<td>Extract whole part q; multiply remainder by next native subdivision radix; repeat</td>
+<td><code>source_unit_parts</code>; exact unit layouts, no modern conversions</td>
+</tr>
+<tr>
+<td>258</td>
+<td>Solve <code>factor*x−r=denominator*q</code> for each prescribed stage; carry x to next stage</td>
+<td><code>remainder_unfold</code>; editorial generic reconstruction, periods retained</td>
+</tr>
+<tr>
+<td>259–260</td>
+<td><code>(a+b)x−(r+s)=m y</code>; test both <code>ax mod m=r</code> and <code>bx mod m=s</code></td>
+<td><code>merged_remainder_candidates</code>; filtering is derived safeguard; summed equation alone may be insufficient</td>
+</tr>
+<tr>
+<td>261–270</td>
+<td>Products of successive counts; divide repeated multiplicity products; digit-sum count only when <code>S&lt;n+9</code></td>
+<td>Existing <a href="/src/combinatorics.py">combinatorics</a>; boundary extension is validation only</td>
+</tr>
+</tbody>
+</table>
+<p><img alt="Combined remainder candidates" src="/assets/images/combined-remainders.svg"/>
+<img alt="Digit-sum boundary" src="/assets/images/digit-sum-bound.svg"/>
+<img alt="Root construction" src="/assets/images/root-completion.svg"/></p>
+<p>Original examples: <code>7x/8−10√x=6</code> gives x=144; joint remainders 7 and 14 for multipliers 5 and 10 modulo 63 give x=14 modulo 63, rather than all candidates from the combined equation.</p>
+<h2 id="05-proportion-exchange-and-quadrilateral-geometry">05 · Proportion, exchange and quadrilateral geometry</h2>
+<p><a href="/application/library/shared/dossiers/lilavati-cycles/cycle-05/A-ondemand-05.md.html">Worker A</a> · <a href="/application/library/shared/dossiers/lilavati-cycles/cycle-05/B-ondemand-05.md.html">Worker B</a> · <a href="/src/lilavati_proportion_and_geometry.py">Code</a> · <a href="/tests/test_cycle05.py">Tests</a>.</p>
+<table>
+<thead>
+<tr>
+<th>Locus</th>
+<th>Arithmetic</th>
+<th>Callable / scope</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>79–87</td>
+<td><code>f×product(i/p)direct×product(p/i)inverse</code></td>
+<td>Existing <code>compound_proportion</code>; repeated त्रैराशिक</td>
+</tr>
+<tr>
+<td>88–89</td>
+<td><code>q p b/(a r)</code> (quantity q, source price p per lot a, target price r per lot b)</td>
+<td><code>exchanged_quantity</code></td>
+</tr>
+<tr>
+<td>90–91</td>
+<td><code>M PT/(PT+It), M It/(PT+It)</code></td>
+<td><code>split_principal_interest</code>; proportional accrual, not compounding</td>
+</tr>
+<tr>
+<td>92–93</td>
+<td><code>w_i=P_i T_i/(I_i t_i); common=M/Σw; portions_i=common w_i</code></td>
+<td><code>equal_interest_allocation</code>; positive rates and times</td>
+</tr>
+<tr>
+<td>178–180</td>
+<td><code>p=(b²+l²−r²)/(2b); h²=l²−p²</code></td>
+<td><code>triangle_components</code>; valid triangle; signed projection</td>
+</tr>
+<tr>
+<td>180–183</td>
+<td><code>D₂²=(p−q)²+(h+k)²; A=b(h+k)/2</code></td>
+<td><code>quadrilateral_diagonal_exact</code>; opposite-side triangles, rational heights; no generic side-only formula</td>
+</tr>
+<tr>
+<td>184–185</td>
+<td><code>p,h²</code> from triangle on base b−t; diagonals² <code>(p+t)²+h²,(b−p)²+h²</code>; area² <code>((b+t)/2)²h²</code></td>
+<td><code>parallel_side_geometry</code>; b&gt;t&gt;0</td>
+</tr>
+</tbody>
+</table>
+<p><img alt="Equal accrual" src="/assets/images/equal-interest.svg"/>
+<img alt="Diagonal reconstruction" src="/assets/images/diagonal-77-85.svg"/></p>
+<p>Original examples: 1000 splits into 625 and 375; total 94 splits into 24,28,42 with equal accrual 42/5. Selected diagonal 77 yields second diagonal 85 and area 3234.</p>
+<h2 id="06-mixtures-gems-gold-and-special-quadrilateral-सच-construction">06 · Mixtures, gems, gold, and special quadrilateral / सूची construction</h2>
+<p><a href="/application/library/shared/dossiers/lilavati-cycles/cycle-06/A-ondemand-06.md.html">Worker A</a> · <a href="/application/library/shared/dossiers/lilavati-cycles/cycle-06/B-ondemand-06.md.html">Worker B</a> · <a href="/application/library/shared/dossiers/lilavati-cycles/cycle-06/S-ondemand-06.md.html">Source audit</a> · <a href="/src/lilavati_mixtures_and_constructions.py">Code</a> · <a href="/tests/test_cycle06.py">Tests</a>.</p>
+<table>
+<thead>
+<tr>
+<th>Locus</th>
+<th>Arithmetic</th>
+<th>Callable / scope</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>94–95</td>
+<td><code>T w_i/Σw</code></td>
+<td><code>proportional_shares</code></td>
+</tr>
+<tr>
+<td>98–100</td>
+<td><code>c_i=p_i s_i/q_i; k=budget/Σc; quantities=k s_i; costs=k c_i</code></td>
+<td><code>commodity_bundle</code></td>
+</tr>
+<tr>
+<td>101–102</td>
+<td><code>r_i=N_i−ng; p_i=K/r_i; final=K+gΣp_i</code></td>
+<td><code>equal_gem_values</code>; positive residuals, K chosen or product of residuals</td>
+</tr>
+<tr>
+<td>103–104</td>
+<td><code>m=Σm_i; P=Σm_i g_i; grade=P/m</code></td>
+<td><code>gold_grade</code></td>
+</tr>
+<tr>
+<td>103–105</td>
+<td><code>m_final g_final=P</code></td>
+<td><code>refined_gold</code>; idealized native mathematical model only</td>
+</tr>
+<tr>
+<td>106–107</td>
+<td><code>g_unknown=((m+u)t−P)/u</code></td>
+<td><code>unknown_gold_grade</code></td>
+</tr>
+<tr>
+<td>108–109</td>
+<td><code>m_unknown=(mt−P)/(g−t)</code></td>
+<td><code>unknown_gold_mass</code>; g≠t</td>
+</tr>
+<tr>
+<td>110–111</td>
+<td><code>w_low=k(high−target); w_high=k(target−low)</code></td>
+<td><code>two_gold_weights</code>; positive scale, strictly interior target</td>
+</tr>
+<tr>
+<td>188</td>
+<td><code>A=ab+cd; B=ad+bc; C=ac+bd; diagonal²=(BC/A,AC/B)</code></td>
+<td><code>prescribed_diagonal_squares</code>; specially constructed configuration</td>
+</tr>
+<tr>
+<td>189–190</td>
+<td>Right triples <code>(p,q,h),(r,s,k)</code> → sides <code>(rh,pk,sh,qk)</code>, diagonals <code>(ps+qr,pr+qs)</code>, alternate hk</td>
+<td><code>constructed_quad_from_right_triangles</code></td>
+</tr>
+<tr>
+<td>Commentary p.56 (pp.93–94)</td>
+<td><code>R²=ABC/[(T−2a)(T−2b)(T−2c)(T−2d)]</code></td>
+<td><code>commentary_circumradius_squared</code>; eligible commentary-only profile, not arbitrary quadrilateral</td>
+</tr>
+<tr>
+<td>193–194</td>
+<td><code>P_i=b−o_i; lower_height_i=o_i h_(1−i)/P_(1−i); lower_diagonal_i=o_i D_(1−i)/P_(1−i)</code></td>
+<td><code>sandhi_segments</code>; interior feet, verified right-triangle lengths</td>
+</tr>
+<tr>
+<td>195</td>
+<td><code>p=bh/(b−u), q=bk/(b−v); z=pq/(p+q); base parts=(bz/q,bz/p)</code></td>
+<td><code>diagonal_crossing</code></td>
+</tr>
+<tr>
+<td>196–198</td>
+<td><code>w=uk/h; den=w+v; z=bk/den; base parts=(bw/den,bv/den); lengths=(az/h,cz/k)</code></td>
+<td><code>suchi_extension</code>; extension-apex geometry</td>
+</tr>
+</tbody>
+</table>
+<p><img alt="Gem exchanges" src="/assets/images/gem-exchange.svg"/>
+<img alt="सूची construction" src="/assets/images/suchi-construction.svg"/></p>
+<p>Original examples: gems (8,10,100,5) with K=96 produce values (24,16,1,96), equal holdings 233; four gold lots yield mass 20 and grade 12. Right triples (3,4,5) and (5,12,13) yield diagonals 56,63; supplementary circle radius 65/2. The textual interpolation reports and numeric variants are retained in the source audit, not silently resolved.</p>
+<h2 id="07-counting-accumulation-circle-sphere-and-inverse-arc">07 · Counting, accumulation, circle, sphere and inverse arc</h2>
+<p><a href="/application/library/shared/dossiers/lilavati-cycles/cycle-07/A-ondemand-07.md.html">Worker A</a> · <a href="/application/library/shared/dossiers/lilavati-cycles/cycle-07/B-ondemand-07.md.html">Worker B</a> · <a href="/src/lilavati_series_and_circle.py">Code</a> · <a href="/tests/test_cycle07.py">Tests</a>.</p>
+<table>
+<thead>
+<tr>
+<th>Locus</th>
+<th>Arithmetic</th>
+<th>Callable / scope</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>112–116</td>
+<td><code>B₀=1; B_r=B_(r−1)(n−r+1)/r</code></td>
+<td><code>selection_row</code>; all-light at zero, nonempty applications exclude it</td>
+</tr>
+<tr>
+<td>117–118</td>
+<td><code>S=n(n+1)/2; T=S(n+2)/3</code></td>
+<td><code>accumulated_sums</code>; zero boundary derived</td>
+</tr>
+<tr>
+<td>119–126</td>
+<td>Existing sums of squares/cubes; <code>L=a+(n−1)d; M=(a+L)/2; total=nM</code> and reverse rules</td>
+<td>Existing <code>series</code>, <code>lilavati_math</code></td>
+</tr>
+<tr>
+<td>199–203</td>
+<td><code>C/D=3927/1250</code> or <code>22/7</code>; <code>area=CD/4; surface=CD; volume=CD²/6</code></td>
+<td>Existing <code>circle_measures</code>; separate textual profiles</td>
+</tr>
+<tr>
+<td>203</td>
+<td><code>area=D²×3927/5000</code> or <code>D²×11/14</code>; rough volume <code>D³/2+(D³/2)/21=11D³/21</code></td>
+<td><code>alternate_area_and_volume</code>; rough volume independent of area profile</td>
+</tr>
+<tr>
+<td>204</td>
+<td><code>s=D/2−√[(D²−J²)/4]</code></td>
+<td><code>minor_sagitta</code>; full chord J, exact Karani representation</td>
+</tr>
+<tr>
+<td>206–209</td>
+<td><code>side=D×N/120000</code>; N=(103923,84853,70534,60000,52055,45922,41031)</td>
+<td><code>polygon_side</code>; 3–9 sides only</td>
+</tr>
+<tr>
+<td>210</td>
+<td><code>P=a(C−a); J=4DP/(5C²/4−P)</code></td>
+<td>Existing <code>approximate_chord</code>; full chord; स्थूल</td>
+</tr>
+<tr>
+<td>212</td>
+<td><code>P=(5C²/4)J/(4D+J); a=C/2−√(C²/4−P)</code></td>
+<td><code>approximate_minor_arc</code>; inverse of same approximate model; exact symbolic root, no hidden rounding</td>
+</tr>
+<tr>
+<td>214–216</td>
+<td><code>V=mean(lengths) mean(widths) mean(depths)</code></td>
+<td><code>sampled_excavation_volume</code>; native estimate, not exact theorem for arbitrary terrain</td>
+</tr>
+</tbody>
+</table>
+<p><img alt="Counting and accumulated sums" src="/assets/images/selection-and-sums.svg"/>
+<img alt="Polygon coefficient profile" src="/assets/images/polygon-coefficients.svg"/>
+<img alt="Forward and inverse chord" src="/assets/images/circle-arc.svg"/></p>
+<p>The transmitted seventh chord 226 remains independent from the normalized and rounded-length calculations; do not overwrite the source table. The direct approximate arc and chord rules invert one another for unrounded inputs in their stated domain.</p>
+<h2 id="08-inverse-accumulation-four-pāda-counts-perpendicular-geometry-and-solid-measures">08 · Inverse accumulation, four-pāda counts, perpendicular geometry and solid measures</h2>
+<p><a href="/application/library/research/lilavati/LILAVATI_CYCLE_08.md.html">Full Sanskrit dossier</a> · <a href="/application/library/shared/dossiers/lilavati-cycles/cycle-08/S-ondemand-08.md.html">Early commentary/source audit</a> · <a href="/src/lilavati_progression_and_solids.py">Code</a> · <a href="/tests/test_cycle08.py">Tests</a>.</p>
+<table>
+<thead>
+<tr>
+<th>Locus</th>
+<th>Native operations and domain</th>
+<th>Callable</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>127</td>
+<td><code>d=(S/n−a)/((n−1)/2)</code>; n&gt;1</td>
+<td>Existing <code>progression_increment</code></td>
+</tr>
+<tr>
+<td>128–129</td>
+<td><code>Q=2dS+(d/2−a)^2; n=(√Q−a+d/2)/d</code>; positive a,d,S, exact positive integer n</td>
+<td><code>progression_count</code></td>
+</tr>
+<tr>
+<td>130–132</td>
+<td>Odd decrement records multiplication, even halving records square; reverse marker execution produces P; <code>a(P−1)/(r−1)</code>, r≠1</td>
+<td>Existing <code>geometric_power</code>, <code>geometric_sum</code>; r=1 separate derived case</td>
+</tr>
+<tr>
+<td>131</td>
+<td>Native denomination ratios 16,16,4,20 from niṣka down to varāṭaka</td>
+<td>Existing <code>source_unit_parts</code></td>
+</tr>
+<tr>
+<td>133–134</td>
+<td><code>m=2^n</code> through native power; counts <code>(m,m²−m,m⁴−m²)</code> for stated four-pāda model</td>
+<td><code>metre_class_counts</code></td>
+</tr>
+<tr>
+<td>135–136</td>
+<td><code>K²=B²+C²</code>, <code>C²=K²−B²</code>, <code>B²=K²−C²</code>; positive perpendicular sides</td>
+<td><code>right_side_root</code> (exact Karani)</td>
+</tr>
+<tr>
+<td>214–216</td>
+<td>Mean of measurements separately, multiply three equalized dimensions</td>
+<td>Existing <code>sampled_excavation_volume</code> (estimation)</td>
+</tr>
+<tr>
+<td>217–218</td>
+<td><code>h[wl+uv+(w+u)(l+v)]/6</code> for corresponding linear dimensions of parallel rectangular sections</td>
+<td>Existing <code>excavation_volume</code></td>
+</tr>
+<tr>
+<td>217,219</td>
+<td><code>V_uniform=Ah; V_pointed=Ah/3</code> for similar linearly tapering sections</td>
+<td><code>pointed_excavation</code></td>
+</tr>
+<tr>
+<td>220–222</td>
+<td><code>V=LWH; v=bl×bw×bh/24³; N=V/v; courses=24H/bh</code> (structure in hasta, bricks in angula)</td>
+<td><code>brick_course_measure</code>, volume quotient, not tiling guarantee</td>
+</tr>
+</tbody>
+</table>
+<p>Original examples: 80 yojanas in seven terms starting at 2 gives increment 22/7. For 360 dramma, start 3, increment 2: count 18. The geometric examples yield 2,147,483,646 and 2186. Eight syllabic positions per pāda yield 256, 65,280 and 4,294,901,760 formal patterns. The original tapered excavation gives 490 cubic hastas; square pointed volume 432; circular pointed profiles 1309/10 and 2750/21. Structure 8×5×3 hastas and brick 18×12×3 angulas: volume 120, individual volume 3/64, number 2560, courses 24.</p>
+<p><img alt="Inverse progression" src="/assets/images/progression-count-18.svg"/>
+<img alt="Metre classes" src="/assets/images/metre-classes.svg"/>
+<img alt="Excavation areas" src="/assets/images/excavation-sections.svg"/>
+<img alt="Brick courses" src="/assets/images/brick-courses.svg"/></p>
+<p><strong>Evidence boundary:</strong> Commentary pp.74–77 and 98 inspected; reported variants preserved, independent manuscript/proofreading gates remain open. No modern constants or procedures used to replace native calculations.</p>
+<h2 id="status">Status</h2>
+<p>Every native callable newly supplied by cycles 01–09 is present in the root <code>src/</code> directory, with its test files. Existing implementations remain unchanged. See <a href="/application/library/docs/VALIDATION.md.html">validation</a>. The formula register is comprehensive for the accessible software snapshot, not a claim that all original Sanskrit rules or examples have been discovered, implemented or collated. The latest scheduled coordinator's underlying artifacts are unavailable and have not been reconstructed from its summary.</p>
+<h2 id="cycle-09-जतय-and-आसननमल">Cycle 09 — जात्य and आसन्नमूल</h2>
+<p><a href="/application/library/research/lilavati/LILAVATI_CYCLE_09.md.html">Source and worked examples</a> · <a href="/src/lilavati_triangle_constructions.py">Native code</a>. The following are separate source-specific arithmetic profiles.</p>
+<table>
+<thead>
+<tr>
+<th>Locus</th>
+<th>Procedure</th>
+<th>Formula and condition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>138</td>
+<td>वर्गयोग, वर्गान्तर</td>
+<td>(a−b)²+2ab; (a+b)(a−b)</td>
+</tr>
+<tr>
+<td>140</td>
+<td>आसन्नमूल</td>
+<td>r/(qk), r approximate integer root of pqk²; p/q ≥ 0, k positive integer; nearest versus floor explicitly chosen</td>
+</tr>
+<tr>
+<td>141</td>
+<td>Fixed leg a</td>
+<td>k=2at/(t²−1), c=tk−a; t&gt;1</td>
+</tr>
+<tr>
+<td>142</td>
+<td>Fixed leg a</td>
+<td>u=a²/t; k=(u−t)/2,c=(u+t)/2; 0&lt;t&lt;a</td>
+</tr>
+<tr>
+<td>144</td>
+<td>Fixed hypotenuse c</td>
+<td>k=2ct/(t²+1), a=tk−c; t&gt;1</td>
+</tr>
+<tr>
+<td>146</td>
+<td>Alternate fixed hypotenuse</td>
+<td>q=2c/(t²+1), k=c−q,a=tq; t&gt;1</td>
+</tr>
+<tr>
+<td>149</td>
+<td>Broken pole</td>
+<td>d=b²/S, h=(S−d)/2, c=(S+d)/2; 0&lt;b&lt;S and level ground</td>
+</tr>
+</tbody>
+</table>
+<p><img alt="Fixed leg" src="/assets/images/cycle09-triangle-fixed-leg.svg"/></p>
+<p><img alt="Broken bamboo" src="/assets/images/cycle09-bamboo.svg"/></p>
+<p>The <a href="/application/library/research/NUMBER_THEORY_CYCLE_09.md.html">derived prime experiment</a> is a separate comparison/validation investigation and not a historical formula.</p>
+<h2 id="cycle-10-supplementary-formula-register">Cycle 10 — supplementary formula register</h2>
+<table>
+<thead>
+<tr>
+<th>Locus</th>
+<th>Original or supplementary procedure</th>
+<th>Formula / scope</th>
+<th>Callable</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>151–152</td>
+<td>स्तम्भ–अहिबिलान्तर</td>
+<td>x=(D−h²/D)/2; c=D−x; D&gt;h&gt;0</td>
+<td><code>equal_path_meeting</code></td>
+</tr>
+<tr>
+<td>153–155</td>
+<td>कोटिकर्णान्तर; पद्म</td>
+<td>k=(b²/d−d)/2, c=(b²/d+d)/2; 0&lt;d&lt;b</td>
+<td><code>leg_and_hypotenuse_difference</code></td>
+</tr>
+<tr>
+<td>156–157</td>
+<td>उड्डीनमान</td>
+<td>r=hb/(b+2h); c=h+b−r; h,b&gt;0</td>
+<td><code>equal_journey_rise</code></td>
+</tr>
+<tr>
+<td>158–160</td>
+<td>भुजकोटियोग/अन्तर</td>
+<td>auxiliary root of 2c²−v², sum/difference halving; positive rational legs</td>
+<td><code>legs_from_hypotenuse</code></td>
+</tr>
+<tr>
+<td>161–162</td>
+<td>अन्योन्यमूलाग्रगसूत्र</td>
+<td>h=ab/(a+b); x=aL/(a+b), y=bL/(a+b)</td>
+<td><code>crossed_cords</code></td>
+</tr>
+<tr>
+<td>163</td>
+<td>अक्षेत्र</td>
+<td>2 max(sides)&lt;sum(sides); positive straight sides</td>
+<td><code>admissible_straight_sides</code></td>
+</tr>
+<tr>
+<td>PCL प.53, not root</td>
+<td>अर्धयोग</td>
+<td>legs=S/2±√(c²/2−S²/4); positive rational legs</td>
+<td><code>pcl_half_sum_legs</code></td>
+</tr>
+<tr>
+<td>PCL प.50–51</td>
+<td>आसन्नमूल supplements</td>
+<td>text and variants inspected, operation unresolved</td>
+<td>None (hold)</td>
+</tr>
+</tbody>
+</table>
+<p><a href="/application/library/research/lilavati/LILAVATI_CYCLE_10.md.html">Cycle dossier</a>.</p>
+<h2 id="cycle-11-कषतरफल">Cycle 11 — क्षेत्रफल</h2>
+<table>
+<thead>
+<tr>
+<th>Loci</th>
+<th>Native arithmetic realization</th>
+<th>Conditions and implementation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>163–164</td>
+<td>longest side &lt; sum of other sides</td>
+<td>Positive lengths; <code>admissible_straight_sides</code></td>
+</tr>
+<tr>
+<td>165–168</td>
+<td>p=(b²+l²−r²)/(2b), q=b−p, h²=l²−p², A=bh/2</td>
+<td>Signed segments; <code>field_triangle</code></td>
+</tr>
+<tr>
+<td>169–170</td>
+<td>√[s(s−a)(s−b)(s−c)] (triangle); √∏(s−side) (four sides)</td>
+<td>Three sides exact; four sides labelled अस्फुट in general; <code>side_product_area</code></td>
+</tr>
+<tr>
+<td>172–174</td>
+<td>e²=4a²−d²; A=de/2</td>
+<td>Equal sides and 0&lt;d&lt;2a; <code>equal_side_diagonals</code></td>
+</tr>
+<tr>
+<td>173–175</td>
+<td>A=h(b+t)/2</td>
+<td>Parallel sides and common perpendicular; <code>equal_height_area</code></td>
+</tr>
+<tr>
+<td>173–174</td>
+<td>A=bh for perpendicular rectangle, diagonal²=b²+h²</td>
+<td><code>equal_diagonal_rectangle</code>; perpendicular sides required</td>
+</tr>
+</tbody>
+</table>
+<p><a href="/application/library/research/lilavati/LILAVATI_CYCLE_11.md.html">Cycle 11 dossier</a>. The recovered worker API explicitly distinguishes स्पष्ट/अस्फुट and checks the parallel-base assertion.</p>
+<h2 id="cycle-12-करकच-रश-छय">Cycle 12 — क्रकच, राशि, छाया</h2>
+<table>
+<thead>
+<tr>
+<th>Loci</th>
+<th>Native operations</th>
+<th>Conditions and output</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>223–224</td>
+<td>(t₀+t₁)Ln/(2×576)</td>
+<td>Equal cut paths; linear thickness; square hasta</td>
+</tr>
+<tr>
+<td>225–226</td>
+<td>wtn/576</td>
+<td>Equal transverse rectangular cuts; square hasta; price not supplied</td>
+</tr>
+<tr>
+<td>227–228</td>
+<td>(C/6)²(C/k)</td>
+<td>k=10,11,9; native grain-heap estimate in cubic hasta</td>
+</tr>
+<tr>
+<td>229–231</td>
+<td>((mC)/6)²(mC/k)/m</td>
+<td>m=2,4,4/3; wall/inner/outer</td>
+</tr>
+<tr>
+<td>237–238</td>
+<td>H=g+gd/s; d=s(H−g)/g</td>
+<td>Same length unit, positive shadow, H&gt;g; 236 forward, 238 inverse</td>
+</tr>
+</tbody>
+</table>
+<p><a href="/application/library/research/lilavati/LILAVATI_CYCLE_12.md.html">Detailed source, derivation, examples and variants</a>.</p>
+</article></body></html>

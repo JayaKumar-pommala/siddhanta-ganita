@@ -1,0 +1,14 @@
+{
+  "worker_id": "C14-W11",
+  "scope": "गङ्गाधर",
+  "online_review": "COMPLETE",
+  "historical_status": "PARTIAL",
+  "evidence": "NCC vol V p.199b–200a: BBRAS 272, IO catalogue 2806–7, Mitra 1254, Weber 1739. c.1420 provisional; catalogue author metadata only. Mitra 1254 reported Bengali-script 68 folios, Serampore; no present holding verified.",
+  "remaining": "No Sanskrit commentary folios acquired. Catalogue IDs require mapping; no inference of independence.",
+  "urls": [
+    "https://vmlt.in/ncc/5?page=115",
+    "https://www.wisdomlib.org/uploads/ocr/essays/notices-sanskrit/1874-vol3/notices-sanskrit-vol3.pdf"
+  ],
+  "execution": "Sequential local work package, not independent agent",
+  "date": "2026-11-28"
+}

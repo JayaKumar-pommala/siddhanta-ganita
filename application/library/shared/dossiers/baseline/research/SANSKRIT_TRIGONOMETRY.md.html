@@ -1,0 +1,1434 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>धनुः · ज्या · शर — Sanskrit Trigonometry and Astronomical Time</title><link rel="stylesheet" href="/application/style.css"></head><body class="reader"><nav class="readerbar"><a href="/">← Research workbench</a><a href="/shared/dossiers/baseline/research/SANSKRIT_TRIGONOMETRY.md">Original Markdown</a></nav><article><h1 id="धन-जय-शर-sanskrit-trigonometry-and-astronomical-time">धनुः · ज्या · शर — Sanskrit Trigonometry and Astronomical Time</h1>
+<h2 id="a-source-led-mathematical-dossier-and-native-implementation-specification">A source-led mathematical dossier and native implementation specification</h2>
+<p><strong>Primary works:</strong> सूर्यसिद्धान्तः (SS), आर्यभटीयम् (AB)<br/>
+<strong>Scope:</strong> the circle, angular units, half-chords, complementary and versed sines, the 24-entry table, numerical encoding, recurrence, interpolation, inversion, declination and sidereal time.<br/>
+<strong>Status:</strong> research dossier and standalone reference implementation.<br/>
+<strong>Text policy:</strong> Original Sanskrit root texts are primary evidence. Sanskrit commentaries composed before 1500 CE are eligible supplementary evidence; those composed after 1600 CE are reference only. The interval 1500–1600 CE (including both boundary years) and uncertain composition dates remain unclassified and are not used to establish rules pending clarification. Composition date, manuscript copy date and publication date are distinct. No Western translations or scholarly interpretations. English explanations are original mathematical derivations. Modern numerical functions are used only for independent validation.<br/>
+<strong>Version:</strong> v1 (1.0.0) · 2026-11-26</p>
+<hr/>
+<blockquote>
+<p><strong>Collation supplement:</strong> <a href="/application/library/shared/dossiers/baseline/research/collation/MANUSCRIPT_COLLATION.md.html">पाण्डुलिपि-पाठसमीक्षा</a> records newly verified traditional commentary evidence and a printed decimal discrepancy. Direct manuscript collation remains open.</p>
+</blockquote>
+<h2 id="1-executive-summary">1. Executive summary</h2>
+<p>The Sanskrit astronomical framework expresses the complete revolution in 21,600 कला and the sidereal day in 21,600 प्राण. The quadrantal half-chord table has 24 equal angular steps of 225 कला, and its terminal half-chord is 3438. These numerical conventions permit a unified arithmetic system for angle, geometry and sidereal time.</p>
+<p>The fundamental relation is not that angle, length and time are physically identical: they are distinct quantities whose numerical scales correspond under explicitly stated conventions.</p>
+<table>
+<thead>
+<tr>
+<th>Quantity</th>
+<th style="text-align:right">Native convention</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>भगण</td>
+<td style="text-align:right">21600 कला</td>
+<td>One full angular revolution</td>
+</tr>
+<tr>
+<td>राशि</td>
+<td style="text-align:right">1800 कला</td>
+<td>One twelfth of a revolution</td>
+</tr>
+<tr>
+<td>पद</td>
+<td style="text-align:right">5400 कला</td>
+<td>One quadrant</td>
+</tr>
+<tr>
+<td>ज्या step</td>
+<td style="text-align:right">225 कला</td>
+<td>One twenty-fourth of a quadrant</td>
+</tr>
+<tr>
+<td>त्रिज्या</td>
+<td style="text-align:right">3438</td>
+<td>Radius of the tabular circle</td>
+</tr>
+<tr>
+<td>नाक्षत्र अहोरात्र</td>
+<td style="text-align:right">21600 प्राण</td>
+<td>One sidereal revolution</td>
+</tr>
+<tr>
+<td>परमापक्रमज्या</td>
+<td style="text-align:right">1397</td>
+<td>SS maximum declination sine</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Evidence labels used throughout:</strong> <code>TEXT</code> = explicitly stated by a cited verse; <code>DECODED</code> = numerical meaning extracted from Sanskrit; <code>DERIVED</code> = mathematically inferred; <code>ENGINE</code> = proposed implementation choice; <code>VALIDATION</code> = independent modern numerical check. None of the latter three labels turns a modern formulation into an ancient quotation.</p>
+<h3 id="contents">Contents</h3>
+<ul>
+<li><a href="#1-executive-summary">§1 Executive summary</a></li>
+<li><a href="#2-angular-and-temporal-units">§2 Angular and temporal units</a></li>
+<li><a href="#3-bow-geometry">§3 Bow geometry</a></li>
+<li><a href="#4-the-radius-and-%CF%80">§4 The radius and π</a></li>
+<li><a href="#5-sanskrit-table-verses">§5 Sanskrit table verses</a></li>
+<li><a href="#6-complete-numerical-ledger">§6 Complete numerical ledger</a></li>
+<li><a href="#7-recurrence-and-geometric-construction">§7 Recurrence and geometric construction</a></li>
+<li><a href="#8-interpolation-and-inverse-operations">§8 Interpolation and inverse operations</a></li>
+<li><a href="#9-astronomical-applications">§9 Astronomical applications</a></li>
+<li><a href="#10-native-library-architecture">§10 Native library architecture</a></li>
+<li><a href="#11-reference-implementation">§11 Reference implementation</a></li>
+<li><a href="#12-validation-and-acceptance">§12 Validation and acceptance</a></li>
+<li><a href="#13-historical-claims-and-research-boundaries">§13 Historical claims and research boundaries</a></li>
+<li><a href="#14-source-registry">§14 Source registry</a></li>
+</ul>
+<h2 id="2-angular-and-temporal-units">2. Angular and temporal units</h2>
+<p><img alt="Uniform rotation, time and angle conversion" src="/shared/dossiers/baseline/assets/images/prana-kala.png"/></p>
+<h3 id="21-सरयसदधनत-१२८-division-of-a-revolution-ss1">2.1 सूर्यसिद्धान्तः १.२८ — division of a revolution [SS1]</h3>
+<blockquote>
+<p>विकलानां कला षष्ट्या तत्षष्ट्या भाग उच्यते ।<br/>
+तत्त्रिंशता भवेद् राशिर् भगणो द्वादशैव ते ॥१.२८॥</p>
+</blockquote>
+<p><code>TEXT</code>: 60 विकला form a कला; 60 कला form a भाग; 30 भाग form a राशि; 12 राशि form a भगण. भाग here is the degree-sized division; अंश is also used as an angular term elsewhere.</p>
+<pre><code class="language-text">1 कला   = 60 विकला
+1 भाग   = 60 कला
+1 राशि  = 30 भाग = 1800 कला
+1 भगण   = 12 राशि = 360 भाग = 21600 कला = 1296000 विकला
+</code></pre>
+<h3 id="22-सरयसदधनत-११०१३-time-divisions-ss1">2.2 सूर्यसिद्धान्तः १.१०–१३ — time divisions [SS1]</h3>
+<blockquote>
+<p>लोकानाम् अन्तकृत् कालः कालोऽन्यः कलनात्मकः ।<br/>
+स द्विधा स्थूलसूक्ष्मत्वान् मूर्तश्चामूर्त उच्यते ॥१.१०॥</p>
+</blockquote>
+<blockquote>
+<p>प्राणादिः कथितो मूर्तस् त्रुट्याद्योऽमूर्तसंज्ञकः ।<br/>
+षड्भिः प्राणैर् विनाडी स्यात् तत्षष्ट्या नाडिका स्मृता ॥१.११॥</p>
+</blockquote>
+<blockquote>
+<p>नाडीषष्ट्या तु नाक्षत्रम् अहोरात्रं प्रकीर्तितम् ।<br/>
+तत्त्रिंशता भवेन्मासः सावनोऽर्कोदयैस्तथा ॥१.१२॥</p>
+</blockquote>
+<blockquote>
+<p>ऐन्दवस् तिथिभिस् तद्वत् संक्रान्त्या सौर उच्यते ।<br/>
+मासैर् द्वादशभिर् वर्षं दिव्यं तदह उच्यते ॥१.१३॥</p>
+</blockquote>
+<p>1.10 distinguishes calculable time and its gross/subtle subdivisions. 1.11 establishes the units from प्राण onward. 1.12 defines the sidereal day and also distinguishes sunrise-based reckoning. 1.13 distinguishes lunar and solar months. These different day/month definitions must not be collapsed into one calendar time base.</p>
+<table>
+<thead>
+<tr>
+<th>Time unit</th>
+<th style="text-align:right">प्राण</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>प्राण / असु</td>
+<td style="text-align:right">1</td>
+</tr>
+<tr>
+<td>विनाडी</td>
+<td style="text-align:right">6</td>
+</tr>
+<tr>
+<td>नाडी</td>
+<td style="text-align:right">360</td>
+</tr>
+<tr>
+<td>नाक्षत्र अहोरात्र</td>
+<td style="text-align:right">21600</td>
+</tr>
+</tbody>
+</table>
+<p><code>DERIVED</code>: a complete sidereal rotation has 21600 कला of rotational angle and takes 21600 प्राण. Under uniform sidereal rotation, one प्राण corresponds to one कला of rotation. It does <strong>not</strong> mean that the Sun, Moon or each rising ecliptic sign moves exactly one कला per प्राण.</p>
+<h3 id="23-आरयभटयम-गतकपद-६-direct-angulartime-statement-ab1">2.3 आर्यभटीयम् गीतिकापादः ६ — direct angular/time statement [AB1]</h3>
+<blockquote>
+<p>शशिराशयस् ठ चक्रं ते अंशकलायोजनानि यवञगुणास् ।<br/>
+प्राणेन एति कलां भं खयुगांशे ग्रहजवस् भवांशे अर्कस् ॥१.६॥</p>
+</blockquote>
+<p>The decisive clause is <strong>प्राणेन एति कलां भम्</strong>: in a प्राण the stellar sphere traverses one कला. The verse also contains astronomical numerical parameters; only the relevant angular/time clause is interpreted here. The displayed wording follows the segmented electronic witness [AB1], with the erroneous break भ वांशे joined to भवांशे, as confirmed by the Sanskrit root quotation and पदच्छेद in Bhāskara’s commentary [AB2C]. The commentary explicitly explains भस्य वांशः; the scan-backed electronic page [AB1P] also reads भवांशे. This is a documented editorial correction, not a new numerical interpretation.</p>
+<p>This is stronger primary evidence for the angular/time correspondence than a deduction from the SS day count alone. It is a relative rotational reckoning, not a statement about a human breath having invariant SI duration.</p>
+<h3 id="24-सरयसदधनत-९५-कलश-in-visibility-calculations-ss9">2.4 सूर्यसिद्धान्तः ९.५ — कालांश in visibility calculations [SS9]</h3>
+<blockquote>
+<p>ततो लग्नान्तरप्राणाः कालांशाः षष्टिभाजिताः ।<br/>
+प्रतीच्यां षड्भयुतयोस् तद्वल् लग्नान्तरासवः ॥९.५॥</p>
+</blockquote>
+<p><code>TEXT</code>: in the specified rising/setting procedure, convert the interval of rising times expressed in प्राण to कालांश by dividing by 60. The latter half addresses the western calculation with the six-sign adjustment. This is not a formula for subtracting arbitrary ecliptic longitudes.</p>
+<p>$$D=\frac{P}{60}$$</p>
+<p>Here <strong>D</strong> = कालांश and <strong>P</strong> = लग्नान्तरप्राण. Sanskrit labels are outside the math renderer for portability.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align:right">Uniform rotational angle</th>
+<th style="text-align:right">Sidereal time</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:right">1 कला</td>
+<td style="text-align:right">1 प्राण</td>
+</tr>
+<tr>
+<td style="text-align:right">1 भाग</td>
+<td style="text-align:right">60 प्राण</td>
+</tr>
+<tr>
+<td style="text-align:right">225 कला</td>
+<td style="text-align:right">225 प्राण</td>
+</tr>
+<tr>
+<td style="text-align:right">800 कला</td>
+<td style="text-align:right">800 प्राण</td>
+</tr>
+<tr>
+<td style="text-align:right">1800 कला</td>
+<td style="text-align:right">1800 प्राण</td>
+</tr>
+<tr>
+<td style="text-align:right">5400 कला</td>
+<td style="text-align:right">5400 प्राण</td>
+</tr>
+<tr>
+<td style="text-align:right">21600 कला</td>
+<td style="text-align:right">21600 प्राण</td>
+</tr>
+</tbody>
+</table>
+<p>800 कला is the equal 27-sector nakṣatra division, not an assertion about the angular extent of individual observed stars.</p>
+<h3 id="25-civil-and-sidereal-conversion-derived-engine">2.5 Civil and sidereal conversion [DERIVED / ENGINE]</h3>
+<p>For a nominal 86400-second day, 1 प्राण = 4 seconds, so 3438 प्राण = 3 h 49 min 12 s. For an illustrative modern sidereal day of 86164.0905 seconds, 1 प्राण ≈ 3.9890783 s; 3438 प्राण ≈ 3 h 48 min 34.45 s. Exactly one modern radian of uniform rotation would take about 3 h 48 min 33.44 s on that scale. The 3438 approximation is about one second longer.</p>
+<p>The implementation must store which day model is used, rather than silently replacing a sidereal day with a civil day. ΔT, UTC/UT1/TT and timezone conversions belong at the time-mapping boundary, not in the algebra of the native sine table.</p>
+<h2 id="3-bow-geometry">3. Bow geometry</h2>
+<p><img alt="Exact bow geometry: chord, half-chord, radius, complementary sine and sagitta" src="/shared/dossiers/baseline/assets/images/dhanus-jya-shara.png"/></p>
+<pre><code class="language-text">                         P (arc midpoint)
+                         ●
+                    .-'''│'''-.
+                A ●------M------● B
+                   \     │     /
+                    \    │    /
+                     \   │   /
+                      \  │θ /
+                       \ │ /
+                         O (centre)
+</code></pre>
+<p>Let R = OB = OP, θ = angle MOB (half the central angle AOB), J = MB, K = OM and V = MP. For a minor arc (0 ≤ θ ≤ 90°):</p>
+<table>
+<thead>
+<tr>
+<th>Sanskrit</th>
+<th>Geometry</th>
+<th>Modern verification identity</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>धनुः / चाप / कार्मुक</td>
+<td>Arc APB</td>
+<td>Arc length 2Rθ, θ in radians</td>
+</tr>
+<tr>
+<td>ज्या (literal bowstring)</td>
+<td>Full chord AB</td>
+<td>2R sin θ</td>
+</tr>
+<tr>
+<td>ज्यार्ध / tabular ज्या</td>
+<td>Half-chord MB</td>
+<td>R sin θ</td>
+</tr>
+<tr>
+<td>कोटिज्या</td>
+<td>Perpendicular OM</td>
+<td>R cos θ</td>
+</tr>
+<tr>
+<td>शर / उत्क्रमज्या</td>
+<td>Sagitta MP</td>
+<td>R(1 − cos θ)</td>
+</tr>
+<tr>
+<td>त्रिज्या / व्यासार्ध / त्रिजीवा</td>
+<td>Radius OB</td>
+<td>R</td>
+</tr>
+<tr>
+<td>विष्कम्भ / व्यास</td>
+<td>Diameter</td>
+<td>2R</td>
+</tr>
+</tbody>
+</table>
+<p>The table argument θ is a half-angle relative to the entire symmetric bow arc. Thus the first table entry corresponds to θ = 3°45′; the full symmetric chord spans 7°30′. At θ = 90°, the half-chord is the radius, whereas the full chord is the diameter.</p>
+<h3 id="31-आरयभटयम-गणतपद-१७-right-triangle-and-arrow-ab2">3.1 आर्यभटीयम् गणितपादः १७ — right triangle and arrow [AB2]</h3>
+<blockquote>
+<p>यश्चैव भुजावर्गः कोटीवर्गश्च कर्णवर्गः सः ।<br/>
+वृत्ते शरसंवर्गोऽर्धज्यावर्गः स खलु धनुषोः ॥२.१७॥</p>
+</blockquote>
+<p>The first half states that the sum of the squares of the two perpendicular sides gives the square of the hypotenuse. The second gives the product of the two sagittas corresponding to the chord as the square of its half-chord.</p>
+<p>The two sagittas are V and 2R − V. From the right triangle:</p>
+<p>$$J^2+K^2=R^2,\quad K=R-V$$</p>
+<p>$$J^2=R^2-(R-V)^2=V(2R-V)$$</p>
+<p>Consequently:</p>
+<p>$$J=\sqrt{V(6876-V)},\quad V=3438-\sqrt{3438^2-J^2}$$</p>
+<p>The second formula selects the minor-arc branch. For a major arc use the other sagitta, or retain the quadrant explicitly. These are derivations from the geometry, not additional Sanskrit verses.</p>
+<h3 id="32-worked-example">3.2 Worked example</h3>
+<p>At θ = 30°, the canonical table gives J = 1719, K = J(60°) = 2978 and V = 460. These rounded integers satisfy K + V = 3438 exactly. They do not satisfy J² + K² = R² exactly: the residual is 3601 squared table units. If exact geometric closure is required, compute the complementary value with a square root instead, in a <strong>separate</strong> geometry profile. Do not replace a textual entry to force closure.</p>
+<h2 id="4-the-radius-and-π">4. The radius and π</h2>
+<p><img alt="Circle radius and one-radian arc" src="/shared/dossiers/baseline/assets/images/trijya-3438.png"/></p>
+<h3 id="41-आरयभटयम-गणतपद-९१०-ab2">4.1 आर्यभटीयम् गणितपादः ९–१० [AB2]</h3>
+<blockquote>
+<p>सर्वेषां क्षेत्राणां प्रसाध्य पार्श्वे फलं तदभ्यासः ।<br/>
+परिधेः षड्भागज्या विष्कम्भार्धेन सा तुल्या ॥२.९॥</p>
+</blockquote>
+<p>The second half identifies the full chord of one sixth of a circle with its radius. A 60° central arc therefore has a full chord R, or a half-chord R/2 at table argument 30°.</p>
+<blockquote>
+<p>चतुरधिकं शतमष्टगुणं द्वाषष्टिस्तथा सहस्राणाम् ।<br/>
+अयुतद्वयविष्कम्भस्यासन्नो वृत्तपरिणाहः ॥२.१०॥</p>
+</blockquote>
+<p>The circumference of a circle of diameter 20000 is approximately (104 × 8) + 62000 = 62832. The ratio is 3.1416. The term आसन्न denotes approximation.</p>
+<p><code>DERIVED</code>: set the circumference to 21600 units of arc length. The corresponding radius using this ratio is 21600/(2 × 3.1416) = 3437.738731856…, which rounds to 3438.</p>
+<p>Using modern π solely as a check gives 3437.746770785… . Conversely, using exactly R = 3438 and C = 21600 implies π ≈ 3.1413612565. All are close but not numerically identical; the historical integer radius is an approximation.</p>
+<h3 id="42-separate-reference-comparison-modern-radian">4.2 Separate reference comparison: modern radian</h3>
+<p>A radian is the angle subtended when arc length equals radius. For circumference 21600, this angle has size 21600/(2π) ≈ 3437.74677 कला, or 57.2957795°. The integer 3438 कला corresponds to 57.3°. This is a reference comparison only. The native table uses a radius length; the native definitions and rules are established independently of modern angular units.</p>
+<h2 id="5-sanskrit-table-verses">5. Sanskrit table verses</h2>
+<h3 id="51-सरयसदधनत-२१५१६-generation-rule-ss2">5.1 सूर्यसिद्धान्तः २.१५–१६ — generation rule [SS2]</h3>
+<blockquote>
+<p>राशिलिप्ताष्टमो भागः प्रथमं ज्यार्धम् उच्यते ।<br/>
+तत् तद्विभक्तलब्धोनमिश्रितं तद् द्वितीयकम् ॥२.१५॥</p>
+</blockquote>
+<blockquote>
+<p>आद्येनैवं क्रमात् पिण्डान् भक्त्वा लब्धोनसंयुताः ।<br/>
+खण्डकाः स्युश् चतुर्विंशज्यार्धपिण्डाः क्रमाद् अमी ॥२.१६॥</p>
+</blockquote>
+<p><code>TEXT</code>: first half-chord = one eighth of a राशि in लिप्ता = 1800/8 = 225. The subsequent instruction uses division by the first sine and successive differences. The 24 aggregate half-chords are then listed. See §7 for the recurrence and its limitations.</p>
+<h3 id="52-सरयसदधनत-२१७२२-direct-करमजय-entries-ss2">5.2 सूर्यसिद्धान्तः २.१७–२२ — direct क्रमज्या entries [SS2]</h3>
+<blockquote>
+<p>तत्त्वाश्विनोऽङ्काब्धिकृता रूपभूमिधरर्तवः ।<br/>
+खाङ्काष्टौ पञ्चशून्येशा बाणरूपगुणेन्दवः ॥२.१७॥</p>
+</blockquote>
+<blockquote>
+<p>शून्यलोचनपञ्चैकाश् छिद्ररूपमुनीन्दवः ।<br/>
+वियच्चन्द्रातिधृतयो गुणरन्ध्राम्बराश्विनः ॥२.१८॥</p>
+</blockquote>
+<blockquote>
+<p>मुनिषड्यमनेत्राणि चन्द्राग्निकृतदस्रकाः ।<br/>
+पञ्चाष्टविषयाक्षीणि कुञ्जराश्विनगाश्विनः ॥२.१९॥</p>
+</blockquote>
+<blockquote>
+<p>रन्ध्रपञ्चाष्टकयमा वस्वद्र्यङ्कयमास् तथा ।<br/>
+कृताष्टशून्यज्वलना नगाद्रिशशिवह्नयः ॥२.२०॥</p>
+</blockquote>
+<blockquote>
+<p>षट्पञ्चलोचनगुणाश् चन्द्रनेत्राग्निवह्नयः ।<br/>
+यमाद्रिवह्निज्वलना रन्ध्रशून्यार्नवाग्नयः ॥२.२१॥</p>
+</blockquote>
+<blockquote>
+<p>रूपाग्निसागरगुणा वस्वग्निकृतवह्नयः ।<br/>
+प्रोज्झ्योत्क्रमेण व्यासार्धाद् उत्क्रमज्यार्धपिण्डिकाः ॥२.२२॥</p>
+</blockquote>
+<p>The numbers are expressed through भूतसङ्ख्या: a semantic numeral word or compound denotes a digit (or occasionally a multi-digit coefficient), with place values progressing from lower to higher. The final instruction in 2.22 derives the versed sines by subtracting the reversed sequence from the radius.</p>
+<table>
+<thead>
+<tr>
+<th>Verse</th>
+<th>Entries</th>
+<th>Decoded values</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2.17</td>
+<td>1–6</td>
+<td>225, 449, 671, 890, 1105, 1315</td>
+</tr>
+<tr>
+<td>2.18</td>
+<td>7–10</td>
+<td>1520, 1719, 1910, 2093</td>
+</tr>
+<tr>
+<td>2.19</td>
+<td>11–14</td>
+<td>2267, 2431, 2585, 2728</td>
+</tr>
+<tr>
+<td>2.20</td>
+<td>15–18</td>
+<td>2859, 2978, 3084, 3177</td>
+</tr>
+<tr>
+<td>2.21</td>
+<td>19–22</td>
+<td>3256, 3321, 3372, 3409</td>
+</tr>
+<tr>
+<td>2.22</td>
+<td>23–24</td>
+<td>3431, 3438</td>
+</tr>
+</tbody>
+</table>
+<p>Examples of decoding:</p>
+<table>
+<thead>
+<tr>
+<th>Expression</th>
+<th>Place-value expansion</th>
+<th style="text-align:right">Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>तत्त्वाश्विनः</td>
+<td>25 + 2 × 100</td>
+<td style="text-align:right">225</td>
+</tr>
+<tr>
+<td>अङ्काब्धिकृताः</td>
+<td>9 + 4 × 10 + 4 × 100</td>
+<td style="text-align:right">449</td>
+</tr>
+<tr>
+<td>रूपभूमिधरर्तवः</td>
+<td>1 + 7 × 10 + 6 × 100</td>
+<td style="text-align:right">671</td>
+</tr>
+<tr>
+<td>नगाद्रिशशिवह्नयः</td>
+<td>7 + 7 × 10 + 1 × 100 + 3 × 1000</td>
+<td style="text-align:right">3177</td>
+</tr>
+<tr>
+<td>रन्ध्रशून्यार्नवाग्नयः</td>
+<td>9 + 0 × 10 + 4 × 100 + 3 × 1000</td>
+<td style="text-align:right">3409</td>
+</tr>
+<tr>
+<td>वस्वग्निकृतवह्नयः</td>
+<td>8 + 3 × 10 + 4 × 100 + 3 × 1000</td>
+<td style="text-align:right">3438</td>
+</tr>
+</tbody>
+</table>
+<p>Do not reverse the decimal digits within a multi-digit numeral word: तत्त्व = 25, and अश्विन् contributes 2 hundreds, giving 225 rather than 252. The separately observed annotation 224 is an online transcription error (§6.1).</p>
+<p><strong>Source spelling:</strong> SS2 prints रन्ध्रशून्यार्नवाग्नयः (with अर्नव). The standard spelling is अर्णव (normalized compound: रन्ध्रशून्यार्णवाग्नयः). The original source spelling is retained in the quotation and decoding table; both denote 4 here. This is not a numerical variant.</p>
+<h3 id="53-सरयसदधनत-२२३२७-उतकरमजय-entries-ss2">5.3 सूर्यसिद्धान्तः २.२३–२७ — उत्क्रमज्या entries [SS2]</h3>
+<blockquote>
+<p>मुनयो रन्ध्रयमला रसषट्का मुनीश्वराः ।<br/>
+द्व्यष्टैका रूपषड्दस्राः सागरार्थहुताशनाः ॥२.२३॥</p>
+</blockquote>
+<blockquote>
+<p>खर्तुवेदा नवाद्र्यर्था दिङ्नागास् त्र्यर्थकुञ्जराः ।<br/>
+नगाम्बरवियच्चन्द्रा रूपभूधरशङ्कराः ॥२.२४॥</p>
+</blockquote>
+<blockquote>
+<p>शरार्णवहुताशैका भुजङ्गाक्षिशरेन्दवः ।<br/>
+नवरूपमहीध्रैका गजैकाङ्कनिशाकराः ॥२.२५॥</p>
+</blockquote>
+<blockquote>
+<p>गुणाश्विरूपनेत्राणि पावकाग्निगुणाश्विनः ।<br/>
+वस्वर्णवार्थयमलास् तुरङ्गर्तुनगाश्विनः ॥२.२६॥</p>
+</blockquote>
+<blockquote>
+<p>नवाष्टनवनेत्राणि पावकैकयमाग्नयः ।<br/>
+गजाग्निसागरगुणा उत्क्रमज्यार्धपिण्डकाः ॥२.२७॥</p>
+</blockquote>
+<p>The normalized numerical sequence is 7, 29, 66, 117, 182, 261, 354, 460, 579, 710, 853, 1007, 1171, 1345, 1528, 1719, 1918, 2123, 2333, 2548, 2767, 2989, 3213, 3438. The values are consistent with the rule of 2.22: V[n] = 3438 − J[24−n], including V[0] = 0.</p>
+<h3 id="54-आरयभटयम-गतकपद-२-alphabetic-numerals-ab1">5.4 आर्यभटीयम् गीतिकापादः २ — alphabetic numerals [AB1]</h3>
+<blockquote>
+<p>वर्गाक्षराणि वर्गे अवर्गे अवर्गाक्षराणि कात् ङ्मौ यस् ।<br/>
+खद्विनवके स्वरास् नव वर्गे अवर्गे नव अन्त्यवर्गे वा ॥१.२॥</p>
+</blockquote>
+<p>The alphabetic notation assigns values to consonants and uses vowels to indicate successive place-value multipliers. For the sine-difference verse, the required consonant values are क–म = 1–25 in standard five-by-five order; य, र, ल, व, श, ष, स, ह = 30, 40, 50, 60, 70, 80, 90, 100. The vowel अ supplies factor 1 and इ supplies factor 100 in the relevant encodings. Conjuncts combine the values of their constituent consonants at the relevant place. The broader numerical scheme has additional vowel multipliers; these are not needed for this table.</p>
+<h3 id="55-आरयभटयम-गतकपद-१२-encoded-differences-ab1">5.5 आर्यभटीयम् गीतिकापादः १२ — encoded differences [AB1]</h3>
+<blockquote>
+<p>मखि भखि फखि धखि णखि ञखि ङखि हस्झ स्ककि किष्ग श्घकि किघ्व ।<br/>
+घ्लकि किग्र हक्य धकि किच स्ग झश ङ्व क्ल प्त फ छ कला अर्धज्यास् ॥१.१२॥</p>
+</blockquote>
+<p>These are successive increments rather than cumulative values. Examples: मखि = 25 + 2×100 = 225; भखि = 24 + 200 = 224; फखि = 22 + 200 = 222; हस्झ = 100 + 90 + 9 = 199; प्त = 21 + 16 = 37; छ = 7.</p>
+<p><strong>Numbering:</strong> AB1 and the root verse in Bhāskara’s commentary [AB2C] number this verse 12, counting the introductory verses. The Parameśvara-associated edition [AB1ALT] labels the corresponding sine-difference verse 10; its encoded readings differ in places and are not silently merged into this profile. Throughout this dossier, AB 1.12 means the AB1/AB2C numbering and sequence.</p>
+<p>Starting J[0] = 0, summing all 24 increments yields 3438. This supplies an independently structured representation of the same canonical sequence; it must remain separately attributed to AB, even when values coincide with SS.</p>
+<h2 id="6-complete-numerical-ledger">6. Complete numerical ledger</h2>
+<p><img alt="Twenty-four vertical sine ordinates on a quadrant" src="/shared/dossiers/baseline/assets/images/jya-24-table.png"/></p>
+<p>The following table is generated from the canonical direct sequence, its first and second differences, the corresponding alphabetic words and V[n] = R − J[24−n]. The modern reference columns use R = 3438, not an unrounded radius. <code>Δ² loss</code> = Δ[n−1] − Δ[n].</p>
+<table>
+<thead>
+<tr>
+<th style="text-align:right">n</th>
+<th style="text-align:right">कला</th>
+<th style="text-align:right">Angle</th>
+<th style="text-align:right">ज्या</th>
+<th>AB word</th>
+<th style="text-align:right">Δ</th>
+<th style="text-align:right">Δ² loss</th>
+<th style="text-align:right">कोटिज्या</th>
+<th style="text-align:right">उत्क्रमज्या</th>
+<th style="text-align:right">Reference</th>
+<th style="text-align:right">Error</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:right">0</td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">0°00′</td>
+<td style="text-align:right">0</td>
+<td>—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">3438</td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">0.000</td>
+<td style="text-align:right">+0.000</td>
+</tr>
+<tr>
+<td style="text-align:right">1</td>
+<td style="text-align:right">225</td>
+<td style="text-align:right">3°45′</td>
+<td style="text-align:right">225</td>
+<td>मखि</td>
+<td style="text-align:right">225</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">3431</td>
+<td style="text-align:right">7</td>
+<td style="text-align:right">224.856</td>
+<td style="text-align:right">+0.144</td>
+</tr>
+<tr>
+<td style="text-align:right">2</td>
+<td style="text-align:right">450</td>
+<td style="text-align:right">7°30′</td>
+<td style="text-align:right">449</td>
+<td>भखि</td>
+<td style="text-align:right">224</td>
+<td style="text-align:right">1</td>
+<td style="text-align:right">3409</td>
+<td style="text-align:right">29</td>
+<td style="text-align:right">448.749</td>
+<td style="text-align:right">+0.251</td>
+</tr>
+<tr>
+<td style="text-align:right">3</td>
+<td style="text-align:right">675</td>
+<td style="text-align:right">11°15′</td>
+<td style="text-align:right">671</td>
+<td>फखि</td>
+<td style="text-align:right">222</td>
+<td style="text-align:right">2</td>
+<td style="text-align:right">3372</td>
+<td style="text-align:right">66</td>
+<td style="text-align:right">670.721</td>
+<td style="text-align:right">+0.279</td>
+</tr>
+<tr>
+<td style="text-align:right">4</td>
+<td style="text-align:right">900</td>
+<td style="text-align:right">15°00′</td>
+<td style="text-align:right">890</td>
+<td>धखि</td>
+<td style="text-align:right">219</td>
+<td style="text-align:right">3</td>
+<td style="text-align:right">3321</td>
+<td style="text-align:right">117</td>
+<td style="text-align:right">889.820</td>
+<td style="text-align:right">+0.180</td>
+</tr>
+<tr>
+<td style="text-align:right">5</td>
+<td style="text-align:right">1125</td>
+<td style="text-align:right">18°45′</td>
+<td style="text-align:right">1105</td>
+<td>णखि</td>
+<td style="text-align:right">215</td>
+<td style="text-align:right">4</td>
+<td style="text-align:right">3256</td>
+<td style="text-align:right">182</td>
+<td style="text-align:right">1105.109</td>
+<td style="text-align:right">-0.109</td>
+</tr>
+<tr>
+<td style="text-align:right">6</td>
+<td style="text-align:right">1350</td>
+<td style="text-align:right">22°30′</td>
+<td style="text-align:right">1315</td>
+<td>ञखि</td>
+<td style="text-align:right">210</td>
+<td style="text-align:right">5</td>
+<td style="text-align:right">3177</td>
+<td style="text-align:right">261</td>
+<td style="text-align:right">1315.666</td>
+<td style="text-align:right">-0.666</td>
+</tr>
+<tr>
+<td style="text-align:right">7</td>
+<td style="text-align:right">1575</td>
+<td style="text-align:right">26°15′</td>
+<td style="text-align:right">1520</td>
+<td>ङखि</td>
+<td style="text-align:right">205</td>
+<td style="text-align:right">5</td>
+<td style="text-align:right">3084</td>
+<td style="text-align:right">354</td>
+<td style="text-align:right">1520.589</td>
+<td style="text-align:right">-0.589</td>
+</tr>
+<tr>
+<td style="text-align:right">8</td>
+<td style="text-align:right">1800</td>
+<td style="text-align:right">30°00′</td>
+<td style="text-align:right">1719</td>
+<td>हस्झ</td>
+<td style="text-align:right">199</td>
+<td style="text-align:right">6</td>
+<td style="text-align:right">2978</td>
+<td style="text-align:right">460</td>
+<td style="text-align:right">1719.000</td>
+<td style="text-align:right">+0.000</td>
+</tr>
+<tr>
+<td style="text-align:right">9</td>
+<td style="text-align:right">2025</td>
+<td style="text-align:right">33°45′</td>
+<td style="text-align:right">1910</td>
+<td>स्ककि</td>
+<td style="text-align:right">191</td>
+<td style="text-align:right">8</td>
+<td style="text-align:right">2859</td>
+<td style="text-align:right">579</td>
+<td style="text-align:right">1910.050</td>
+<td style="text-align:right">-0.050</td>
+</tr>
+<tr>
+<td style="text-align:right">10</td>
+<td style="text-align:right">2250</td>
+<td style="text-align:right">37°30′</td>
+<td style="text-align:right">2093</td>
+<td>किष्ग</td>
+<td style="text-align:right">183</td>
+<td style="text-align:right">8</td>
+<td style="text-align:right">2728</td>
+<td style="text-align:right">710</td>
+<td style="text-align:right">2092.922</td>
+<td style="text-align:right">+0.078</td>
+</tr>
+<tr>
+<td style="text-align:right">11</td>
+<td style="text-align:right">2475</td>
+<td style="text-align:right">41°15′</td>
+<td style="text-align:right">2267</td>
+<td>श्घकि</td>
+<td style="text-align:right">174</td>
+<td style="text-align:right">9</td>
+<td style="text-align:right">2585</td>
+<td style="text-align:right">853</td>
+<td style="text-align:right">2266.831</td>
+<td style="text-align:right">+0.169</td>
+</tr>
+<tr>
+<td style="text-align:right">12</td>
+<td style="text-align:right">2700</td>
+<td style="text-align:right">45°00′</td>
+<td style="text-align:right">2431</td>
+<td>किघ्व</td>
+<td style="text-align:right">164</td>
+<td style="text-align:right">10</td>
+<td style="text-align:right">2431</td>
+<td style="text-align:right">1007</td>
+<td style="text-align:right">2431.033</td>
+<td style="text-align:right">-0.033</td>
+</tr>
+<tr>
+<td style="text-align:right">13</td>
+<td style="text-align:right">2925</td>
+<td style="text-align:right">48°45′</td>
+<td style="text-align:right">2585</td>
+<td>घ्लकि</td>
+<td style="text-align:right">154</td>
+<td style="text-align:right">10</td>
+<td style="text-align:right">2267</td>
+<td style="text-align:right">1171</td>
+<td style="text-align:right">2584.825</td>
+<td style="text-align:right">+0.175</td>
+</tr>
+<tr>
+<td style="text-align:right">14</td>
+<td style="text-align:right">3150</td>
+<td style="text-align:right">52°30′</td>
+<td style="text-align:right">2728</td>
+<td>किग्र</td>
+<td style="text-align:right">143</td>
+<td style="text-align:right">11</td>
+<td style="text-align:right">2093</td>
+<td style="text-align:right">1345</td>
+<td style="text-align:right">2727.549</td>
+<td style="text-align:right">+0.451</td>
+</tr>
+<tr>
+<td style="text-align:right">15</td>
+<td style="text-align:right">3375</td>
+<td style="text-align:right">56°15′</td>
+<td style="text-align:right">2859</td>
+<td>हक्य</td>
+<td style="text-align:right">131</td>
+<td style="text-align:right">12</td>
+<td style="text-align:right">1910</td>
+<td style="text-align:right">1528</td>
+<td style="text-align:right">2858.593</td>
+<td style="text-align:right">+0.407</td>
+</tr>
+<tr>
+<td style="text-align:right">16</td>
+<td style="text-align:right">3600</td>
+<td style="text-align:right">60°00′</td>
+<td style="text-align:right">2978</td>
+<td>धकि</td>
+<td style="text-align:right">119</td>
+<td style="text-align:right">12</td>
+<td style="text-align:right">1719</td>
+<td style="text-align:right">1719</td>
+<td style="text-align:right">2977.395</td>
+<td style="text-align:right">+0.605</td>
+</tr>
+<tr>
+<td style="text-align:right">17</td>
+<td style="text-align:right">3825</td>
+<td style="text-align:right">63°45′</td>
+<td style="text-align:right">3084</td>
+<td>किच</td>
+<td style="text-align:right">106</td>
+<td style="text-align:right">13</td>
+<td style="text-align:right">1520</td>
+<td style="text-align:right">1918</td>
+<td style="text-align:right">3083.448</td>
+<td style="text-align:right">+0.552</td>
+</tr>
+<tr>
+<td style="text-align:right">18</td>
+<td style="text-align:right">4050</td>
+<td style="text-align:right">67°30′</td>
+<td style="text-align:right">3177</td>
+<td>स्ग</td>
+<td style="text-align:right">93</td>
+<td style="text-align:right">13</td>
+<td style="text-align:right">1315</td>
+<td style="text-align:right">2123</td>
+<td style="text-align:right">3176.298</td>
+<td style="text-align:right">+0.702</td>
+</tr>
+<tr>
+<td style="text-align:right">19</td>
+<td style="text-align:right">4275</td>
+<td style="text-align:right">71°15′</td>
+<td style="text-align:right">3256</td>
+<td>झश</td>
+<td style="text-align:right">79</td>
+<td style="text-align:right">14</td>
+<td style="text-align:right">1105</td>
+<td style="text-align:right">2333</td>
+<td style="text-align:right">3255.546</td>
+<td style="text-align:right">+0.454</td>
+</tr>
+<tr>
+<td style="text-align:right">20</td>
+<td style="text-align:right">4500</td>
+<td style="text-align:right">75°00′</td>
+<td style="text-align:right">3321</td>
+<td>ङ्व</td>
+<td style="text-align:right">65</td>
+<td style="text-align:right">14</td>
+<td style="text-align:right">890</td>
+<td style="text-align:right">2548</td>
+<td style="text-align:right">3320.853</td>
+<td style="text-align:right">+0.147</td>
+</tr>
+<tr>
+<td style="text-align:right">21</td>
+<td style="text-align:right">4725</td>
+<td style="text-align:right">78°45′</td>
+<td style="text-align:right">3372</td>
+<td>क्ल</td>
+<td style="text-align:right">51</td>
+<td style="text-align:right">14</td>
+<td style="text-align:right">671</td>
+<td style="text-align:right">2767</td>
+<td style="text-align:right">3371.940</td>
+<td style="text-align:right">+0.060</td>
+</tr>
+<tr>
+<td style="text-align:right">22</td>
+<td style="text-align:right">4950</td>
+<td style="text-align:right">82°30′</td>
+<td style="text-align:right">3409</td>
+<td>प्त</td>
+<td style="text-align:right">37</td>
+<td style="text-align:right">14</td>
+<td style="text-align:right">449</td>
+<td style="text-align:right">2989</td>
+<td style="text-align:right">3408.587</td>
+<td style="text-align:right">+0.413</td>
+</tr>
+<tr>
+<td style="text-align:right">23</td>
+<td style="text-align:right">5175</td>
+<td style="text-align:right">86°15′</td>
+<td style="text-align:right">3431</td>
+<td>फ</td>
+<td style="text-align:right">22</td>
+<td style="text-align:right">15</td>
+<td style="text-align:right">225</td>
+<td style="text-align:right">3213</td>
+<td style="text-align:right">3430.639</td>
+<td style="text-align:right">+0.361</td>
+</tr>
+<tr>
+<td style="text-align:right">24</td>
+<td style="text-align:right">5400</td>
+<td style="text-align:right">90°00′</td>
+<td style="text-align:right">3438</td>
+<td>छ</td>
+<td style="text-align:right">7</td>
+<td style="text-align:right">15</td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">3438</td>
+<td style="text-align:right">3438.000</td>
+<td style="text-align:right">+0.000</td>
+</tr>
+</tbody>
+</table>
+<h3 id="61-transcription-and-numerical-discrepancy-ledger">6.1 Transcription and numerical discrepancy ledger</h3>
+<p>The source text and its supplied numeric annotations must be kept separate. Some annotations are inconsistent with the actual Sanskrit number words. The following are observed in the online chapter transcriptions [SS2, SS2A]. The canonical values are also supported by the independent AB difference sequence and the complementary relation in SS 2.22.</p>
+<table>
+<thead>
+<tr>
+<th>Location</th>
+<th style="text-align:right">Online annotation</th>
+<th style="text-align:right">Canonical value</th>
+<th>Reason</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SS 2.17 first</td>
+<td style="text-align:right">224</td>
+<td style="text-align:right">225</td>
+<td>तत्त्व = 25, अश्विन् = 2; SS 2.15 directly yields 225</td>
+</tr>
+<tr>
+<td>SS 2.17 third</td>
+<td style="text-align:right">691</td>
+<td style="text-align:right">671</td>
+<td>भूमिधर = 7</td>
+</tr>
+<tr>
+<td>SS 2.20 last</td>
+<td style="text-align:right">3179</td>
+<td style="text-align:right">3177</td>
+<td>नग / अद्रि = 7</td>
+</tr>
+<tr>
+<td>SS 2.21 duplicate</td>
+<td style="text-align:right">3372 repeated</td>
+<td style="text-align:right">3372 once</td>
+<td>SS2 displays five entries where the verse encodes four; the extra 3372 is an annotation duplication</td>
+</tr>
+<tr>
+<td>SS 2.21 last</td>
+<td style="text-align:right">3401</td>
+<td style="text-align:right">3409</td>
+<td>रन्ध्र = 9</td>
+</tr>
+<tr>
+<td>SS 2.24 second</td>
+<td style="text-align:right">omitted (460 followed by 710)</td>
+<td style="text-align:right">579</td>
+<td>नव + अद्रि + अर्थ = 9 + 70 + 500; also 3438 − 2859</td>
+</tr>
+<tr>
+<td>SS 2.27 second</td>
+<td style="text-align:right">3293</td>
+<td style="text-align:right">3213</td>
+<td>पावक = 3, एक = 1, यम = 2, अग्नि = 3; 3438 − 225</td>
+</tr>
+</tbody>
+</table>
+<p>SS2 also omits the explicit ॥२.२३॥ closing marker after सागरार्थहुताशनाः; its adjacent link identifies the block as 2.23. The dossier supplies the verse-end label editorially, and does not infer manuscript verse boundaries from webpage formatting alone. The 2.21 duplication and 2.24 omission were rechecked directly on SS2.</p>
+<p>These are discrepancies in <strong>displayed annotations</strong>, not established manuscript variants. The underlying Sanskrit as quoted supports the canonical numbers. Do not classify them as separate recensions until the original print witnesses have been collated. The online SS 2.16 apparatus also records alternate wording (लब्धोनितैर् युतैः; खण्डकैस्); keep such wording evidence in a separate witness ledger. A full manuscript-level collation is outside this dossier.</p>
+<h2 id="7-recurrence-and-geometric-construction">7. Recurrence and geometric construction</h2>
+<h3 id="71-आरयभटयम-गणतपद-१११२-ab2">7.1 आर्यभटीयम् गणितपादः ११–१२ [AB2]</h3>
+<blockquote>
+<p>समवृत्तपरिधिपादं छिन्द्यात् त्रिभुजात् चतुर्भुजात् च एव ।<br/>
+समचापज्यार्धानि तु विष्कम्भार्धे यथा इष्टानि ॥२.११॥</p>
+</blockquote>
+<blockquote>
+<p>प्रथमाच्चापज्यार्धाद्यैरूनं खण्डितं द्वितीयार्धम् ।<br/>
+तत्प्रथमज्यार्धांशैस्तैस्तैरूनानि शेषाणि ॥२.१२॥</p>
+</blockquote>
+<p><strong>Editorial readings:</strong> AB2 prints चतुर्भुजात्च, प्रथमात्चाप and तैस्तैसूनानि. For 2.11 the separated reading चतुर्भुजात् च is supported by AB2C. For 2.12 the corrected continuous reading is supported by the Parameśvara-associated Sanskrit text [AB2P]; AB2C prints the corresponding separated forms प्रथमात् चापज्यार्धात् and तैः तैः ऊनानि. The corrections are recorded rather than silently attributed to AB2.</p>
+<p>The first verse concerns construction of half-chords in a quadrant from triangular and quadrilateral geometries and subdivision. The second describes how the successive half-chord differences diminish. The equations below are an explicit reconstruction of the arithmetic; they are not claimed as literal algebraic notation in the verse.</p>
+<h3 id="72-native-difference-recurrence">7.2 Native difference recurrence</h3>
+<p>Let J[n] denote the nth cumulative sine and d[n] the nth first difference. Interpreting SS 2.15–16 as the cumulative quotient rule:</p>
+<p>$$J_0=0,\quad J_1=d_1=225$$
+$$d_{n+1}=d_n-J_n/225$$
+$$J_{n+1}=J_n+d_{n+1}$$</p>
+<p>Equivalently, J[n+1] = 2J[n] − J[n−1] − J[n]/225. Each computed sine influences the next increment, so early truncation errors propagate.</p>
+<p>Worked steps without intermediate rounding:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align:right">n</th>
+<th style="text-align:right">Computed J</th>
+<th style="text-align:right">Textual J</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:right">1</td>
+<td style="text-align:right">225.000000</td>
+<td style="text-align:right">225</td>
+</tr>
+<tr>
+<td style="text-align:right">2</td>
+<td style="text-align:right">449.000000</td>
+<td style="text-align:right">449</td>
+</tr>
+<tr>
+<td style="text-align:right">3</td>
+<td style="text-align:right">671.004444</td>
+<td style="text-align:right">671</td>
+</tr>
+<tr>
+<td style="text-align:right">4</td>
+<td style="text-align:right">890.026647</td>
+<td style="text-align:right">890</td>
+</tr>
+<tr>
+<td style="text-align:right">5</td>
+<td style="text-align:right">1105.093175</td>
+<td style="text-align:right">1105</td>
+</tr>
+<tr>
+<td style="text-align:right">6</td>
+<td style="text-align:right">1315.248179</td>
+<td style="text-align:right">1315</td>
+</tr>
+<tr>
+<td style="text-align:right">24</td>
+<td style="text-align:right">3375.407295</td>
+<td style="text-align:right">3438</td>
+</tr>
+</tbody>
+</table>
+<p>This unrounded recurrence fails to reproduce the endpoint by 62.592705 units. Alternative intermediate rounding policies give different sequences. They are experiments, not replacements for the explicit table. The implementation must not force the endpoint or modify the divisor and then claim to reproduce the exact textual algorithm.</p>
+<p><code>VALIDATION</code>: for a true sine sampled at angular step α = π/48, the exact modern second-difference coefficient is 2(1−cos α) ≈ 0.0042821535, while 1/225 ≈ 0.0044444444. Their difference explains the phase/amplitude drift. This is a mathematical diagnosis, not a claim that the text used modern analysis.</p>
+<h3 id="73-geometric-construction-without-trigonometric-library-calls-derived">7.3 Geometric construction without trigonometric library calls [DERIVED]</h3>
+<p>From AB 2.9, a full chord of 60° equals R. Hence J(30°)=R/2. Also J(90°)=R. From AB 2.17, complementary and half-angle values may be derived using only squares and square roots:</p>
+<p>$$K(\theta)=\sqrt{R^2-J(\theta)^2}$$
+$$J(\theta/2)=\sqrt{\frac{R(R-K(\theta))}{2}}$$</p>
+<p>This permits subdivision of 90° into 45°, 22°30′, 11°15′ and of 30° into 15°, 7°30′, 3°45′. For any two arguments a,b with signed components J and K, rotation geometry additionally gives:</p>
+<p>$$J(a+b)=\frac{J(a)K(b)+K(a)J(b)}{R}$$
+$$K(a+b)=\frac{K(a)K(b)-J(a)J(b)}{R}$$</p>
+<p>The latter two equations are modern algebraic expressions of plane geometry, not quoted rules from these specific verses. They enable a separately labelled geometric reconstruction; high-precision square roots should be retained until the end. Do not claim this reconstruction proves the exact historical process used to produce every tabular integer.</p>
+<h2 id="8-interpolation-and-inverse-operations">8. Interpolation and inverse operations</h2>
+<h3 id="81-सरयसदधनत-२२९३०-कनदर-भजजय-and-कटजय-ss2">8.1 सूर्यसिद्धान्तः २.२९–३० — केन्द्र, भुजज्या and कोटिज्या [SS2]</h3>
+<blockquote>
+<p>ग्रहं संशोध्य मन्दोच्चात् तथा शीघ्राद् विशोध्य च ।<br/>
+शेषं केन्द्रपदं तस्माद् भुजज्या कोटिर् एव च ॥२.२९॥</p>
+</blockquote>
+<blockquote>
+<p>गताद् भुजज्या विषमे गम्यात् कोटिः पदे भवेत् ।<br/>
+युग्मे तु गम्याद् बाहुज्या कोटिज्या तु गताद् भवेत् ॥२.३०॥</p>
+</blockquote>
+<p>The anomaly or केन्द्र is formed using the relevant longitude difference. Quadrant-dependent elapsed and remaining arcs determine the base and perpendicular sine magnitudes. The signs of corrections must be supplied by the specific planetary procedure, not discarded by quadrant folding.</p>
+<h3 id="82-सरयसदधनत-२३१३२-forward-lookup-ss2">8.2 सूर्यसिद्धान्तः २.३१–३२ — forward lookup [SS2]</h3>
+<blockquote>
+<p>लिप्तास् तत्त्वयमैर् भक्ता लब्धं ज्यापिण्डिकं गताम् ।<br/>
+गतगम्यान्तराभ्यस्तं विभजेत् तत्त्वलोचनैः ॥२.३१॥</p>
+</blockquote>
+<blockquote>
+<p>तदवाप्तफलं योज्यं ज्यापिण्डे गतसंज्ञके ।<br/>
+स्यात् क्रमज्याविधिर् अयम् उत्क्रमज्यास्व् अपि स्मृतः ॥२.३२॥</p>
+</blockquote>
+<p><code>TEXT</code>: divide the argument in minutes by 225; take the previous tabular sine; multiply the remainder by the difference between following and preceding entries, divide by 225, and add. The same method applies to the versed sine table.</p>
+<p>For 0 ≤ A &lt; 5400, let n = floor(A/225), r = A − 225n. Then:</p>
+<p>$$J(A)=J_n+\frac{r(J_{n+1}-J_n)}{225}$$</p>
+<p>For A = 5400 return J[24] without reading a nonexistent J[25]. The identical interpolation of V gives V(A). Since both sequences are complementary and have equal spacing, V(A) = R − J(5400−A) throughout the quadrant under exact arithmetic.</p>
+<p>Example for 24° = 1440 कला:</p>
+<pre><code class="language-text">n = 6; r = 90
+J[6] = 1315; J[7] = 1520
+J(1440) = 1315 + 90 × (1520 − 1315)/225 = 1397
+</code></pre>
+<h3 id="83-सरयसदधनत-२३३-inverse-जय-ss2">8.3 सूर्यसिद्धान्तः २.३३ — inverse ज्या [SS2]</h3>
+<blockquote>
+<p>ज्यां प्रोज्झ्य शेषं तत्त्वाश्विहतं तद्विवरोद्धृतम् ।<br/>
+संख्यातत्त्वाश्विसंवर्गे संयोज्य धनुर् उच्यते ॥२.३३॥</p>
+</blockquote>
+<p>For target y, choose the preceding entry J[n] and following entry J[n+1]. The arc is:</p>
+<p>$$A=225n+\frac{225(y-J_n)}{J_{n+1}-J_n}$$</p>
+<p>Example: y = 1397; n = 6, J[6] = 1315, J[7] = 1520. The remainder 82 yields 225×82/205 = 90. Thus the inverse arc is 1440 कला = 24°.</p>
+<p>This inverse returns the principal quadrantal arc only. For example, J(30°)=J(150°); branch selection requires supplementary information. A signed principal inverse can be defined by odd symmetry as an engine convention.</p>
+<h2 id="9-astronomical-applications">9. Astronomical applications</h2>
+<h3 id="91-सरयसदधनत-२१४-२२८-true-positions-and-declination-ss2">9.1 सूर्यसिद्धान्तः २.१४, २.२८ — true positions and declination [SS2]</h3>
+<blockquote>
+<p>तत्तद्गतिवशान् नित्यं यथा दृक्तुल्यतां ग्रहाः ।<br/>
+प्रयान्ति तत् प्रवक्ष्यामि स्फुटीकरणम् आदरात् ॥२.१४॥</p>
+</blockquote>
+<p>The verse introduces correction of planetary positions toward the observed positions. It supplies context for the sine rules that follow, but not a guarantee of modern ephemeris accuracy.</p>
+<blockquote>
+<p>परमापक्रमज्या तु सप्तरन्ध्रगुणेन्दवः ।<br/>
+तद्गुणा ज्या त्रिजीवाप्ता तच्चापं क्रान्तिर् उच्यते ॥२.२८॥</p>
+</blockquote>
+<p>सप्त = 7, रन्ध्र = 9, गुण = 3, इन्दु = 1: decoded in ascending place order, 1397. Multiply the longitude sine by 1397, divide by radius, then find the corresponding arc.</p>
+<p>$$J(\delta)=\frac{1397 J(\lambda)}{3438}$$
+$$\delta=J^{-1}\left(\frac{1397J(\lambda)}{3438}\right)$$</p>
+<p>λ is measured from the equinoctial origin appropriate to the declination calculation; a sidereal longitude cannot be substituted without the required frame transformation. This rule gives the ecliptic-point declination; a body with nonzero latitude needs the subsequent latitude treatment.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align:right">λ</th>
+<th style="text-align:right">J(λ)</th>
+<th style="text-align:right">J(δ)</th>
+<th style="text-align:right">δ under native interpolation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:right">0°</td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">0°</td>
+</tr>
+<tr>
+<td style="text-align:right">30°</td>
+<td style="text-align:right">1719</td>
+<td style="text-align:right">698.5</td>
+<td style="text-align:right">11°43′15.2″ approximately</td>
+</tr>
+<tr>
+<td style="text-align:right">90°</td>
+<td style="text-align:right">3438</td>
+<td style="text-align:right">1397</td>
+<td style="text-align:right">24°</td>
+</tr>
+<tr>
+<td style="text-align:right">180°</td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">0°</td>
+</tr>
+<tr>
+<td style="text-align:right">270°</td>
+<td style="text-align:right">−3438</td>
+<td style="text-align:right">−1397</td>
+<td style="text-align:right">−24°</td>
+</tr>
+</tbody>
+</table>
+<p>The recovery of 1397 at 24° is exact for the tabular interpolation, not for every modern sine formula. Store the literal textual constant instead of recalculating it using a modern epoch-dependent obliquity.</p>
+<h3 id="92-downstream-applications-scope-and-prerequisites">9.2 Downstream applications: scope and prerequisites</h3>
+<table>
+<thead>
+<tr>
+<th>Application</th>
+<th>Native sine operations</th>
+<th>Further source rules required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ग्रहस्फुट</td>
+<td>ज्या, कोटिज्या, inverse ज्या</td>
+<td>SS 2.34 onward: model constants, corrections and signs</td>
+</tr>
+<tr>
+<td>क्रान्ति</td>
+<td>scaled ज्या, inverse ज्या</td>
+<td>SS 2.28; latitude extensions separately</td>
+</tr>
+<tr>
+<td>चर / दिनमान</td>
+<td>ज्या, कोटिज्या, inverse</td>
+<td>SS 2.59–63 and local latitude rules</td>
+</tr>
+<tr>
+<td>लग्न / उदयमान</td>
+<td>signed quadrant geometry</td>
+<td>appropriate rising-time and horizon rules</td>
+</tr>
+<tr>
+<td>ग्रहण</td>
+<td>chord geometry, projection, inverse</td>
+<td>SS chapters 4–6, contact and parallax rules</td>
+</tr>
+<tr>
+<td>दृक्कर्म / visibility</td>
+<td>angular/time conversion</td>
+<td>relevant positional corrections, SS 9.4–5</td>
+</tr>
+<tr>
+<td>पञ्चाङ्ग</td>
+<td>cyclic कला arithmetic</td>
+<td>SS 2.64–69 and regional calendrical rules</td>
+</tr>
+</tbody>
+</table>
+<p>The primitive library is a prerequisite, not a complete implementation of any of these models. Ecliptic longitude, right ascension, horizon altitude and sidereal rotation angle are distinct coordinate quantities. The existence of the bow metaphor does not establish any physical archery trajectory, star-distance model or cosmological scale.</p>
+<h2 id="10-native-library-architecture">10. Native library architecture</h2>
+<h3 id="101-ownership-and-dependency-direction-engine">10.1 Ownership and dependency direction [ENGINE]</h3>
+<p>The standalone library separates immutable source profiles, angle and time units, native interpolation, geometric reconstruction and declination. Modern mathematics and external ephemerides are validation only; they must not silently replace native results.</p>
+<pre><code class="language-mermaid">flowchart TD
+    S[Source registry: SS and AB] --&gt; M[Native arithmetic: Kala, Jya, Prana]
+    M --&gt; A[Geometry and declination]
+    V[Independent validation] -. compares only .-&gt; M
+    V -. compares only .-&gt; A
+</code></pre>
+<h3 id="102-repository-layout">10.2 Repository layout</h3>
+<p>The standalone <code>siddhanta-ganita</code> v1 repository provides the executable <a href="../src/"><code>src/</code></a> package, <a href="../tests/"><code>tests/</code></a>, independent <a href="../validation/"><code>validation/</code></a>, machine-readable <a href="../data/"><code>data/</code></a>, <a href="/application/library/shared/dossiers/baseline/docs/API.md.html">API contracts</a> and <a href="/application/library/shared/dossiers/baseline/docs/FORMULAS.md.html">formula register</a>. The root <a href="/application/library/shared/dossiers/baseline/README.md.html">README</a> provides commands and the visual guide.</p>
+<h3 id="103-profiles-and-provenance">10.3 Profiles and provenance</h3>
+<table>
+<thead>
+<tr>
+<th>Profile identifier (proposed)</th>
+<th>Data and algorithm</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>SS_TABLE_3438_V1</code></td>
+<td>Explicit canonical SS integers + linear interpolation</td>
+<td>Primary SS production candidate</td>
+</tr>
+<tr>
+<td><code>AB_DIFF_3438_V1</code></td>
+<td>Cumulative AB alphabetic differences</td>
+<td>Independent AB source profile</td>
+</tr>
+<tr>
+<td><code>SS_RECURRENCE_EXACT_V1</code></td>
+<td>SS 2.15–16, exact rational division</td>
+<td>Research only; endpoint drift</td>
+</tr>
+<tr>
+<td><code>GEOMETRIC_RECONSTRUCTION_V1</code></td>
+<td>Square-root and rotation formulas</td>
+<td>Derived, not textual table</td>
+</tr>
+<tr>
+<td><code>MODERN_REFERENCE_R3438</code></td>
+<td>Modern sine on identical radius</td>
+<td>Validation only</td>
+</tr>
+</tbody>
+</table>
+<p>Record source ID, chapter/verse, witness ID, decoded data, table revision, interpolation policy, rounding policy, frame, time model, units and algorithm version with computed results. The input angle must not be confused with the returned scaled linear ordinate.</p>
+<p>For example:</p>
+<pre><code class="language-json">{
+  "profile": "SS_TABLE_3438_V1",
+  "operation": "jya",
+  "argument": {"value": 1440, "unit": "kala"},
+  "result": {"value": 1397, "unit": "scaled_ordinate"},
+  "radius": 3438,
+  "source_refs": ["SS.2.15", "SS.2.17-22", "SS.2.31-32"],
+  "interpolation": "linear_exact",
+  "rounding": "none",
+  "evidence": "TEXT_RULE_ON_DECODED_TABLE"
+}
+</code></pre>
+<h3 id="104-type-and-numeric-contracts">10.4 Type and numeric contracts</h3>
+<p>Use independent types <code>AngleKala</code>, <code>PranaDuration</code>, <code>ScaledOrdinate</code>, <code>CivilInstant</code>, and a coordinate frame. Angle and time are convertible only through an explicit rotational model. The canonical full turn is 21600 kala; a signed ordinate is in [−3438, 3438]; versed sine across a full circle is in [0, 6876]. Preserve fractions or fixed-point with documented rounding. Quantize only at a declared output boundary, not at every arithmetic step unless a source-specific algorithm requires that rounding. Exact inverse must reject invalid input rather than clamp it silently.</p>
+<h2 id="11-reference-implementation">11. Reference implementation</h2>
+<p>The following original self-contained Python listing is retained for research reproducibility. The v1 standalone package uses validated immutable profiles, a strict exact-input contract, modular docstrings, and separately labelled geometric and numeral functions; see the <a href="/application/library/shared/dossiers/baseline/docs/API.md.html">API guide</a>. The listing below uses only standard-library rational arithmetic and binary search in the production path. No modern sine, cosine, inverse trigonometric function, or external ephemeris is used. It covers the textual table, signed full-circle lookup, inverse branch, versed sine, declination, and the separately labelled recurrence experiment.</p>
+<pre><code class="language-python">from bisect import bisect_right
+from fractions import Fraction as F
+
+R = 3438
+STEP = 225
+QUADRANT = 5400
+HALF = 10800
+TURN = 21600
+PRANA_PER_SIDEREAL_DAY = 21600
+
+SS_JYA = (
+    0, 225, 449, 671, 890, 1105, 1315, 1520, 1719,
+    1910, 2093, 2267, 2431, 2585, 2728, 2859, 2978,
+    3084, 3177, 3256, 3321, 3372, 3409, 3431, 3438,
+)
+AB_DIFF = (
+    225, 224, 222, 219, 215, 210, 205, 199, 191,
+    183, 174, 164, 154, 143, 131, 119, 106, 93,
+    79, 65, 51, 37, 22, 7,
+)
+
+
+def accumulate_differences(differences):
+    values = [0]
+    for delta in differences:
+        values.append(values[-1] + delta)
+    return tuple(values)
+
+
+AB_JYA = accumulate_differences(AB_DIFF)
+SS_VERSED = tuple(R - x for x in reversed(SS_JYA))
+
+
+def quadrant_lookup(arc_kala, table=SS_JYA):
+    a = F(arc_kala)
+    if not 0 &lt;= a &lt;= QUADRANT:
+        raise ValueError("quadrantal arc must be in [0, 5400]")
+    if a == QUADRANT:
+        return F(table[-1])
+    n = int(a // STEP)
+    r = a - n * STEP
+    return table[n] + r * (table[n + 1] - table[n]) / STEP
+
+
+def jya(arc_kala, table=SS_JYA):
+    a = F(arc_kala) % TURN
+    if a &lt;= QUADRANT:
+        return quadrant_lookup(a, table)
+    if a &lt;= HALF:
+        return quadrant_lookup(HALF - a, table)
+    if a &lt;= HALF + QUADRANT:
+        return -quadrant_lookup(a - HALF, table)
+    return -quadrant_lookup(TURN - a, table)
+
+
+def koti_jya(arc_kala, table=SS_JYA):
+    return jya(QUADRANT - F(arc_kala), table)
+
+
+def utkrama_jya(arc_kala, table=SS_JYA):
+    return R - koti_jya(arc_kala, table)
+
+
+def inverse_jya(value, table=SS_JYA):
+    y = F(value)
+    if not -R &lt;= y &lt;= R:
+        raise ValueError("ordinate must be in [-3438, 3438]")
+    if y &lt; 0:
+        return -inverse_jya(-y, table)
+    if y == R:
+        return F(QUADRANT)
+    n = bisect_right(table, y) - 1
+    return n * STEP + STEP * (y - table[n]) / (table[n + 1] - table[n])
+
+
+def declination_ss(equinoctial_longitude_kala):
+    # SS 2.28: ecliptic-point declination; not arbitrary latitude.
+    return inverse_jya(F(1397, R) * jya(equinoctial_longitude_kala))
+
+
+def sidereal_prana_to_rotation_kala(prana):
+    # Unwrapped duration/rotation increment, not a civil instant.
+    return F(prana)
+
+
+def prana_to_seconds(prana, day_seconds):
+    day = F(day_seconds)
+    if day &lt;= 0:
+        raise ValueError("day duration must be positive")
+    return F(prana) * day / PRANA_PER_SIDEREAL_DAY
+
+
+def recurrence_exact(count=24):
+    # Research only: unrounded interpretation of SS 2.15-16.
+    if not 1 &lt;= count &lt;= 24:
+        raise ValueError("count must be in [1, 24]")
+    j = [F(0), F(225)]
+    delta = F(225)
+    for n in range(1, count):
+        delta -= j[n] / STEP
+        j.append(j[n] + delta)
+    return tuple(j)
+</code></pre>
+<h3 id="111-unit-tests-native-arithmetic-only">11.1 Unit tests (native arithmetic only)</h3>
+<pre><code class="language-python">assert AB_JYA == SS_JYA
+assert len(SS_JYA) == 25
+assert sum(AB_DIFF) == 3438
+assert all(a &lt; b for a, b in zip(SS_JYA, SS_JYA[1:]))
+assert jya(0) == jya(TURN) == 0
+assert jya(QUADRANT) == R
+assert jya(HALF + QUADRANT) == -R
+assert jya(-1800) == -1719
+assert jya(1440) == 1397
+assert inverse_jya(1397) == 1440
+assert declination_ss(QUADRANT) == 1440
+assert declination_ss(3 * QUADRANT) == -1440
+assert utkrama_jya(HALF) == 2 * R
+assert prana_to_seconds(3438, 86400) == 13752
+assert recurrence_exact()[-1] != R
+
+for n in range(25):
+    arc = n * STEP
+    assert jya(arc) == SS_JYA[n]
+    assert inverse_jya(SS_JYA[n]) == arc
+    assert utkrama_jya(arc) == SS_VERSED[n]
+
+for arc in range(QUADRANT + 1):
+    assert inverse_jya(jya(arc)) == arc
+    assert utkrama_jya(arc) == quadrant_lookup(arc, SS_VERSED)
+    assert jya(arc + TURN) == jya(arc)
+    assert jya(-arc) == -jya(arc)
+</code></pre>
+<p>The embedded native unit tests were executed successfully while preparing this dossier. This tests exact rational round-tripping of the tabular interpolant, not exact inversion of the physical sine. The embedded functions expect the two validated 3438 tables; the packaged public TableProfile validates monotonicity, length, endpoints and the fixed radius. For external decimal input, prefer a string or exact Decimal representation to avoid implicit binary-float conversion.</p>
+<h2 id="12-validation-and-acceptance">12. Validation and acceptance</h2>
+<h3 id="121-modern-numerical-comparison-validation-only">12.1 Modern numerical comparison (validation only)</h3>
+<p>The following results were computed for this dossier using the explicit canonical table and <code>math.sin</code> with the same radius 3438. Modern functions were not used to generate the source table.</p>
+<table>
+<thead>
+<tr>
+<th>Check</th>
+<th style="text-align:right">Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Maximum absolute error at 25 tabular nodes (including zero)</td>
+<td style="text-align:right">0.702167 ordinate units</td>
+</tr>
+<tr>
+<td>Node with maximum absolute error</td>
+<td style="text-align:right">n=18, 67°30′</td>
+</tr>
+<tr>
+<td>Maximum absolute error at every integer kala, 0–5400, using linear interpolation</td>
+<td style="text-align:right">1.689376 ordinate units</td>
+</tr>
+<tr>
+<td>Argument at maximum sampled interpolation error</td>
+<td style="text-align:right">4614 kala = 76°54′</td>
+</tr>
+<tr>
+<td>Unrounded recurrence endpoint</td>
+<td style="text-align:right">3375.407295</td>
+</tr>
+<tr>
+<td>Canonical endpoint</td>
+<td style="text-align:right">3438</td>
+</tr>
+</tbody>
+</table>
+<p>The ordinate error is not itself an angular error. Inverse error can be amplified near the maximum sine, where the slope is small. Do not advertise sub-arcminute angular accuracy solely because the sine-node residual is less than one scaled ordinate unit. The dense integer-kala check is a sample grid; it is not a proof of the continuous worst-case bound.</p>
+<h3 id="122-validation-gates">12.2 Validation gates</h3>
+<ol>
+<li><strong>Text:</strong> verse IDs and original Devanagari, independent witness IDs, source-specific constants, discrepancies explicitly recorded.</li>
+<li><strong>Table:</strong> count, zero/radius endpoints, monotonicity and agreement of the independently decoded AB differences with canonical SS values.</li>
+<li><strong>Arithmetic:</strong> every node, interpolation, inverse, symmetry, endpoint behavior, invalid input, rounding isolation, and provenance.</li>
+<li><strong>Geometry:</strong> distinguish exact geometric identities from approximate integer table closure. Never modify source values to satisfy an exact equation.</li>
+<li><strong>Astronomy:</strong> validate each SS model separately. A successful declination example does not validate manda/śīghra corrections, eclipse geometry, sunrise or lagna.</li>
+<li><strong>External comparisons:</strong> fix epoch, observer location, coordinate frame, time scale, ayanāṃśa, and sunrise convention. Report errors in explicit units. Keep production and validation dependency graphs separate.</li>
+</ol>
+<p>No Swiss Ephemeris/Dṛk comparison or actual planetary epoch scan was performed for this dossier.</p>
+<h3 id="123-recommended-acceptance-examples-for-downstream-applications">12.3 Recommended acceptance examples for downstream applications</h3>
+<ul>
+<li>SS 2.28: recover 1397 at 24° and a maximum declination of exactly 24° under the canonical interpolant.</li>
+<li>SS 9.5: convert 360 prana to 6 rotational time-degrees without applying this to arbitrary ecliptic sign rising times.</li>
+<li>Compare signed J and K in all quadrants, including negative angles and multiple revolutions.</li>
+<li>Benchmark integer/rational implementations against a fixed-point implementation with an explicitly chosen numerical tolerance. Do not compare performance against external ephemerides as if they were only sine lookup libraries.</li>
+<li>Preserve separate model IDs for SS/BSS/AB, including older and modified parameter sets. A shared sine table does not imply identical orbital models.</li>
+</ul>
+<h2 id="13-historical-claims-and-research-boundaries">13. Historical claims and research boundaries</h2>
+<table>
+<thead>
+<tr>
+<th>Claim</th>
+<th>Assessment</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3438 is the terminal tabulated half-chord</td>
+<td>Explicit numerical evidence: SS 2.22 and AB 1.12</td>
+</tr>
+<tr>
+<td>24 steps of 225 kala</td>
+<td>Explicit SS 2.15–16 plus the table</td>
+</tr>
+<tr>
+<td>The first half-chord equals its tabular argument</td>
+<td>Explicit approximation; not exact continuous geometry</td>
+</tr>
+<tr>
+<td>A bow, bowstring and arrow describe circle geometry</td>
+<td>Supported by the Sanskrit terms and AB 2.17</td>
+</tr>
+<tr>
+<td>One prana corresponds to one kala of stellar-sphere rotation</td>
+<td>Direct AB 1.6; SS 1.11–12 + 1.28 and 9.5 support the computational scale</td>
+</tr>
+<tr>
+<td>R = 3438 is approximately one radian when expressed as arc length</td>
+<td>Separate reference comparison; no authority over native definitions</td>
+</tr>
+<tr>
+<td>The Sanskrit ज्या terminology passed through Arabic into Latin and English</td>
+<td>Historical etymological claim beyond the cited Sanskrit passages; requires separate linguistic witnesses</td>
+</tr>
+<tr>
+<td>Sanskrit texts give modern physical orbital geometry exactly</td>
+<td>Not established; each model has its own constants, assumptions and numerical error</td>
+</tr>
+</tbody>
+</table>
+<p>The repository’s four technical diagrams are linked at their relevant sections. They are original computational illustrations, not reproductions of historical drawings. In the bow geometry θ is half the full central angle; in the quadrant the 24 vertical ordinates show scaled sine values. The sagitta is only the segment from the chord midpoint to the arc midpoint. The time diagram distinguishes the nominal civil conversion from the modern sidereal illustration. The linguistic history of the word sine and the first printed use of radian are not established by the Sanskrit verses; this dossier deliberately leaves their independent historical verification out of scope.</p>
+<p>The text of the received SS and the date 499 CE associated with AB must not be used to assert a date for every constituent mathematical rule or an identical date for both works.</p>
+<h2 id="14-source-registry">14. Source registry</h2>
+<p>All verse references use chapter/pāda and verse numbers, not page numbers in an unspecified edition. Sanskrit is quoted from ancient works; spacing, punctuation and some routine sandhi presentation are lightly normalized. The quoted verses are not a diplomatic edition or a complete recension of either work. The dossier includes the relevant verses for the present trigonometry/time topic; it does not reproduce every verse in the two astronomical treatises. The mathematical explanations are original derivations, not translations copied from a modern commentator.</p>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Source and exact scope</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SS1</td>
+<td><a href="https://surya-siddhanta.vidhyamitra.com/1/" rel="noopener noreferrer" target="_blank">सूर्यसिद्धान्तः — मध्यमाधिकारः</a>, 1.10–13 and 1.28; Devanagari electronic text.</td>
+</tr>
+<tr>
+<td>SS2</td>
+<td><a href="https://surya-siddhanta.vidhyamitra.com/2/" rel="noopener noreferrer" target="_blank">सूर्यसिद्धान्तः — स्पष्टाधिकारः</a>, 2.14–33; Devanagari electronic text. The online decoded annotations are not treated as authoritative.</td>
+</tr>
+<tr>
+<td>SS2A</td>
+<td><a href="https://www.siva.sh/surya-siddhanta/2/16-20" rel="noopener noreferrer" target="_blank">Sanskrit witness with variant annotations</a>, 2.16–20; useful for the displayed numeral discrepancy ledger.</td>
+</tr>
+<tr>
+<td>SS9</td>
+<td><a href="https://surya-siddhanta.vidhyamitra.com/9/" rel="noopener noreferrer" target="_blank">सूर्यसिद्धान्तः — उदयास्ताधिकारः</a>, 9.5; Devanagari electronic text.</td>
+</tr>
+<tr>
+<td>AB1</td>
+<td><a href="https://sa.wikisource.org/wiki/%E0%A4%86%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%AD%E0%A4%9F%E0%A5%80%E0%A4%AF%E0%A4%AE%E0%A5%8D/%E0%A4%AA%E0%A4%BE%E0%A4%A6%E0%A4%83_%E0%A5%A7" rel="noopener noreferrer" target="_blank">आर्यभटीयम् — गीतिकापादः</a>, 1.2, 1.6, 1.12; electronic Sanskrit text. Alphabetic numerals retained as printed.</td>
+</tr>
+<tr>
+<td>AB2</td>
+<td><a href="https://sa.wikisource.org/wiki/%E0%A4%86%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%AD%E0%A4%9F%E0%A5%80%E0%A4%AF%E0%A4%AE%E0%A5%8D/%E0%A4%AA%E0%A4%BE%E0%A4%A6%E0%A4%83_%E0%A5%A8" rel="noopener noreferrer" target="_blank">आर्यभटीयम् — गणितपादः</a>, 2.9–12, 2.17; electronic Sanskrit text, with lightly normalized spacing and sandhi.</td>
+</tr>
+<tr>
+<td>AB2C</td>
+<td><a href="https://sa.wikisource.org/wiki/%E0%A4%86%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%AD%E0%A4%9F%E0%A5%80%E0%A4%AF%E0%A4%AE%E0%A5%8D_%E0%A4%AD%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%B0-%E0%A4%B5%E0%A4%BF%E0%A4%B0%E0%A4%9A%E0%A4%BF%E0%A4%A4-%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%AA%E0%A5%87%E0%A4%A4%E0%A4%AE%E0%A5%8D" rel="noopener noreferrer" target="_blank">आर्यभटीयम् with Bhāskara's commentary</a>; supplementary commentary witness, not merged into the root text.</td>
+</tr>
+<tr>
+<td>AB1P</td>
+<td><a href="https://sa.wikisource.org/wiki/%E0%A4%AA%E0%A5%83%E0%A4%B7%E0%A5%8D%E0%A4%A0%E0%A4%AE%E0%A5%8D%3A%E0%A4%86%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%AD%E0%A4%9F%E0%A5%80%E0%A4%AF%E0%A4%AE%E0%A5%8D.djvu/72" rel="noopener noreferrer" target="_blank">आर्यभटीयम् scan-backed page 72</a>; root verse 6 and पदच्छेद support भवांशे. Electronic page checked; scan image not independently inspected.</td>
+</tr>
+<tr>
+<td>AB1ALT</td>
+<td><a href="https://ambuda.org/proofing/aarybhttiiym/36/revision/3088" rel="noopener noreferrer" target="_blank">परमेश्वर-associated आर्यभटीयम्, page 36</a>; sine-difference verse labelled 10; provisional proofread transcription, not used to overwrite AB1.</td>
+</tr>
+<tr>
+<td>AB2P</td>
+<td><a href="https://bharatkosha.org/hi/granth/aryabhatiya-aryabhata-hindi/adhyay/%E0%A5%A8-%E0%A4%97%E0%A4%A3%E0%A4%BF%E0%A4%A4-%E0%A4%AA%E0%A4%BE%E0%A4%A6-%E0%A4%9C%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AE%E0%A4%BF%E0%A4%A4%E0%A4%BF-%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%95%E0%A5%8B%E0%A4%A3%E0%A4%AE%E0%A4%BF%E0%A4%A4%E0%A4%BF-%E0%A4%B5-%E0%A4%AC%E0%A5%80%E0%A4%9C%E0%A4%97%E0%A4%A3%E0%A4%BF%E0%A4%A4" rel="noopener noreferrer" target="_blank">आर्यभटीयम् — परमेश्वर टीका, गणितपाद</a>; Sanskrit root text of 2.12 used for corrected continuous reading. Hindi translation not used as evidence.</td>
+</tr>
+</tbody>
+</table>
+<p>All online resources consulted on 2026-11-26. AB1, AB2 and AB2C were recovered via their percent-encoded Wikisource URLs and their relevant Sanskrit passages checked. The GRETIL entry and the English translation previously listed are removed; uncollated witnesses are not presented as verified authorities. The SS2 and SS2A sites also host non-Sanskrit material; only their Sanskrit text and displayed numerical annotations are used here. Digital mirrors can share a common textual ancestor; agreement between websites is not proof of independent manuscript attestation. For a publication-grade collation, record scans of original editions with page/folio, exact reading, editorial notes and variant apparatus before freezing a definitive critical text.</p>
+<h3 id="141-github-integration-recommendation">14.1 GitHub integration recommendation</h3>
+<p>Use this document as <code>research/SANSKRIT_TRIGONOMETRY.md</code> and link to it from the project README. For a standalone Sanskrit mathematics repository, it may also serve as the main README after adding project-specific installation and licensing information. Final standalone repository name: <code>siddhanta-ganita</code>. The bundled README links this dossier, and all four image paths resolve relative to <code>research/</code>. Do not automatically apply the project's source-code license to third-party electronic editions or commentary. Retain the source links and respect any applicable transcription license.</p>
+<p><strong>Conclusion:</strong> The source-supported foundation is a 21600-unit revolution, a 21600-prana sidereal day, a 3438-radius half-chord table and explicit rules for direct/inverse interpolation. These form a practical standalone native arithmetic library, provided its distinct textual profiles, derived geometry and independent validation remain separate.</p>
+<h3 id="expanded-commentary-collation">Expanded commentary collation</h3>
+<p>See the <a href="/shared/dossiers/baseline/research/collation/commentary_chronology.csv">chronological registry</a>, <a href="/shared/dossiers/baseline/research/collation/passage_coverage.csv">34-locus coverage</a>, <a href="/shared/dossiers/baseline/research/collation/apparatus_variants.csv">apparatus variants</a> and <a href="/application/library/shared/dossiers/baseline/research/collation/MANUSCRIPT_COLLATION.md.html">expanded collation report</a>. The 119 value is corroborated by early Sanskrit commentary; 117 remains an unresolved printed discrepancy. Direct folio collation remains open.</p>
+<h3 id="broader-mathematical-astronomy-research">Broader mathematical astronomy research</h3>
+<p>This dossier remains the v1 trigonometric foundation. Further mathematical subjects and the two early Mumbai manuscript witnesses are registered in the <a href="/application/library/shared/dossiers/baseline/research/collation/EXPANDED_RESEARCH_SCOPE.md.html">expanded research scope</a>. The original 34-locus ledger is not expanded until actual new passages are identified. No new formula or Sanskrit reading is inferred from catalogue metadata.</p>
+<h2 id="expanded-mathematical-astronomy">Expanded mathematical astronomy</h2>
+<p>See <a href="/application/library/shared/dossiers/baseline/research/ASTRONOMICAL_MATHEMATICS.md.html">the Sanskrit-led mathematical astronomy supplement</a> for the eight new domain kernels and explicit milestone gates.</p>
+<h2 id="consolidated-verse-collection-and-expansion">Consolidated verse collection and expansion</h2>
+<p>The <a href="/application/library/shared/dossiers/baseline/research/SANSKRIT_VERSES.md.html">102-locus Sanskrit anthology</a> includes this original trigonometric baseline and the expanded mathematical astronomy passages, with separate translations, meanings, witness qualifications and formula references. See the <a href="/application/library/shared/dossiers/baseline/research/ASTRONOMICAL_MATHEMATICS.md.html">expanded astronomy supplement</a> for tested kernels and <a href="/shared/dossiers/baseline/data/milestone_status.csv">milestone ledger</a> for the open gates. Modern comparisons do not define or assess native meanings.</p>
+<h2 id="extended-source-studies">Extended source studies</h2>
+<p><a href="/application/library/shared/dossiers/baseline/research/SANSKRIT_VERSES.md.html">Expanded Sanskrit anthology</a> · <a href="/application/library/shared/dossiers/baseline/research/RESEARCH_INDEX.md.html">Research index</a> · <a href="/application/library/shared/dossiers/baseline/research/TRIGONOMETRY.md.html">Trigonometry</a> · <a href="/application/library/shared/dossiers/baseline/research/CIRCULAR_GEOMETRY.md.html">Circular geometry</a> · <a href="/application/library/shared/dossiers/baseline/research/MATHEMATICAL_PROOFS.md.html">Proofs</a>. The lexical decoding of दिङ्नागास् in SS 2.24 remains an open witness question; the adopted ordinate 710 is preserved by the table complement rule.</p>
+</article></body></html>

@@ -1,0 +1,198 @@
+{
+  "revision": 11,
+  "prior_counts": {
+    "PARTIAL": 2677,
+    "COMPLETE": 654,
+    "N/A": 15,
+    "BLOCKED": 109,
+    "PENDING": 2818
+  },
+  "counts": {
+    "PARTIAL": 2847,
+    "COMPLETE": 702,
+    "N/A": 15,
+    "BLOCKED": 109,
+    "PENDING": 2600
+  },
+  "unique_changed_records": 387,
+  "evidence_updates": 396,
+  "new_completed": 48,
+  "rule_groups": 18,
+  "loci_reviewed_this_pass": 72,
+  "cumulative_loci_reviewed": 170,
+  "math_gates_before": {
+    "formula_and_conditions": {
+      "N/A": 2,
+      "PARTIAL": 174,
+      "PENDING": 96
+    },
+    "proof_or_reasoning": {
+      "N/A": 2,
+      "PARTIAL": 86,
+      "PENDING": 102,
+      "COMPLETE": 82
+    },
+    "original_examples": {
+      "N/A": 2,
+      "PENDING": 115,
+      "COMPLETE": 14,
+      "PARTIAL": 141
+    },
+    "diagram_if_applicable": {
+      "N/A": 2,
+      "PENDING": 251,
+      "PARTIAL": 19
+    },
+    "native_algorithm": {
+      "N/A": 2,
+      "PENDING": 131,
+      "PARTIAL": 139
+    },
+    "documented_implementation": {
+      "N/A": 2,
+      "PENDING": 154,
+      "COMPLETE": 70,
+      "PARTIAL": 46
+    },
+    "tests_and_independent_validation": {
+      "N/A": 2,
+      "PARTIAL": 176,
+      "PENDING": 94
+    }
+  },
+  "math_gates_after": {
+    "formula_and_conditions": {
+      "N/A": 2,
+      "PARTIAL": 208,
+      "PENDING": 62
+    },
+    "proof_or_reasoning": {
+      "N/A": 2,
+      "PARTIAL": 97,
+      "PENDING": 67,
+      "COMPLETE": 106
+    },
+    "original_examples": {
+      "N/A": 2,
+      "PENDING": 113,
+      "COMPLETE": 14,
+      "PARTIAL": 143
+    },
+    "diagram_if_applicable": {
+      "N/A": 2,
+      "PENDING": 251,
+      "PARTIAL": 19
+    },
+    "native_algorithm": {
+      "N/A": 2,
+      "PENDING": 94,
+      "PARTIAL": 176
+    },
+    "documented_implementation": {
+      "N/A": 2,
+      "PENDING": 94,
+      "COMPLETE": 94,
+      "PARTIAL": 82
+    },
+    "tests_and_independent_validation": {
+      "N/A": 2,
+      "PARTIAL": 226,
+      "PENDING": 44
+    }
+  },
+  "checks": 26204,
+  "example_checks": 28,
+  "regression_tests": 201,
+  "documentation_checks": 45,
+  "new_functions": 3,
+  "workers": [
+    {
+      "worker": "LIL-MATH-R11-W01",
+      "scope": "Filling, commodity mixtures and gem exchange",
+      "rules": 3,
+      "checks": 2251,
+      "execution": "COMPLETE",
+      "research_scope": "PARTIAL",
+      "evidence": "data/lilavati_r11_proofs.csv; data/lilavati_r11_results.json"
+    },
+    {
+      "worker": "LIL-MATH-R11-W02",
+      "scope": "Gold grade and inverse mixture quantities",
+      "rules": 3,
+      "checks": 4753,
+      "execution": "COMPLETE",
+      "research_scope": "PARTIAL",
+      "evidence": "data/lilavati_r11_proofs.csv; data/lilavati_r11_results.json"
+    },
+    {
+      "worker": "LIL-MATH-R11-W03",
+      "scope": "Quadrilateral inverse, chosen diagonal and parallel-side geometry",
+      "rules": 3,
+      "checks": 895,
+      "execution": "COMPLETE",
+      "research_scope": "PARTIAL",
+      "evidence": "data/lilavati_r11_proofs.csv; data/lilavati_r11_results.json"
+    },
+    {
+      "worker": "LIL-MATH-R11-W04",
+      "scope": "Constructed quadrilaterals and extended fields",
+      "rules": 2,
+      "checks": 1231,
+      "execution": "COMPLETE",
+      "research_scope": "PARTIAL",
+      "evidence": "data/lilavati_r11_proofs.csv; data/lilavati_r11_results.json"
+    },
+    {
+      "worker": "LIL-MATH-R11-W05",
+      "scope": "Circle profiles and polygon coefficients",
+      "rules": 2,
+      "checks": 638,
+      "execution": "COMPLETE",
+      "research_scope": "PARTIAL",
+      "evidence": "data/lilavati_r11_proofs.csv; data/lilavati_r11_results.json"
+    },
+    {
+      "worker": "LIL-MATH-R11-W06",
+      "scope": "Mixed units and proportional examples",
+      "rules": 2,
+      "checks": 2876,
+      "execution": "COMPLETE",
+      "research_scope": "PARTIAL",
+      "evidence": "data/lilavati_r11_proofs.csv; data/lilavati_r11_results.json"
+    },
+    {
+      "worker": "LIL-MATH-R11-W07",
+      "scope": "Kuttaka and selection rows",
+      "rules": 2,
+      "checks": 11008,
+      "execution": "COMPLETE",
+      "research_scope": "PARTIAL",
+      "evidence": "data/lilavati_r11_proofs.csv; data/lilavati_r11_results.json"
+    },
+    {
+      "worker": "LIL-MATH-R11-W08",
+      "scope": "Sum and square-difference quantities",
+      "rules": 1,
+      "checks": 2552,
+      "execution": "COMPLETE",
+      "research_scope": "PARTIAL",
+      "evidence": "data/lilavati_r11_proofs.csv; data/lilavati_r11_results.json"
+    },
+    {
+      "worker": "LIL-MATH-R11-W09",
+      "scope": "Regression, source crosswalk and ledger reconciliation",
+      "rules": 0,
+      "checks": 0,
+      "execution": "COMPLETE",
+      "research_scope": "PARTIAL",
+      "evidence": "data/lilavati_r11_regression_log.txt; data/lilavati_r11_validation.json"
+    }
+  ],
+  "remaining_examples": [
+    "E-211-01",
+    "Z47-1",
+    "Z47-2",
+    "F-175-MS229-24"
+  ],
+  "historical_text_gate_changes": 0
+}

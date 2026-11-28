@@ -30,3 +30,7 @@ For the twelve-अङ्गुल equinoctial shadow B, the native steps in 2.61
 For the actual kernel example φ=1800, δ=1440, A=21600, day = 12585.577891 and night = 9014.422109 प्राण. Their exact rational sum is 21600. At out-of-domain horizon crossings the code classifies continuous day/night using saturation; this is a derived boundary convention and not an independently verified polar rule. An indeterminate continuous horizon condition raises an error. SS 12.55 and 12.72 supply qualitative viewpoint and pole-elevation relations; their vocabulary is retained without imposing modern coordinates.
 
 **API:** [`src/declination.py`](../src/declination.py), [`src/astronomy_math.py`](../src/astronomy_math.py): `day_circle`, `day_night`. The complete sphere, stellar विक्षेप, and moving-body day remain open milestones.
+
+## Cross-domain consolidation through Cycle 09
+
+LIL-201–203 plane area CD/4, sphere surface CD, volume CD²/6; alternative volume 11D³/21 belongs to the rough profile. No new astronomical position procedure. See [CIRCULAR_GEOMETRY](CIRCULAR_GEOMETRY.md#living-07-lil-201).

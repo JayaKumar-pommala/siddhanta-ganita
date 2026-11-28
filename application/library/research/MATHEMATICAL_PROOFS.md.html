@@ -1,0 +1,256 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>उपपत्तिः — Mathematical reasoning and proof register</title><link rel="stylesheet" href="/application/style.css"></head><body class="reader"><nav class="readerbar"><a href="/">← Research workbench</a><a href="/research/MATHEMATICAL_PROOFS.md">Original Markdown</a></nav><article><h1 id="उपपतत-mathematical-reasoning-and-proof-register">उपपत्तिः — Mathematical reasoning and proof register</h1>
+<p><a href="/application/library/research/RESEARCH_INDEX.md.html">Research index</a> · <a href="/application/library/research/SANSKRIT_VERSES.md.html">Sanskrit anthology</a> · <a href="/application/library/research/NATIVE_ALGORITHMS.md.html">Native algorithms</a></p>
+<p>This register gives independent arithmetic and geometric reasoning for the already collected Sanskrit rules. A root-text prescription is distinguished from its derivation. The proofs below are newly written explanations unless specifically identified as a quotation. They do not claim to reproduce an unexamined Sanskrit commentary. All lengths have consistent units; all arcs are in कला unless otherwise specified. R=3438 denotes the adopted tabular त्रिज्या; J, K, V denote ordinary, complementary and versed ordinates. Mathematical letters are explanatory notation for the native quantities.</p>
+<h2 id="1-units-circle-and-table-size">1. Units, circle and table size</h2>
+<p><strong>Root text:</strong> <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-1-11">SS 1.11–12</a>, <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-1-28">SS 1.28</a>, <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-2-15">SS 2.15–16</a>, <a href="/application/library/research/SANSKRIT_VERSES.md.html#ab-1-6">AB 1.6</a>.</p>
+<p>From 60 कला per भाग and 30 भाग per राशि, 1 राशि = 1800 कला. Twelve राशि give 21600 कला. One eighth of a राशि is 225 कला. The quarter-circle contains three राशि = 5400 कला, so 5400/225=24 prescribed intervals. Separately, 6 प्राण per विनाडी, 60 विनाडी per नाडी and 60 नाडी per नाक्षत्र अहोरात्र give 21600 प्राण. AB 1.6 provides the direct rotation correspondence. The counts coincide; the dimensions do not. The zero node is a mathematical boundary of the table, not a twenty-fifth nonzero textual entry.</p>
+<p><img alt="24 native half-chord divisions" src="/assets/images/jya-24-table.png"/></p>
+<h2 id="2-radius-by-proportional-circumference">2. Radius by proportional circumference</h2>
+<p><strong>Root:</strong> <a href="/application/library/research/SANSKRIT_VERSES.md.html#ab-2-10">AB 2.10</a>; <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-2-22">SS 2.22</a>. <strong>Commentary support:</strong> previously recorded सूर्यदेव, pp. 47 and related passages.</p>
+<p>AB gives an approximate circumference 62832 for a diameter 20000. For circumference C on the native scale, an equivalent diameter is C×20000/62832. Half this diameter gives C×10000/62832. For C=21600 the exact rational expression is 216000000/62832 ≈ 3437.738732. Rounding to the adopted integer scale gives 3438, also independently the last ordinate of the stated SS table. This is not a modern formula substituted for the stated arithmetic ratio.</p>
+<p><img alt="Traditional radius construction" src="/assets/images/trijya-3438.png"/></p>
+<h2 id="3-chord-perpendicular-and-complementary-sagittas">3. Chord, perpendicular and complementary sagittas</h2>
+<p><strong>Root:</strong> <a href="/application/library/research/SANSKRIT_VERSES.md.html#ab-2-17">AB 2.17</a>.</p>
+<p>A diameter perpendicular to a chord at its midpoint M divides it into equal halves. Let O be the center, J the half-chord, K the distance from O to M and R the radius. The right triangle gives J²+K²=R². The two sagittas V1 and V2 along that diameter have sum 2R. Choose V1=R−K and V2=R+K. Then:</p>
+<p>$$
+J^2=R^2-K^2=(R-K)(R+K)=V_1V_2=V_1(2R-V_1).
+$$</p>
+<p>Both arcs share the same chord; swapping their sagittas leaves the product unchanged. Inverse calculation gives two possible sagittas R±√(R²−J²). The correct branch must be selected. At J=0 the possibilities are 0 and 2R; at J=R both give R. Example R=5,J=4,K=3,V1=2,V2=8; the product 16 equals the half-chord square exactly. No rounded table is required for this proof.</p>
+<p><img alt="Geometric proof for the two sagittas" src="/assets/images/sagitta-proof.svg"/></p>
+<h2 id="4-half-arc-construction">4. Half-arc construction</h2>
+<p><strong>Root:</strong> <a href="/application/library/research/SANSKRIT_VERSES.md.html#ab-2-9">AB 2.9</a>, <a href="/application/library/research/SANSKRIT_VERSES.md.html#ab-2-11">AB 2.11</a>, <a href="/application/library/research/SANSKRIT_VERSES.md.html#ab-2-17">AB 2.17</a>. <strong>Status:</strong> derived arithmetic construction supported by the triangle, quadrilateral and sagitta framework.</p>
+<p>One sixth of the complete circumference subtends the full chord of length R. Its half is J(1800)=R/2. Now consider the bow whose full central arc is 2A. The sagitta of that bow is V=R−K(A). Construct the half-arc of A using the chord from the original arc midpoint to one endpoint. Its length squared, by perpendicular components, is V²+J(A)². By the square relation this is (R−K)²+R²−K²=2R(R−K). Half of this chord has squared length R(R−K)/2. Hence:</p>
+<p>$$
+J(A/2)=\sqrt{\frac{R(R-K(A))}{2}}.
+$$</p>
+<p>At R=3438 and A=1800, use K(A)=√(R²−(R/2)²) in exact geometry. Halve three times to obtain the geometric 225-कला ordinate. This geometric computation is separate from the source's initial tabular ordinate 225 and from the recurrence. A square's diagonal and equal components independently supply J(2700)=R/√2. Exact geometry is not silently used to replace the rounded integer nodes.</p>
+<h2 id="5-derived-component-rotation">5. Derived component rotation</h2>
+<p><strong>Status:</strong> derived geometrical operation, not an additional quoted Sanskrit rule. <a href="/src/geometry.py"><code>src/geometry.py</code></a>.</p>
+<p>For two radius-length directed vectors with components (K_a,J_a) and (K_b,J_b), resolve the latter along and perpendicular to the former. The scaled component pairs after the two directed turns are (K_a K_b−J_a J_b)/R and (J_a K_b+K_a J_b)/R. The sum of their squares is ((K_a²+J_a²)(K_b²+J_b²))/R², equal to R² for exact geometric inputs. If the input components are rounded tabular ordinates, the algebraic cancellation still holds but the two square sums may not equal R². Therefore exact rational multiplication does not turn approximate inputs into exact geometry.</p>
+<h2 id="6-cumulative-and-complementary-tables">6. Cumulative and complementary tables</h2>
+<p><strong>Root:</strong> <a href="/application/library/research/SANSKRIT_VERSES.md.html#ab-1-12">AB 1.12</a>, <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-2-22">SS 2.22–27</a>.</p>
+<p>Define d[n]=J[n]−J[n−1]. Summing from n=1 to m telescopes to J[m]−J[0]; with J[0]=0 this is precisely J[m]. The adopted 24 differences sum to 3438. The received SS rule subtracts reversed ordinary nodes: V[n]=R−J[24−n]. It implies V[0]=0 and V[24]=R. Its successive differences are J[25−n]−J[24−n]=d[25−n]. Thus the versed increments are the ordinary increments in reverse order. This verifies the whole table without assuming a continuous function. It also means the 1006/1007 manuscript-apparatus discrepancy must be kept separate rather than normalized silently. The compound दिङ्नागास् at SS 2.24 requires renewed lexical witness verification; the adopted 710 is the complement of J[14]=2728.</p>
+<h2 id="7-recurrence-as-an-explicit-research-profile">7. Recurrence as an explicit research profile</h2>
+<p><strong>Root:</strong> <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-2-15">SS 2.15–16</a>, <a href="/application/library/research/SANSKRIT_VERSES.md.html#ab-2-12">AB 2.12</a>. <strong>Status:</strong> interpretation under audit, not an asserted exact historical reconstruction.</p>
+<p>Starting with J[0]=0, d[1]=225, let d[n+1]=d[n]−J[n]/225 and J[n+1]=J[n]+d[n+1]. Substitute d[n]=J[n]−J[n−1] to get J[n+1]=2J[n]−J[n−1]−J[n]/225. The first update gives d[2]=224 and J[2]=449. Next d[3]=224−449/225; J[3]=671+1/225. The resulting exact rational endpoint is about 3375.407295. It is not equal to the independently prescribed table endpoint. No invented rounding rule or fitted parameter is introduced.</p>
+<h2 id="8-inverse-interpolation-and-uniqueness-within-a-quadrant">8. Inverse interpolation and uniqueness within a quadrant</h2>
+<p><strong>Root:</strong> <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-2-31">SS 2.31–33</a>.</p>
+<p>The forward rule is y=J[n]+rΔ/225 where Δ=J[n+1]−J[n]&gt;0 and 0≤r≤225. Multiply the difference y−J[n] by 225 and divide by Δ to recover r. Since Δ is positive, each interior ordinate is matched by exactly one r; at shared nodes use a consistent interval convention. Then A=225n+r. The inverse of this piecewise-linear function is exact in rational arithmetic. It is not necessarily the inverse of the separate geometric square-root construction. For a full circle, the quadrant must be specified because different arcs can have the same half-chord magnitude.</p>
+<p><img alt="Forward and inverse on one interval" src="/assets/images/jya-interpolation.svg"/></p>
+<h2 id="9-shadow-and-latitude-proportions">9. Shadow and latitude proportions</h2>
+<p><strong>Root:</strong> <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-3-8">SS 3.8</a>, <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-3-12">SS 3.12–14</a>, <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-3-20">SS 3.20–22</a>.</p>
+<p>A vertical gnomon g and horizontal shadow s form a right triangle of hypotenuse H=√(g²+s²). Scale the triangle so that the hypotenuse becomes R: side magnitudes become Rg/H and Rs/H. In exact geometry their square sum is R² because the original square sum is H². The equinoctial rule labels those ordinates लम्बज्या and अक्षज्या. The inverse table then recovers the arcs approximately in that separate profile. Conversely, given the prescribed noon arc z, scale the native component triangle by g/K(z) to obtain the shadow gJ(z)/K(z) and hypotenuse gR/K(z). A zero K prevents this scaling; the nonilluminated case is rejected. An exact physical shadow and the tabular result need not close exactly after interpolation.</p>
+<p><img alt="Shadow construction" src="/assets/images/shadow-latitude.svg"/></p>
+<h2 id="10-day-circle-duration-and-rising-period-conservation">10. Day-circle duration and rising-period conservation</h2>
+<p><strong>Root:</strong> <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-2-59">SS 2.59–63</a>, <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-3-43">SS 3.43–48</a>.</p>
+<p>H=R−V(δ). With the twelve-unit equinoctial shadow B, form X=J(δ)B/12, Q=RX/H, C=J⁻¹(Q). Add and subtract C from the quarter duration A/4. The doubled lengths are A/2+2C and A/2−2C; summing eliminates C and yields A. Opposite C interchanges the two durations. For the current local rising profile, write reference e1,e2,e3 and three increments c1,c2,c3. The first six durations are e1−c1,e2−c2,e3−c3,e3+c3,e2+c2,e1+c1. Their sum is 2(e1+e2+e3)=10800. The reversed six supply the same total. With strictly positive periods the cumulative coordinate is strictly increasing, giving a unique lagna arc modulo the full turn. This reasoning does not supply an epoch, sunrise or moving-body अहोरात्र independently.</p>
+<p><img alt="Day-circle geometry" src="/assets/images/day-circle.svg"/></p>
+<h2 id="11-eclipse-contact-roots">11. Eclipse contact roots</h2>
+<p><strong>Root:</strong> <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-4-10">SS 4.10–13</a>.</p>
+<p>For the supplied fixed circular geometry, let a,b be diameters, S=(a+b)/2, D=abs(a−b)/2 and x the perpendicular departure. At external contact the center separation equals S. Resolve into two perpendicular components: along-path length squared is S²−x². At internal contact the separation is D, giving D²−x². If x exceeds the relevant separation, no real along-path length exists. Divide the root by relative daily motion v and multiply by 60 to obtain the half duration in नाडी. This calculation is for prescribed geometry, not full iterative timed contacts; no area-overlap formula is implied.</p>
+<p><img alt="Contact right triangle" src="/assets/images/eclipse-contacts.svg"/></p>
+<h2 id="12-mean-planetary-cycles">12. Mean planetary cycles</h2>
+<p><strong>Root:</strong> <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-1-34">SS 1.34</a>, <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-1-53">SS 1.53–54</a>.</p>
+<p>If N is an integral revolution count in D elapsed days, multiplication by elapsed d gives Nd/D revolutions. One full revolution contains 21600 कला. A supplied origin A0 and cyclic reduction yield the returned mean arc. For d=D, the added term is the integer N times a whole revolution, so the return equals the initial cyclic arc. Negative N encodes the explicitly reversed पात rule. This is arithmetic closure, not confirmation of the absolute epoch or any unimplemented correction sequence.</p>
+<h2 id="13-three-point-circle-construction">13. Three-point circle construction</h2>
+<p><strong>Root:</strong> <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-6-14">SS 6.14–16</a>. <strong>Status:</strong> derived arithmetic representation of the मत्स्य construction.</p>
+<p>Two equal-radius circles centered at endpoints of a segment intersect at two points when their radius exceeds half the segment length. Both intersections are equidistant from the endpoints, so their joining line is the perpendicular bisector. The center of any circle through those two endpoints lies on that line. For three distinct noncollinear points use adjacent pairs, yielding two distinct nonparallel bisectors and hence one center.</p>
+<p>In coordinates P_i=(x_i,y_i), expand the equal squared distances from O=(u,v). Subtract the equation for point 1 from point i to obtain</p>
+<p>$$
+2(x_i-x_1)u+2(y_i-y_1)v=x_i^2+y_i^2-x_1^2-y_1^2.
+$$</p>
+<p>The two equations for i=2,3 determine u,v whenever their determinant is nonzero. The squared radius is (u−x_1)²+(v−y_1)². For the example (0,1),(1,0),(0,−1), they give u=v=0 and radius squared 1. If the determinant is zero, reject the input rather than choose an arbitrary circle.</p>
+<p><img alt="Matsya construction with intersecting circles" src="/assets/images/matsya-construction.svg"/></p>
+<h2 id="proof-boundaries">Proof boundaries</h2>
+<p>The original texts provide mathematical instructions, identities and parameters. This register gives derivations and geometric explanations of those instructions, not a claim that all these symbolic proofs occur verbatim in the sources. The <a href="/application/library/research/collation/MANUSCRIPT_COLLATION.md.html">collation register</a> governs which historical readings are accepted; this document does not close any manuscript or commentary acquisition gap. Independent modern comparison remains separate in the validation directory.</p>
+<h2 id="upapatti-register-cycles-0109">Upapatti register — Cycles 01–09</h2>
+<p>These are explanatory reconstructions from the archived native procedures, not claims of verbatim historical proofs. For each full derivation and conditions, follow the linked locus.</p>
+<h3 id="square-and-difference">Square and difference</h3>
+<p>(a−b)²+2ab=a²+b²; (a+b)(a−b)=a²−b². LIL-138 states both relations; the prime experiment is derived.</p>
+<p><a href="/application/library/research/PLANE_GEOMETRY.md.html#living-09-lil-138">Detailed source, reasoning and example</a>.</p>
+<h3 id="common-denominator-and-fractional-division">Common denominator and fractional division</h3>
+<p>After equalizing denominators, division is division of numerators. Exchanging numerator and denominator of the divisor yields the same arithmetic; nonzero divisor required.</p>
+<p><a href="/application/library/research/FRACTIONS.md.html#living-01-lil-041">Detailed source, reasoning and example</a>.</p>
+<h3 id="trial-scaling">Trial scaling</h3>
+<p>Scaling the trial value t by v/f(t) restores v when the calculation is proportional. Nonlinear procedures are excluded by the commentary.</p>
+<p><a href="/application/library/research/ALGEBRA.md.html#living-03-lil-051">Detailed source, reasoning and example</a>.</p>
+<h3 id="square-pair-constructions">Square-pair constructions</h3>
+<p>For a=8t³, b=8t⁴+1, b²±a²−1=(8t⁴±4t²)². Other two constructions remain documented separately.</p>
+<p><a href="/application/library/research/ALGEBRA.md.html#living-03-lil-063">Detailed source, reasoning and example</a>.</p>
+<h3 id="root-quantity">Root quantity</h3>
+<p>Set u=√x; after division by nonzero s, complete the square of u+c/(2s). Check admissible nonnegative roots before squaring.</p>
+<p><a href="/application/library/research/ALGEBRA.md.html#living-04-lil-065">Detailed source, reasoning and example</a>.</p>
+<h3 id="combined-remainders">Combined remainders</h3>
+<p>Adding original equations gives a necessary condition, not generally sufficient; for 5x≡7 and 10x≡14 mod 63 the combined family has step 21, valid family step 63.</p>
+<p><a href="/application/library/research/KUTTAKA.md.html#living-04-lil-259">Detailed source, reasoning and example</a>.</p>
+<h3 id="equal-fruit">Equal fruit</h3>
+<p>Choose weights inversely proportional to each accrual coefficient. Scaling their sum to the capital total makes each product of capital and coefficient equal.</p>
+<p><a href="/application/library/research/MIXTURE_MATHEMATICS.md.html#living-05-lil-092">Detailed source, reasoning and example</a>.</p>
+<h3 id="gem-exchange">Gem exchange</h3>
+<p>Each merchant finishes with (N_i−ng)p_i+gΣp_j; choosing equal residual products makes all final holdings equal.</p>
+<p><a href="/application/library/research/MIXTURE_MATHEMATICS.md.html#living-06-lil-101">Detailed source, reasoning and example</a>.</p>
+<h3 id="gold-grade">Gold grade</h3>
+<p>Within the stated model, P=Σm_i g_i and grade=P/Σm_i. Inverse unknowns follow from preserving the same product sum; do not infer experimental metallurgy.</p>
+<p><a href="/application/library/research/MIXTURE_MATHEMATICS.md.html#living-06-lil-103">Detailed source, reasoning and example</a>.</p>
+<h3 id="second-diagonal">Second diagonal</h3>
+<p>Two triangles with a shared base and opposite-side heights give second diagonal squared (p−q)²+(h+k)² and area b(h+k)/2.</p>
+<p><a href="/application/library/research/PLANE_GEOMETRY.md.html#living-05-lil-180">Detailed source, reasoning and example</a>.</p>
+<h3 id="inverse-progression">Inverse progression</h3>
+<p>2dS+(a−d/2)²=(dn+a−d/2)². The stated positive-increment domain makes the root restore n uniquely.</p>
+<p><a href="/application/library/research/SERIES.md.html#living-08-lil-128">Detailed source, reasoning and example</a>.</p>
+<h3 id="four-pāda-counting">Four-pāda counting</h3>
+<p>All m⁴ formal quadruples partition into m equal, m²−m alternating unequal pairs and m⁴−m² remaining quadruples.</p>
+<p><a href="/application/library/research/PROSODY_MATHEMATICS.md.html#living-08-lil-133">Detailed source, reasoning and example</a>.</p>
+<h3 id="inverse-chord">Inverse chord</h3>
+<p>Solve the rational approximation for P=a(C−a), then take the minor-arc root C/2−√(C²/4−P). Exact reversal only for unrounded inputs in this approximation.</p>
+<p><a href="/application/library/research/CIRCULAR_GEOMETRY.md.html#living-07-lil-212">Detailed source, reasoning and example</a>.</p>
+<h3 id="broken-bamboo">Broken bamboo</h3>
+<p>With S=h+c and b²=c²−h², difference c−h=b²/S. Halves of sum plus/minus difference give c,h.</p>
+<p><a href="/application/library/research/PLANE_GEOMETRY.md.html#living-09-lil-149">Detailed source, reasoning and example</a>.</p>
+<h3 id="three-area-excavation">Three-area excavation</h3>
+<p>The stated rectangular-section formula uses upper, lower and summed-dimension areas; exact only for the prescribed linear variation, separate from sampled excavation.</p>
+<p><a href="/application/library/research/SOLID_GEOMETRY.md.html#living-08-lil-217">Detailed source, reasoning and example</a>.</p>
+<h3 id="two-shadows">Two shadows</h3>
+<p>Let sums S,K and differences d,e satisfy Ke=Sd; the right-triangle equations give S=e√(1+4h²/(d²−e²)). Exact rational branch only, with d&gt;e&gt;0.</p>
+<p><a href="/application/library/research/SHADOW_MATHEMATICS.md.html#living-01-lil-232">Detailed source, reasoning and example</a>.</p>
+<h2 id="cycle-13-integration-working-mathematical-evidence">Cycle 13 integration — working mathematical evidence</h2>
+<p>All 272 numbered slots now have working reviews. This is not a complete critical edition or all-example audit.</p>
+<h2 id="cycles-1012-verified-accessible-procedures">Cycles 10–12: verified accessible procedures</h2>
+<table>
+<thead>
+<tr>
+<th>Loci</th>
+<th>Native arithmetic realization</th>
+<th>Conditions and implementation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>151–152</td>
+<td>x=(D−h²/D)/2</td>
+<td>Equal paths, D&gt;h&gt;0; <code>equal_path_meeting</code></td>
+</tr>
+<tr>
+<td>153–155</td>
+<td>k=(b²/d−d)/2, c=(b²/d+d)/2</td>
+<td>0&lt;d&lt;b; <code>leg_and_hypotenuse_difference</code></td>
+</tr>
+<tr>
+<td>156–157</td>
+<td>r=hb/(b+2h)</td>
+<td>Positive height and horizontal length; <code>equal_journey_rise</code></td>
+</tr>
+<tr>
+<td>158–160</td>
+<td>Auxiliary square 2c²−s² or 2c²−d²; halve sum/difference</td>
+<td>Positive legs, rational auxiliary root for this API; <code>legs_from_hypotenuse</code></td>
+</tr>
+<tr>
+<td>161–162</td>
+<td>h=ab/(a+b); segments aL/(a+b), bL/(a+b)</td>
+<td>Uprights on level ground; <code>crossed_cords</code></td>
+</tr>
+<tr>
+<td>163–164</td>
+<td>longest side &lt; sum of other sides</td>
+<td>Positive lengths; <code>admissible_straight_sides</code></td>
+</tr>
+<tr>
+<td>165–168</td>
+<td>p=(b²+l²−r²)/(2b), q=b−p, h²=l²−p², A=bh/2</td>
+<td>Signed segments; <code>field_triangle</code></td>
+</tr>
+<tr>
+<td>169–170</td>
+<td>√[s(s−a)(s−b)(s−c)] (triangle); √∏(s−side) (four sides)</td>
+<td>Three sides exact; four sides labelled अस्फुट in general; <code>side_product_area</code></td>
+</tr>
+<tr>
+<td>172–174</td>
+<td>e²=4a²−d²; A=de/2</td>
+<td>Equal sides and 0&lt;d&lt;2a; <code>equal_side_diagonals</code></td>
+</tr>
+<tr>
+<td>173–175</td>
+<td>A=h(b+t)/2</td>
+<td>Parallel sides and common perpendicular; <code>equal_height_area</code></td>
+</tr>
+<tr>
+<td>223–226</td>
+<td>Mean thickness × length × cuts /576; width × thickness × cuts /576</td>
+<td>Inputs angula; outputs square hasta; <code>longitudinal_saw_area</code>, <code>transverse_saw_area</code></td>
+</tr>
+<tr>
+<td>227–231</td>
+<td>h=C/k, Q=(C/6)²h; wall multipliers 2,4,4/3</td>
+<td>Source-specific heap estimate, not general volume; <code>grain_heap_estimate</code></td>
+</tr>
+<tr>
+<td>237–238</td>
+<td>D=s(H−g)/g</td>
+<td>Level ground and H&gt;g&gt;0; <code>lamp_ground_distance</code></td>
+</tr>
+</tbody>
+</table>
+<p>Sources: <a href="/application/library/research/lilavati/LILAVATI_CYCLE_10.md.html">Cycle 10</a>, <a href="/application/library/research/lilavati/LILAVATI_CYCLE_11.md.html">Cycle 11</a>, <a href="/application/library/research/lilavati/LILAVATI_CYCLE_12.md.html">Cycle 12</a>. Historical evidence remains partial; the enhanced scheduled commentary output is not present in this build.</p>
+<h2 id="cycle-10-derivation-register-editorial-not-attributed-to-root-author">Cycle 10 — derivation register (editorial, not attributed to root author)</h2>
+<ul>
+<li>151–152: equal paths imply c+x=D and c²−x²=h². Thus (c−x)D=h² and संक्रामण yields x.</li>
+<li>153–155: कर्ण−कोटि=d and कर्ण²−कोटि²=b²; sum=b²/d. Half sum/difference gives both. Lotus depth is कोटि, not total stem.</li>
+<li>156–157: (h+b−r)²=(h+r)²+b². Cancel equal squares and divide 2: hb=r(b+2h). Positive h,b give 0&lt;r&lt;h and a positive diagonal.</li>
+<li>158–160: योगवर्ग+अन्तरवर्ग=2(भुजावर्ग+कोटिवर्ग)=2कर्णवर्ग. The sum and difference determine the two legs by halving. PCL प.53 uses the same identity at quarter scale, separate witness layer.</li>
+<li>161–162: the common लम्ब arises from two त्रैराशिक relations b·x/L=a·(L−x)/L. Solve for base parts and substitute; L cancels. Orientation of x is from the foot of first (a) pole. The source chooses arbitrary ground distance after finding height.</li>
+<li>163: the chain of remaining sides cannot span a longer side; equality collapses the straight-sided boundary. Only the length condition is checked, not area or shape.</li>
+</ul>
+<p><a href="/application/library/research/lilavati/LILAVATI_CYCLE_10.md.html">Root proof and examples</a> · <a href="/application/library/research/collation/PCL_CYCLE_10.md.html">Eligible commentary</a>.</p>
+<h2 id="cycle-12-procedural-reasoning">Cycle 12 — procedural reasoning</h2>
+<p>For a linear thickness along the saw path, partition the cut into a rectangle of the lesser thickness and a triangular excess: total thickness-equivalent is the mean of the two ends. Convert each of the two lengths from अङ्गुल to हस्त by 24; the combined divisor is 576. For transverse equal cuts the rectangle is पिण्ड × विस्तृति. Unequal cut dimensions require individually summing the areas (derived extension, not an additional root rule). Neither area determines volume or wage. In 225 the agreed price also depends on material hardness; no numeric rate is given.</p>
+<p>For heaps the prescribed वेध is C/k. The root directly prescribes the square of C/6 multiplied by वेध. For wall sectors the reconstructed C is shared, then the result is divided by the matching multiplier. This derivation uses only the source operations; it assumes the specified configurations and measured curved portion (not the arc plus wall edges). At equal reconstructed circumference the three sector quantities are half, quarter and three quarters of the open result. The approximate heap height is an input model, not a universal property of real grain. The cubic result also expresses the regional मागध खारी equivalence defined at LIL-007, not a mass or a contemporary conversion.</p>
+<table>
+<thead>
+<tr>
+<th>Configuration</th>
+<th style="text-align:right">Measured circumference (हस्त)</th>
+<th style="text-align:right">Reconstructed circumference</th>
+<th style="text-align:right">Coarse घनहस्त</th>
+<th style="text-align:right">Fine घनहस्त</th>
+<th style="text-align:right">Awned घनहस्त</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Open</td>
+<td style="text-align:right">60</td>
+<td style="text-align:right">60</td>
+<td style="text-align:right">600</td>
+<td style="text-align:right">6000/11</td>
+<td style="text-align:right">2000/3</td>
+</tr>
+<tr>
+<td>Wall</td>
+<td style="text-align:right">30</td>
+<td style="text-align:right">60</td>
+<td style="text-align:right">300</td>
+<td style="text-align:right">3000/11</td>
+<td style="text-align:right">1000/3</td>
+</tr>
+<tr>
+<td>Inner corner</td>
+<td style="text-align:right">15</td>
+<td style="text-align:right">60</td>
+<td style="text-align:right">150</td>
+<td style="text-align:right">1500/11</td>
+<td style="text-align:right">500/3</td>
+</tr>
+<tr>
+<td>Outer corner</td>
+<td style="text-align:right">45</td>
+<td style="text-align:right">60</td>
+<td style="text-align:right">450</td>
+<td style="text-align:right">4500/11</td>
+<td style="text-align:right">500</td>
+</tr>
+</tbody>
+</table>
+<p>For the shadow example, the two perpendicular heights correspond to the two ground lengths in the same straight-ray construction. त्रैराशिक: g:s = (H−g):d. Thus H=g+gd/s and d=s(H−g)/g. The 12 अङ्गुल शङ्कु is supplied by the numerical layout, not by an explicit number in verse 237. All quantities must use the same linear unit. 237 invokes the earlier 236 rule; 238 gives its inverse. See the <a href="/assets/images/cycle12-shadow.svg">shadow reconstruction</a>.</p>
+</article></body></html>

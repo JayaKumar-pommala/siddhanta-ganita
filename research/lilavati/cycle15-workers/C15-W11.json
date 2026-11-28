@@ -1,0 +1,70 @@
+{
+  "worker": "C15-W11",
+  "domain": "राशिव्यवहार",
+  "assigned_tasks": 26,
+  "exact_assertions": 364,
+  "recorded_cases": 3,
+  "status": "PARTIAL",
+  "scope": "Sequential local work package; no independent human or remote agent claimed",
+  "task_ids": [
+    "LIL-227:formula_and_conditions",
+    "LIL-227:original_examples",
+    "LIL-227:native_algorithm",
+    "LIL-227:documented_implementation",
+    "LIL-227:tests_and_independent_validation",
+    "LIL-228:formula_and_conditions",
+    "LIL-228:original_examples",
+    "LIL-228:native_algorithm",
+    "LIL-228:documented_implementation",
+    "LIL-228:tests_and_independent_validation",
+    "LIL-229:formula_and_conditions",
+    "LIL-229:original_examples",
+    "LIL-229:native_algorithm",
+    "LIL-229:documented_implementation",
+    "LIL-229:tests_and_independent_validation",
+    "LIL-230:formula_and_conditions",
+    "LIL-230:original_examples",
+    "LIL-230:native_algorithm",
+    "LIL-230:documented_implementation",
+    "LIL-230:tests_and_independent_validation",
+    "LIL-231:formula_and_conditions",
+    "LIL-231:original_examples",
+    "LIL-231:native_algorithm",
+    "LIL-231:documented_implementation",
+    "LIL-231:tests_and_independent_validation",
+    "E-228-01"
+  ],
+  "case_records": [
+    {
+      "worker": "C15-W11",
+      "case": "coarse",
+      "actual": "600",
+      "expected": "600",
+      "example_ids": "E-228-01-01",
+      "locus": "LIL-228",
+      "source": "research/SOLID_GEOMETRY.md#living-12-lil-228",
+      "result": "PASS"
+    },
+    {
+      "worker": "C15-W11",
+      "case": "fine",
+      "actual": "6000/11",
+      "expected": "6000/11",
+      "example_ids": "E-228-01-02",
+      "locus": "LIL-228",
+      "source": "research/SOLID_GEOMETRY.md#living-12-lil-228",
+      "result": "PASS"
+    },
+    {
+      "worker": "C15-W11",
+      "case": "awned",
+      "actual": "2000/3",
+      "expected": "2000/3",
+      "example_ids": "E-228-01-03",
+      "locus": "LIL-228",
+      "source": "research/SOLID_GEOMETRY.md#living-12-lil-228",
+      "result": "PASS"
+    }
+  ],
+  "remaining": "Full historical verification and case-by-case coverage not implied by crosswalk or test pass."
+}

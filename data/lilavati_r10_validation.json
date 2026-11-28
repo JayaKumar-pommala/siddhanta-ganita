@@ -1,0 +1,202 @@
+{
+  "revision": 10,
+  "prior_counts": {
+    "PARTIAL": 2672,
+    "COMPLETE": 502,
+    "N/A": 15,
+    "BLOCKED": 109,
+    "PENDING": 2975
+  },
+  "counts": {
+    "PARTIAL": 2677,
+    "COMPLETE": 654,
+    "N/A": 15,
+    "BLOCKED": 109,
+    "PENDING": 2818
+  },
+  "changed_records": 490,
+  "new_completed": 152,
+  "rule_groups": 80,
+  "loci_with_review": 98,
+  "math_gates_before": {
+    "formula_and_conditions": {
+      "N/A": 2,
+      "PARTIAL": 149,
+      "PENDING": 121
+    },
+    "proof_or_reasoning": {
+      "N/A": 2,
+      "PARTIAL": 142,
+      "PENDING": 128
+    },
+    "original_examples": {
+      "N/A": 2,
+      "PENDING": 115,
+      "COMPLETE": 14,
+      "PARTIAL": 141
+    },
+    "diagram_if_applicable": {
+      "N/A": 2,
+      "PENDING": 251,
+      "PARTIAL": 19
+    },
+    "native_algorithm": {
+      "N/A": 2,
+      "PENDING": 161,
+      "PARTIAL": 109
+    },
+    "documented_implementation": {
+      "N/A": 2,
+      "PENDING": 189,
+      "PARTIAL": 81
+    },
+    "tests_and_independent_validation": {
+      "N/A": 2,
+      "PARTIAL": 135,
+      "PENDING": 135
+    }
+  },
+  "math_gates_after": {
+    "formula_and_conditions": {
+      "N/A": 2,
+      "PARTIAL": 174,
+      "PENDING": 96
+    },
+    "proof_or_reasoning": {
+      "N/A": 2,
+      "PARTIAL": 86,
+      "PENDING": 102,
+      "COMPLETE": 82
+    },
+    "original_examples": {
+      "N/A": 2,
+      "PENDING": 115,
+      "COMPLETE": 14,
+      "PARTIAL": 141
+    },
+    "diagram_if_applicable": {
+      "N/A": 2,
+      "PENDING": 251,
+      "PARTIAL": 19
+    },
+    "native_algorithm": {
+      "N/A": 2,
+      "PENDING": 131,
+      "PARTIAL": 139
+    },
+    "documented_implementation": {
+      "N/A": 2,
+      "PENDING": 154,
+      "COMPLETE": 70,
+      "PARTIAL": 46
+    },
+    "tests_and_independent_validation": {
+      "N/A": 2,
+      "PARTIAL": 176,
+      "PENDING": 94
+    }
+  },
+  "checks": 146811,
+  "regression_tests": 198,
+  "documentation_checks": 45,
+  "new_functions": 6,
+  "workers": [
+    {
+      "worker": "LIL-MATH-W01",
+      "scope": "परिकर्म and roots",
+      "rule_groups": 9,
+      "checks": 56772,
+      "execution": "COMPLETE",
+      "research_scope": "PARTIAL",
+      "evidence": "data/lilavati_r10_math_proofs.csv; data/lilavati_r10_math_results.json"
+    },
+    {
+      "worker": "LIL-MATH-W02",
+      "scope": "भिन्न, inverse, वर्गकर्म and मूलगुणक",
+      "rule_groups": 13,
+      "checks": 14263,
+      "execution": "COMPLETE",
+      "research_scope": "PARTIAL",
+      "evidence": "data/lilavati_r10_math_proofs.csv; data/lilavati_r10_math_results.json"
+    },
+    {
+      "worker": "LIL-MATH-W03",
+      "scope": "त्रैराशिक and allocation",
+      "rule_groups": 7,
+      "checks": 1581,
+      "execution": "COMPLETE",
+      "research_scope": "PARTIAL",
+      "evidence": "data/lilavati_r10_math_proofs.csv; data/lilavati_r10_math_results.json"
+    },
+    {
+      "worker": "LIL-MATH-W04",
+      "scope": "श्रेढी and choice rows",
+      "rule_groups": 9,
+      "checks": 6798,
+      "execution": "COMPLETE",
+      "research_scope": "PARTIAL",
+      "evidence": "data/lilavati_r10_math_proofs.csv; data/lilavati_r10_math_results.json"
+    },
+    {
+      "worker": "LIL-MATH-W05",
+      "scope": "जात्य constructions and fields",
+      "rule_groups": 18,
+      "checks": 13984,
+      "execution": "COMPLETE",
+      "research_scope": "PARTIAL",
+      "evidence": "data/lilavati_r10_math_proofs.csv; data/lilavati_r10_math_results.json"
+    },
+    {
+      "worker": "LIL-MATH-W06",
+      "scope": "वृत्त, खात, चिति",
+      "rule_groups": 6,
+      "checks": 8166,
+      "execution": "COMPLETE",
+      "research_scope": "PARTIAL",
+      "evidence": "data/lilavati_r10_math_proofs.csv; data/lilavati_r10_math_results.json"
+    },
+    {
+      "worker": "LIL-MATH-W07",
+      "scope": "क्रकच, राशि, छाया",
+      "rule_groups": 8,
+      "checks": 6980,
+      "execution": "COMPLETE",
+      "research_scope": "PARTIAL",
+      "evidence": "data/lilavati_r10_math_proofs.csv; data/lilavati_r10_math_results.json"
+    },
+    {
+      "worker": "LIL-MATH-W08",
+      "scope": "कुट्टक",
+      "rule_groups": 6,
+      "checks": 37842,
+      "execution": "COMPLETE",
+      "research_scope": "PARTIAL",
+      "evidence": "data/lilavati_r10_math_proofs.csv; data/lilavati_r10_math_results.json"
+    },
+    {
+      "worker": "LIL-MATH-W09",
+      "scope": "अङ्कपाश",
+      "rule_groups": 4,
+      "checks": 425,
+      "execution": "COMPLETE",
+      "research_scope": "PARTIAL",
+      "evidence": "data/lilavati_r10_math_proofs.csv; data/lilavati_r10_math_results.json"
+    },
+    {
+      "worker": "LIL-MATH-W10",
+      "scope": "Ledger reconciliation and nine-chord sensitivity",
+      "rule_groups": 0,
+      "checks": 0,
+      "execution": "COMPLETE",
+      "research_scope": "PARTIAL",
+      "evidence": "data/lilavati_r10_source_crosswalk.csv; data/lilavati_r10_mathematical_queue.csv; data/lilavati_r10_math_results.json"
+    }
+  ],
+  "remaining_examples": [
+    "E-211-01",
+    "Z47-1",
+    "Z47-2",
+    "F-175-MS229-24"
+  ],
+  "historical_text_gate_changes": 0
+}

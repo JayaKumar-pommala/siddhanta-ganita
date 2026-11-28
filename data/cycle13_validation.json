@@ -1,0 +1,72 @@
+{
+  "numbered_loci": 272,
+  "working_blocks": 295,
+  "enhanced_normalized_worker_passages": 24,
+  "ledger_gate_counts": {
+    "PARTIAL": 1079,
+    "N/A": 14,
+    "BLOCKED": 108,
+    "PENDING": 4191,
+    "COMPLETE": 48
+  },
+  "historical_gate_promotions": 0,
+  "example_leads": 136,
+  "example_status_counts": {
+    "PENDING": 78,
+    "COMPLETE": 55,
+    "PARTIAL": 3
+  },
+  "public_callables_indexed": 195,
+  "source_modules": 37,
+  "worker_manifests_verified": 2,
+  "enhanced_worker_archives": [
+    "cycle10",
+    "cycle12"
+  ],
+  "cycle11_worker_code_recovered": true,
+  "cycle11_full_worker_archive_recovered": false,
+  "scope": "enhanced Cycle 13 working mathematical consolidation; not exhaustive source or historical closure",
+  "unit_tests_passed": 176,
+  "documentation_checks_passed": 45,
+  "explicit_case_records_passed": 40,
+  "root_and_layout_case_records": 39,
+  "commentary_reuse_case_records": 1,
+  "new_prose_layout_leads": 20,
+  "formula_register_table_rows_indexed": 233,
+  "formula_inventory_scope": "structural; no global source-equivalence certification",
+  "segmented_cycle11_numbered_readings": 12,
+  "baseline_source_modules_byte_preserved": 33,
+  "historical_master_files_byte_preserved": [
+    "ledger.json",
+    "verse_ledger.csv",
+    "example_ledger.csv",
+    "milestone_ledger.csv",
+    "pass2_validation.json"
+  ],
+  "figures": 55,
+  "comparison": {
+    "radius": 3438,
+    "node_count": 25,
+    "sample_count": 5401,
+    "node_max_error": 0.7021672261962522,
+    "node_max_index": 18,
+    "sample_max_error": 1.689375505379303,
+    "sample_max_kala": 4614,
+    "recurrence_endpoint": 3375.4072953615614,
+    "recurrence_shortfall": 62.59270463843859,
+    "geometric_max_float_reference_error": 4.547473508864641e-13
+  },
+  "known_example_records_resolved_to_locus": 136,
+  "historical_master_scope": "older accessible snapshot, not unavailable COORD-012",
+  "git_commit": false,
+  "exhaustive_formula_and_example_audit_completed": false,
+  "pcl_50_51": "source and apparatus inspected; executable reading unresolved",
+  "pcl_53": "implemented and validated separately, commentary layer",
+  "local_targets_checked": 6341,
+  "broken_local_targets": 0,
+  "coverage_anchors_verified": 272,
+  "canonical_anchors_verified": 295,
+  "zip_integrity_verified": true,
+  "historical_promotions": 0,
+  "repository_files": 540
+}

@@ -1,0 +1,61 @@
+parent,case,actual,expected,source,result,note
+E-031-01,addition,53/15,53/15,research/FRACTIONS.md#living-opening-lil-031,PASS,
+E-031-01,larger minus smaller,1/18,1/18,research/FRACTIONS.md#living-opening-lil-031,PASS,
+E-035-01,mixed quantity,9/4,9/4,research/FRACTIONS.md#living-opening-lil-035,PASS,
+E-035-01,mixed quantity,11/4,11/4,research/FRACTIONS.md#living-opening-lil-035,PASS,
+E-074-01,pala,105/2,105/2,research/PROPORTIONAL_MATHEMATICS.md#living-04-lil-074,PASS,
+E-074-01,"pala, karsha","((52, 2), Fraction(0, 1))","((52, 2), 0)",research/PROPORTIONAL_MATHEMATICS.md#living-04-lil-074,PASS,
+E-075-01,nishka,182/9,182/9,research/PROPORTIONAL_MATHEMATICS.md#living-04-lil-075,PASS,
+E-075-01,subdivisions,"((20, 3, 8, 3, 11), Fraction(1, 9))","((20, 3, 8, 3, 11), Fraction(1, 9))",research/PROPORTIONAL_MATHEMATICS.md#living-04-lil-075,PASS,
+E-081-01,measures,140,140,research/PROPORTIONAL_MATHEMATICS.md#living-05-lil-081,PASS,
+E-137-01,karna,5,5,research/PLANE_GEOMETRY.md#living-09-lil-137,PASS,
+E-137-01,koti,4,4,research/PLANE_GEOMETRY.md#living-09-lil-137,PASS,
+E-137-01,bhuja,3,3,research/PLANE_GEOMETRY.md#living-09-lil-137,PASS,
+E-139-01,exact radicand,169/8,169/8,research/PLANE_GEOMETRY.md#living-09-lil-139,PASS,
+E-139-01,documented nearest root,3677/800,3677/800,research/PLANE_GEOMETRY.md#living-09-lil-139,PASS,Approximation method from adjacent LIL-140; floor profile retained separately.
+E-143-01,ratio 2,"(Fraction(12, 1), Fraction(16, 1), Fraction(20, 1))","(12, 16, 20)",research/PLANE_GEOMETRY.md#living-09-lil-143,PASS,
+E-143-01,ratio 3,"(Fraction(12, 1), Fraction(9, 1), Fraction(15, 1))","(12, 9, 15)",research/PLANE_GEOMETRY.md#living-09-lil-143,PASS,
+E-143-01,ratio 5,"(Fraction(12, 1), Fraction(5, 1), Fraction(13, 1))","(12, 5, 13)",research/PLANE_GEOMETRY.md#living-09-lil-143,PASS,
+E-143-01,difference 2,"(Fraction(12, 1), Fraction(35, 1), Fraction(37, 1))","(12, 35, 37)",research/PLANE_GEOMETRY.md#living-09-lil-143,PASS,
+E-143-01,difference 4,"(Fraction(12, 1), Fraction(16, 1), Fraction(20, 1))","(12, 16, 20)",research/PLANE_GEOMETRY.md#living-09-lil-143,PASS,
+E-143-01,difference 6,"(Fraction(12, 1), Fraction(9, 1), Fraction(15, 1))","(12, 9, 15)",research/PLANE_GEOMETRY.md#living-09-lil-143,PASS,
+E-148-01,"2,1","(Fraction(3, 1), Fraction(4, 1), Fraction(5, 1))","(3, 4, 5)",research/PLANE_GEOMETRY.md#living-09-lil-148,PASS,
+E-148-01,"3,2","(Fraction(5, 1), Fraction(12, 1), Fraction(13, 1))","(5, 12, 13)",research/PLANE_GEOMETRY.md#living-09-lil-148,PASS,
+E-148-01,"4,2","(Fraction(12, 1), Fraction(16, 1), Fraction(20, 1))","(12, 16, 20)",research/PLANE_GEOMETRY.md#living-09-lil-148,PASS,
+E-170-01,side product radicand,19800,19800,research/PLANE_GEOMETRY.md#living-11-lil-170,PASS,
+E-170-01,actual trapezium area,138,138,research/PLANE_GEOMETRY.md#living-11-lil-170,PASS,
+E-200-01,sukshma circumference,27489/1250,27489/1250,research/CIRCULAR_GEOMETRY.md#living-06-lil-200,PASS,
+E-200-01,sukshma inverse,2500/357,2500/357,research/CIRCULAR_GEOMETRY.md#living-06-lil-200,PASS,
+E-200-01,sthula circumference,22,22,research/CIRCULAR_GEOMETRY.md#living-06-lil-200,PASS,
+E-200-01,sthula inverse,7,7,research/CIRCULAR_GEOMETRY.md#living-06-lil-200,PASS,
+E-205-01,sagitta,1,1,research/CIRCULAR_GEOMETRY.md#living-07-lil-205,PASS,
+E-205-01,chord,6,6,research/CIRCULAR_GEOMETRY.md#living-07-lil-205,PASS,
+E-205-01,diameter,10,10,research/CIRCULAR_GEOMETRY.md#living-07-lil-205,PASS,
+E-213-01,nearest index 1,True,True,research/CIRCULAR_GEOMETRY.md#living-07-lil-213,PASS,Rounded inverse at stated integer resolution.
+E-213-01,nearest index 2,True,True,research/CIRCULAR_GEOMETRY.md#living-07-lil-213,PASS,Rounded inverse at stated integer resolution.
+E-213-01,nearest index 3,True,True,research/CIRCULAR_GEOMETRY.md#living-07-lil-213,PASS,Rounded inverse at stated integer resolution.
+E-213-01,nearest index 4,True,True,research/CIRCULAR_GEOMETRY.md#living-07-lil-213,PASS,Rounded inverse at stated integer resolution.
+E-213-01,nearest index 5,True,True,research/CIRCULAR_GEOMETRY.md#living-07-lil-213,PASS,Rounded inverse at stated integer resolution.
+E-213-01,nearest index 6,True,True,research/CIRCULAR_GEOMETRY.md#living-07-lil-213,PASS,Rounded inverse at stated integer resolution.
+E-213-01,nearest index 7,True,True,research/CIRCULAR_GEOMETRY.md#living-07-lil-213,PASS,Rounded inverse at stated integer resolution.
+E-213-01,nearest index 8,True,True,research/CIRCULAR_GEOMETRY.md#living-07-lil-213,PASS,Rounded inverse at stated integer resolution.
+E-213-01,nearest index 9,True,True,research/CIRCULAR_GEOMETRY.md#living-07-lil-213,PASS,Rounded inverse at stated integer resolution.
+E-219-01,uniform and pointed,"(Fraction(1296, 1), Fraction(432, 1))","(1296, 432)",research/SOLID_GEOMETRY.md#living-08-lil-219,PASS,
+E-219-01,uniform and pointed,"(Fraction(3927, 10), Fraction(1309, 10))","(Fraction(3927, 10), Fraction(1309, 10))",research/SOLID_GEOMETRY.md#living-08-lil-219,PASS,
+E-219-01,uniform and pointed,"(Fraction(2750, 7), Fraction(2750, 21))","(Fraction(2750, 7), Fraction(2750, 21))",research/SOLID_GEOMETRY.md#living-08-lil-219,PASS,
+E-228-01,coarse,600,600,research/SOLID_GEOMETRY.md#living-12-lil-228,PASS,
+E-228-01,fine,6000/11,6000/11,research/SOLID_GEOMETRY.md#living-12-lil-228,PASS,
+E-228-01,awned,2000/3,2000/3,research/SOLID_GEOMETRY.md#living-12-lil-228,PASS,
+E-260-01,merged and filtered,"(14, 21, (14,))","(14, 21, (14,))",research/KUTTAKA.md#living-04-lil-260,PASS,
+E-262-01,"(2, 8) count",2,2,research/COMBINATORICS.md#living-04-lil-262,PASS,
+E-262-01,"(2, 8) sum",110,110,research/COMBINATORICS.md#living-04-lil-262,PASS,
+E-262-01,"(3, 9, 8) count",6,6,research/COMBINATORICS.md#living-04-lil-262,PASS,
+E-262-01,"(3, 9, 8) sum",4440,4440,research/COMBINATORICS.md#living-04-lil-262,PASS,
+E-262-01,"(2, 3, 4, 5, 6, 7, 8, 9) count",40320,40320,research/COMBINATORICS.md#living-04-lil-262,PASS,
+E-262-01,"(2, 3, 4, 5, 6, 7, 8, 9) sum",2463999975360,2463999975360,research/COMBINATORICS.md#living-04-lil-262,PASS,
+E-265-01,"(2, 2, 1, 1) count",6,6,research/COMBINATORICS.md#living-04-lil-265,PASS,
+E-265-01,"(2, 2, 1, 1) sum",9999,9999,research/COMBINATORICS.md#living-04-lil-265,PASS,
+E-265-01,"(4, 8, 5, 5, 5) count",20,20,research/COMBINATORICS.md#living-04-lil-265,PASS,
+E-265-01,"(4, 8, 5, 5, 5) sum",1199988,1199988,research/COMBINATORICS.md#living-04-lil-265,PASS,
+E-263-01,10 distinct emblems,3628800,3628800,research/COMBINATORICS.md#living-04-lil-263,PASS,
+E-263-01,4 distinct emblems,24,24,research/COMBINATORICS.md#living-04-lil-263,PASS,

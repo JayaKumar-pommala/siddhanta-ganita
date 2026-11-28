@@ -1,0 +1,695 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Advanced mathematics — कुट्टक, चक्रवाल, करणी, अङ्कपाश and छन्दोगणित</title><link rel="stylesheet" href="/application/style.css"></head><body class="reader"><nav class="readerbar"><a href="/">← Research workbench</a><a href="/shared/dossiers/baseline/research/ADVANCED_MATHEMATICS.md">Original Markdown</a></nav><article><h1 id="advanced-mathematics-कटटक-चकरवल-करण-अङकपश-and-छनदगणत">Advanced mathematics — कुट्टक, चक्रवाल, करणी, अङ्कपाश and छन्दोगणित</h1>
+<p>Original Sanskrit is primary. Eligible pre-1500 CE Sanskrit commentary supplements it; 1500–1600 and uncertain compositions are on hold; post-1600 reference only. Modern notation is an editorial representation of the arithmetic; modern methods are isolated to comparison and validation. All translations here are independent working renderings, not a critical edition. Textually stated, derived, and engineering decisions remain distinct. No new direct manuscript transcriptions or early commentary collation are claimed. OCR is not frozen as a verified reading. Sanskrit public-domain root passages only are reproduced, not modern commentary or translations.</p>
+<h2 id="topic-navigation">Topic navigation</h2>
+<ul>
+<li><a href="/application/library/shared/dossiers/baseline/research/KUTTAKA.md.html">कुट्टक — integer equations</a></li>
+<li><a href="/application/library/shared/dossiers/baseline/research/CHAKRAVALA.md.html">वर्गप्रकृति एवं चक्रवाल — cyclic procedures</a></li>
+<li><a href="/application/library/shared/dossiers/baseline/research/KARANI.md.html">करणी — root quantities</a></li>
+<li><a href="/application/library/shared/dossiers/baseline/research/COMBINATORICS.md.html">अङ्कपाश — arrangements and selections</a></li>
+<li><a href="/application/library/shared/dossiers/baseline/research/PROSODY_MATHEMATICS.md.html">छन्दोगणित — prosodic mathematics</a></li>
+<li><a href="/application/library/shared/dossiers/baseline/research/LILAVATI_ADDITIONAL_MATH.md.html">लीलावती — series and geometry</a></li>
+<li><a href="/application/library/shared/dossiers/baseline/research/GANITASARASANGRAHA.md.html">गणितसारसङ्ग्रहः — new source leads</a></li>
+</ul>
+<h2 id="root-text-evidence">Root-text evidence</h2>
+<p><a id="advanced-lil-kuttaka-63"></a></p>
+<h3 id="ललवत-kuttaka-63-common-divisor-and-feasibility">लीलावती — kuttaka 63 — Common divisor and feasibility</h3>
+<p><strong>मूलपाठः</strong> (as retrieved; witness-local numbering)</p>
+<blockquote>
+<p>भाज्यो हारः क्षेपकश्चापवर्त्त्यः केनाऽप्यादौ सम्भवे कुट्टकार्थम् ।
+येनच्छिन्नौ भाज्य हारौ न तेन क्षेपकश्चेद् दुष्टमुद्दिष्टमेव ॥६३॥</p>
+</blockquote>
+<p><strong>पदविभाग / पदार्थ (selected):</strong> भाज्य — dividend; हार — divisor; क्षेपक — added quantity; अपवर्त्य — reduce by a common divisor; दुष्ट — unsatisfiable specification.</p>
+<p><strong>अनुवादः — working translation:</strong> For कुट्टक, reduce the dividend, divisor and offset by a common factor if possible. If the offset is not divisible by the factor dividing the dividend and divisor, the proposed problem is defective.</p>
+<p><strong>भावार्थः / प्रक्रियार्थः:</strong> A shared divisor of both coefficients necessarily divides their difference or sum of multiples. This is a feasibility test before constructing a multiplier. Rejection is mathematical, not a failure of search.</p>
+<p><strong>गणितसूत्रम् / derived notation:</strong> a x + c = b y; if g divides both a,b but not c, no integer pair exists.</p>
+<p><strong>उदाहरणम्:</strong> 6x+5=9y is impossible because 3 does not divide 5.</p>
+<p><strong>Implementation:</strong> src/kuttaka.py: kuttaka</p>
+<p><strong>Source and evidence:</strong> <a href="https://sa.wikisource.org/wiki/%E0%A4%B2%E0%A5%80%E0%A4%B2%E0%A4%BE%E0%A4%B5%E0%A4%A4%E0%A5%80_%E0%A5%A9" rel="noopener noreferrer" target="_blank">Sanskrit witness</a>; Electronic root reading; selected lexical notes are editorial, not critical. No new eligible commentary or direct handwritten folio verified.</p>
+<p><img alt="Common divisor and feasibility" src="/shared/dossiers/baseline/assets/images/kuttaka-ladder.svg"/></p>
+<p><a id="advanced-lil-kuttaka-64"></a></p>
+<h3 id="ललवत-kuttaka-64-mutual-division">लीलावती — kuttaka 64 — Mutual division</h3>
+<p><strong>मूलपाठः</strong> (as retrieved; witness-local numbering)</p>
+<blockquote>
+<p>परस्परं भाजितयोर्ययोर्यः शेषस्तयोः स्यादपवर्त्तनं सः ।
+तेनापवर्त्तेन विभाजितौ यौ तौ भाज्यहारौ दृढसंज्ञितौ स्तः ॥६४॥</p>
+</blockquote>
+<p><strong>पदविभाग / पदार्थ (selected):</strong> परस्परम् — mutually; शेष — remainder; अपवर्तन — common divisor; दृढ — reduced quantities.</p>
+<p><strong>अनुवादः — working translation:</strong> The remainder reached through mutual division of the two is their common divisor. Divided by it, dividend and divisor receive the designation दृढ.</p>
+<p><strong>भावार्थः / प्रक्रियार्थः:</strong> Repeat division using the previous divisor and remainder until the final nonzero remainder. The reduced pair has no shared factor other than unity. The text is read together with the following instruction.</p>
+<p><strong>गणितसूत्रम् / derived notation:</strong> (a,b) → (b, a mod b); A=a/g, B=b/g.</p>
+<p><strong>उदाहरणम्:</strong> 221,195 → 195,26 → 26,13 → 13,0; reduce to 17,15.</p>
+<p><strong>Implementation:</strong> src/kuttaka.py: mutual_divisor</p>
+<p><strong>Source and evidence:</strong> <a href="https://sa.wikisource.org/wiki/%E0%A4%B2%E0%A5%80%E0%A4%B2%E0%A4%BE%E0%A4%B5%E0%A4%A4%E0%A5%80_%E0%A5%A9" rel="noopener noreferrer" target="_blank">Sanskrit witness</a>; Electronic root reading; selected lexical notes are editorial, not critical. No new eligible commentary or direct handwritten folio verified.</p>
+<p><img alt="Mutual division" src="/shared/dossiers/baseline/assets/images/kuttaka-ladder.svg"/></p>
+<p><a id="advanced-lil-kuttaka-65"></a></p>
+<h3 id="ललवत-kuttaka-65-quotient-ladder">लीलावती — kuttaka 65 — Quotient ladder</h3>
+<p><strong>मूलपाठः</strong> (as retrieved; witness-local numbering)</p>
+<blockquote>
+<p>मिथौ भजेत्तौ दृढ भाज्य हारौ यावद् विभाज्ये भवतीह रूपम् ।
+फलान्यधोऽधस्तदधो निवेश्यः क्षेपस्तथान्ते खमुपान्तिमेन ॥६५॥</p>
+</blockquote>
+<p><strong>पदविभाग / पदार्थ (selected):</strong> मिथः — mutually; रूपम् — one; फलानि — quotients; अधोऽधः — one below another; खम् — zero.</p>
+<p><strong>अनुवादः — working translation:</strong> Mutually divide the reduced dividend and divisor until unity is reached. Write the quotients one below another; beneath them set the offset, and finally zero, with the penultimate [entry used in the next operation].</p>
+<p><strong>भावार्थः / प्रक्रियार्थः:</strong> The quotient stack is a finite representation of the division history. Stop before the final division by unity in the implementation; verse 66 describes how to rebuild the quantities.</p>
+<p><strong>गणितसूत्रम् / derived notation:</strong> For A=17,B=15,C=5, stack is [1,7,5,0].</p>
+<p><strong>उदाहरणम्:</strong> 17=1×15+2; 15=7×2+1.</p>
+<p><strong>Implementation:</strong> src/kuttaka.py: kuttaka</p>
+<p><strong>Source and evidence:</strong> <a href="https://sa.wikisource.org/wiki/%E0%A4%B2%E0%A5%80%E0%A4%B2%E0%A4%BE%E0%A4%B5%E0%A4%A4%E0%A5%80_%E0%A5%A9" rel="noopener noreferrer" target="_blank">Sanskrit witness</a>; Electronic root reading; selected lexical notes are editorial, not critical. No new eligible commentary or direct handwritten folio verified.</p>
+<p><img alt="Quotient ladder" src="/shared/dossiers/baseline/assets/images/kuttaka-ladder.svg"/></p>
+<p><a id="advanced-lil-kuttaka-66"></a></p>
+<h3 id="ललवत-kuttaka-66-rebuild-the-pair">लीलावती — kuttaka 66 — Rebuild the pair</h3>
+<p><strong>मूलपाठः</strong> (as retrieved; witness-local numbering)</p>
+<blockquote>
+<p>स्वोर्द्धे हतेऽन्त्येन युते तदन्त्यं त्यजेन्मुहुः स्यादिति राशियुग्मम् ।
+ऊर्ध्वो विभाज्येन दृढेन तष्टः फलं गुणः स्यादधरो हरेण ॥६६॥</p>
+</blockquote>
+<p><strong>पदविभाग / पदार्थ (selected):</strong> ऊर्ध्व — above; अन्त्य — last; राशियुग्म — pair of quantities; तष्ट — reduced remainder; गुण — multiplier.</p>
+<p><strong>अनुवादः — working translation:</strong> Multiply the upper entry by its relevant neighbor and add the last; discard the last, repeatedly, until a pair remains. Reduce the upper by the reduced dividend and the lower by the divisor to obtain quotient and multiplier.</p>
+<p><strong>भावार्थः / प्रक्रियार्थः:</strong> The ascending operation uses the same quotients in reverse order. The stack representation stores (upper,lower) and does not silently swap their mathematical roles.</p>
+<p><strong>गणितसूत्रम् / derived notation:</strong> (u,v) ← (q u+v,u).</p>
+<p><strong>उदाहरणम्:</strong> (5,0) → (35,5) → (40,35); reduce to quotient 6, multiplier 5.</p>
+<p><strong>Implementation:</strong> src/kuttaka.py: kuttaka</p>
+<p><strong>Source and evidence:</strong> <a href="https://sa.wikisource.org/wiki/%E0%A4%B2%E0%A5%80%E0%A4%B2%E0%A4%BE%E0%A4%B5%E0%A4%A4%E0%A5%80_%E0%A5%A9" rel="noopener noreferrer" target="_blank">Sanskrit witness</a>; Electronic root reading; selected lexical notes are editorial, not critical. No new eligible commentary or direct handwritten folio verified.</p>
+<p><img alt="Rebuild the pair" src="/shared/dossiers/baseline/assets/images/kuttaka-ladder.svg"/></p>
+<p><a id="advanced-lil-kuttaka-67"></a></p>
+<h3 id="ललवत-kuttaka-67-parity-reversal">लीलावती — kuttaka 67 — Parity reversal</h3>
+<p><strong>मूलपाठः</strong> (as retrieved; witness-local numbering)</p>
+<blockquote>
+<p>एवं तदैवात्र यदा समास्ताः स्युर्लब्धयश्चेद् विषमास्तदानीम् ।
+यथागतौ लब्धिगुणौ विशोध्यौ स्वतक्षणाच्छेषमितौ तु तौ स्तः ॥६७॥</p>
+</blockquote>
+<p><strong>पदविभाग / पदार्थ (selected):</strong> सम — even; विषम — odd; लब्धि — quotient; गुण — multiplier; विशोध्य — subtract.</p>
+<p><strong>अनुवादः — working translation:</strong> This holds directly when the number of quotients is even; if odd, subtract the obtained quotient and multiplier from their respective reducing quantities to obtain the required remainders.</p>
+<p><strong>भावार्थः / प्रक्रियार्थः:</strong> Parity controls the sign of the reconstructed offset. Software normalization uses the equivalent least nonnegative remainder and recomputes the exact quotient. It also supports signed offsets.</p>
+<p><strong>गणितसूत्रम् / derived notation:</strong> x ≡ v (even) or −v (odd) modulo B.</p>
+<p><strong>उदाहरणम्:</strong> 7x+1=3y: ladder [2], raw multiplier 1, reversed multiplier 2, quotient 5.</p>
+<p><strong>Implementation:</strong> src/kuttaka.py: kuttaka</p>
+<p><strong>Source and evidence:</strong> <a href="https://sa.wikisource.org/wiki/%E0%A4%B2%E0%A5%80%E0%A4%B2%E0%A4%BE%E0%A4%B5%E0%A4%A4%E0%A5%80_%E0%A5%A9" rel="noopener noreferrer" target="_blank">Sanskrit witness</a>; Electronic root reading; selected lexical notes are editorial, not critical. No new eligible commentary or direct handwritten folio verified.</p>
+<p><img alt="Parity reversal" src="/shared/dossiers/baseline/assets/images/kuttaka-ladder.svg"/></p>
+<p><a id="advanced-bij-karani-34"></a></p>
+<h3 id="बजगणतम-karani-34-combination-and-separation-of-root-quantities">बीजगणितम् — karani 34 — Combination and separation of root quantities</h3>
+<p><strong>मूलपाठः</strong> (as retrieved; witness-local numbering)</p>
+<blockquote>
+<p>योगम् करण्योस् महतीम् प्रकल्प्य घातस्य मूलम् द्वि-गुणम् लघुम् च ।
+योग-अन्तरे रूप-वत् एतयोस् ते वर्गेण वर्गम् गुणयेत् भजेत् च ॥
+लघ्व्या हृतायास् तु पदम् महत्या स-एकम् निर्-एकम् स्व-हतम् लघु-घ्नम् ।
+योग-अन्तरे स्तस् क्रमशस् तयोस् वा पृथक्-स्थितिस् स्यात् यदि न अस्ति मूलम् ॥</p>
+</blockquote>
+<p><strong>पदविभाग / पदार्थ (selected):</strong> करणी — root quantity; घात — product; मूल — root; द्विगुण — twice; पृथक् स्थिति — separate retention.</p>
+<p><strong>अनुवादः — working translation:</strong> Take the sum of the two radicands as the larger and twice the root of their product as the smaller; use their sum and difference. Multiply or divide the squares in the respective operations. Alternatively take the root of the larger divided by the smaller, add or subtract one, square and multiply by the smaller; if the root is unavailable, keep them separate.</p>
+<p><strong>भावार्थः / प्रक्रियार्थः:</strong> This witness expresses addition and subtraction at the radicand level. The executable rule combines only when the cross root is rational; otherwise two exact root terms are kept. The alternative ratio construction is recorded but not implemented as a separate API.</p>
+<p><strong>गणितसूत्रम् / derived notation:</strong> (√a ± √b)² = a+b ± 2√(ab); alternative b(√(a/b)±1)².</p>
+<p><strong>उदाहरणम्:</strong> √2+√8=√18; √8−√2=√2; √2+√3 stays separate.</p>
+<p><strong>Implementation:</strong> src/karani.py: add_roots, Karani.multiply, Karani.divide</p>
+<p><strong>Source and evidence:</strong> <a href="https://sa.wikisource.org/wiki/%E0%A4%AC%E0%A5%80%E0%A4%9C%E0%A4%97%E0%A4%A3%E0%A4%BF%E0%A4%A4%E0%A4%AE%E0%A5%8D" rel="noopener noreferrer" target="_blank">Sanskrit witness</a>; Segmented Sanskrit witness, verse 34 grouped subparts; no automatic sandhi normalization. No new eligible commentary or direct handwritten folio verified.</p>
+<p><img alt="Combination and separation of root quantities" src="/shared/dossiers/baseline/assets/images/karani-construction.svg"/></p>
+<p><a id="advanced-bij-karani-41"></a></p>
+<h3 id="बजगणतम-karani-41-inverse-square-of-two-root-terms">बीजगणितम् — karani 41 — Inverse square of two root terms</h3>
+<p><strong>मूलपाठः</strong> (as retrieved; witness-local numbering)</p>
+<blockquote>
+<p>वर्गे करण्यास् यदि वा करण्योस् तुल्यानि रूपाणि अथ वा बहूनाम् ।
+विशोधयेत् रूप-कृतेस् पदेन शेषस्य रूपाणि युत-ऊनितानि ॥
+पृथक् तद्-अर्धे करणी-द्वयम् स्यात् मूले अथ बह्वी करणी तयोस् या ।
+रूपाणि तानि एवम् अतस् अपि भूयस् शेषास् करण्यस् यदि सन्ति वर्गे ॥</p>
+</blockquote>
+<p><strong>पदविभाग / पदार्थ (selected):</strong> रूप — rational constant; रूपकृति — its square; शेष — remainder; युत/ऊन — increased/decreased; अर्ध — half.</p>
+<p><strong>अनुवादः — working translation:</strong> If a square contains root quantities and rational terms, subtract the relevant root-quantity contribution from the square of the rational term; increase and decrease the rational term by the root of the remainder and halve to obtain two root quantities. For more terms continue as prescribed.</p>
+<p><strong>भावार्थः / प्रक्रियार्थः:</strong> For a rational term S and one root cross term √T, the unknown radicands sum to S and have product T/4. The two-term API is deliberately restricted; the multi-root continuation of the verse remains a separate research gate.</p>
+<p><strong>गणितसूत्रम् / derived notation:</strong> u=(S+√(S²−T))/2; v=(S−√(S²−T))/2.</p>
+<p><strong>उदाहरणम्:</strong> S=10,T=96 → 8,2; √8+√2 squares to 10+√96.</p>
+<p><strong>Implementation:</strong> src/karani.py: root_of_binomial_square</p>
+<p><strong>Source and evidence:</strong> <a href="https://sa.wikisource.org/wiki/%E0%A4%AC%E0%A5%80%E0%A4%9C%E0%A4%97%E0%A4%A3%E0%A4%BF%E0%A4%A4%E0%A4%AE%E0%A5%8D" rel="noopener noreferrer" target="_blank">Sanskrit witness</a>; Segmented witness, grouped 41 subparts; multi-root grammar and procedure need collation. No new eligible commentary or direct handwritten folio verified.</p>
+<p><img alt="Inverse square of two root terms" src="/shared/dossiers/baseline/assets/images/karani-construction.svg"/></p>
+<p><a id="advanced-bij-karani-42"></a></p>
+<h3 id="बजगणतम-karani-42-negative-cross-term">बीजगणितम् — karani 42 — Negative cross term</h3>
+<p><strong>मूलपाठः</strong> (as retrieved; witness-local numbering)</p>
+<blockquote>
+<p>ऋण-आत्मिका चेद् करणी कृतौ स्यात् धन-आत्मिकाम् ताम् परिकल्प्य साध्ये ।
+मूले करण्यौ अनयोस् अभीष्टा क्षय-आत्मिका एका सु-धिया अवगम्या ॥</p>
+</blockquote>
+<p><strong>पदविभाग / पदार्थ (selected):</strong> ऋणात्मिका — negative; धनात्मिका — positive; कल्प्य — treating as; क्षयात्मिका — negative root term.</p>
+<p><strong>अनुवादः — working translation:</strong> If the root term in the square is negative, treat it as positive in finding the two root quantities; understand that one of them is to be negative.</p>
+<p><strong>भावार्थः / प्रक्रियार्थः:</strong> The radicand pair is unchanged by the sign of the cross term. Choosing the smaller term negative yields the nonnegative square-root representative. This is a software convention, not an assertion that the verse chooses that representative.</p>
+<p><strong>गणितसूत्रम् / derived notation:</strong> (√u−√v)² = u+v−2√(uv).</p>
+<p><strong>उदाहरणम्:</strong> 10−√96 → √8−√2.</p>
+<p><strong>Implementation:</strong> src/karani.py: root_of_binomial_square</p>
+<p><strong>Source and evidence:</strong> <a href="https://sa.wikisource.org/wiki/%E0%A4%AC%E0%A5%80%E0%A4%9C%E0%A4%97%E0%A4%A3%E0%A4%BF%E0%A4%A4%E0%A4%AE%E0%A5%8D" rel="noopener noreferrer" target="_blank">Sanskrit witness</a>; Segmented Sanskrit witness. No new eligible commentary or direct handwritten folio verified.</p>
+<p><img alt="Negative cross term" src="/shared/dossiers/baseline/assets/images/karani-construction.svg"/></p>
+<p><a id="advanced-bij-vargaprakriti-70"></a></p>
+<h3 id="बजगणतम-vargaprakriti-70-define-वरगपरकत">बीजगणितम् — vargaprakriti 70 — Define वर्गप्रकृति</h3>
+<p><strong>मूलपाठः</strong> (as retrieved; witness-local numbering)</p>
+<blockquote>
+<p>इष्टम् ह्रस्वम् तस्य वर्गस् प्रकृत्या क्षुण्णस् युक्तस् वर्जितस् वा सस् येन ।
+मूलम् दद्यात् क्षेपकम् तम् धन-ऋणम् मूलम् तद् च ज्येष्ठ-मूलम् वदन्ति ॥</p>
+</blockquote>
+<p><strong>पदविभाग / पदार्थ (selected):</strong> ह्रस्व — lesser root; प्रकृति — multiplier; क्षेपक — signed offset; ज्येष्ठमूल — greater root.</p>
+<p><strong>अनुवादः — working translation:</strong> Choose a lesser root. The quantity added to or subtracted from its square multiplied by the प्रकृति to give a square is called the positive or negative offset, and its root the greater root.</p>
+<p><strong>भावार्थः / प्रक्रियार्थः:</strong> This defines the state rather than solving it. A valid state includes all three quantities and preserves its exact equality.</p>
+<p><strong>गणितसूत्रम् / derived notation:</strong> x²−D y²=k, with x ज्येष्ठ, y ह्रस्व.</p>
+<p><strong>उदाहरणम्:</strong> D=61, y=1, x=8 gives k=3.</p>
+<p><strong>Implementation:</strong> src/chakravala.py: State</p>
+<p><strong>Source and evidence:</strong> <a href="https://sa.wikisource.org/wiki/%E0%A4%AC%E0%A5%80%E0%A4%9C%E0%A4%97%E0%A4%A3%E0%A4%BF%E0%A4%A4%E0%A4%AE%E0%A5%8D" rel="noopener noreferrer" target="_blank">Sanskrit witness</a>; Segmented witness, numbering 70; other editions use different numbering. No new eligible commentary or direct handwritten folio verified.</p>
+<p><img alt="Define वर्गप्रकृति" src="/shared/dossiers/baseline/assets/images/chakravala-61.svg"/></p>
+<p><a id="advanced-bij-vargaprakriti-71"></a></p>
+<h3 id="बजगणतम-vargaprakriti-71-भवन-composition">बीजगणितम् — vargaprakriti 71 — भावना — composition</h3>
+<p><strong>मूलपाठः</strong> (as retrieved; witness-local numbering)</p>
+<blockquote>
+<p>ह्रस्व-ज्येष्ठ-क्षेपकान् न्यस्य तेषाम् तान् अन्यान् वा अधस् निवेश्य क्रमेण ।
+साध्यानि एभ्यस् भावनाभिस् बहूनि मूलानि एषाम् भावना प्रोच्यते अतस् ॥
+वज्र-अभ्यासौ ज्येष्ठ-लघ्वोस् तद्-ऐक्यम् ह्रस्वम् लघ्वोस् आहतिस् च प्रकृत्या ।
+क्षुण्णा ज्येष्ठ-अभ्यास-युज् ज्येष्ठ-मूलम् तत्र अभ्यासस् क्षेपयोस् क्षेपकस् स्यात् ॥
+ह्रस्वम् वज्र-अभ्यासयोस् अन्तरम् वा लघ्वोस् घातस् यस् प्रकृत्या विनिघ्नस् ।
+घातस् यस् च ज्येष्ठयोस् तद्-वियोगस् ज्येष्ठम् क्षेपस् अत्र अपि च क्षेप-घातस् ॥</p>
+</blockquote>
+<p><strong>पदविभाग / पदार्थ (selected):</strong> भावना — composition; वज्राभ्यास — cross products; लघु — lesser; आहतिः — product; क्षेपघात — product of offsets.</p>
+<p><strong>अनुवादः — working translation:</strong> Set down a lesser root, greater root and offset, and another such triple. Combine them by cross products to obtain a lesser root; add the product of greater roots to the nature-multiplied product of lesser roots for the greater root. The offsets multiply. The difference construction is also stated.</p>
+<p><strong>भावार्थः / प्रक्रियार्थः:</strong> Multiplying the two expressions x²−D y² cancels the mixed terms when expanded as the square difference of the newly formed pair. The sum construction is implemented; the alternate difference is documented, not a separate function.</p>
+<p><strong>गणितसूत्रम् / derived notation:</strong> X=xu+D yv; Y=xv+yu; K=kl. Difference alternative: X=xu−Dyv, Y=xv−yu (signs may be adjusted).</p>
+<p><strong>उदाहरणम्:</strong> D=2, (1,1,−1) composed with itself → (3,2,1).</p>
+<p><strong>Implementation:</strong> src/chakravala.py: bhavana</p>
+<p><strong>Source and evidence:</strong> <a href="https://sa.wikisource.org/wiki/%E0%A4%AC%E0%A5%80%E0%A4%9C%E0%A4%97%E0%A4%A3%E0%A4%BF%E0%A4%A4%E0%A4%AE%E0%A5%8D" rel="noopener noreferrer" target="_blank">Sanskrit witness</a>; Segmented witness, grouped 71 subparts. No new eligible commentary or direct handwritten folio verified.</p>
+<p><img alt="भावना — composition" src="/shared/dossiers/baseline/assets/images/chakravala-61.svg"/></p>
+<p><a id="advanced-bij-vargaprakriti-75"></a></p>
+<h3 id="बजगणतम-vargaprakriti-75-चकरवल-cyclic-reduction">बीजगणितम् — vargaprakriti 75 — चक्रवाल — cyclic reduction</h3>
+<p><strong>मूलपाठः</strong> (as retrieved; witness-local numbering)</p>
+<blockquote>
+<p>ह्रस्व-ज्येष्ठ-पद-क्षेपान् भाज्य-प्रक्षेप-भाजकान् ।
+कृत्वा कल्प्यस् गुणस् तत्र तथा प्रकृतितस् च्युते ॥
+गुण-वर्गे प्रकृति-ऊने अथ वा अल्पम् शेषकम् यथा ।
+तत् तु क्षेप-हृतम् क्षेपस् व्यस्तस् प्रकृतितस् च्युते ॥
+गुण-लब्धिस् पदम् ह्रस्वम् ततस् ज्येष्ठम् अतस् असकृत् ।
+त्यक्त्वा पूर्व-पद-क्षेपान् चक्र-वालम् इदम् जगुस् ॥
+चतुर्-द्वि-एक-युतौ एवम् अभिन्ने भवतस् पदे ।
+चतुर्-द्वि-क्षेप-मूलाभ्याम् रूप-क्षेप-अर्थ-भावना ॥</p>
+</blockquote>
+<p><strong>पदविभाग / पदार्थ (selected):</strong> भाज्य — dividend; प्रक्षेप — additive term; भाजक — divisor; अल्प शेष — small remainder; असकृत् — repeatedly; चक्रवाल — cyclic procedure.</p>
+<p><strong>अनुवादः — working translation:</strong> Make the lesser root, greater root and offset the dividend, additive term and divisor. Choose a multiplier for which the difference of its square and the nature is small. Divide that difference by the old offset with the prescribed sign. The quotient obtained in the multiplier procedure is the new lesser root; obtain the greater and repeat, discarding the old triple. Composition is prescribed for the indicated small offsets.</p>
+<p><strong>भावार्थः / प्रक्रियार्थः:</strong> The arithmetic reconstruction uses kuttaka to find admissible m. Choose the closest nonnegative candidates around the root of D in the allowed residue class. The next triple is integral and preserves the identity. The implemented termination is ±1; the textual ±2/±4 shortcuts are not yet separate implementations.</p>
+<p><strong>गणितसूत्रम् / derived notation:</strong> y′=(x+ym)/|k|; x′=(xm+Dy)/|k|; k′=(m²−D)/k.</p>
+<p><strong>उदाहरणम्:</strong> D=61: (8,1,3) with m=7 gives (39,5,−4). See full trace below.</p>
+<p><strong>Implementation:</strong> src/chakravala.py: chakravala</p>
+<p><strong>Source and evidence:</strong> <a href="https://sa.wikisource.org/wiki/%E0%A4%AC%E0%A5%80%E0%A4%9C%E0%A4%97%E0%A4%A3%E0%A4%BF%E0%A4%A4%E0%A4%AE%E0%A5%8D" rel="noopener noreferrer" target="_blank">Sanskrit witness</a>; Segmented witness, grouped 75 subparts; tie choice and step bound are engineering decisions. No new eligible commentary or direct handwritten folio verified.</p>
+<p><img alt="चक्रवाल — cyclic reduction" src="/shared/dossiers/baseline/assets/images/chakravala-61.svg"/></p>
+<p><a id="advanced-bij-vargaprakriti-76"></a></p>
+<h3 id="बजगणतम-vargaprakriti-76-two-source-problems">बीजगणितम् — vargaprakriti 76 — Two source problems</h3>
+<p><strong>मूलपाठः</strong> (as retrieved; witness-local numbering)</p>
+<blockquote>
+<p>का सप्तषष्टि-गुणिता कृतिस् एक-युता का च एकषष्टि-निहता च सखे स-रूपा ।
+स्यात् मूल-दा यदि कृति-प्रकृतिस् नितान्तम् त्वद्-चेतसि प्रवद तात तता-लता-वत् ॥</p>
+</blockquote>
+<p><strong>पदविभाग / पदार्थ (selected):</strong> सप्तषष्टि — 67; एकषष्टि — 61; एकयुता — plus one; मूलदा — yielding a root.</p>
+<p><strong>अनुवादः — working translation:</strong> What square multiplied by sixty-seven and increased by one yields a square, and similarly what square multiplied by sixty-one and increased by one? Speak if the square-nature procedure is understood.</p>
+<p><strong>भावार्थः / प्रक्रियार्थः:</strong> These are actual computational targets of the root text, not benchmarks chosen solely from modern literature. The answer is represented by its two roots and equality.</p>
+<p><strong>गणितसूत्रम् / derived notation:</strong> 67 y²+1=x²; 61 y²+1=x².</p>
+<p><strong>उदाहरणम्:</strong> 67: (48842,5967); 61: (1766319049,226153980).</p>
+<p><strong>Implementation:</strong> src/chakravala.py: chakravala</p>
+<p><strong>Source and evidence:</strong> <a href="https://sa.wikisource.org/wiki/%E0%A4%AC%E0%A5%80%E0%A4%9C%E0%A4%97%E0%A4%A3%E0%A4%BF%E0%A4%A4%E0%A4%AE%E0%A5%8D" rel="noopener noreferrer" target="_blank">Sanskrit witness</a>; Segmented witness; first numerical clauses clear, final phrase provisional. No new eligible commentary or direct handwritten folio verified.</p>
+<p><img alt="Two source problems" src="/shared/dossiers/baseline/assets/images/chakravala-61.svg"/></p>
+<p><a id="advanced-lil-ankapasha-76"></a></p>
+<h3 id="ललवत-ankapasha-76-fixed-distinct-digits-and-total">लीलावती — ankapasha 76 — Fixed distinct digits and total</h3>
+<p><strong>मूलपाठः</strong> (as retrieved; witness-local numbering)</p>
+<blockquote>
+<p>स्थानान्तमेकादिचयाङ्कघातः संख्याविभेदा नियतैः स्युरङ्कैः ।
+भक्तोऽङ्कमित्याऽङ्कसमासनिघ्नः स्थानेषु युक्तो मितिसंयुतिः स्यात् ॥७६॥</p>
+</blockquote>
+<p><strong>पदविभाग / पदार्थ (selected):</strong> स्थानान्त — up to number of places; एकादिचय — succession from one; घात — product; अङ्कसमास — sum of digits.</p>
+<p><strong>अनुवादः — working translation:</strong> The product of successive integers beginning with one up to the number of places gives the numerical arrangements of fixed distinct digits. Divided by the number of digits and multiplied by their sum, the result placed in all places gives the sum of arrangements.</p>
+<p><strong>भावार्थः / प्रक्रियार्थः:</strong> Each digit occurs equally often at every place. Count arrangements and multiply the aggregate digit occupancy by the positional values. Leading zero is excluded in this executable profile.</p>
+<p><strong>गणितसूत्रम् / derived notation:</strong> N=1×2×…×n; sum=(N/n)(sum of digits)(1+10+…+10^(n−1)).</p>
+<p><strong>उदाहरणम्:</strong> 3,9,8: six arrangements; total 4440.</p>
+<p><strong>Implementation:</strong> src/combinatorics.py: fixed_digit_count, fixed_digit_sum</p>
+<p><strong>Source and evidence:</strong> <a href="https://sa.wikisource.org/wiki/%E0%A4%B2%E0%A5%80%E0%A4%B2%E0%A4%BE%E0%A4%B5%E0%A4%A4%E0%A5%80_%E0%A5%A9" rel="noopener noreferrer" target="_blank">Sanskrit witness</a>; Electronic लीलावती ३ numbering 76; UoH typed edition gives 261. No new eligible commentary or direct handwritten folio verified.</p>
+<p><img alt="Fixed distinct digits and total" src="/shared/dossiers/baseline/assets/images/ankapasha.svg"/></p>
+<p><a id="advanced-lil-ankapasha-77"></a></p>
+<h3 id="ललवत-ankapasha-77-repeated-digits">लीलावती — ankapasha 77 — Repeated digits</h3>
+<p><strong>मूलपाठः</strong> (as retrieved; witness-local numbering)</p>
+<blockquote>
+<p>यावत् स्थानेषु तुल्याऽङ्कास्तद्भेदैस्तु पृथक् कृतैः ।
+प्राग्भेदा विहृता भेदास्तत् संख्यैक्यं च पूर्व्ववत् ॥७७॥</p>
+</blockquote>
+<p><strong>पदविभाग / पदार्थ (selected):</strong> तुल्याङ्क — equal digits; प्राग्भेद — earlier count; विहृत — divided; संख्यैक्य — sum.</p>
+<p><strong>अनुवादः — working translation:</strong> For each group of equal digits divide the earlier arrangement count by its separately computed number of arrangements; their total value is computed as before.</p>
+<p><strong>भावार्थः / प्रक्रियार्थः:</strong> Swapping equal symbols does not generate a different row. Divide once per multiplicity group; counting and place occupancy remain separate.</p>
+<p><strong>गणितसूत्रम् / derived notation:</strong> N=n!/(m1! m2! …), factorial notation here shorthand for successive product.</p>
+<p><strong>उदाहरणम्:</strong> 1,1,2,2 → six distinct numbers, total 9999.</p>
+<p><strong>Implementation:</strong> src/combinatorics.py: fixed_digit_count, fixed_digit_sum</p>
+<p><strong>Source and evidence:</strong> <a href="https://sa.wikisource.org/wiki/%E0%A4%B2%E0%A5%80%E0%A4%B2%E0%A4%BE%E0%A4%B5%E0%A4%A4%E0%A5%80_%E0%A5%A9" rel="noopener noreferrer" target="_blank">Sanskrit witness</a>; Electronic witness 77; UoH typed edition 264. No new eligible commentary or direct handwritten folio verified.</p>
+<p><img alt="Repeated digits" src="/shared/dossiers/baseline/assets/images/ankapasha.svg"/></p>
+<p><a id="advanced-lil-ankapasha-unnumbered-before-78"></a></p>
+<h3 id="ललवत-ankapasha-unnumbered-before-78-different-digits-chosen-from-an-inventory">लीलावती — ankapasha unnumbered-before-78 — Different digits chosen from an inventory</h3>
+<p><strong>मूलपाठः</strong> (as retrieved; witness-local numbering)</p>
+<blockquote>
+<p>स्थानान्तमेकापचितान्तिमाङ्क-घातोऽसमाङ्कैश्च मितिप्रभेदाः ।</p>
+</blockquote>
+<p><strong>पदविभाग / पदार्थ (selected):</strong> एकापचित — decreasing by one; अन्तिमाङ्क — last/upper digit; असमाङ्क — unequal digits; घात — product.</p>
+<p><strong>अनुवादः — working translation:</strong> The product beginning at the largest allowed digit and decreasing by one up to the number of places gives the arrangements of distinct digits.</p>
+<p><strong>भावार्थः / प्रक्रियार्थः:</strong> For each successive place one option is removed. This counts ordered arrangements, not unordered choices. The example specifies six places excluding zero.</p>
+<p><strong>गणितसूत्रम् / derived notation:</strong> P(n,r)=n(n−1)…(n−r+1).</p>
+<p><strong>उदाहरणम्:</strong> 9×8×7×6×5×4=60480.</p>
+<p><strong>Implementation:</strong> src/combinatorics.py: arrangement_count</p>
+<p><strong>Source and evidence:</strong> <a href="https://sa.wikisource.org/wiki/%E0%A4%B2%E0%A5%80%E0%A4%B2%E0%A4%BE%E0%A4%B5%E0%A4%A4%E0%A5%80_%E0%A5%A9" rel="noopener noreferrer" target="_blank">Sanskrit witness</a>; Unnumbered half-verse in electronic witness; UoH typed edition 266. No new eligible commentary or direct handwritten folio verified.</p>
+<p><img alt="Different digits chosen from an inventory" src="/shared/dossiers/baseline/assets/images/ankapasha.svg"/></p>
+<p><a id="advanced-lil-ankapasha-78"></a></p>
+<h3 id="ललवत-ankapasha-78-fixed-digit-sum">लीलावती — ankapasha 78 — Fixed digit sum</h3>
+<p><strong>मूलपाठः</strong> (as retrieved; witness-local numbering)</p>
+<blockquote>
+<p>निरेकमङ्कैक्यमिदं निरेकस्थानान्तमेकापचितं विभक्तम् ।
+रूपादिभिस्तन्निहतेः समाः स्युः संख्याविभेदाः नियतेऽङ्कयोगे ॥७८॥</p>
+</blockquote>
+<p><strong>पदविभाग / पदार्थ (selected):</strong> निरेक — less one; अङ्कैक्य — digit total; स्थान — places; रूपादि — integers starting one.</p>
+<p><strong>अनुवादः — working translation:</strong> Decrease the digit sum by one, and write successive decreasing values up to one fewer than the places. Divide by successive integers beginning with one; the product gives the number of arrangements with prescribed digit sum.</p>
+<p><strong>भावार्थः / प्रक्रियार्थः:</strong> The positive digits split a total into ordered nonempty parts. There are total−1 internal gaps and places−1 cuts. The following verse states the bound ensuring the decimal digit cap is not exceeded.</p>
+<p><strong>गणितसूत्रम् / derived notation:</strong> C(total−1,places−1).</p>
+<p><strong>उदाहरणम्:</strong> Total 13, five places: 12×11×10×9/(1×2×3×4)=495.</p>
+<p><strong>Implementation:</strong> src/combinatorics.py: positive_digit_sum_count</p>
+<p><strong>Source and evidence:</strong> <a href="https://sa.wikisource.org/wiki/%E0%A4%B2%E0%A5%80%E0%A4%B2%E0%A4%BE%E0%A4%B5%E0%A4%A4%E0%A5%80_%E0%A5%A9" rel="noopener noreferrer" target="_blank">Sanskrit witness</a>; Electronic root reading; selected lexical notes are editorial, not critical. No new eligible commentary or direct handwritten folio verified.</p>
+<p><img alt="Fixed digit sum" src="/shared/dossiers/baseline/assets/images/ankapasha.svg"/></p>
+<p><a id="advanced-lil-ankapasha-79"></a></p>
+<h3 id="ललवत-ankapasha-79-validity-bound">लीलावती — ankapasha 79 — Validity bound</h3>
+<p><strong>मूलपाठः</strong> (as retrieved; witness-local numbering)</p>
+<blockquote>
+<p>नवान्वितस्थानक-संख्यकाया ऊनेऽङ्कयोगे कथितं तु वेद्यम् ।
+संक्षिप्तमुक्तं पृथुताभयेन नान्तोऽस्ति यस्माद् गणितार्णवस्य ॥७९॥</p>
+</blockquote>
+<p><strong>पदविभाग / पदार्थ (selected):</strong> नवान्वित — augmented by nine; ऊन — less; अङ्कयोग — digit sum; गणितार्णव — ocean of mathematics.</p>
+<p><strong>अनुवादः — working translation:</strong> The stated rule is to be known when the digit sum is less than the number of places plus nine. It is stated briefly to avoid excessive length, for the ocean of mathematics has no end.</p>
+<p><strong>भावार्थः / प्रक्रियार्थः:</strong> If each digit is at least one, the largest possible single digit is total−places+1. The bound keeps it at most nine. Beyond the bound the simple rule counts inadmissible digits.</p>
+<p><strong>गणितसूत्रम् / derived notation:</strong> places≤total&lt;places+9.</p>
+<p><strong>उदाहरणम्:</strong> For five places, 13 is admitted, 14 rejected by this profile.</p>
+<p><strong>Implementation:</strong> src/combinatorics.py: positive_digit_sum_count</p>
+<p><strong>Source and evidence:</strong> <a href="https://sa.wikisource.org/wiki/%E0%A4%B2%E0%A5%80%E0%A4%B2%E0%A4%BE%E0%A4%B5%E0%A4%A4%E0%A5%80_%E0%A5%A9" rel="noopener noreferrer" target="_blank">Sanskrit witness</a>; Electronic root reading; selected lexical notes are editorial, not critical. No new eligible commentary or direct handwritten folio verified.</p>
+<p><img alt="Validity bound" src="/shared/dossiers/baseline/assets/images/ankapasha.svg"/></p>
+<p><a id="advanced-lil-shredhi-52"></a></p>
+<h3 id="ललवत-shredhi-52-last-middle-and-accumulated-wealth">लीलावती — shredhi 52 — Last, middle and accumulated wealth</h3>
+<p><strong>मूलपाठः</strong> (as retrieved; witness-local numbering)</p>
+<blockquote>
+<p>व्येकपदघ्नचयो मुखयुक् स्यादन्त्यधनं मुखयुग् दलितं तत् ।
+मध्यधनं पदसंगुणितं तत् सर्व्वधनं गणितं च तदुक्तम् ॥५२॥</p>
+</blockquote>
+<p><strong>पदविभाग / पदार्थ (selected):</strong> व्येकपद — count minus one; चय — increment; मुख — initial; अन्त्य — last; मध्य — middle.</p>
+<p><strong>अनुवादः — working translation:</strong> The increment times one fewer than the terms, increased by the first, is the last amount. Add the first and halve to get the mean; multiply by the term count to obtain the total.</p>
+<p><strong>भावार्थः / प्रक्रियार्थः:</strong> Symmetric terms pair to the same sum. The inverse rules can recover first or increment from an exact sum.</p>
+<p><strong>गणितसूत्रम् / derived notation:</strong> last=a+(n−1)d; S=n(a+last)/2.</p>
+<p><strong>उदाहरणम्:</strong> a=7,d=5,n=8 → last 42, mean 49/2, total 196.</p>
+<p><strong>Implementation:</strong> src/series.py (prior); src/lilavati_math.py: progression_first</p>
+<p><strong>Source and evidence:</strong> <a href="https://sa.wikisource.org/wiki/%E0%A4%B2%E0%A5%80%E0%A4%B2%E0%A4%BE%E0%A4%B5%E0%A4%A4%E0%A5%80_%E0%A5%A9" rel="noopener noreferrer" target="_blank">Sanskrit witness</a>; Electronic root reading; selected lexical notes are editorial, not critical. No new eligible commentary or direct handwritten folio verified.</p>
+<p><a id="advanced-lil-shredhi-53"></a></p>
+<h3 id="ललवत-shredhi-53-inverse-increment-and-adjacent-initial-term-rule">लीलावती — shredhi 53 — Inverse increment and adjacent initial-term rule</h3>
+<p><strong>मूलपाठः</strong> (as retrieved; witness-local numbering)</p>
+<blockquote>
+<p>गच्छहृतं धनमादिविहीनं व्येकपदार्द्धहृतं च चयः स्यात् ॥५३॥</p>
+</blockquote>
+<p><strong>पदविभाग / पदार्थ (selected):</strong> गच्छ — number of terms; धन — accumulated wealth; आदि — first; व्येकपदार्ध — half of one less than the count.</p>
+<p><strong>अनुवादः — working translation:</strong> Divide the accumulated amount by the term count, subtract the initial amount and divide by half of one less than the count to obtain the increment.</p>
+<p><strong>भावार्थः / प्रक्रियार्थः:</strong> This is inverse arithmetic of the preceding progression rule. The adjacent unnumbered initial-term rule is separately reflected in the API by rearrangement. A one-term sequence cannot identify its increment.</p>
+<p><strong>गणितसूत्रम् / derived notation:</strong> d=2(S/n−a)/(n−1); derived inverse a=S/n−(n−1)d/2.</p>
+<p><strong>उदाहरणम्:</strong> S=105,n=7,a=6 → d=3.</p>
+<p><strong>Implementation:</strong> src/lilavati_math.py: progression_first, progression_increment</p>
+<p><strong>Source and evidence:</strong> <a href="https://sa.wikisource.org/wiki/%E0%A4%B2%E0%A5%80%E0%A4%B2%E0%A4%BE%E0%A4%B5%E0%A4%A4%E0%A5%80_%E0%A5%A9" rel="noopener noreferrer" target="_blank">Sanskrit witness</a>; Electronic root reading; selected lexical notes are editorial, not critical. No new eligible commentary or direct handwritten folio verified.</p>
+<p><a id="advanced-lil-shredhi-55"></a></p>
+<h3 id="ललवत-shredhi-55-geometric-progression-and-power-ladder">लीलावती — shredhi 55 — Geometric progression and power ladder</h3>
+<p><strong>मूलपाठः</strong> (as retrieved; witness-local numbering)</p>
+<blockquote>
+<p>विषमे गच्छे व्येके गुणकः स्थाप्यः समेऽर्धिते वर्गः ।
+गच्छक्षयान्तमन्त्याद् व्यस्तं गुणवर्गजं फलं यत् तत् ॥५५॥
+व्येकं व्येकगुणोद्धृतमादिगुणं स्याद् गुणोत्तरे गणितम् ।</p>
+</blockquote>
+<p><strong>पदविभाग / पदार्थ (selected):</strong> विषम — odd; सम — even; अर्धित — halved; वर्ग — square; व्यस्त — reverse order; गुणोत्तर — multiplicative progression.</p>
+<p><strong>अनुवादः — working translation:</strong> When the count is odd, subtract one and record the multiplier; when even, halve it and record a square. Continue until the count is exhausted and perform the operations in reverse. Subtract one from the resulting power, divide by the ratio less one, and multiply by the first term.</p>
+<p><strong>भावार्थः / प्रक्रियार्थः:</strong> The operation record enables power evaluation with integer steps. The sum follows from the difference of two shifted rows; ratio one is handled by a derived constant-row branch.</p>
+<p><strong>गणितसूत्रम् / derived notation:</strong> S=a(r^n−1)/(r−1); record multiply on odd, square on even, replay in reverse.</p>
+<p><strong>उदाहरणम्:</strong> a=2,r=3,n=7 → 2186.</p>
+<p><strong>Implementation:</strong> src/lilavati_math.py: geometric_power, geometric_sum</p>
+<p><strong>Source and evidence:</strong> <a href="https://sa.wikisource.org/wiki/%E0%A4%B2%E0%A5%80%E0%A4%B2%E0%A4%BE%E0%A4%B5%E0%A4%A4%E0%A5%80_%E0%A5%A9" rel="noopener noreferrer" target="_blank">Sanskrit witness</a>; Verse 55 plus immediately following unnumbered half-verse in this edition. No new eligible commentary or direct handwritten folio verified.</p>
+<p><img alt="Geometric progression and power ladder" src="/shared/dossiers/baseline/assets/images/geometric-progression.svg"/></p>
+<p><a id="advanced-lil-kshetra-39"></a></p>
+<h3 id="ललवत-kshetra-39-two-circumference-profiles">लीलावती — kshetra 39 — Two circumference profiles</h3>
+<p><strong>मूलपाठः</strong> (as retrieved; witness-local numbering)</p>
+<blockquote>
+<p>व्यासे भनन्दाग्नि (३९२७) हते विभक्ते
+खबाण सूर्य्यैः (१२५०) परिधिस्तु सूक्ष्मः ।
+द्वाविंशतिघ्ने विहृतेऽथशैलैः (७)
+स्थूलोऽथवा स्याद्वयवहार-योग्यः ॥३९॥</p>
+</blockquote>
+<p><strong>पदविभाग / पदार्थ (selected):</strong> व्यास — diameter; भ/नन्द/अग्नि — encoded 3927; ख/बाण/सूर्य — encoded 1250; सूक्ष्म — fine; स्थूल — coarse.</p>
+<p><strong>अनुवादः — working translation:</strong> Multiply diameter by 3927 and divide by 1250 for the finer circumference; alternatively multiply by twenty-two and divide by seven for a coarse value suitable for practice.</p>
+<p><strong>भावार्थः / प्रक्रियार्थः:</strong> Both ratios are original source parameters. The explicit choice of profile is preserved; neither is silently replaced or called exact. Parenthetic numbers are electronic annotations.</p>
+<p><strong>गणितसूत्रम् / derived notation:</strong> C=d×3927/1250 or d×22/7.</p>
+<p><strong>उदाहरणम्:</strong> d=7: coarse circumference 22; fine circumference 27489/1250.</p>
+<p><strong>Implementation:</strong> src/lilavati_math.py: circle_measures</p>
+<p><strong>Source and evidence:</strong> <a href="https://sa.wikisource.org/wiki/%E0%A4%B2%E0%A5%80%E0%A4%B2%E0%A4%BE%E0%A4%B5%E0%A4%A4%E0%A5%80_%E0%A5%A9" rel="noopener noreferrer" target="_blank">Sanskrit witness</a>; Electronic root reading; selected lexical notes are editorial, not critical. No new eligible commentary or direct handwritten folio verified.</p>
+<p><img alt="Two circumference profiles" src="/shared/dossiers/baseline/assets/images/globe-measures.svg"/></p>
+<p><a id="advanced-lil-kshetra-40"></a></p>
+<h3 id="ललवत-kshetra-40-plane-surface-and-globe-measures">लीलावती — kshetra 40 — Plane, surface and globe measures</h3>
+<p><strong>मूलपाठः</strong> (as retrieved; witness-local numbering)</p>
+<blockquote>
+<p>वृत्तक्षेत्रे परिधिगुणित व्यासपादः फलं तत्
+क्षुण्णं वेदैरुपरिपरितः कन्दुकस्येव जालम् ।
+गोलस्यैवं तदपि च फलं पृष्ठजं व्यासनिघ्नं
+षड्भिर्भक्तं भवति नियतं गोलगर्भे घनाख्यम् ॥४०॥</p>
+</blockquote>
+<p><strong>पदविभाग / पदार्थ (selected):</strong> व्यासपाद — quarter diameter; वेद — four; पृष्ठज — surface measure; घन — solid measure.</p>
+<p><strong>अनुवादः — working translation:</strong> In a circle, multiply circumference by a quarter diameter for the area. Multiply that by four for the surrounding surface of a ball-like globe. Multiply this surface by the diameter and divide by six for the solid measure within.</p>
+<p><strong>भावार्थः / प्रक्रियार्थः:</strong> This is an explicit three-stage relationship between circumference, plane measure, surface and volume; the selected circumference profile controls all dependent quantities.</p>
+<p><strong>गणितसूत्रम् / derived notation:</strong> A=Cd/4; surface=4A; volume=surface×d/6.</p>
+<p><strong>उदाहरणम्:</strong> d=7 coarse: A=77/2; surface=154; solid=539/3.</p>
+<p><strong>Implementation:</strong> src/lilavati_math.py: circle_measures</p>
+<p><strong>Source and evidence:</strong> <a href="https://sa.wikisource.org/wiki/%E0%A4%B2%E0%A5%80%E0%A4%B2%E0%A4%BE%E0%A4%B5%E0%A4%A4%E0%A5%80_%E0%A5%A9" rel="noopener noreferrer" target="_blank">Sanskrit witness</a>; Electronic root reading; selected lexical notes are editorial, not critical. No new eligible commentary or direct handwritten folio verified.</p>
+<p><img alt="Plane, surface and globe measures" src="/shared/dossiers/baseline/assets/images/globe-measures.svg"/></p>
+<p><a id="advanced-lil-kshetra-42"></a></p>
+<h3 id="ललवत-kshetra-42-sagitta-from-diameter-and-full-chord">लीलावती — kshetra 42 — Sagitta from diameter and full chord</h3>
+<p><strong>मूलपाठः</strong> (as retrieved; witness-local numbering)</p>
+<blockquote>
+<p>ज्याव्यासयोगान्तरघातमूलं व्यासस्तदूनो दलितः शरः स्यात् ॥४२॥</p>
+</blockquote>
+<p><strong>पदविभाग / पदार्थ (selected):</strong> ज्या — full chord in this context; व्यास — diameter; योगान्तरघात — product of sum and difference; शर — sagitta.</p>
+<p><strong>अनुवादः — working translation:</strong> Take the root of the product of the sum and difference of chord and diameter. Subtract from the diameter and halve to obtain the sagitta.</p>
+<p><strong>भावार्थः / प्रक्रियार्थः:</strong> Here ज्या denotes the whole chord. That is distinct from the half-chord ordinates in the trigonometric table. The stated branch is the smaller sagitta.</p>
+<p><strong>गणितसूत्रम् / derived notation:</strong> s=(d−√((d+c)(d−c)))/2.</p>
+<p><strong>उदाहरणम्:</strong> d=10,c=6 → s=1.</p>
+<p><strong>Implementation:</strong> Documented inverse; full_chord and diameter_from_chord implemented.</p>
+<p><strong>Source and evidence:</strong> <a href="https://sa.wikisource.org/wiki/%E0%A4%B2%E0%A5%80%E0%A4%B2%E0%A4%BE%E0%A4%B5%E0%A4%A4%E0%A5%80_%E0%A5%A9" rel="noopener noreferrer" target="_blank">Sanskrit witness</a>; Electronic root reading; selected lexical notes are editorial, not critical. No new eligible commentary or direct handwritten folio verified.</p>
+<p><img alt="Sagitta from diameter and full chord" src="/shared/dossiers/baseline/assets/images/globe-measures.svg"/></p>
+<p><a id="advanced-lil-kshetra-43"></a></p>
+<h3 id="ललवत-kshetra-43-full-chord-and-diameter">लीलावती — kshetra 43 — Full chord and diameter</h3>
+<p><strong>मूलपाठः</strong> (as retrieved; witness-local numbering)</p>
+<blockquote>
+<p>व्यामाच्छरोनाच्छरसंगुणाच्च मूलं द्विनिघ्नं भवतीह जीवा ।
+जीवाऽर्द्धवर्गे शरभक्तयुक्ते व्यास प्रमाणं प्रवदन्ति वृत्ते ॥४३॥</p>
+</blockquote>
+<p><strong>पदविभाग / पदार्थ (selected):</strong> शर — sagitta; जीवा — chord; द्विनिघ्न — doubled; जीवाऽर्धवर्ग — square of half-chord.</p>
+<p><strong>अनुवादः — working translation:</strong> The root of the product of sagitta and diameter diminished by sagitta, doubled, is the chord. The square of half the chord divided by the sagitta and increased by it gives the diameter.</p>
+<p><strong>भावार्थः / प्रक्रियार्थः:</strong> The first line has an electronic reading व्यामात् rather than the expected diameter expression; it is retained. The inverse requires nonzero sagitta. Cross-check the numerical example and prior geometric relationship, without treating this as a critical correction.</p>
+<p><strong>गणितसूत्रम् / derived notation:</strong> c=2√(s(d−s)); d=c²/(4s)+s.</p>
+<p><strong>उदाहरणम्:</strong> d=10,s=1 → c=6; c=6,s=1 → d=10.</p>
+<p><strong>Implementation:</strong> src/lilavati_math.py: full_chord, diameter_from_chord</p>
+<p><strong>Source and evidence:</strong> <a href="https://sa.wikisource.org/wiki/%E0%A4%B2%E0%A5%80%E0%A4%B2%E0%A4%BE%E0%A4%B5%E0%A4%A4%E0%A5%80_%E0%A5%A9" rel="noopener noreferrer" target="_blank">Sanskrit witness</a>; Electronic reading व्यामाच् preserved; proofreading pending. No new eligible commentary or direct handwritten folio verified.</p>
+<p><img alt="Full chord and diameter" src="/shared/dossiers/baseline/assets/images/globe-measures.svg"/></p>
+<p><a id="advanced-lil-chiti-52"></a></p>
+<h3 id="ललवत-chiti-52-solid-measure-and-brick-count">लीलावती — chiti 52 — Solid measure and brick count</h3>
+<p><strong>मूलपाठः</strong> (as retrieved; witness-local numbering)</p>
+<blockquote>
+<p>उच्छ्रयेण गुणितं चितेरपि क्षेत्रसम्भवफलं घनं भवेत् ।
+इष्टकाघनहृते घने चितेरिष्टिका परिमितिश्च लभ्यते ॥५२॥
+इष्टकोच्छ्रयह्रदुच्छ्रिति-श्चितेः स्युस्तराश्च दृषदां चितेरपि ।</p>
+</blockquote>
+<p><strong>पदविभाग / पदार्थ (selected):</strong> चिति — pile; क्षेत्रफल — base area; उच्छ्रय — height; घन — volume; इष्टका — brick; तर — layer.</p>
+<p><strong>अनुवादः — working translation:</strong> Multiply the base area by height to obtain the pile volume. Divide by the volume of a brick to obtain the brick count. The layer count is obtained from the corresponding heights.</p>
+<p><strong>भावार्थः / प्रक्रियार्थः:</strong> Uniform solid geometry assumes no voids or joints; an exact fractional count is retained if an input is not a whole number of bricks. Layer count is documented, not a separate API.</p>
+<p><strong>गणितसूत्रम् / derived notation:</strong> V=A h; count=V/v_brick; layers=h/h_brick.</p>
+<p><strong>उदाहरणम्:</strong> A=40,h=3,brick volume=1/8 → 960.</p>
+<p><strong>Implementation:</strong> src/lilavati_math.py: brick_count</p>
+<p><strong>Source and evidence:</strong> <a href="https://sa.wikisource.org/wiki/%E0%A4%B2%E0%A5%80%E0%A4%B2%E0%A4%BE%E0%A4%B5%E0%A4%A4%E0%A5%80_%E0%A5%A9" rel="noopener noreferrer" target="_blank">Sanskrit witness</a>; Verse 52 plus adjacent continuation; numbering is local to the second part. No new eligible commentary or direct handwritten folio verified.</p>
+<p><img alt="Solid measure and brick count" src="/shared/dossiers/baseline/assets/images/globe-measures.svg"/></p>
+<p><a id="advanced-ping-8-2"></a></p>
+<h3 id="पङगलछनदसतरम-8-2-prosodic-counting-sūtra">पिङ्गलछन्दःसूत्रम् — 8 2 — Prosodic counting sūtra</h3>
+<p><strong>मूलपाठः</strong> (as retrieved; witness-local numbering)</p>
+<blockquote>
+<p>द्विकौ ग्लौ । ८.२ ।</p>
+</blockquote>
+<p><strong>पदविभाग / पदार्थ (selected):</strong> द्विकौ — twofold; ग्/ल् — गुरु/लघु signs.</p>
+<p><strong>अनुवादः — working translation:</strong> The two signs G and L are taken twofold.</p>
+<p><strong>भावार्थः / प्रक्रियार्थः:</strong> Read with 8.3–4 and the later explicit enumeration witness; this compressed instruction begins the expansion of patterns.</p>
+<p><strong>गणितसूत्रम् / derived notation:</strong> Operational row convention is established separately by VR 6.2–5.</p>
+<p><strong>उदाहरणम्:</strong> For three places the independent explicit profile has eight rows.</p>
+<p><strong>Implementation:</strong> src/prosody.py (VR profile, not independent Pingala reconstruction)</p>
+<p><strong>Source and evidence:</strong> <a href="https://sa.wikisource.org/wiki/%E0%A4%AA%E0%A4%BF%E0%A4%99%E0%A5%8D%E0%A4%97%E0%A4%B2%E0%A4%9B%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A4%83%E0%A4%B8%E0%A5%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D/%E0%A4%85%E0%A4%B7%E0%A5%8D%E0%A4%9F%E0%A4%AE%E0%A5%8B%E0%A4%BD%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83" rel="noopener noreferrer" target="_blank">Sanskrit witness</a>; Compressed electronic sūtra; segmentation and translation provisional, early commentary verification pending. No new eligible commentary or direct handwritten folio verified.</p>
+<p><img alt="Prosodic counting sūtra" src="/shared/dossiers/baseline/assets/images/prosody-prastara.svg"/></p>
+<p><a id="advanced-ping-8-3"></a></p>
+<h3 id="पङगलछनदसतरम-8-3-prosodic-counting-sūtra">पिङ्गलछन्दःसूत्रम् — 8 3 — Prosodic counting sūtra</h3>
+<p><strong>मूलपाठः</strong> (as retrieved; witness-local numbering)</p>
+<blockquote>
+<p>मिश्रौ च । ८.३ ।</p>
+</blockquote>
+<p><strong>पदविभाग / पदार्थ (selected):</strong> मिश्र — mixed; च — and.</p>
+<p><strong>अनुवादः — working translation:</strong> And the mixed pairs.</p>
+<p><strong>भावार्थः / प्रक्रियार्थः:</strong> The two homogeneous and two mixed pairs together exhaust the two-place patterns.</p>
+<p><strong>गणितसूत्रम् / derived notation:</strong> Operational row convention is established separately by VR 6.2–5.</p>
+<p><strong>उदाहरणम्:</strong> For three places the independent explicit profile has eight rows.</p>
+<p><strong>Implementation:</strong> src/prosody.py (VR profile, not independent Pingala reconstruction)</p>
+<p><strong>Source and evidence:</strong> <a href="https://sa.wikisource.org/wiki/%E0%A4%AA%E0%A4%BF%E0%A4%99%E0%A5%8D%E0%A4%97%E0%A4%B2%E0%A4%9B%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A4%83%E0%A4%B8%E0%A5%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D/%E0%A4%85%E0%A4%B7%E0%A5%8D%E0%A4%9F%E0%A4%AE%E0%A5%8B%E0%A4%BD%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83" rel="noopener noreferrer" target="_blank">Sanskrit witness</a>; Compressed electronic sūtra; segmentation and translation provisional, early commentary verification pending. No new eligible commentary or direct handwritten folio verified.</p>
+<p><img alt="Prosodic counting sūtra" src="/shared/dossiers/baseline/assets/images/prosody-prastara.svg"/></p>
+<p><a id="advanced-ping-8-4"></a></p>
+<h3 id="पङगलछनदसतरम-8-4-prosodic-counting-sūtra">पिङ्गलछन्दःसूत्रम् — 8 4 — Prosodic counting sūtra</h3>
+<p><strong>मूलपाठः</strong> (as retrieved; witness-local numbering)</p>
+<blockquote>
+<p>पृथग्लामिश्राः । ८.४ ।</p>
+</blockquote>
+<p><strong>पदविभाग / पदार्थ (selected):</strong> पृथक् — separately; mixed expression has uncertain segmentation.</p>
+<p><strong>अनुवादः — working translation:</strong> Separately [the L/mixed arrangements; compressed expression].</p>
+<p><strong>भावार्थः / प्रक्रियार्थः:</strong> The exact compound needs a verified commentary. It is not used alone to establish the row order.</p>
+<p><strong>गणितसूत्रम् / derived notation:</strong> Operational row convention is established separately by VR 6.2–5.</p>
+<p><strong>उदाहरणम्:</strong> For three places the independent explicit profile has eight rows.</p>
+<p><strong>Implementation:</strong> src/prosody.py (VR profile, not independent Pingala reconstruction)</p>
+<p><strong>Source and evidence:</strong> <a href="https://sa.wikisource.org/wiki/%E0%A4%AA%E0%A4%BF%E0%A4%99%E0%A5%8D%E0%A4%97%E0%A4%B2%E0%A4%9B%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A4%83%E0%A4%B8%E0%A5%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D/%E0%A4%85%E0%A4%B7%E0%A5%8D%E0%A4%9F%E0%A4%AE%E0%A5%8B%E0%A4%BD%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83" rel="noopener noreferrer" target="_blank">Sanskrit witness</a>; Compressed electronic sūtra; segmentation and translation provisional, early commentary verification pending. No new eligible commentary or direct handwritten folio verified.</p>
+<p><img alt="Prosodic counting sūtra" src="/shared/dossiers/baseline/assets/images/prosody-prastara.svg"/></p>
+<p><a id="advanced-ping-8-5"></a></p>
+<h3 id="पङगलछनदसतरम-8-5-prosodic-counting-sūtra">पिङ्गलछन्दःसूत्रम् — 8 5 — Prosodic counting sūtra</h3>
+<p><strong>मूलपाठः</strong> (as retrieved; witness-local numbering)</p>
+<blockquote>
+<p>वसवस्त्रिकाः । ८.५ ।</p>
+</blockquote>
+<p><strong>पदविभाग / पदार्थ (selected):</strong> वसवः — eight; त्रिक — three-place groups.</p>
+<p><strong>अनुवादः — working translation:</strong> The three-place groups are eight.</p>
+<p><strong>भावार्थः / प्रक्रियार्थः:</strong> Eight is a traditional numerical expression from the Vasus; the three-place count is reproduced by three successive doublings.</p>
+<p><strong>गणितसूत्रम् / derived notation:</strong> Operational row convention is established separately by VR 6.2–5.</p>
+<p><strong>उदाहरणम्:</strong> For three places the independent explicit profile has eight rows.</p>
+<p><strong>Implementation:</strong> src/prosody.py (VR profile, not independent Pingala reconstruction)</p>
+<p><strong>Source and evidence:</strong> <a href="https://sa.wikisource.org/wiki/%E0%A4%AA%E0%A4%BF%E0%A4%99%E0%A5%8D%E0%A4%97%E0%A4%B2%E0%A4%9B%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A4%83%E0%A4%B8%E0%A5%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D/%E0%A4%85%E0%A4%B7%E0%A5%8D%E0%A4%9F%E0%A4%AE%E0%A5%8B%E0%A4%BD%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83" rel="noopener noreferrer" target="_blank">Sanskrit witness</a>; Compressed electronic sūtra; segmentation and translation provisional, early commentary verification pending. No new eligible commentary or direct handwritten folio verified.</p>
+<p><img alt="Prosodic counting sūtra" src="/shared/dossiers/baseline/assets/images/prosody-prastara.svg"/></p>
+<p><a id="advanced-ping-8-6"></a></p>
+<h3 id="पङगलछनदसतरम-8-6-prosodic-counting-sūtra">पिङ्गलछन्दःसूत्रम् — 8 6 — Prosodic counting sūtra</h3>
+<p><strong>मूलपाठः</strong> (as retrieved; witness-local numbering)</p>
+<blockquote>
+<p>लर्धे । ८.६ ।</p>
+</blockquote>
+<p><strong>पदविभाग / पदार्थ (selected):</strong> ल् — light sign; अर्ध — half (working segmentation).</p>
+<p><strong>अनुवादः — working translation:</strong> L at halving [in the recovery procedure].</p>
+<p><strong>भावार्थः / प्रक्रियार्थः:</strong> Compare the explicit even-halving instruction in VR 6.4; the sūtra alone is compressed.</p>
+<p><strong>गणितसूत्रम् / derived notation:</strong> Operational row convention is established separately by VR 6.2–5.</p>
+<p><strong>उदाहरणम्:</strong> For three places the independent explicit profile has eight rows.</p>
+<p><strong>Implementation:</strong> src/prosody.py (VR profile, not independent Pingala reconstruction)</p>
+<p><strong>Source and evidence:</strong> <a href="https://sa.wikisource.org/wiki/%E0%A4%AA%E0%A4%BF%E0%A4%99%E0%A5%8D%E0%A4%97%E0%A4%B2%E0%A4%9B%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A4%83%E0%A4%B8%E0%A5%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D/%E0%A4%85%E0%A4%B7%E0%A5%8D%E0%A4%9F%E0%A4%AE%E0%A5%8B%E0%A4%BD%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83" rel="noopener noreferrer" target="_blank">Sanskrit witness</a>; Compressed electronic sūtra; segmentation and translation provisional, early commentary verification pending. No new eligible commentary or direct handwritten folio verified.</p>
+<p><img alt="Prosodic counting sūtra" src="/shared/dossiers/baseline/assets/images/prosody-prastara.svg"/></p>
+<p><a id="advanced-ping-8-7"></a></p>
+<h3 id="पङगलछनदसतरम-8-7-prosodic-counting-sūtra">पिङ्गलछन्दःसूत्रम् — 8 7 — Prosodic counting sūtra</h3>
+<p><strong>मूलपाठः</strong> (as retrieved; witness-local numbering)</p>
+<blockquote>
+<p>सैकेग् । ८.७ ।</p>
+</blockquote>
+<p><strong>पदविभाग / पदार्थ (selected):</strong> सैक — with one; ग् — heavy sign.</p>
+<p><strong>अनुवादः — working translation:</strong> G with addition of one [before halving].</p>
+<p><strong>भावार्थः / प्रक्रियार्थः:</strong> The later explicit recovery rule establishes the operational reading. No unverified commentary is adopted.</p>
+<p><strong>गणितसूत्रम् / derived notation:</strong> Operational row convention is established separately by VR 6.2–5.</p>
+<p><strong>उदाहरणम्:</strong> For three places the independent explicit profile has eight rows.</p>
+<p><strong>Implementation:</strong> src/prosody.py (VR profile, not independent Pingala reconstruction)</p>
+<p><strong>Source and evidence:</strong> <a href="https://sa.wikisource.org/wiki/%E0%A4%AA%E0%A4%BF%E0%A4%99%E0%A5%8D%E0%A4%97%E0%A4%B2%E0%A4%9B%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A4%83%E0%A4%B8%E0%A5%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D/%E0%A4%85%E0%A4%B7%E0%A5%8D%E0%A4%9F%E0%A4%AE%E0%A5%8B%E0%A4%BD%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83" rel="noopener noreferrer" target="_blank">Sanskrit witness</a>; Compressed electronic sūtra; segmentation and translation provisional, early commentary verification pending. No new eligible commentary or direct handwritten folio verified.</p>
+<p><img alt="Prosodic counting sūtra" src="/shared/dossiers/baseline/assets/images/prosody-prastara.svg"/></p>
+<p><a id="advanced-ping-8-8"></a></p>
+<h3 id="पङगलछनदसतरम-8-8-prosodic-counting-sūtra">पिङ्गलछन्दःसूत्रम् — 8 8 — Prosodic counting sūtra</h3>
+<p><strong>मूलपाठः</strong> (as retrieved; witness-local numbering)</p>
+<blockquote>
+<p>प्रतिलोमगुणं द्विर्लाद्यम् । ८.८ ।</p>
+</blockquote>
+<p><strong>पदविभाग / पदार्थ (selected):</strong> प्रतिलोम — reverse; गुण — multiplication; द्विः — twice; expression लाद्यम् provisional.</p>
+<p><strong>अनुवादः — working translation:</strong> Double in reverse order [with the prescribed L-related operation].</p>
+<p><strong>भावार्थः / प्रक्रियार्थः:</strong> Compare the explicit rank rule VR 6.5. A single opaque sūtra is insufficient to set a computational profile.</p>
+<p><strong>गणितसूत्रम् / derived notation:</strong> Operational row convention is established separately by VR 6.2–5.</p>
+<p><strong>उदाहरणम्:</strong> For three places the independent explicit profile has eight rows.</p>
+<p><strong>Implementation:</strong> src/prosody.py (VR profile, not independent Pingala reconstruction)</p>
+<p><strong>Source and evidence:</strong> <a href="https://sa.wikisource.org/wiki/%E0%A4%AA%E0%A4%BF%E0%A4%99%E0%A5%8D%E0%A4%97%E0%A4%B2%E0%A4%9B%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A4%83%E0%A4%B8%E0%A5%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D/%E0%A4%85%E0%A4%B7%E0%A5%8D%E0%A4%9F%E0%A4%AE%E0%A5%8B%E0%A4%BD%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83" rel="noopener noreferrer" target="_blank">Sanskrit witness</a>; Compressed electronic sūtra; segmentation and translation provisional, early commentary verification pending. No new eligible commentary or direct handwritten folio verified.</p>
+<p><img alt="Prosodic counting sūtra" src="/shared/dossiers/baseline/assets/images/prosody-prastara.svg"/></p>
+<p><a id="advanced-ping-8-9"></a></p>
+<h3 id="पङगलछनदसतरम-8-9-prosodic-counting-sūtra">पिङ्गलछन्दःसूत्रम् — 8 9 — Prosodic counting sūtra</h3>
+<p><strong>मूलपाठः</strong> (as retrieved; witness-local numbering)</p>
+<blockquote>
+<p>ततोग्येकं जह्यात् । ८.९ ।</p>
+</blockquote>
+<p><strong>पदविभाग / पदार्थ (selected):</strong> ततः — then; एकम् — one; जह्यात् — discard.</p>
+<p><strong>अनुवादः — working translation:</strong> Then discard one [compressed expression].</p>
+<p><strong>भावार्थः / प्रक्रियार्थः:</strong> Preserve the received electronic spelling. Exact relation to the row-number convention needs commentary verification.</p>
+<p><strong>गणितसूत्रम् / derived notation:</strong> Operational row convention is established separately by VR 6.2–5.</p>
+<p><strong>उदाहरणम्:</strong> For three places the independent explicit profile has eight rows.</p>
+<p><strong>Implementation:</strong> src/prosody.py (VR profile, not independent Pingala reconstruction)</p>
+<p><strong>Source and evidence:</strong> <a href="https://sa.wikisource.org/wiki/%E0%A4%AA%E0%A4%BF%E0%A4%99%E0%A5%8D%E0%A4%97%E0%A4%B2%E0%A4%9B%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A4%83%E0%A4%B8%E0%A5%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D/%E0%A4%85%E0%A4%B7%E0%A5%8D%E0%A4%9F%E0%A4%AE%E0%A5%8B%E0%A4%BD%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83" rel="noopener noreferrer" target="_blank">Sanskrit witness</a>; Compressed electronic sūtra; segmentation and translation provisional, early commentary verification pending. No new eligible commentary or direct handwritten folio verified.</p>
+<p><img alt="Prosodic counting sūtra" src="/shared/dossiers/baseline/assets/images/prosody-prastara.svg"/></p>
+<p><a id="advanced-vr-6-1"></a></p>
+<h3 id="वततरतनकर-6-1-six-prosodic-procedures">वृत्तरत्नाकरः — 6 1 — Six prosodic procedures</h3>
+<p><strong>मूलपाठः</strong> (as retrieved; witness-local numbering)</p>
+<blockquote>
+<p>प्रस्तारो नष्टमुद्दिष्टमेकद्वयादिलगक्रिया ।
+सङ्ख्यानमध्वयोगश्च षडेते प्रत्ययाः स्मृताः ॥</p>
+</blockquote>
+<p><strong>पदविभाग / पदार्थ (selected):</strong> प्रस्तार — enumeration; नष्ट — recovery; उद्दिष्ट — row identification; लगक्रिया — counts; सङ्ख्यान — total; अध्वयोग — span.</p>
+<p><strong>अनुवादः — working translation:</strong> Enumeration, recovery, identification, counting patterns with one, two and other L places, total count, and span are the six procedures.</p>
+<p><strong>भावार्थः / प्रक्रियार्थः:</strong> The verse provides the six-part organization, not their numerical operations.</p>
+<p><strong>गणितसूत्रम् / derived notation:</strong> Six procedures, detailed in verses 2–9.</p>
+<p><strong>उदाहरणम्:</strong> n=3 gives eight rows.</p>
+<p><strong>Implementation:</strong> src/prosody.py</p>
+<p><strong>Source and evidence:</strong> <a href="https://sa.wikibooks.org/wiki/%E0%A4%B5%E0%A5%83%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%B0%E0%A4%A4%E0%A5%8D%E0%A4%A8%E0%A4%BE%E0%A4%95%E0%A4%B0" rel="noopener noreferrer" target="_blank">Sanskrit witness</a>; Electronic root verse; only the root text is used, commentary provenance not asserted. No new eligible commentary or direct handwritten folio verified.</p>
+<p><img alt="Six prosodic procedures" src="/shared/dossiers/baseline/assets/images/prosody-prastara.svg"/></p>
+<p><a id="advanced-vr-6-2"></a></p>
+<h3 id="वततरतनकर-6-2-six-prosodic-procedures">वृत्तरत्नाकरः — 6 2 — Six prosodic procedures</h3>
+<p><strong>मूलपाठः</strong> (as retrieved; witness-local numbering)</p>
+<blockquote>
+<p>पादे सर्वगुरावाद्याल्लघुं न्यस्य गुरोरधः ।
+यथोपरि तथा शेषं भूयः कुर्यादमुं विधिम् ॥</p>
+</blockquote>
+<p><strong>पदविभाग / पदार्थ (selected):</strong> सर्वगुरु — all heavy; आद्यात् — from the beginning; लघु — light; शेष — remaining.</p>
+<p><strong>अनुवादः — working translation:</strong> Start with an all-heavy quarter. Place a light below the first heavy; copy the remaining positions as above and repeat the procedure.</p>
+<p><strong>भावार्थः / प्रक्रियार्थः:</strong> The first position is the fast-changing position. The next verse tells how to refill the empty earlier positions.</p>
+<p><strong>गणितसूत्रम् / derived notation:</strong> Change first G to L, keep later places.</p>
+<p><strong>उदाहरणम्:</strong> GGG → LGG.</p>
+<p><strong>Implementation:</strong> src/prosody.py: prastara</p>
+<p><strong>Source and evidence:</strong> <a href="https://sa.wikibooks.org/wiki/%E0%A4%B5%E0%A5%83%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%B0%E0%A4%A4%E0%A5%8D%E0%A4%A8%E0%A4%BE%E0%A4%95%E0%A4%B0" rel="noopener noreferrer" target="_blank">Sanskrit witness</a>; Electronic root verse; only the root text is used, commentary provenance not asserted. No new eligible commentary or direct handwritten folio verified.</p>
+<p><img alt="Six prosodic procedures" src="/shared/dossiers/baseline/assets/images/prosody-prastara.svg"/></p>
+<p><a id="advanced-vr-6-3"></a></p>
+<h3 id="वततरतनकर-6-3-six-prosodic-procedures">वृत्तरत्नाकरः — 6 3 — Six prosodic procedures</h3>
+<p><strong>मूलपाठः</strong> (as retrieved; witness-local numbering)</p>
+<blockquote>
+<p>ऊने दद्याद् गुरूनेव यावत्सर्वलघुर्भवेत् ।
+प्रस्तारोऽयं समाख्यातश्छन्दोविचितिवेदिभिः ॥</p>
+</blockquote>
+<p><strong>पदविभाग / पदार्थ (selected):</strong> ऊन — vacant; गुरु — heavy; सर्वलघु — all light.</p>
+<p><strong>अनुवादः — working translation:</strong> Fill the empty positions with heavy syllables until all become light. This is called enumeration by those who know the arrangement of metres.</p>
+<p><strong>भावार्थः / प्रक्रियार्थः:</strong> Restore places before the changed G to G. End at the all-L row; no repeat is emitted.</p>
+<p><strong>गणितसूत्रम् / derived notation:</strong> If prefix is L…L before a G, replace by G…G,L.</p>
+<p><strong>उदाहरणम्:</strong> LGG → GLG; final LLL.</p>
+<p><strong>Implementation:</strong> src/prosody.py: prastara</p>
+<p><strong>Source and evidence:</strong> <a href="https://sa.wikibooks.org/wiki/%E0%A4%B5%E0%A5%83%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%B0%E0%A4%A4%E0%A5%8D%E0%A4%A8%E0%A4%BE%E0%A4%95%E0%A4%B0" rel="noopener noreferrer" target="_blank">Sanskrit witness</a>; Electronic root verse; only the root text is used, commentary provenance not asserted. No new eligible commentary or direct handwritten folio verified.</p>
+<p><img alt="Six prosodic procedures" src="/shared/dossiers/baseline/assets/images/prosody-prastara.svg"/></p>
+<p><a id="advanced-vr-6-4"></a></p>
+<h3 id="वततरतनकर-6-4-six-prosodic-procedures">वृत्तरत्नाकरः — 6 4 — Six prosodic procedures</h3>
+<p><strong>मूलपाठः</strong> (as retrieved; witness-local numbering)</p>
+<blockquote>
+<p>नष्टस्य यो भवेदङ्कस्तस्यार्धेऽर्धे समे च लः ॥
+विषमे चैकमाधाय स्यादर्धेऽर्धे गुरुभवेत् ॥</p>
+</blockquote>
+<p><strong>पदविभाग / पदार्थ (selected):</strong> नष्ट — lost; अङ्क — index; सम — even; विषम — odd; अर्ध — half.</p>
+<p><strong>अनुवादः — working translation:</strong> For the lost row number, at each halving put L when even; when odd add one and halve, and put G.</p>
+<p><strong>भावार्थः / प्रक्रियार्थः:</strong> One-based indexing is essential: even corresponds to L, odd to G; the updated row is used for the next place.</p>
+<p><strong>गणितसूत्रम् / derived notation:</strong> r even → L,r/2; r odd → G,(r+1)/2.</p>
+<p><strong>उदाहरणम्:</strong> row 6: 6→3 L, 3→2 G, 2→1 L; LGL.</p>
+<p><strong>Implementation:</strong> src/prosody.py: nashta</p>
+<p><strong>Source and evidence:</strong> <a href="https://sa.wikibooks.org/wiki/%E0%A4%B5%E0%A5%83%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%B0%E0%A4%A4%E0%A5%8D%E0%A4%A8%E0%A4%BE%E0%A4%95%E0%A4%B0" rel="noopener noreferrer" target="_blank">Sanskrit witness</a>; Electronic root verse; only the root text is used, commentary provenance not asserted. No new eligible commentary or direct handwritten folio verified.</p>
+<p><img alt="Six prosodic procedures" src="/shared/dossiers/baseline/assets/images/prosody-prastara.svg"/></p>
+<p><a id="advanced-vr-6-5"></a></p>
+<h3 id="वततरतनकर-6-5-six-prosodic-procedures">वृत्तरत्नाकरः — 6 5 — Six prosodic procedures</h3>
+<p><strong>मूलपाठः</strong> (as retrieved; witness-local numbering)</p>
+<blockquote>
+<p>उद्दिष्टं द्विगुणानाद्यादुपर्यङ्कान्समालिखेत् ।
+लघुस्था ये च तत्राङ्कास्तैः सैकैर्मिश्रितैर्भवेत् ॥</p>
+</blockquote>
+<p><strong>पदविभाग / पदार्थ (selected):</strong> द्विगुण — doubled; लघुस्था — L positions; सैक — plus one.</p>
+<p><strong>अनुवादः — working translation:</strong> Write successive doubled numbers beginning at the first position; add the numbers standing over the light syllables and add one.</p>
+<p><strong>भावार्थः / प्रक्रियार्थः:</strong> Weights are 1,2,4,… in written order. Rank and recovery are inverses for a fixed length.</p>
+<p><strong>गणितसूत्रम् / derived notation:</strong> row=1+sum of weights of L.</p>
+<p><strong>उदाहरणम्:</strong> LGL → 1+1+4=6.</p>
+<p><strong>Implementation:</strong> src/prosody.py: uddishta</p>
+<p><strong>Source and evidence:</strong> <a href="https://sa.wikibooks.org/wiki/%E0%A4%B5%E0%A5%83%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%B0%E0%A4%A4%E0%A5%8D%E0%A4%A8%E0%A4%BE%E0%A4%95%E0%A4%B0" rel="noopener noreferrer" target="_blank">Sanskrit witness</a>; Electronic root verse; only the root text is used, commentary provenance not asserted. No new eligible commentary or direct handwritten folio verified.</p>
+<p><img alt="Six prosodic procedures" src="/shared/dossiers/baseline/assets/images/prosody-prastara.svg"/></p>
+<p><a id="advanced-vr-6-6"></a></p>
+<h3 id="वततरतनकर-6-6-six-prosodic-procedures">वृत्तरत्नाकरः — 6 6 — Six prosodic procedures</h3>
+<p><strong>मूलपाठः</strong> (as retrieved; witness-local numbering)</p>
+<blockquote>
+<p>वर्णान्वृत्तभवान्सैकानौत्तराधर्यतः स्थितान् ।
+एकादिक्रमतश्चैतानुपर्युपरि निक्षिपेत् ॥</p>
+</blockquote>
+<p><strong>पदविभाग / पदार्थ (selected):</strong> वर्ण — positions; सैक — plus one; उत्तराधर्य — upper/lower arrangement.</p>
+<p><strong>अनुवादः — working translation:</strong> Arrange the numbers associated with the metrical positions, increased by one, above and below, and accumulate beginning with one.</p>
+<p><strong>भावार्थः / प्रक्रियार्थः:</strong> The row construction is read with verse 7. The implementation uses the derived adjacent-count accumulation, not a facsimile of the textual layout.</p>
+<p><strong>गणितसूत्रम् / derived notation:</strong> C(n,j)=C(n−1,j)+C(n−1,j−1) (derived).</p>
+<p><strong>उदाहरणम्:</strong> n=3 count row 1,3,3,1.</p>
+<p><strong>Implementation:</strong> src/prosody.py: lagakriya</p>
+<p><strong>Source and evidence:</strong> <a href="https://sa.wikibooks.org/wiki/%E0%A4%B5%E0%A5%83%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%B0%E0%A4%A4%E0%A5%8D%E0%A4%A8%E0%A4%BE%E0%A4%95%E0%A4%B0" rel="noopener noreferrer" target="_blank">Sanskrit witness</a>; Electronic root verse; only the root text is used, commentary provenance not asserted. No new eligible commentary or direct handwritten folio verified.</p>
+<p><img alt="Six prosodic procedures" src="/shared/dossiers/baseline/assets/images/prosody-prastara.svg"/></p>
+<p><a id="advanced-vr-6-7"></a></p>
+<h3 id="वततरतनकर-6-7-six-prosodic-procedures">वृत्तरत्नाकरः — 6 7 — Six prosodic procedures</h3>
+<p><strong>मूलपाठः</strong> (as retrieved; witness-local numbering)</p>
+<blockquote>
+<p>उपान्त्यतो निवर्तेत त्यजन्नेकैकमूर्ध्वतः ।
+उपर्याद्याद् गुरोरेकमेकद्व्यादिलगक्रिया ॥</p>
+</blockquote>
+<p><strong>पदविभाग / पदार्थ (selected):</strong> उपान्त्य — penultimate; निवर्तेत — return; एकैक — one at a time; लगक्रिया — count by L/G.</p>
+<p><strong>अनुवादः — working translation:</strong> Return from the penultimate position, omitting one at a time above; the upper row gives the counts with one, two and other light syllables.</p>
+<p><strong>भावार्थः / प्रक्रियार्थः:</strong> Counts by number of L positions form a distribution over all patterns. The exact historical layout remains to be reconstructed from manuscript and commentary evidence.</p>
+<p><strong>गणितसूत्रम् / derived notation:</strong> Sum across all L-counts equals total patterns.</p>
+<p><strong>उदाहरणम्:</strong> n=4: 1,4,6,4,1.</p>
+<p><strong>Implementation:</strong> src/prosody.py: lagakriya</p>
+<p><strong>Source and evidence:</strong> <a href="https://sa.wikibooks.org/wiki/%E0%A4%B5%E0%A5%83%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%B0%E0%A4%A4%E0%A5%8D%E0%A4%A8%E0%A4%BE%E0%A4%95%E0%A4%B0" rel="noopener noreferrer" target="_blank">Sanskrit witness</a>; Electronic root verse; only the root text is used, commentary provenance not asserted. No new eligible commentary or direct handwritten folio verified.</p>
+<p><img alt="Six prosodic procedures" src="/shared/dossiers/baseline/assets/images/prosody-prastara.svg"/></p>
+<p><a id="advanced-vr-6-8"></a></p>
+<h3 id="वततरतनकर-6-8-six-prosodic-procedures">वृत्तरत्नाकरः — 6 8 — Six prosodic procedures</h3>
+<p><strong>मूलपाठः</strong> (as retrieved; witness-local numbering)</p>
+<blockquote>
+<p>लगक्रियाङ्कसन्दोहे भवेत्सङ्ख्या विमिश्रिते ।
+उद्दिष्टाङ्कसमाहारः सैका वा जनयेदिमाम् ॥</p>
+</blockquote>
+<p><strong>पदविभाग / पदार्थ (selected):</strong> सन्दोह — aggregate; सङ्ख्या — total; समाहार — sum; सैका — plus one.</p>
+<p><strong>अनुवादः — working translation:</strong> The sum of the L-count numbers gives the total; alternatively the sum of the identification weights with one added gives it.</p>
+<p><strong>भावार्थः / प्रक्रियार्थः:</strong> Both counting routes agree: append G or L to each previous pattern, doubling the count, or add the positional weights plus one.</p>
+<p><strong>गणितसूत्रम् / derived notation:</strong> N=2^n, a shorthand for repeated doubling.</p>
+<p><strong>उदाहरणम्:</strong> n=3: 1+3+3+1=8; 1+2+4+1=8.</p>
+<p><strong>Implementation:</strong> src/prosody.py: pattern_count</p>
+<p><strong>Source and evidence:</strong> <a href="https://sa.wikibooks.org/wiki/%E0%A4%B5%E0%A5%83%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%B0%E0%A4%A4%E0%A5%8D%E0%A4%A8%E0%A4%BE%E0%A4%95%E0%A4%B0" rel="noopener noreferrer" target="_blank">Sanskrit witness</a>; Electronic root verse; only the root text is used, commentary provenance not asserted. No new eligible commentary or direct handwritten folio verified.</p>
+<p><img alt="Six prosodic procedures" src="/shared/dossiers/baseline/assets/images/prosody-prastara.svg"/></p>
+<p><a id="advanced-vr-6-9"></a></p>
+<h3 id="वततरतनकर-6-9-six-prosodic-procedures">वृत्तरत्नाकरः — 6 9 — Six prosodic procedures</h3>
+<p><strong>मूलपाठः</strong> (as retrieved; witness-local numbering)</p>
+<blockquote>
+<p>सङ्ख्यैव द्विगुणैकोना सद्भिरध्वा प्रकीर्तितः ।
+वृत्तस्याङ्गुलिका व्याप्तिरधः कुर्यात्तथाङ्गुलिम् ॥</p>
+</blockquote>
+<p><strong>पदविभाग / पदार्थ (selected):</strong> द्विगुण — doubled; एकोन — less one; अध्वा — span; अङ्गुलि — finger breadth.</p>
+<p><strong>अनुवादः — working translation:</strong> Twice the count less one is called the span; the metrical row is given a finger breadth of extent and similarly below.</p>
+<p><strong>भावार्थः / प्रक्रियार्थः:</strong> The numeric span rule is distinct from physical layout. The software returns only the numerical count of row positions and intervening spaces.</p>
+<p><strong>गणितसूत्रम् / derived notation:</strong> span=2N−1.</p>
+<p><strong>उदाहरणम्:</strong> Eight rows → 15 units.</p>
+<p><strong>Implementation:</strong> src/prosody.py: adhvayoga</p>
+<p><strong>Source and evidence:</strong> <a href="https://sa.wikibooks.org/wiki/%E0%A4%B5%E0%A5%83%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%B0%E0%A4%A4%E0%A5%8D%E0%A4%A8%E0%A4%BE%E0%A4%95%E0%A4%B0" rel="noopener noreferrer" target="_blank">Sanskrit witness</a>; Electronic root verse; only the root text is used, commentary provenance not asserted. No new eligible commentary or direct handwritten folio verified.</p>
+<p><img alt="Six prosodic procedures" src="/shared/dossiers/baseline/assets/images/prosody-prastara.svg"/></p>
+<p><a id="advanced-gss-mishraka-218"></a></p>
+<h3 id="गणतसरसङगरह-mishraka-218-unordered-selections-provisional-transcription">गणितसारसङ्ग्रहः — mishraka 218 — Unordered selections — provisional transcription</h3>
+<p><strong>मूलपाठः</strong> (as retrieved; witness-local numbering)</p>
+<blockquote>
+<p>एकाद्योकोत्तरतः पदमूर्वधर्यतः क्रमोत्क्रमशः ।
+स्थाप्य प्रतिलोमनं प्रतिलोमग्नेन भाजितं सारम् ॥ २१८ ॥</p>
+</blockquote>
+<p><strong>पदविभाग / पदार्थ (selected):</strong> एकादि — beginning with one; क्रम/उत्क्रम — direct/reverse order; भाजित — divided. Corrupted compounds not silently repaired.</p>
+<p><strong>अनुवादः — working translation:</strong> Working procedural sense: arrange successive numbers in direct and reverse rows; divide the product from the reverse side by the corresponding product in the other row.</p>
+<p><strong>भावार्थः / प्रक्रियार्थः:</strong> The electronic reading is damaged. A second OCR transcription has पदमूर्ध्वाधर्यतः and प्रतिलोमन्नं; neither is a verified manuscript reading. The selection rule is a working reconstruction, supported independently by prosodic counts.</p>
+<p><strong>गणितसूत्रम् / derived notation:</strong> C(n,r)=n(n−1)…(n−r+1)/(1×2×…×r).</p>
+<p><strong>उदाहरणम्:</strong> Six objects: choice counts 6,15,20,15,6,1; total nonempty 63.</p>
+<p><strong>Implementation:</strong> src/combinatorics.py: choice_count</p>
+<p><strong>Source and evidence:</strong> <a href="https://sa.wikisource.org/wiki/%E0%A4%97%E0%A4%A3%E0%A4%BF%E0%A4%A4%E0%A4%B8%E0%A4%BE%E0%A4%B0%E0%A4%B8%E0%A4%99%E0%A5%8D%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%B9%E0%A4%83" rel="noopener noreferrer" target="_blank">Sanskrit witness</a>; Provisional OCR (1912 Sanskrit edition, p.94); alternative OCR https://jainqq.org/booktext/Ganitasara_Sangraha_of_Mahavira/011112. No exact reading frozen. No new eligible commentary or direct handwritten folio verified.</p>
+<p><img alt="Unordered selections — provisional transcription" src="/shared/dossiers/baseline/assets/images/choice-count.svg"/></p>
+<p><a id="advanced-gss-mishraka-219"></a></p>
+<h3 id="गणतसरसङगरह-mishraka-219-six-taste-example">गणितसारसङ्ग्रहः — mishraka 219 — Six taste example</h3>
+<p><strong>मूलपाठः</strong> (as retrieved; witness-local numbering)</p>
+<blockquote>
+<p>वर्णाश्च रसानां कषायतिक्ताम्लकटुकलवणानाम्।
+मधुररसन युतानां भेदान् कथयाधुना गणक ॥ २१९॥</p>
+</blockquote>
+<p><strong>पदविभाग / पदार्थ (selected):</strong> कषाय — astringent; तिक्त — bitter; अम्ल — sour; कटु — pungent; लवण — salty; मधुर — sweet; भेद — varieties.</p>
+<p><strong>अनुवादः — working translation:</strong> Tell the varieties of the tastes astringent, bitter, sour, pungent and salty together with sweet.</p>
+<p><strong>भावार्थः / प्रक्रियार्थः:</strong> The application distinguishes selecting taste categories from ordering them. It anchors the six-object problem. The OCR spelling मधुररसन is retained; a second OCR reads मधुररसेन.</p>
+<p><strong>गणितसूत्रम् / derived notation:</strong> C(6,r) for r=1…6.</p>
+<p><strong>उदाहरणम्:</strong> 63 nonempty selections.</p>
+<p><strong>Implementation:</strong> src/combinatorics.py: choice_count</p>
+<p><strong>Source and evidence:</strong> <a href="https://sa.wikisource.org/wiki/%E0%A4%97%E0%A4%A3%E0%A4%BF%E0%A4%A4%E0%A4%B8%E0%A4%BE%E0%A4%B0%E0%A4%B8%E0%A4%99%E0%A5%8D%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%B9%E0%A4%83" rel="noopener noreferrer" target="_blank">Sanskrit witness</a>; Provisional OCR, Sanskrit printed page 94; no folio examined. No new eligible commentary or direct handwritten folio verified.</p>
+<p><img alt="Six taste example" src="/shared/dossiers/baseline/assets/images/choice-count.svg"/></p>
+<p><a id="advanced-gss-parikarma-1"></a></p>
+<h3 id="गणतसरसङगरह-parikarma-1-multiplication-source-lead">गणितसारसङ्ग्रहः — parikarma 1 — Multiplication — source lead</h3>
+<p><strong>मूलपाठः</strong> (as retrieved; witness-local numbering)</p>
+<blockquote>
+<p>गुणयेद्गुणेन गुण्यं कवाटसन्धिक्रमेण संस्थाप्य ।
+राश्यर्धखण्डतत्स्थैरनुलोमविलोममार्गाभ्याम् ॥ १ ॥</p>
+</blockquote>
+<p><strong>पदविभाग / पदार्थ (selected):</strong> गुण्य — multiplicand; गुण — multiplier; कवाटसन्धि — door-joint arrangement; खण्ड — parts; अनुलोम/विलोम — forward/reverse.</p>
+<p><strong>अनुवादः — working translation:</strong> Multiply the multiplicand by the multiplier, setting it out in the door-joint arrangement, by the stated split/position methods in forward and reverse directions.</p>
+<p><strong>भावार्थः / प्रक्रियार्थः:</strong> The verse points to alternative written multiplication arrangements. Exact reconstruction requires the layout and Sanskrit explanation; a general distributive identity does not establish the particular historical arrangement.</p>
+<p><strong>गणितसूत्रम् / derived notation:</strong> No new source-specific formula frozen for this verse.</p>
+<p><strong>उदाहरणम्:</strong> A source lead only; ordinary product examples are not evidence of the specific layout.</p>
+<p><strong>Implementation:</strong> Not yet implemented.</p>
+<p><strong>Source and evidence:</strong> <a href="https://sa.wikisource.org/wiki/%E0%A4%97%E0%A4%A3%E0%A4%BF%E0%A4%A4%E0%A4%B8%E0%A4%BE%E0%A4%B0%E0%A4%B8%E0%A4%99%E0%A5%8D%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%B9%E0%A4%83" rel="noopener noreferrer" target="_blank">Sanskrit witness</a>; Provisional OCR; Sanskrit printed parikarma chapter, first multiplication rule. Implementation outstanding. No new eligible commentary or direct handwritten folio verified.</p>
+</article></body></html>

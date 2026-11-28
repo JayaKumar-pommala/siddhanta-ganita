@@ -1,0 +1,2672 @@
+id,worker,case,actual,expected,result
+FR-017,C15-P3-W01,rounded radius using separately labelled 3927/1250 ratio,3438,3438,PASS
+FR-018,C15-P3-W01,implied ratio rational,600/191,600/191,PASS
+FR-020,C15-P3-W01,chord and radius,3438,3438,PASS
+FR-022,C15-P3-W01,exact 3-4-5 scaled relation,11819844,11819844,PASS
+FR-029,C15-P3-W01,complement rational example,13752/5,13752/5,PASS
+FR-037,C15-P3-W01,loss 1,1,1,PASS
+FR-037,C15-P3-W01,loss 2,449/225,449/225,PASS
+FR-037,C15-P3-W01,loss 3,150976/50625,150976/50625,PASS
+FR-037,C15-P3-W01,loss 4,45057599/11390625,45057599/11390625,PASS
+FR-037,C15-P3-W01,loss 5,12587701951/2562890625,12587701951/2562890625,PASS
+FR-037,C15-P3-W01,loss 6,3370837226624/576650390625,3370837226624/576650390625,PASS
+FR-037,C15-P3-W01,loss 7,876253503484801/129746337890625,876253503484801/129746337890625,PASS
+FR-037,C15-P3-W01,loss 8,222789188466835649/29192926025390625,222789188466835649/29192926025390625,PASS
+FR-037,C15-P3-W01,loss 9,55672012007691155776/6568408355712890625,55672012007691155776/6568408355712890625,PASS
+FR-037,C15-P3-W01,loss 10,13718030725319774212799/1477891880035400390625,13718030725319774212799/1477891880035400390625,PASS
+FR-037,C15-P3-W01,loss 11,3341000187779213860386751/332525673007965087890625,3341000187779213860386751/332525673007965087890625,PASS
+FR-037,C15-P3-W01,loss 12,805633778843553453790701824/74818276426792144775390625,805633778843553453790701824/74818276426792144775390625,PASS
+FR-037,C15-P3-W01,loss 13,192591432194432799069945849601/16834112196028232574462890625,192591432194432799069945849601/16834112196028232574462890625,PASS
+FR-037,C15-P3-W01,loss 14,45688343001345433184251406630849/3787675244106352329254150390625,45688343001345433184251406630849/3787675244106352329254150390625,PASS
+FR-037,C15-P3-W01,loss 15,10764124752760939046812872941200576/852226929923929274082183837890625,10764124752760939046812872941200576/852226929923929274082183837890625,PASS
+FR-037,C15-P3-W01,loss 16,2520119649546549077066252489912327999/191751059232884086668491363525390625,2520119649546549077066252489912327999/191751059232884086668491363525390625,PASS
+FR-037,C15-P3-W01,loss 17,586599907037877996357845675322356111551/43143988327398919500410556793212890625,586599907037877996357845675322356111551/43143988327398919500410556793212890625,PASS
+FR-037,C15-P3-W01,loss 18,135802301001713173338193675917926289137024/9707397373664756887592375278472900390625,135802301001713173338193675917926289137024/9707397373664756887592375278472900390625,PASS
+FR-037,C15-P3-W01,loss 19,31278612855976641263233023173954625675254401/2184164409074570299708284437656402587890625,31278612855976641263233023173954625675254401/2184164409074570299708284437656402587890625,PASS
+FR-037,C15-P3-W01,loss 20,7169105684121782526945572561760608540627386049/491436992041778317434363998472690582275390625,7169105684121782526945572561760608540627386049/491436992041778317434363998472690582275390625,PASS
+FR-037,C15-P3-W01,loss 21,1635448676336862890647390282049060309931942285376/110573323209400121422731899656355381011962890625,1635448676336862890647390282049060309931942285376/110573323209400121422731899656355381011962890625,PASS
+FR-037,C15-P3-W01,loss 22,371380480416586197474058625700897271790180667403199/24878997722115027320114677422679960727691650390625,371380480416586197474058625700897271790180667403199/24878997722115027320114677422679960727691650390625,PASS
+FR-037,C15-P3-W01,loss 23,83955246467493518826828189910969196843486541466876351/5597774487475881147025802420102991163730621337890625,83955246467493518826828189910969196843486541466876351/5597774487475881147025802420102991163730621337890625,PASS
+FR-061,C15-P3-W02,shadow 9,10314/5,10314/5,PASS
+FR-062,C15-P3-W02,shadow 9,13752/5,13752/5,PASS
+FR-061,C15-P3-W02,shadow -9,-10314/5,-10314/5,PASS
+FR-062,C15-P3-W02,shadow -9,13752/5,13752/5,PASS
+FR-061,C15-P3-W02,shadow 0,0,0,PASS
+FR-062,C15-P3-W02,shadow 0,3438,3438,PASS
+FR-063,C15-P3-W02,"noon_shadow(1800, 1800)","(Fraction(0, 1), Fraction(12, 1))","(0, 12)",PASS
+FR-063,C15-P3-W02,"noon_shadow rejects (5400, 0)",True,True,PASS
+FR-064,C15-P3-W02,"day_circle(0,)",3438,3438,PASS
+FR-064,C15-P3-W02,"day_circle(5400,)",0,0,PASS
+FR-065,C15-P3-W02,"ksitijya(1800, -12)",-1719,-1719,PASS
+FR-065,C15-P3-W02,"ksitijya(1800, 0)",0,0,PASS
+FR-065,C15-P3-W02,"ksitijya(1800, 12)",1719,1719,PASS
+FR-066,C15-P3-W02,"chara_from_ksitijya(1719, 3438)",1800,1800,PASS
+FR-066,C15-P3-W02,"chara_from_ksitijya rejects (1, 0)",True,True,PASS
+FR-067,C15-P3-W02,equinox -1800,"(Fraction(10800, 1), Fraction(10800, 1))","(10800, 10800)",PASS
+FR-067,C15-P3-W02,equinox 0,"(Fraction(10800, 1), Fraction(10800, 1))","(10800, 10800)",PASS
+FR-067,C15-P3-W02,equinox 1800,"(Fraction(10800, 1), Fraction(10800, 1))","(10800, 10800)",PASS
+FR-068,C15-P3-W02,three increments,"(Fraction(1570, 1), Fraction(1720, 1), Fraction(1910, 1), Fraction(1960, 1), Fraction(1870, 1), Fraction(1770, 1), Fraction(1770, 1), Fraction(1870, 1), Fraction(1960, 1), Fraction(1910, 1), Fraction(1720, 1), Fraction(1570, 1))","(1570, 1720, 1910, 1960, 1870, 1770, 1770, 1870, 1960, 1910, 1720, 1570)",PASS
+FR-069,C15-P3-W02,"rising_advance(0, 785, (Fraction(1570, 1), Fraction(1720, 1), Fraction(1910, 1), Fraction(1960, 1), Fraction(1870, 1), Fraction(1770, 1), Fraction(1770, 1), Fraction(1870, 1), Fraction(1960, 1), Fraction(1910, 1), Fraction(1720, 1), Fraction(1570, 1)))",900,900,PASS
+FR-070,C15-P3-W02,"visibility_by_kalamsa('jupiter', 659)",below,below,PASS
+FR-070,C15-P3-W02,"visibility_by_kalamsa('jupiter', 660)",boundary,boundary,PASS
+FR-070,C15-P3-W02,"visibility_by_kalamsa('jupiter', 661)",above,above,PASS
+FR-071,C15-P3-W02,offset 0,30,30,PASS
+FR-071,C15-P3-W02,offset 24,16,16,PASS
+FR-071,C15-P3-W02,offset 40,0,0,PASS
+FR-071,C15-P3-W02,offset 41,0,0,PASS
+FR-072,C15-P3-W02,outer 32/720 day,8/3,8/3,PASS
+FR-072,C15-P3-W02,partial inner absent,None,None,PASS
+FR-073,C15-P3-W02,"solar_nati(3438, 720)","(Fraction(48, 1), Fraction(1719, 35), Fraction(49, 1))","(48, Fraction(1719, 35), 49)",PASS
+FR-075,C15-P3-W02,"mean_position('sun', 1577917828, 123)",123,123,PASS
+FR-075,C15-P3-W02,"mean_position('moon', 1577917828, 123)",123,123,PASS
+FR-075,C15-P3-W02,"mean_position('mars', 1577917828, 123)",123,123,PASS
+FR-075,C15-P3-W02,"mean_position('mercury_mean', 1577917828, 123)",123,123,PASS
+FR-075,C15-P3-W02,"mean_position('mercury_sighra', 1577917828, 123)",123,123,PASS
+FR-075,C15-P3-W02,"mean_position('jupiter', 1577917828, 123)",123,123,PASS
+FR-075,C15-P3-W02,"mean_position('venus_mean', 1577917828, 123)",123,123,PASS
+FR-075,C15-P3-W02,"mean_position('venus_sighra', 1577917828, 123)",123,123,PASS
+FR-075,C15-P3-W02,"mean_position('saturn', 1577917828, 123)",123,123,PASS
+FR-075,C15-P3-W02,"mean_position('moon_apogee', 1577917828, 123)",123,123,PASS
+FR-075,C15-P3-W02,"mean_position('moon_node', 1577917828, 123)",123,123,PASS
+FR-076,C15-P3-W02,"manda_periphery(0, 14, 13)",14,14,PASS
+FR-076,C15-P3-W02,"manda_periphery(1800, 14, 13)",27/2,27/2,PASS
+FR-076,C15-P3-W02,"manda_periphery(5400, 14, 13)",13,13,PASS
+FR-077,C15-P3-W02,ordinate 0,0,0,PASS
+FR-077,C15-P3-W02,ordinate 225,26615/3056,26615/3056,PASS
+FR-077,C15-P3-W02,ordinate 1800,5157/80,5157/80,PASS
+FR-077,C15-P3-W02,ordinate 2700,111099131/1237680,111099131/1237680,PASS
+FR-077,C15-P3-W02,ordinate 5400,2483/20,2483/20,PASS
+FR-078,C15-P3-W02,"water_clock_nadi(60,)",60,60,PASS
+FR-079,C15-P3-W02,"projection_circles(30, 50, Fraction(1, 2))","(Fraction(49, 1), Fraction(20, 1), Fraction(15, 2))","(49, 20, Fraction(15, 2))",PASS
+FR-080,C15-P3-W02,"three_point_circle([(2, 1), (3, 0), (2, -1)],)","(Fraction(2, 1), Fraction(0, 1), Fraction(1, 1))","(2, 0, 1)",PASS
+FR-080,C15-P3-W02,"three_point_circle rejects ([(0, 0), (1, 1), (2, 2)],)",True,True,PASS
+FR-087,C15-P3-W02,equatorial composition only; preceding SS 3.42 independent derivation not certified,"(Fraction(1670, 1), Fraction(1795, 1), Fraction(1935, 1), Fraction(1935, 1), Fraction(1795, 1), Fraction(1670, 1), Fraction(1670, 1), Fraction(1795, 1), Fraction(1935, 1), Fraction(1935, 1), Fraction(1795, 1), Fraction(1670, 1))","(1670, 1795, 1935, 1935, 1795, 1670, 1670, 1795, 1935, 1935, 1795, 1670)",PASS
+FR-102,C15-P3-W03,"product_difference(1, 0)","(Fraction(1, 1), Fraction(1, 1))","(1, 1)",PASS
+FR-104,C15-P3-W03,"sum_difference(2, 0)","(Fraction(1, 1), Fraction(1, 1))","(1, 1)",PASS
+FR-102,C15-P3-W03,"product_difference(2, 1)","(Fraction(2, 1), Fraction(1, 1))","(2, 1)",PASS
+FR-104,C15-P3-W03,"sum_difference(3, 1)","(Fraction(2, 1), Fraction(1, 1))","(2, 1)",PASS
+FR-102,C15-P3-W03,"product_difference(4, 0)","(Fraction(2, 1), Fraction(2, 1))","(2, 2)",PASS
+FR-104,C15-P3-W03,"sum_difference(4, 0)","(Fraction(2, 1), Fraction(2, 1))","(2, 2)",PASS
+FR-102,C15-P3-W03,"product_difference(3, 2)","(Fraction(3, 1), Fraction(1, 1))","(3, 1)",PASS
+FR-104,C15-P3-W03,"sum_difference(4, 2)","(Fraction(3, 1), Fraction(1, 1))","(3, 1)",PASS
+FR-102,C15-P3-W03,"product_difference(6, 1)","(Fraction(3, 1), Fraction(2, 1))","(3, 2)",PASS
+FR-104,C15-P3-W03,"sum_difference(5, 1)","(Fraction(3, 1), Fraction(2, 1))","(3, 2)",PASS
+FR-102,C15-P3-W03,"product_difference(9, 0)","(Fraction(3, 1), Fraction(3, 1))","(3, 3)",PASS
+FR-104,C15-P3-W03,"sum_difference(6, 0)","(Fraction(3, 1), Fraction(3, 1))","(3, 3)",PASS
+FR-102,C15-P3-W03,"product_difference(4, 3)","(Fraction(4, 1), Fraction(1, 1))","(4, 1)",PASS
+FR-104,C15-P3-W03,"sum_difference(5, 3)","(Fraction(4, 1), Fraction(1, 1))","(4, 1)",PASS
+FR-102,C15-P3-W03,"product_difference(8, 2)","(Fraction(4, 1), Fraction(2, 1))","(4, 2)",PASS
+FR-104,C15-P3-W03,"sum_difference(6, 2)","(Fraction(4, 1), Fraction(2, 1))","(4, 2)",PASS
+FR-102,C15-P3-W03,"product_difference(12, 1)","(Fraction(4, 1), Fraction(3, 1))","(4, 3)",PASS
+FR-104,C15-P3-W03,"sum_difference(7, 1)","(Fraction(4, 1), Fraction(3, 1))","(4, 3)",PASS
+FR-102,C15-P3-W03,"product_difference(16, 0)","(Fraction(4, 1), Fraction(4, 1))","(4, 4)",PASS
+FR-104,C15-P3-W03,"sum_difference(8, 0)","(Fraction(4, 1), Fraction(4, 1))","(4, 4)",PASS
+FR-102,C15-P3-W03,"product_difference(5, 4)","(Fraction(5, 1), Fraction(1, 1))","(5, 1)",PASS
+FR-104,C15-P3-W03,"sum_difference(6, 4)","(Fraction(5, 1), Fraction(1, 1))","(5, 1)",PASS
+FR-102,C15-P3-W03,"product_difference(10, 3)","(Fraction(5, 1), Fraction(2, 1))","(5, 2)",PASS
+FR-104,C15-P3-W03,"sum_difference(7, 3)","(Fraction(5, 1), Fraction(2, 1))","(5, 2)",PASS
+FR-102,C15-P3-W03,"product_difference(15, 2)","(Fraction(5, 1), Fraction(3, 1))","(5, 3)",PASS
+FR-104,C15-P3-W03,"sum_difference(8, 2)","(Fraction(5, 1), Fraction(3, 1))","(5, 3)",PASS
+FR-102,C15-P3-W03,"product_difference(20, 1)","(Fraction(5, 1), Fraction(4, 1))","(5, 4)",PASS
+FR-104,C15-P3-W03,"sum_difference(9, 1)","(Fraction(5, 1), Fraction(4, 1))","(5, 4)",PASS
+FR-102,C15-P3-W03,"product_difference(25, 0)","(Fraction(5, 1), Fraction(5, 1))","(5, 5)",PASS
+FR-104,C15-P3-W03,"sum_difference(10, 0)","(Fraction(5, 1), Fraction(5, 1))","(5, 5)",PASS
+FR-102,C15-P3-W03,"product_difference(6, 5)","(Fraction(6, 1), Fraction(1, 1))","(6, 1)",PASS
+FR-104,C15-P3-W03,"sum_difference(7, 5)","(Fraction(6, 1), Fraction(1, 1))","(6, 1)",PASS
+FR-102,C15-P3-W03,"product_difference(12, 4)","(Fraction(6, 1), Fraction(2, 1))","(6, 2)",PASS
+FR-104,C15-P3-W03,"sum_difference(8, 4)","(Fraction(6, 1), Fraction(2, 1))","(6, 2)",PASS
+FR-102,C15-P3-W03,"product_difference(18, 3)","(Fraction(6, 1), Fraction(3, 1))","(6, 3)",PASS
+FR-104,C15-P3-W03,"sum_difference(9, 3)","(Fraction(6, 1), Fraction(3, 1))","(6, 3)",PASS
+FR-102,C15-P3-W03,"product_difference(24, 2)","(Fraction(6, 1), Fraction(4, 1))","(6, 4)",PASS
+FR-104,C15-P3-W03,"sum_difference(10, 2)","(Fraction(6, 1), Fraction(4, 1))","(6, 4)",PASS
+FR-102,C15-P3-W03,"product_difference(30, 1)","(Fraction(6, 1), Fraction(5, 1))","(6, 5)",PASS
+FR-104,C15-P3-W03,"sum_difference(11, 1)","(Fraction(6, 1), Fraction(5, 1))","(6, 5)",PASS
+FR-102,C15-P3-W03,"product_difference(36, 0)","(Fraction(6, 1), Fraction(6, 1))","(6, 6)",PASS
+FR-104,C15-P3-W03,"sum_difference(12, 0)","(Fraction(6, 1), Fraction(6, 1))","(6, 6)",PASS
+FR-102,C15-P3-W03,"product_difference(7, 6)","(Fraction(7, 1), Fraction(1, 1))","(7, 1)",PASS
+FR-104,C15-P3-W03,"sum_difference(8, 6)","(Fraction(7, 1), Fraction(1, 1))","(7, 1)",PASS
+FR-102,C15-P3-W03,"product_difference(14, 5)","(Fraction(7, 1), Fraction(2, 1))","(7, 2)",PASS
+FR-104,C15-P3-W03,"sum_difference(9, 5)","(Fraction(7, 1), Fraction(2, 1))","(7, 2)",PASS
+FR-102,C15-P3-W03,"product_difference(21, 4)","(Fraction(7, 1), Fraction(3, 1))","(7, 3)",PASS
+FR-104,C15-P3-W03,"sum_difference(10, 4)","(Fraction(7, 1), Fraction(3, 1))","(7, 3)",PASS
+FR-102,C15-P3-W03,"product_difference(28, 3)","(Fraction(7, 1), Fraction(4, 1))","(7, 4)",PASS
+FR-104,C15-P3-W03,"sum_difference(11, 3)","(Fraction(7, 1), Fraction(4, 1))","(7, 4)",PASS
+FR-102,C15-P3-W03,"product_difference(35, 2)","(Fraction(7, 1), Fraction(5, 1))","(7, 5)",PASS
+FR-104,C15-P3-W03,"sum_difference(12, 2)","(Fraction(7, 1), Fraction(5, 1))","(7, 5)",PASS
+FR-102,C15-P3-W03,"product_difference(42, 1)","(Fraction(7, 1), Fraction(6, 1))","(7, 6)",PASS
+FR-104,C15-P3-W03,"sum_difference(13, 1)","(Fraction(7, 1), Fraction(6, 1))","(7, 6)",PASS
+FR-102,C15-P3-W03,"product_difference(49, 0)","(Fraction(7, 1), Fraction(7, 1))","(7, 7)",PASS
+FR-104,C15-P3-W03,"sum_difference(14, 0)","(Fraction(7, 1), Fraction(7, 1))","(7, 7)",PASS
+FR-102,C15-P3-W03,"product_difference(8, 7)","(Fraction(8, 1), Fraction(1, 1))","(8, 1)",PASS
+FR-104,C15-P3-W03,"sum_difference(9, 7)","(Fraction(8, 1), Fraction(1, 1))","(8, 1)",PASS
+FR-102,C15-P3-W03,"product_difference(16, 6)","(Fraction(8, 1), Fraction(2, 1))","(8, 2)",PASS
+FR-104,C15-P3-W03,"sum_difference(10, 6)","(Fraction(8, 1), Fraction(2, 1))","(8, 2)",PASS
+FR-102,C15-P3-W03,"product_difference(24, 5)","(Fraction(8, 1), Fraction(3, 1))","(8, 3)",PASS
+FR-104,C15-P3-W03,"sum_difference(11, 5)","(Fraction(8, 1), Fraction(3, 1))","(8, 3)",PASS
+FR-102,C15-P3-W03,"product_difference(32, 4)","(Fraction(8, 1), Fraction(4, 1))","(8, 4)",PASS
+FR-104,C15-P3-W03,"sum_difference(12, 4)","(Fraction(8, 1), Fraction(4, 1))","(8, 4)",PASS
+FR-102,C15-P3-W03,"product_difference(40, 3)","(Fraction(8, 1), Fraction(5, 1))","(8, 5)",PASS
+FR-104,C15-P3-W03,"sum_difference(13, 3)","(Fraction(8, 1), Fraction(5, 1))","(8, 5)",PASS
+FR-102,C15-P3-W03,"product_difference(48, 2)","(Fraction(8, 1), Fraction(6, 1))","(8, 6)",PASS
+FR-104,C15-P3-W03,"sum_difference(14, 2)","(Fraction(8, 1), Fraction(6, 1))","(8, 6)",PASS
+FR-102,C15-P3-W03,"product_difference(56, 1)","(Fraction(8, 1), Fraction(7, 1))","(8, 7)",PASS
+FR-104,C15-P3-W03,"sum_difference(15, 1)","(Fraction(8, 1), Fraction(7, 1))","(8, 7)",PASS
+FR-102,C15-P3-W03,"product_difference(64, 0)","(Fraction(8, 1), Fraction(8, 1))","(8, 8)",PASS
+FR-104,C15-P3-W03,"sum_difference(16, 0)","(Fraction(8, 1), Fraction(8, 1))","(8, 8)",PASS
+FR-102,C15-P3-W03,"product_difference(9, 8)","(Fraction(9, 1), Fraction(1, 1))","(9, 1)",PASS
+FR-104,C15-P3-W03,"sum_difference(10, 8)","(Fraction(9, 1), Fraction(1, 1))","(9, 1)",PASS
+FR-102,C15-P3-W03,"product_difference(18, 7)","(Fraction(9, 1), Fraction(2, 1))","(9, 2)",PASS
+FR-104,C15-P3-W03,"sum_difference(11, 7)","(Fraction(9, 1), Fraction(2, 1))","(9, 2)",PASS
+FR-102,C15-P3-W03,"product_difference(27, 6)","(Fraction(9, 1), Fraction(3, 1))","(9, 3)",PASS
+FR-104,C15-P3-W03,"sum_difference(12, 6)","(Fraction(9, 1), Fraction(3, 1))","(9, 3)",PASS
+FR-102,C15-P3-W03,"product_difference(36, 5)","(Fraction(9, 1), Fraction(4, 1))","(9, 4)",PASS
+FR-104,C15-P3-W03,"sum_difference(13, 5)","(Fraction(9, 1), Fraction(4, 1))","(9, 4)",PASS
+FR-102,C15-P3-W03,"product_difference(45, 4)","(Fraction(9, 1), Fraction(5, 1))","(9, 5)",PASS
+FR-104,C15-P3-W03,"sum_difference(14, 4)","(Fraction(9, 1), Fraction(5, 1))","(9, 5)",PASS
+FR-102,C15-P3-W03,"product_difference(54, 3)","(Fraction(9, 1), Fraction(6, 1))","(9, 6)",PASS
+FR-104,C15-P3-W03,"sum_difference(15, 3)","(Fraction(9, 1), Fraction(6, 1))","(9, 6)",PASS
+FR-102,C15-P3-W03,"product_difference(63, 2)","(Fraction(9, 1), Fraction(7, 1))","(9, 7)",PASS
+FR-104,C15-P3-W03,"sum_difference(16, 2)","(Fraction(9, 1), Fraction(7, 1))","(9, 7)",PASS
+FR-102,C15-P3-W03,"product_difference(72, 1)","(Fraction(9, 1), Fraction(8, 1))","(9, 8)",PASS
+FR-104,C15-P3-W03,"sum_difference(17, 1)","(Fraction(9, 1), Fraction(8, 1))","(9, 8)",PASS
+FR-102,C15-P3-W03,"product_difference(81, 0)","(Fraction(9, 1), Fraction(9, 1))","(9, 9)",PASS
+FR-104,C15-P3-W03,"sum_difference(18, 0)","(Fraction(9, 1), Fraction(9, 1))","(9, 9)",PASS
+FR-102,C15-P3-W03,"product_difference(10, 9)","(Fraction(10, 1), Fraction(1, 1))","(10, 1)",PASS
+FR-104,C15-P3-W03,"sum_difference(11, 9)","(Fraction(10, 1), Fraction(1, 1))","(10, 1)",PASS
+FR-102,C15-P3-W03,"product_difference(20, 8)","(Fraction(10, 1), Fraction(2, 1))","(10, 2)",PASS
+FR-104,C15-P3-W03,"sum_difference(12, 8)","(Fraction(10, 1), Fraction(2, 1))","(10, 2)",PASS
+FR-102,C15-P3-W03,"product_difference(30, 7)","(Fraction(10, 1), Fraction(3, 1))","(10, 3)",PASS
+FR-104,C15-P3-W03,"sum_difference(13, 7)","(Fraction(10, 1), Fraction(3, 1))","(10, 3)",PASS
+FR-102,C15-P3-W03,"product_difference(40, 6)","(Fraction(10, 1), Fraction(4, 1))","(10, 4)",PASS
+FR-104,C15-P3-W03,"sum_difference(14, 6)","(Fraction(10, 1), Fraction(4, 1))","(10, 4)",PASS
+FR-102,C15-P3-W03,"product_difference(50, 5)","(Fraction(10, 1), Fraction(5, 1))","(10, 5)",PASS
+FR-104,C15-P3-W03,"sum_difference(15, 5)","(Fraction(10, 1), Fraction(5, 1))","(10, 5)",PASS
+FR-102,C15-P3-W03,"product_difference(60, 4)","(Fraction(10, 1), Fraction(6, 1))","(10, 6)",PASS
+FR-104,C15-P3-W03,"sum_difference(16, 4)","(Fraction(10, 1), Fraction(6, 1))","(10, 6)",PASS
+FR-102,C15-P3-W03,"product_difference(70, 3)","(Fraction(10, 1), Fraction(7, 1))","(10, 7)",PASS
+FR-104,C15-P3-W03,"sum_difference(17, 3)","(Fraction(10, 1), Fraction(7, 1))","(10, 7)",PASS
+FR-102,C15-P3-W03,"product_difference(80, 2)","(Fraction(10, 1), Fraction(8, 1))","(10, 8)",PASS
+FR-104,C15-P3-W03,"sum_difference(18, 2)","(Fraction(10, 1), Fraction(8, 1))","(10, 8)",PASS
+FR-102,C15-P3-W03,"product_difference(90, 1)","(Fraction(10, 1), Fraction(9, 1))","(10, 9)",PASS
+FR-104,C15-P3-W03,"sum_difference(19, 1)","(Fraction(10, 1), Fraction(9, 1))","(10, 9)",PASS
+FR-102,C15-P3-W03,"product_difference(100, 0)","(Fraction(10, 1), Fraction(10, 1))","(10, 10)",PASS
+FR-104,C15-P3-W03,"sum_difference(20, 0)","(Fraction(10, 1), Fraction(10, 1))","(10, 10)",PASS
+FR-102,C15-P3-W03,"product_difference(11, 10)","(Fraction(11, 1), Fraction(1, 1))","(11, 1)",PASS
+FR-104,C15-P3-W03,"sum_difference(12, 10)","(Fraction(11, 1), Fraction(1, 1))","(11, 1)",PASS
+FR-102,C15-P3-W03,"product_difference(22, 9)","(Fraction(11, 1), Fraction(2, 1))","(11, 2)",PASS
+FR-104,C15-P3-W03,"sum_difference(13, 9)","(Fraction(11, 1), Fraction(2, 1))","(11, 2)",PASS
+FR-102,C15-P3-W03,"product_difference(33, 8)","(Fraction(11, 1), Fraction(3, 1))","(11, 3)",PASS
+FR-104,C15-P3-W03,"sum_difference(14, 8)","(Fraction(11, 1), Fraction(3, 1))","(11, 3)",PASS
+FR-102,C15-P3-W03,"product_difference(44, 7)","(Fraction(11, 1), Fraction(4, 1))","(11, 4)",PASS
+FR-104,C15-P3-W03,"sum_difference(15, 7)","(Fraction(11, 1), Fraction(4, 1))","(11, 4)",PASS
+FR-102,C15-P3-W03,"product_difference(55, 6)","(Fraction(11, 1), Fraction(5, 1))","(11, 5)",PASS
+FR-104,C15-P3-W03,"sum_difference(16, 6)","(Fraction(11, 1), Fraction(5, 1))","(11, 5)",PASS
+FR-102,C15-P3-W03,"product_difference(66, 5)","(Fraction(11, 1), Fraction(6, 1))","(11, 6)",PASS
+FR-104,C15-P3-W03,"sum_difference(17, 5)","(Fraction(11, 1), Fraction(6, 1))","(11, 6)",PASS
+FR-102,C15-P3-W03,"product_difference(77, 4)","(Fraction(11, 1), Fraction(7, 1))","(11, 7)",PASS
+FR-104,C15-P3-W03,"sum_difference(18, 4)","(Fraction(11, 1), Fraction(7, 1))","(11, 7)",PASS
+FR-102,C15-P3-W03,"product_difference(88, 3)","(Fraction(11, 1), Fraction(8, 1))","(11, 8)",PASS
+FR-104,C15-P3-W03,"sum_difference(19, 3)","(Fraction(11, 1), Fraction(8, 1))","(11, 8)",PASS
+FR-102,C15-P3-W03,"product_difference(99, 2)","(Fraction(11, 1), Fraction(9, 1))","(11, 9)",PASS
+FR-104,C15-P3-W03,"sum_difference(20, 2)","(Fraction(11, 1), Fraction(9, 1))","(11, 9)",PASS
+FR-102,C15-P3-W03,"product_difference(110, 1)","(Fraction(11, 1), Fraction(10, 1))","(11, 10)",PASS
+FR-104,C15-P3-W03,"sum_difference(21, 1)","(Fraction(11, 1), Fraction(10, 1))","(11, 10)",PASS
+FR-102,C15-P3-W03,"product_difference(121, 0)","(Fraction(11, 1), Fraction(11, 1))","(11, 11)",PASS
+FR-104,C15-P3-W03,"sum_difference(22, 0)","(Fraction(11, 1), Fraction(11, 1))","(11, 11)",PASS
+FR-102,C15-P3-W03,"product_difference(12, 11)","(Fraction(12, 1), Fraction(1, 1))","(12, 1)",PASS
+FR-104,C15-P3-W03,"sum_difference(13, 11)","(Fraction(12, 1), Fraction(1, 1))","(12, 1)",PASS
+FR-102,C15-P3-W03,"product_difference(24, 10)","(Fraction(12, 1), Fraction(2, 1))","(12, 2)",PASS
+FR-104,C15-P3-W03,"sum_difference(14, 10)","(Fraction(12, 1), Fraction(2, 1))","(12, 2)",PASS
+FR-102,C15-P3-W03,"product_difference(36, 9)","(Fraction(12, 1), Fraction(3, 1))","(12, 3)",PASS
+FR-104,C15-P3-W03,"sum_difference(15, 9)","(Fraction(12, 1), Fraction(3, 1))","(12, 3)",PASS
+FR-102,C15-P3-W03,"product_difference(48, 8)","(Fraction(12, 1), Fraction(4, 1))","(12, 4)",PASS
+FR-104,C15-P3-W03,"sum_difference(16, 8)","(Fraction(12, 1), Fraction(4, 1))","(12, 4)",PASS
+FR-102,C15-P3-W03,"product_difference(60, 7)","(Fraction(12, 1), Fraction(5, 1))","(12, 5)",PASS
+FR-104,C15-P3-W03,"sum_difference(17, 7)","(Fraction(12, 1), Fraction(5, 1))","(12, 5)",PASS
+FR-102,C15-P3-W03,"product_difference(72, 6)","(Fraction(12, 1), Fraction(6, 1))","(12, 6)",PASS
+FR-104,C15-P3-W03,"sum_difference(18, 6)","(Fraction(12, 1), Fraction(6, 1))","(12, 6)",PASS
+FR-102,C15-P3-W03,"product_difference(84, 5)","(Fraction(12, 1), Fraction(7, 1))","(12, 7)",PASS
+FR-104,C15-P3-W03,"sum_difference(19, 5)","(Fraction(12, 1), Fraction(7, 1))","(12, 7)",PASS
+FR-102,C15-P3-W03,"product_difference(96, 4)","(Fraction(12, 1), Fraction(8, 1))","(12, 8)",PASS
+FR-104,C15-P3-W03,"sum_difference(20, 4)","(Fraction(12, 1), Fraction(8, 1))","(12, 8)",PASS
+FR-102,C15-P3-W03,"product_difference(108, 3)","(Fraction(12, 1), Fraction(9, 1))","(12, 9)",PASS
+FR-104,C15-P3-W03,"sum_difference(21, 3)","(Fraction(12, 1), Fraction(9, 1))","(12, 9)",PASS
+FR-102,C15-P3-W03,"product_difference(120, 2)","(Fraction(12, 1), Fraction(10, 1))","(12, 10)",PASS
+FR-104,C15-P3-W03,"sum_difference(22, 2)","(Fraction(12, 1), Fraction(10, 1))","(12, 10)",PASS
+FR-102,C15-P3-W03,"product_difference(132, 1)","(Fraction(12, 1), Fraction(11, 1))","(12, 11)",PASS
+FR-104,C15-P3-W03,"sum_difference(23, 1)","(Fraction(12, 1), Fraction(11, 1))","(12, 11)",PASS
+FR-102,C15-P3-W03,"product_difference(144, 0)","(Fraction(12, 1), Fraction(12, 1))","(12, 12)",PASS
+FR-104,C15-P3-W03,"sum_difference(24, 0)","(Fraction(12, 1), Fraction(12, 1))","(12, 12)",PASS
+FR-102,C15-P3-W03,"product_difference(13, 12)","(Fraction(13, 1), Fraction(1, 1))","(13, 1)",PASS
+FR-104,C15-P3-W03,"sum_difference(14, 12)","(Fraction(13, 1), Fraction(1, 1))","(13, 1)",PASS
+FR-102,C15-P3-W03,"product_difference(26, 11)","(Fraction(13, 1), Fraction(2, 1))","(13, 2)",PASS
+FR-104,C15-P3-W03,"sum_difference(15, 11)","(Fraction(13, 1), Fraction(2, 1))","(13, 2)",PASS
+FR-102,C15-P3-W03,"product_difference(39, 10)","(Fraction(13, 1), Fraction(3, 1))","(13, 3)",PASS
+FR-104,C15-P3-W03,"sum_difference(16, 10)","(Fraction(13, 1), Fraction(3, 1))","(13, 3)",PASS
+FR-102,C15-P3-W03,"product_difference(52, 9)","(Fraction(13, 1), Fraction(4, 1))","(13, 4)",PASS
+FR-104,C15-P3-W03,"sum_difference(17, 9)","(Fraction(13, 1), Fraction(4, 1))","(13, 4)",PASS
+FR-102,C15-P3-W03,"product_difference(65, 8)","(Fraction(13, 1), Fraction(5, 1))","(13, 5)",PASS
+FR-104,C15-P3-W03,"sum_difference(18, 8)","(Fraction(13, 1), Fraction(5, 1))","(13, 5)",PASS
+FR-102,C15-P3-W03,"product_difference(78, 7)","(Fraction(13, 1), Fraction(6, 1))","(13, 6)",PASS
+FR-104,C15-P3-W03,"sum_difference(19, 7)","(Fraction(13, 1), Fraction(6, 1))","(13, 6)",PASS
+FR-102,C15-P3-W03,"product_difference(91, 6)","(Fraction(13, 1), Fraction(7, 1))","(13, 7)",PASS
+FR-104,C15-P3-W03,"sum_difference(20, 6)","(Fraction(13, 1), Fraction(7, 1))","(13, 7)",PASS
+FR-102,C15-P3-W03,"product_difference(104, 5)","(Fraction(13, 1), Fraction(8, 1))","(13, 8)",PASS
+FR-104,C15-P3-W03,"sum_difference(21, 5)","(Fraction(13, 1), Fraction(8, 1))","(13, 8)",PASS
+FR-102,C15-P3-W03,"product_difference(117, 4)","(Fraction(13, 1), Fraction(9, 1))","(13, 9)",PASS
+FR-104,C15-P3-W03,"sum_difference(22, 4)","(Fraction(13, 1), Fraction(9, 1))","(13, 9)",PASS
+FR-102,C15-P3-W03,"product_difference(130, 3)","(Fraction(13, 1), Fraction(10, 1))","(13, 10)",PASS
+FR-104,C15-P3-W03,"sum_difference(23, 3)","(Fraction(13, 1), Fraction(10, 1))","(13, 10)",PASS
+FR-102,C15-P3-W03,"product_difference(143, 2)","(Fraction(13, 1), Fraction(11, 1))","(13, 11)",PASS
+FR-104,C15-P3-W03,"sum_difference(24, 2)","(Fraction(13, 1), Fraction(11, 1))","(13, 11)",PASS
+FR-102,C15-P3-W03,"product_difference(156, 1)","(Fraction(13, 1), Fraction(12, 1))","(13, 12)",PASS
+FR-104,C15-P3-W03,"sum_difference(25, 1)","(Fraction(13, 1), Fraction(12, 1))","(13, 12)",PASS
+FR-102,C15-P3-W03,"product_difference(169, 0)","(Fraction(13, 1), Fraction(13, 1))","(13, 13)",PASS
+FR-104,C15-P3-W03,"sum_difference(26, 0)","(Fraction(13, 1), Fraction(13, 1))","(13, 13)",PASS
+FR-102,C15-P3-W03,"product_difference(14, 13)","(Fraction(14, 1), Fraction(1, 1))","(14, 1)",PASS
+FR-104,C15-P3-W03,"sum_difference(15, 13)","(Fraction(14, 1), Fraction(1, 1))","(14, 1)",PASS
+FR-102,C15-P3-W03,"product_difference(28, 12)","(Fraction(14, 1), Fraction(2, 1))","(14, 2)",PASS
+FR-104,C15-P3-W03,"sum_difference(16, 12)","(Fraction(14, 1), Fraction(2, 1))","(14, 2)",PASS
+FR-102,C15-P3-W03,"product_difference(42, 11)","(Fraction(14, 1), Fraction(3, 1))","(14, 3)",PASS
+FR-104,C15-P3-W03,"sum_difference(17, 11)","(Fraction(14, 1), Fraction(3, 1))","(14, 3)",PASS
+FR-102,C15-P3-W03,"product_difference(56, 10)","(Fraction(14, 1), Fraction(4, 1))","(14, 4)",PASS
+FR-104,C15-P3-W03,"sum_difference(18, 10)","(Fraction(14, 1), Fraction(4, 1))","(14, 4)",PASS
+FR-102,C15-P3-W03,"product_difference(70, 9)","(Fraction(14, 1), Fraction(5, 1))","(14, 5)",PASS
+FR-104,C15-P3-W03,"sum_difference(19, 9)","(Fraction(14, 1), Fraction(5, 1))","(14, 5)",PASS
+FR-102,C15-P3-W03,"product_difference(84, 8)","(Fraction(14, 1), Fraction(6, 1))","(14, 6)",PASS
+FR-104,C15-P3-W03,"sum_difference(20, 8)","(Fraction(14, 1), Fraction(6, 1))","(14, 6)",PASS
+FR-102,C15-P3-W03,"product_difference(98, 7)","(Fraction(14, 1), Fraction(7, 1))","(14, 7)",PASS
+FR-104,C15-P3-W03,"sum_difference(21, 7)","(Fraction(14, 1), Fraction(7, 1))","(14, 7)",PASS
+FR-102,C15-P3-W03,"product_difference(112, 6)","(Fraction(14, 1), Fraction(8, 1))","(14, 8)",PASS
+FR-104,C15-P3-W03,"sum_difference(22, 6)","(Fraction(14, 1), Fraction(8, 1))","(14, 8)",PASS
+FR-102,C15-P3-W03,"product_difference(126, 5)","(Fraction(14, 1), Fraction(9, 1))","(14, 9)",PASS
+FR-104,C15-P3-W03,"sum_difference(23, 5)","(Fraction(14, 1), Fraction(9, 1))","(14, 9)",PASS
+FR-102,C15-P3-W03,"product_difference(140, 4)","(Fraction(14, 1), Fraction(10, 1))","(14, 10)",PASS
+FR-104,C15-P3-W03,"sum_difference(24, 4)","(Fraction(14, 1), Fraction(10, 1))","(14, 10)",PASS
+FR-102,C15-P3-W03,"product_difference(154, 3)","(Fraction(14, 1), Fraction(11, 1))","(14, 11)",PASS
+FR-104,C15-P3-W03,"sum_difference(25, 3)","(Fraction(14, 1), Fraction(11, 1))","(14, 11)",PASS
+FR-102,C15-P3-W03,"product_difference(168, 2)","(Fraction(14, 1), Fraction(12, 1))","(14, 12)",PASS
+FR-104,C15-P3-W03,"sum_difference(26, 2)","(Fraction(14, 1), Fraction(12, 1))","(14, 12)",PASS
+FR-102,C15-P3-W03,"product_difference(182, 1)","(Fraction(14, 1), Fraction(13, 1))","(14, 13)",PASS
+FR-104,C15-P3-W03,"sum_difference(27, 1)","(Fraction(14, 1), Fraction(13, 1))","(14, 13)",PASS
+FR-102,C15-P3-W03,"product_difference(196, 0)","(Fraction(14, 1), Fraction(14, 1))","(14, 14)",PASS
+FR-104,C15-P3-W03,"sum_difference(28, 0)","(Fraction(14, 1), Fraction(14, 1))","(14, 14)",PASS
+FR-102,C15-P3-W03,"product_difference(15, 14)","(Fraction(15, 1), Fraction(1, 1))","(15, 1)",PASS
+FR-104,C15-P3-W03,"sum_difference(16, 14)","(Fraction(15, 1), Fraction(1, 1))","(15, 1)",PASS
+FR-102,C15-P3-W03,"product_difference(30, 13)","(Fraction(15, 1), Fraction(2, 1))","(15, 2)",PASS
+FR-104,C15-P3-W03,"sum_difference(17, 13)","(Fraction(15, 1), Fraction(2, 1))","(15, 2)",PASS
+FR-102,C15-P3-W03,"product_difference(45, 12)","(Fraction(15, 1), Fraction(3, 1))","(15, 3)",PASS
+FR-104,C15-P3-W03,"sum_difference(18, 12)","(Fraction(15, 1), Fraction(3, 1))","(15, 3)",PASS
+FR-102,C15-P3-W03,"product_difference(60, 11)","(Fraction(15, 1), Fraction(4, 1))","(15, 4)",PASS
+FR-104,C15-P3-W03,"sum_difference(19, 11)","(Fraction(15, 1), Fraction(4, 1))","(15, 4)",PASS
+FR-102,C15-P3-W03,"product_difference(75, 10)","(Fraction(15, 1), Fraction(5, 1))","(15, 5)",PASS
+FR-104,C15-P3-W03,"sum_difference(20, 10)","(Fraction(15, 1), Fraction(5, 1))","(15, 5)",PASS
+FR-102,C15-P3-W03,"product_difference(90, 9)","(Fraction(15, 1), Fraction(6, 1))","(15, 6)",PASS
+FR-104,C15-P3-W03,"sum_difference(21, 9)","(Fraction(15, 1), Fraction(6, 1))","(15, 6)",PASS
+FR-102,C15-P3-W03,"product_difference(105, 8)","(Fraction(15, 1), Fraction(7, 1))","(15, 7)",PASS
+FR-104,C15-P3-W03,"sum_difference(22, 8)","(Fraction(15, 1), Fraction(7, 1))","(15, 7)",PASS
+FR-102,C15-P3-W03,"product_difference(120, 7)","(Fraction(15, 1), Fraction(8, 1))","(15, 8)",PASS
+FR-104,C15-P3-W03,"sum_difference(23, 7)","(Fraction(15, 1), Fraction(8, 1))","(15, 8)",PASS
+FR-102,C15-P3-W03,"product_difference(135, 6)","(Fraction(15, 1), Fraction(9, 1))","(15, 9)",PASS
+FR-104,C15-P3-W03,"sum_difference(24, 6)","(Fraction(15, 1), Fraction(9, 1))","(15, 9)",PASS
+FR-102,C15-P3-W03,"product_difference(150, 5)","(Fraction(15, 1), Fraction(10, 1))","(15, 10)",PASS
+FR-104,C15-P3-W03,"sum_difference(25, 5)","(Fraction(15, 1), Fraction(10, 1))","(15, 10)",PASS
+FR-102,C15-P3-W03,"product_difference(165, 4)","(Fraction(15, 1), Fraction(11, 1))","(15, 11)",PASS
+FR-104,C15-P3-W03,"sum_difference(26, 4)","(Fraction(15, 1), Fraction(11, 1))","(15, 11)",PASS
+FR-102,C15-P3-W03,"product_difference(180, 3)","(Fraction(15, 1), Fraction(12, 1))","(15, 12)",PASS
+FR-104,C15-P3-W03,"sum_difference(27, 3)","(Fraction(15, 1), Fraction(12, 1))","(15, 12)",PASS
+FR-102,C15-P3-W03,"product_difference(195, 2)","(Fraction(15, 1), Fraction(13, 1))","(15, 13)",PASS
+FR-104,C15-P3-W03,"sum_difference(28, 2)","(Fraction(15, 1), Fraction(13, 1))","(15, 13)",PASS
+FR-102,C15-P3-W03,"product_difference(210, 1)","(Fraction(15, 1), Fraction(14, 1))","(15, 14)",PASS
+FR-104,C15-P3-W03,"sum_difference(29, 1)","(Fraction(15, 1), Fraction(14, 1))","(15, 14)",PASS
+FR-102,C15-P3-W03,"product_difference(225, 0)","(Fraction(15, 1), Fraction(15, 1))","(15, 15)",PASS
+FR-104,C15-P3-W03,"sum_difference(30, 0)","(Fraction(15, 1), Fraction(15, 1))","(15, 15)",PASS
+FR-103,C15-P3-W03,"rule_of_three(7, 100, 5)",500/7,500/7,PASS
+FR-105,C15-P3-W03,"linear_equal(3, 4, 1, 14)",5,5,PASS
+FR-105,C15-P3-W03,"linear_equal rejects (1, 1, 1, 2)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 1,1",1,1,PASS
+FR-110,C15-P3-W03,"least 1,1,-5",0,0,PASS
+FR-109,C15-P3-W03,"gcd 1,1",1,1,PASS
+FR-110,C15-P3-W03,"least 1,1,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 1,1",1,1,PASS
+FR-110,C15-P3-W03,"least 1,1,5",0,0,PASS
+FR-109,C15-P3-W03,"gcd 1,2",1,1,PASS
+FR-110,C15-P3-W03,"least 1,2,-5",1,1,PASS
+FR-109,C15-P3-W03,"gcd 1,2",1,1,PASS
+FR-110,C15-P3-W03,"least 1,2,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 1,2",1,1,PASS
+FR-110,C15-P3-W03,"least 1,2,5",1,1,PASS
+FR-109,C15-P3-W03,"gcd 1,3",1,1,PASS
+FR-110,C15-P3-W03,"least 1,3,-5",2,2,PASS
+FR-109,C15-P3-W03,"gcd 1,3",1,1,PASS
+FR-110,C15-P3-W03,"least 1,3,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 1,3",1,1,PASS
+FR-110,C15-P3-W03,"least 1,3,5",1,1,PASS
+FR-109,C15-P3-W03,"gcd 1,4",1,1,PASS
+FR-110,C15-P3-W03,"least 1,4,-5",1,1,PASS
+FR-109,C15-P3-W03,"gcd 1,4",1,1,PASS
+FR-110,C15-P3-W03,"least 1,4,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 1,4",1,1,PASS
+FR-110,C15-P3-W03,"least 1,4,5",3,3,PASS
+FR-109,C15-P3-W03,"gcd 1,5",1,1,PASS
+FR-110,C15-P3-W03,"least 1,5,-5",0,0,PASS
+FR-109,C15-P3-W03,"gcd 1,5",1,1,PASS
+FR-110,C15-P3-W03,"least 1,5,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 1,5",1,1,PASS
+FR-110,C15-P3-W03,"least 1,5,5",0,0,PASS
+FR-109,C15-P3-W03,"gcd 1,6",1,1,PASS
+FR-110,C15-P3-W03,"least 1,6,-5",5,5,PASS
+FR-109,C15-P3-W03,"gcd 1,6",1,1,PASS
+FR-110,C15-P3-W03,"least 1,6,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 1,6",1,1,PASS
+FR-110,C15-P3-W03,"least 1,6,5",1,1,PASS
+FR-109,C15-P3-W03,"gcd 1,7",1,1,PASS
+FR-110,C15-P3-W03,"least 1,7,-5",5,5,PASS
+FR-109,C15-P3-W03,"gcd 1,7",1,1,PASS
+FR-110,C15-P3-W03,"least 1,7,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 1,7",1,1,PASS
+FR-110,C15-P3-W03,"least 1,7,5",2,2,PASS
+FR-109,C15-P3-W03,"gcd 1,8",1,1,PASS
+FR-110,C15-P3-W03,"least 1,8,-5",5,5,PASS
+FR-109,C15-P3-W03,"gcd 1,8",1,1,PASS
+FR-110,C15-P3-W03,"least 1,8,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 1,8",1,1,PASS
+FR-110,C15-P3-W03,"least 1,8,5",3,3,PASS
+FR-109,C15-P3-W03,"gcd 1,9",1,1,PASS
+FR-110,C15-P3-W03,"least 1,9,-5",5,5,PASS
+FR-109,C15-P3-W03,"gcd 1,9",1,1,PASS
+FR-110,C15-P3-W03,"least 1,9,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 1,9",1,1,PASS
+FR-110,C15-P3-W03,"least 1,9,5",4,4,PASS
+FR-109,C15-P3-W03,"gcd 1,10",1,1,PASS
+FR-110,C15-P3-W03,"least 1,10,-5",5,5,PASS
+FR-109,C15-P3-W03,"gcd 1,10",1,1,PASS
+FR-110,C15-P3-W03,"least 1,10,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 1,10",1,1,PASS
+FR-110,C15-P3-W03,"least 1,10,5",5,5,PASS
+FR-109,C15-P3-W03,"gcd 1,11",1,1,PASS
+FR-110,C15-P3-W03,"least 1,11,-5",5,5,PASS
+FR-109,C15-P3-W03,"gcd 1,11",1,1,PASS
+FR-110,C15-P3-W03,"least 1,11,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 1,11",1,1,PASS
+FR-110,C15-P3-W03,"least 1,11,5",6,6,PASS
+FR-109,C15-P3-W03,"gcd 1,12",1,1,PASS
+FR-110,C15-P3-W03,"least 1,12,-5",5,5,PASS
+FR-109,C15-P3-W03,"gcd 1,12",1,1,PASS
+FR-110,C15-P3-W03,"least 1,12,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 1,12",1,1,PASS
+FR-110,C15-P3-W03,"least 1,12,5",7,7,PASS
+FR-109,C15-P3-W03,"gcd 2,1",1,1,PASS
+FR-110,C15-P3-W03,"least 2,1,-5",0,0,PASS
+FR-109,C15-P3-W03,"gcd 2,1",1,1,PASS
+FR-110,C15-P3-W03,"least 2,1,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 2,1",1,1,PASS
+FR-110,C15-P3-W03,"least 2,1,5",0,0,PASS
+FR-109,C15-P3-W03,"gcd 2,2",2,2,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (2, 2, -5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 2,2",2,2,PASS
+FR-110,C15-P3-W03,"least 2,2,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 2,2",2,2,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (2, 2, 5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 2,3",1,1,PASS
+FR-110,C15-P3-W03,"least 2,3,-5",1,1,PASS
+FR-109,C15-P3-W03,"gcd 2,3",1,1,PASS
+FR-110,C15-P3-W03,"least 2,3,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 2,3",1,1,PASS
+FR-110,C15-P3-W03,"least 2,3,5",2,2,PASS
+FR-109,C15-P3-W03,"gcd 2,4",2,2,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (2, 4, -5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 2,4",2,2,PASS
+FR-110,C15-P3-W03,"least 2,4,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 2,4",2,2,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (2, 4, 5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 2,5",1,1,PASS
+FR-110,C15-P3-W03,"least 2,5,-5",0,0,PASS
+FR-109,C15-P3-W03,"gcd 2,5",1,1,PASS
+FR-110,C15-P3-W03,"least 2,5,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 2,5",1,1,PASS
+FR-110,C15-P3-W03,"least 2,5,5",0,0,PASS
+FR-109,C15-P3-W03,"gcd 2,6",2,2,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (2, 6, -5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 2,6",2,2,PASS
+FR-110,C15-P3-W03,"least 2,6,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 2,6",2,2,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (2, 6, 5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 2,7",1,1,PASS
+FR-110,C15-P3-W03,"least 2,7,-5",6,6,PASS
+FR-109,C15-P3-W03,"gcd 2,7",1,1,PASS
+FR-110,C15-P3-W03,"least 2,7,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 2,7",1,1,PASS
+FR-110,C15-P3-W03,"least 2,7,5",1,1,PASS
+FR-109,C15-P3-W03,"gcd 2,8",2,2,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (2, 8, -5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 2,8",2,2,PASS
+FR-110,C15-P3-W03,"least 2,8,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 2,8",2,2,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (2, 8, 5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 2,9",1,1,PASS
+FR-110,C15-P3-W03,"least 2,9,-5",7,7,PASS
+FR-109,C15-P3-W03,"gcd 2,9",1,1,PASS
+FR-110,C15-P3-W03,"least 2,9,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 2,9",1,1,PASS
+FR-110,C15-P3-W03,"least 2,9,5",2,2,PASS
+FR-109,C15-P3-W03,"gcd 2,10",2,2,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (2, 10, -5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 2,10",2,2,PASS
+FR-110,C15-P3-W03,"least 2,10,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 2,10",2,2,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (2, 10, 5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 2,11",1,1,PASS
+FR-110,C15-P3-W03,"least 2,11,-5",8,8,PASS
+FR-109,C15-P3-W03,"gcd 2,11",1,1,PASS
+FR-110,C15-P3-W03,"least 2,11,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 2,11",1,1,PASS
+FR-110,C15-P3-W03,"least 2,11,5",3,3,PASS
+FR-109,C15-P3-W03,"gcd 2,12",2,2,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (2, 12, -5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 2,12",2,2,PASS
+FR-110,C15-P3-W03,"least 2,12,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 2,12",2,2,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (2, 12, 5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 3,1",1,1,PASS
+FR-110,C15-P3-W03,"least 3,1,-5",0,0,PASS
+FR-109,C15-P3-W03,"gcd 3,1",1,1,PASS
+FR-110,C15-P3-W03,"least 3,1,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 3,1",1,1,PASS
+FR-110,C15-P3-W03,"least 3,1,5",0,0,PASS
+FR-109,C15-P3-W03,"gcd 3,2",1,1,PASS
+FR-110,C15-P3-W03,"least 3,2,-5",1,1,PASS
+FR-109,C15-P3-W03,"gcd 3,2",1,1,PASS
+FR-110,C15-P3-W03,"least 3,2,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 3,2",1,1,PASS
+FR-110,C15-P3-W03,"least 3,2,5",1,1,PASS
+FR-109,C15-P3-W03,"gcd 3,3",3,3,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (3, 3, -5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 3,3",3,3,PASS
+FR-110,C15-P3-W03,"least 3,3,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 3,3",3,3,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (3, 3, 5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 3,4",1,1,PASS
+FR-110,C15-P3-W03,"least 3,4,-5",3,3,PASS
+FR-109,C15-P3-W03,"gcd 3,4",1,1,PASS
+FR-110,C15-P3-W03,"least 3,4,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 3,4",1,1,PASS
+FR-110,C15-P3-W03,"least 3,4,5",1,1,PASS
+FR-109,C15-P3-W03,"gcd 3,5",1,1,PASS
+FR-110,C15-P3-W03,"least 3,5,-5",0,0,PASS
+FR-109,C15-P3-W03,"gcd 3,5",1,1,PASS
+FR-110,C15-P3-W03,"least 3,5,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 3,5",1,1,PASS
+FR-110,C15-P3-W03,"least 3,5,5",0,0,PASS
+FR-109,C15-P3-W03,"gcd 3,6",3,3,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (3, 6, -5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 3,6",3,3,PASS
+FR-110,C15-P3-W03,"least 3,6,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 3,6",3,3,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (3, 6, 5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 3,7",1,1,PASS
+FR-110,C15-P3-W03,"least 3,7,-5",4,4,PASS
+FR-109,C15-P3-W03,"gcd 3,7",1,1,PASS
+FR-110,C15-P3-W03,"least 3,7,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 3,7",1,1,PASS
+FR-110,C15-P3-W03,"least 3,7,5",3,3,PASS
+FR-109,C15-P3-W03,"gcd 3,8",1,1,PASS
+FR-110,C15-P3-W03,"least 3,8,-5",7,7,PASS
+FR-109,C15-P3-W03,"gcd 3,8",1,1,PASS
+FR-110,C15-P3-W03,"least 3,8,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 3,8",1,1,PASS
+FR-110,C15-P3-W03,"least 3,8,5",1,1,PASS
+FR-109,C15-P3-W03,"gcd 3,9",3,3,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (3, 9, -5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 3,9",3,3,PASS
+FR-110,C15-P3-W03,"least 3,9,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 3,9",3,3,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (3, 9, 5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 3,10",1,1,PASS
+FR-110,C15-P3-W03,"least 3,10,-5",5,5,PASS
+FR-109,C15-P3-W03,"gcd 3,10",1,1,PASS
+FR-110,C15-P3-W03,"least 3,10,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 3,10",1,1,PASS
+FR-110,C15-P3-W03,"least 3,10,5",5,5,PASS
+FR-109,C15-P3-W03,"gcd 3,11",1,1,PASS
+FR-110,C15-P3-W03,"least 3,11,-5",9,9,PASS
+FR-109,C15-P3-W03,"gcd 3,11",1,1,PASS
+FR-110,C15-P3-W03,"least 3,11,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 3,11",1,1,PASS
+FR-110,C15-P3-W03,"least 3,11,5",2,2,PASS
+FR-109,C15-P3-W03,"gcd 3,12",3,3,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (3, 12, -5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 3,12",3,3,PASS
+FR-110,C15-P3-W03,"least 3,12,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 3,12",3,3,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (3, 12, 5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 4,1",1,1,PASS
+FR-110,C15-P3-W03,"least 4,1,-5",0,0,PASS
+FR-109,C15-P3-W03,"gcd 4,1",1,1,PASS
+FR-110,C15-P3-W03,"least 4,1,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 4,1",1,1,PASS
+FR-110,C15-P3-W03,"least 4,1,5",0,0,PASS
+FR-109,C15-P3-W03,"gcd 4,2",2,2,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (4, 2, -5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 4,2",2,2,PASS
+FR-110,C15-P3-W03,"least 4,2,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 4,2",2,2,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (4, 2, 5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 4,3",1,1,PASS
+FR-110,C15-P3-W03,"least 4,3,-5",2,2,PASS
+FR-109,C15-P3-W03,"gcd 4,3",1,1,PASS
+FR-110,C15-P3-W03,"least 4,3,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 4,3",1,1,PASS
+FR-110,C15-P3-W03,"least 4,3,5",1,1,PASS
+FR-109,C15-P3-W03,"gcd 4,4",4,4,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (4, 4, -5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 4,4",4,4,PASS
+FR-110,C15-P3-W03,"least 4,4,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 4,4",4,4,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (4, 4, 5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 4,5",1,1,PASS
+FR-110,C15-P3-W03,"least 4,5,-5",0,0,PASS
+FR-109,C15-P3-W03,"gcd 4,5",1,1,PASS
+FR-110,C15-P3-W03,"least 4,5,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 4,5",1,1,PASS
+FR-110,C15-P3-W03,"least 4,5,5",0,0,PASS
+FR-109,C15-P3-W03,"gcd 4,6",2,2,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (4, 6, -5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 4,6",2,2,PASS
+FR-110,C15-P3-W03,"least 4,6,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 4,6",2,2,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (4, 6, 5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 4,7",1,1,PASS
+FR-110,C15-P3-W03,"least 4,7,-5",3,3,PASS
+FR-109,C15-P3-W03,"gcd 4,7",1,1,PASS
+FR-110,C15-P3-W03,"least 4,7,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 4,7",1,1,PASS
+FR-110,C15-P3-W03,"least 4,7,5",4,4,PASS
+FR-109,C15-P3-W03,"gcd 4,8",4,4,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (4, 8, -5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 4,8",4,4,PASS
+FR-110,C15-P3-W03,"least 4,8,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 4,8",4,4,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (4, 8, 5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 4,9",1,1,PASS
+FR-110,C15-P3-W03,"least 4,9,-5",8,8,PASS
+FR-109,C15-P3-W03,"gcd 4,9",1,1,PASS
+FR-110,C15-P3-W03,"least 4,9,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 4,9",1,1,PASS
+FR-110,C15-P3-W03,"least 4,9,5",1,1,PASS
+FR-109,C15-P3-W03,"gcd 4,10",2,2,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (4, 10, -5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 4,10",2,2,PASS
+FR-110,C15-P3-W03,"least 4,10,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 4,10",2,2,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (4, 10, 5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 4,11",1,1,PASS
+FR-110,C15-P3-W03,"least 4,11,-5",4,4,PASS
+FR-109,C15-P3-W03,"gcd 4,11",1,1,PASS
+FR-110,C15-P3-W03,"least 4,11,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 4,11",1,1,PASS
+FR-110,C15-P3-W03,"least 4,11,5",7,7,PASS
+FR-109,C15-P3-W03,"gcd 4,12",4,4,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (4, 12, -5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 4,12",4,4,PASS
+FR-110,C15-P3-W03,"least 4,12,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 4,12",4,4,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (4, 12, 5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 5,1",1,1,PASS
+FR-110,C15-P3-W03,"least 5,1,-5",0,0,PASS
+FR-109,C15-P3-W03,"gcd 5,1",1,1,PASS
+FR-110,C15-P3-W03,"least 5,1,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 5,1",1,1,PASS
+FR-110,C15-P3-W03,"least 5,1,5",0,0,PASS
+FR-109,C15-P3-W03,"gcd 5,2",1,1,PASS
+FR-110,C15-P3-W03,"least 5,2,-5",1,1,PASS
+FR-109,C15-P3-W03,"gcd 5,2",1,1,PASS
+FR-110,C15-P3-W03,"least 5,2,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 5,2",1,1,PASS
+FR-110,C15-P3-W03,"least 5,2,5",1,1,PASS
+FR-109,C15-P3-W03,"gcd 5,3",1,1,PASS
+FR-110,C15-P3-W03,"least 5,3,-5",1,1,PASS
+FR-109,C15-P3-W03,"gcd 5,3",1,1,PASS
+FR-110,C15-P3-W03,"least 5,3,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 5,3",1,1,PASS
+FR-110,C15-P3-W03,"least 5,3,5",2,2,PASS
+FR-109,C15-P3-W03,"gcd 5,4",1,1,PASS
+FR-110,C15-P3-W03,"least 5,4,-5",1,1,PASS
+FR-109,C15-P3-W03,"gcd 5,4",1,1,PASS
+FR-110,C15-P3-W03,"least 5,4,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 5,4",1,1,PASS
+FR-110,C15-P3-W03,"least 5,4,5",3,3,PASS
+FR-109,C15-P3-W03,"gcd 5,5",5,5,PASS
+FR-110,C15-P3-W03,"least 5,5,-5",0,0,PASS
+FR-109,C15-P3-W03,"gcd 5,5",5,5,PASS
+FR-110,C15-P3-W03,"least 5,5,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 5,5",5,5,PASS
+FR-110,C15-P3-W03,"least 5,5,5",0,0,PASS
+FR-109,C15-P3-W03,"gcd 5,6",1,1,PASS
+FR-110,C15-P3-W03,"least 5,6,-5",1,1,PASS
+FR-109,C15-P3-W03,"gcd 5,6",1,1,PASS
+FR-110,C15-P3-W03,"least 5,6,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 5,6",1,1,PASS
+FR-110,C15-P3-W03,"least 5,6,5",5,5,PASS
+FR-109,C15-P3-W03,"gcd 5,7",1,1,PASS
+FR-110,C15-P3-W03,"least 5,7,-5",1,1,PASS
+FR-109,C15-P3-W03,"gcd 5,7",1,1,PASS
+FR-110,C15-P3-W03,"least 5,7,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 5,7",1,1,PASS
+FR-110,C15-P3-W03,"least 5,7,5",6,6,PASS
+FR-109,C15-P3-W03,"gcd 5,8",1,1,PASS
+FR-110,C15-P3-W03,"least 5,8,-5",1,1,PASS
+FR-109,C15-P3-W03,"gcd 5,8",1,1,PASS
+FR-110,C15-P3-W03,"least 5,8,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 5,8",1,1,PASS
+FR-110,C15-P3-W03,"least 5,8,5",7,7,PASS
+FR-109,C15-P3-W03,"gcd 5,9",1,1,PASS
+FR-110,C15-P3-W03,"least 5,9,-5",1,1,PASS
+FR-109,C15-P3-W03,"gcd 5,9",1,1,PASS
+FR-110,C15-P3-W03,"least 5,9,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 5,9",1,1,PASS
+FR-110,C15-P3-W03,"least 5,9,5",8,8,PASS
+FR-109,C15-P3-W03,"gcd 5,10",5,5,PASS
+FR-110,C15-P3-W03,"least 5,10,-5",1,1,PASS
+FR-109,C15-P3-W03,"gcd 5,10",5,5,PASS
+FR-110,C15-P3-W03,"least 5,10,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 5,10",5,5,PASS
+FR-110,C15-P3-W03,"least 5,10,5",1,1,PASS
+FR-109,C15-P3-W03,"gcd 5,11",1,1,PASS
+FR-110,C15-P3-W03,"least 5,11,-5",1,1,PASS
+FR-109,C15-P3-W03,"gcd 5,11",1,1,PASS
+FR-110,C15-P3-W03,"least 5,11,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 5,11",1,1,PASS
+FR-110,C15-P3-W03,"least 5,11,5",10,10,PASS
+FR-109,C15-P3-W03,"gcd 5,12",1,1,PASS
+FR-110,C15-P3-W03,"least 5,12,-5",1,1,PASS
+FR-109,C15-P3-W03,"gcd 5,12",1,1,PASS
+FR-110,C15-P3-W03,"least 5,12,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 5,12",1,1,PASS
+FR-110,C15-P3-W03,"least 5,12,5",11,11,PASS
+FR-109,C15-P3-W03,"gcd 6,1",1,1,PASS
+FR-110,C15-P3-W03,"least 6,1,-5",0,0,PASS
+FR-109,C15-P3-W03,"gcd 6,1",1,1,PASS
+FR-110,C15-P3-W03,"least 6,1,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 6,1",1,1,PASS
+FR-110,C15-P3-W03,"least 6,1,5",0,0,PASS
+FR-109,C15-P3-W03,"gcd 6,2",2,2,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (6, 2, -5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 6,2",2,2,PASS
+FR-110,C15-P3-W03,"least 6,2,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 6,2",2,2,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (6, 2, 5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 6,3",3,3,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (6, 3, -5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 6,3",3,3,PASS
+FR-110,C15-P3-W03,"least 6,3,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 6,3",3,3,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (6, 3, 5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 6,4",2,2,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (6, 4, -5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 6,4",2,2,PASS
+FR-110,C15-P3-W03,"least 6,4,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 6,4",2,2,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (6, 4, 5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 6,5",1,1,PASS
+FR-110,C15-P3-W03,"least 6,5,-5",0,0,PASS
+FR-109,C15-P3-W03,"gcd 6,5",1,1,PASS
+FR-110,C15-P3-W03,"least 6,5,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 6,5",1,1,PASS
+FR-110,C15-P3-W03,"least 6,5,5",0,0,PASS
+FR-109,C15-P3-W03,"gcd 6,6",6,6,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (6, 6, -5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 6,6",6,6,PASS
+FR-110,C15-P3-W03,"least 6,6,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 6,6",6,6,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (6, 6, 5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 6,7",1,1,PASS
+FR-110,C15-P3-W03,"least 6,7,-5",2,2,PASS
+FR-109,C15-P3-W03,"gcd 6,7",1,1,PASS
+FR-110,C15-P3-W03,"least 6,7,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 6,7",1,1,PASS
+FR-110,C15-P3-W03,"least 6,7,5",5,5,PASS
+FR-109,C15-P3-W03,"gcd 6,8",2,2,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (6, 8, -5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 6,8",2,2,PASS
+FR-110,C15-P3-W03,"least 6,8,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 6,8",2,2,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (6, 8, 5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 6,9",3,3,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (6, 9, -5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 6,9",3,3,PASS
+FR-110,C15-P3-W03,"least 6,9,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 6,9",3,3,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (6, 9, 5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 6,10",2,2,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (6, 10, -5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 6,10",2,2,PASS
+FR-110,C15-P3-W03,"least 6,10,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 6,10",2,2,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (6, 10, 5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 6,11",1,1,PASS
+FR-110,C15-P3-W03,"least 6,11,-5",10,10,PASS
+FR-109,C15-P3-W03,"gcd 6,11",1,1,PASS
+FR-110,C15-P3-W03,"least 6,11,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 6,11",1,1,PASS
+FR-110,C15-P3-W03,"least 6,11,5",1,1,PASS
+FR-109,C15-P3-W03,"gcd 6,12",6,6,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (6, 12, -5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 6,12",6,6,PASS
+FR-110,C15-P3-W03,"least 6,12,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 6,12",6,6,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (6, 12, 5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 7,1",1,1,PASS
+FR-110,C15-P3-W03,"least 7,1,-5",0,0,PASS
+FR-109,C15-P3-W03,"gcd 7,1",1,1,PASS
+FR-110,C15-P3-W03,"least 7,1,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 7,1",1,1,PASS
+FR-110,C15-P3-W03,"least 7,1,5",0,0,PASS
+FR-109,C15-P3-W03,"gcd 7,2",1,1,PASS
+FR-110,C15-P3-W03,"least 7,2,-5",1,1,PASS
+FR-109,C15-P3-W03,"gcd 7,2",1,1,PASS
+FR-110,C15-P3-W03,"least 7,2,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 7,2",1,1,PASS
+FR-110,C15-P3-W03,"least 7,2,5",1,1,PASS
+FR-109,C15-P3-W03,"gcd 7,3",1,1,PASS
+FR-110,C15-P3-W03,"least 7,3,-5",2,2,PASS
+FR-109,C15-P3-W03,"gcd 7,3",1,1,PASS
+FR-110,C15-P3-W03,"least 7,3,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 7,3",1,1,PASS
+FR-110,C15-P3-W03,"least 7,3,5",1,1,PASS
+FR-109,C15-P3-W03,"gcd 7,4",1,1,PASS
+FR-110,C15-P3-W03,"least 7,4,-5",3,3,PASS
+FR-109,C15-P3-W03,"gcd 7,4",1,1,PASS
+FR-110,C15-P3-W03,"least 7,4,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 7,4",1,1,PASS
+FR-110,C15-P3-W03,"least 7,4,5",1,1,PASS
+FR-109,C15-P3-W03,"gcd 7,5",1,1,PASS
+FR-110,C15-P3-W03,"least 7,5,-5",0,0,PASS
+FR-109,C15-P3-W03,"gcd 7,5",1,1,PASS
+FR-110,C15-P3-W03,"least 7,5,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 7,5",1,1,PASS
+FR-110,C15-P3-W03,"least 7,5,5",0,0,PASS
+FR-109,C15-P3-W03,"gcd 7,6",1,1,PASS
+FR-110,C15-P3-W03,"least 7,6,-5",5,5,PASS
+FR-109,C15-P3-W03,"gcd 7,6",1,1,PASS
+FR-110,C15-P3-W03,"least 7,6,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 7,6",1,1,PASS
+FR-110,C15-P3-W03,"least 7,6,5",1,1,PASS
+FR-109,C15-P3-W03,"gcd 7,7",7,7,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (7, 7, -5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 7,7",7,7,PASS
+FR-110,C15-P3-W03,"least 7,7,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 7,7",7,7,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (7, 7, 5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 7,8",1,1,PASS
+FR-110,C15-P3-W03,"least 7,8,-5",3,3,PASS
+FR-109,C15-P3-W03,"gcd 7,8",1,1,PASS
+FR-110,C15-P3-W03,"least 7,8,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 7,8",1,1,PASS
+FR-110,C15-P3-W03,"least 7,8,5",5,5,PASS
+FR-109,C15-P3-W03,"gcd 7,9",1,1,PASS
+FR-110,C15-P3-W03,"least 7,9,-5",2,2,PASS
+FR-109,C15-P3-W03,"gcd 7,9",1,1,PASS
+FR-110,C15-P3-W03,"least 7,9,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 7,9",1,1,PASS
+FR-110,C15-P3-W03,"least 7,9,5",7,7,PASS
+FR-109,C15-P3-W03,"gcd 7,10",1,1,PASS
+FR-110,C15-P3-W03,"least 7,10,-5",5,5,PASS
+FR-109,C15-P3-W03,"gcd 7,10",1,1,PASS
+FR-110,C15-P3-W03,"least 7,10,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 7,10",1,1,PASS
+FR-110,C15-P3-W03,"least 7,10,5",5,5,PASS
+FR-109,C15-P3-W03,"gcd 7,11",1,1,PASS
+FR-110,C15-P3-W03,"least 7,11,-5",7,7,PASS
+FR-109,C15-P3-W03,"gcd 7,11",1,1,PASS
+FR-110,C15-P3-W03,"least 7,11,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 7,11",1,1,PASS
+FR-110,C15-P3-W03,"least 7,11,5",4,4,PASS
+FR-109,C15-P3-W03,"gcd 7,12",1,1,PASS
+FR-110,C15-P3-W03,"least 7,12,-5",11,11,PASS
+FR-109,C15-P3-W03,"gcd 7,12",1,1,PASS
+FR-110,C15-P3-W03,"least 7,12,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 7,12",1,1,PASS
+FR-110,C15-P3-W03,"least 7,12,5",1,1,PASS
+FR-109,C15-P3-W03,"gcd 8,1",1,1,PASS
+FR-110,C15-P3-W03,"least 8,1,-5",0,0,PASS
+FR-109,C15-P3-W03,"gcd 8,1",1,1,PASS
+FR-110,C15-P3-W03,"least 8,1,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 8,1",1,1,PASS
+FR-110,C15-P3-W03,"least 8,1,5",0,0,PASS
+FR-109,C15-P3-W03,"gcd 8,2",2,2,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (8, 2, -5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 8,2",2,2,PASS
+FR-110,C15-P3-W03,"least 8,2,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 8,2",2,2,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (8, 2, 5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 8,3",1,1,PASS
+FR-110,C15-P3-W03,"least 8,3,-5",1,1,PASS
+FR-109,C15-P3-W03,"gcd 8,3",1,1,PASS
+FR-110,C15-P3-W03,"least 8,3,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 8,3",1,1,PASS
+FR-110,C15-P3-W03,"least 8,3,5",2,2,PASS
+FR-109,C15-P3-W03,"gcd 8,4",4,4,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (8, 4, -5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 8,4",4,4,PASS
+FR-110,C15-P3-W03,"least 8,4,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 8,4",4,4,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (8, 4, 5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 8,5",1,1,PASS
+FR-110,C15-P3-W03,"least 8,5,-5",0,0,PASS
+FR-109,C15-P3-W03,"gcd 8,5",1,1,PASS
+FR-110,C15-P3-W03,"least 8,5,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 8,5",1,1,PASS
+FR-110,C15-P3-W03,"least 8,5,5",0,0,PASS
+FR-109,C15-P3-W03,"gcd 8,6",2,2,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (8, 6, -5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 8,6",2,2,PASS
+FR-110,C15-P3-W03,"least 8,6,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 8,6",2,2,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (8, 6, 5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 8,7",1,1,PASS
+FR-110,C15-P3-W03,"least 8,7,-5",5,5,PASS
+FR-109,C15-P3-W03,"gcd 8,7",1,1,PASS
+FR-110,C15-P3-W03,"least 8,7,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 8,7",1,1,PASS
+FR-110,C15-P3-W03,"least 8,7,5",2,2,PASS
+FR-109,C15-P3-W03,"gcd 8,8",8,8,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (8, 8, -5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 8,8",8,8,PASS
+FR-110,C15-P3-W03,"least 8,8,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 8,8",8,8,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (8, 8, 5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 8,9",1,1,PASS
+FR-110,C15-P3-W03,"least 8,9,-5",4,4,PASS
+FR-109,C15-P3-W03,"gcd 8,9",1,1,PASS
+FR-110,C15-P3-W03,"least 8,9,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 8,9",1,1,PASS
+FR-110,C15-P3-W03,"least 8,9,5",5,5,PASS
+FR-109,C15-P3-W03,"gcd 8,10",2,2,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (8, 10, -5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 8,10",2,2,PASS
+FR-110,C15-P3-W03,"least 8,10,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 8,10",2,2,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (8, 10, 5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 8,11",1,1,PASS
+FR-110,C15-P3-W03,"least 8,11,-5",2,2,PASS
+FR-109,C15-P3-W03,"gcd 8,11",1,1,PASS
+FR-110,C15-P3-W03,"least 8,11,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 8,11",1,1,PASS
+FR-110,C15-P3-W03,"least 8,11,5",9,9,PASS
+FR-109,C15-P3-W03,"gcd 8,12",4,4,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (8, 12, -5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 8,12",4,4,PASS
+FR-110,C15-P3-W03,"least 8,12,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 8,12",4,4,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (8, 12, 5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 9,1",1,1,PASS
+FR-110,C15-P3-W03,"least 9,1,-5",0,0,PASS
+FR-109,C15-P3-W03,"gcd 9,1",1,1,PASS
+FR-110,C15-P3-W03,"least 9,1,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 9,1",1,1,PASS
+FR-110,C15-P3-W03,"least 9,1,5",0,0,PASS
+FR-109,C15-P3-W03,"gcd 9,2",1,1,PASS
+FR-110,C15-P3-W03,"least 9,2,-5",1,1,PASS
+FR-109,C15-P3-W03,"gcd 9,2",1,1,PASS
+FR-110,C15-P3-W03,"least 9,2,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 9,2",1,1,PASS
+FR-110,C15-P3-W03,"least 9,2,5",1,1,PASS
+FR-109,C15-P3-W03,"gcd 9,3",3,3,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (9, 3, -5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 9,3",3,3,PASS
+FR-110,C15-P3-W03,"least 9,3,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 9,3",3,3,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (9, 3, 5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 9,4",1,1,PASS
+FR-110,C15-P3-W03,"least 9,4,-5",1,1,PASS
+FR-109,C15-P3-W03,"gcd 9,4",1,1,PASS
+FR-110,C15-P3-W03,"least 9,4,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 9,4",1,1,PASS
+FR-110,C15-P3-W03,"least 9,4,5",3,3,PASS
+FR-109,C15-P3-W03,"gcd 9,5",1,1,PASS
+FR-110,C15-P3-W03,"least 9,5,-5",0,0,PASS
+FR-109,C15-P3-W03,"gcd 9,5",1,1,PASS
+FR-110,C15-P3-W03,"least 9,5,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 9,5",1,1,PASS
+FR-110,C15-P3-W03,"least 9,5,5",0,0,PASS
+FR-109,C15-P3-W03,"gcd 9,6",3,3,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (9, 6, -5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 9,6",3,3,PASS
+FR-110,C15-P3-W03,"least 9,6,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 9,6",3,3,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (9, 6, 5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 9,7",1,1,PASS
+FR-110,C15-P3-W03,"least 9,7,-5",6,6,PASS
+FR-109,C15-P3-W03,"gcd 9,7",1,1,PASS
+FR-110,C15-P3-W03,"least 9,7,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 9,7",1,1,PASS
+FR-110,C15-P3-W03,"least 9,7,5",1,1,PASS
+FR-109,C15-P3-W03,"gcd 9,8",1,1,PASS
+FR-110,C15-P3-W03,"least 9,8,-5",5,5,PASS
+FR-109,C15-P3-W03,"gcd 9,8",1,1,PASS
+FR-110,C15-P3-W03,"least 9,8,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 9,8",1,1,PASS
+FR-110,C15-P3-W03,"least 9,8,5",3,3,PASS
+FR-109,C15-P3-W03,"gcd 9,9",9,9,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (9, 9, -5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 9,9",9,9,PASS
+FR-110,C15-P3-W03,"least 9,9,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 9,9",9,9,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (9, 9, 5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 9,10",1,1,PASS
+FR-110,C15-P3-W03,"least 9,10,-5",5,5,PASS
+FR-109,C15-P3-W03,"gcd 9,10",1,1,PASS
+FR-110,C15-P3-W03,"least 9,10,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 9,10",1,1,PASS
+FR-110,C15-P3-W03,"least 9,10,5",5,5,PASS
+FR-109,C15-P3-W03,"gcd 9,11",1,1,PASS
+FR-110,C15-P3-W03,"least 9,11,-5",3,3,PASS
+FR-109,C15-P3-W03,"gcd 9,11",1,1,PASS
+FR-110,C15-P3-W03,"least 9,11,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 9,11",1,1,PASS
+FR-110,C15-P3-W03,"least 9,11,5",8,8,PASS
+FR-109,C15-P3-W03,"gcd 9,12",3,3,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (9, 12, -5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 9,12",3,3,PASS
+FR-110,C15-P3-W03,"least 9,12,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 9,12",3,3,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (9, 12, 5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 10,1",1,1,PASS
+FR-110,C15-P3-W03,"least 10,1,-5",0,0,PASS
+FR-109,C15-P3-W03,"gcd 10,1",1,1,PASS
+FR-110,C15-P3-W03,"least 10,1,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 10,1",1,1,PASS
+FR-110,C15-P3-W03,"least 10,1,5",0,0,PASS
+FR-109,C15-P3-W03,"gcd 10,2",2,2,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (10, 2, -5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 10,2",2,2,PASS
+FR-110,C15-P3-W03,"least 10,2,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 10,2",2,2,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (10, 2, 5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 10,3",1,1,PASS
+FR-110,C15-P3-W03,"least 10,3,-5",2,2,PASS
+FR-109,C15-P3-W03,"gcd 10,3",1,1,PASS
+FR-110,C15-P3-W03,"least 10,3,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 10,3",1,1,PASS
+FR-110,C15-P3-W03,"least 10,3,5",1,1,PASS
+FR-109,C15-P3-W03,"gcd 10,4",2,2,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (10, 4, -5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 10,4",2,2,PASS
+FR-110,C15-P3-W03,"least 10,4,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 10,4",2,2,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (10, 4, 5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 10,5",5,5,PASS
+FR-110,C15-P3-W03,"least 10,5,-5",0,0,PASS
+FR-109,C15-P3-W03,"gcd 10,5",5,5,PASS
+FR-110,C15-P3-W03,"least 10,5,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 10,5",5,5,PASS
+FR-110,C15-P3-W03,"least 10,5,5",0,0,PASS
+FR-109,C15-P3-W03,"gcd 10,6",2,2,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (10, 6, -5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 10,6",2,2,PASS
+FR-110,C15-P3-W03,"least 10,6,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 10,6",2,2,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (10, 6, 5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 10,7",1,1,PASS
+FR-110,C15-P3-W03,"least 10,7,-5",4,4,PASS
+FR-109,C15-P3-W03,"gcd 10,7",1,1,PASS
+FR-110,C15-P3-W03,"least 10,7,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 10,7",1,1,PASS
+FR-110,C15-P3-W03,"least 10,7,5",3,3,PASS
+FR-109,C15-P3-W03,"gcd 10,8",2,2,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (10, 8, -5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 10,8",2,2,PASS
+FR-110,C15-P3-W03,"least 10,8,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 10,8",2,2,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (10, 8, 5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 10,9",1,1,PASS
+FR-110,C15-P3-W03,"least 10,9,-5",5,5,PASS
+FR-109,C15-P3-W03,"gcd 10,9",1,1,PASS
+FR-110,C15-P3-W03,"least 10,9,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 10,9",1,1,PASS
+FR-110,C15-P3-W03,"least 10,9,5",4,4,PASS
+FR-109,C15-P3-W03,"gcd 10,10",10,10,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (10, 10, -5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 10,10",10,10,PASS
+FR-110,C15-P3-W03,"least 10,10,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 10,10",10,10,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (10, 10, 5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 10,11",1,1,PASS
+FR-110,C15-P3-W03,"least 10,11,-5",6,6,PASS
+FR-109,C15-P3-W03,"gcd 10,11",1,1,PASS
+FR-110,C15-P3-W03,"least 10,11,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 10,11",1,1,PASS
+FR-110,C15-P3-W03,"least 10,11,5",5,5,PASS
+FR-109,C15-P3-W03,"gcd 10,12",2,2,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (10, 12, -5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 10,12",2,2,PASS
+FR-110,C15-P3-W03,"least 10,12,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 10,12",2,2,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (10, 12, 5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 11,1",1,1,PASS
+FR-110,C15-P3-W03,"least 11,1,-5",0,0,PASS
+FR-109,C15-P3-W03,"gcd 11,1",1,1,PASS
+FR-110,C15-P3-W03,"least 11,1,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 11,1",1,1,PASS
+FR-110,C15-P3-W03,"least 11,1,5",0,0,PASS
+FR-109,C15-P3-W03,"gcd 11,2",1,1,PASS
+FR-110,C15-P3-W03,"least 11,2,-5",1,1,PASS
+FR-109,C15-P3-W03,"gcd 11,2",1,1,PASS
+FR-110,C15-P3-W03,"least 11,2,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 11,2",1,1,PASS
+FR-110,C15-P3-W03,"least 11,2,5",1,1,PASS
+FR-109,C15-P3-W03,"gcd 11,3",1,1,PASS
+FR-110,C15-P3-W03,"least 11,3,-5",1,1,PASS
+FR-109,C15-P3-W03,"gcd 11,3",1,1,PASS
+FR-110,C15-P3-W03,"least 11,3,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 11,3",1,1,PASS
+FR-110,C15-P3-W03,"least 11,3,5",2,2,PASS
+FR-109,C15-P3-W03,"gcd 11,4",1,1,PASS
+FR-110,C15-P3-W03,"least 11,4,-5",3,3,PASS
+FR-109,C15-P3-W03,"gcd 11,4",1,1,PASS
+FR-110,C15-P3-W03,"least 11,4,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 11,4",1,1,PASS
+FR-110,C15-P3-W03,"least 11,4,5",1,1,PASS
+FR-109,C15-P3-W03,"gcd 11,5",1,1,PASS
+FR-110,C15-P3-W03,"least 11,5,-5",0,0,PASS
+FR-109,C15-P3-W03,"gcd 11,5",1,1,PASS
+FR-110,C15-P3-W03,"least 11,5,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 11,5",1,1,PASS
+FR-110,C15-P3-W03,"least 11,5,5",0,0,PASS
+FR-109,C15-P3-W03,"gcd 11,6",1,1,PASS
+FR-110,C15-P3-W03,"least 11,6,-5",1,1,PASS
+FR-109,C15-P3-W03,"gcd 11,6",1,1,PASS
+FR-110,C15-P3-W03,"least 11,6,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 11,6",1,1,PASS
+FR-110,C15-P3-W03,"least 11,6,5",5,5,PASS
+FR-109,C15-P3-W03,"gcd 11,7",1,1,PASS
+FR-110,C15-P3-W03,"least 11,7,-5",3,3,PASS
+FR-109,C15-P3-W03,"gcd 11,7",1,1,PASS
+FR-110,C15-P3-W03,"least 11,7,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 11,7",1,1,PASS
+FR-110,C15-P3-W03,"least 11,7,5",4,4,PASS
+FR-109,C15-P3-W03,"gcd 11,8",1,1,PASS
+FR-110,C15-P3-W03,"least 11,8,-5",7,7,PASS
+FR-109,C15-P3-W03,"gcd 11,8",1,1,PASS
+FR-110,C15-P3-W03,"least 11,8,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 11,8",1,1,PASS
+FR-110,C15-P3-W03,"least 11,8,5",1,1,PASS
+FR-109,C15-P3-W03,"gcd 11,9",1,1,PASS
+FR-110,C15-P3-W03,"least 11,9,-5",7,7,PASS
+FR-109,C15-P3-W03,"gcd 11,9",1,1,PASS
+FR-110,C15-P3-W03,"least 11,9,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 11,9",1,1,PASS
+FR-110,C15-P3-W03,"least 11,9,5",2,2,PASS
+FR-109,C15-P3-W03,"gcd 11,10",1,1,PASS
+FR-110,C15-P3-W03,"least 11,10,-5",5,5,PASS
+FR-109,C15-P3-W03,"gcd 11,10",1,1,PASS
+FR-110,C15-P3-W03,"least 11,10,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 11,10",1,1,PASS
+FR-110,C15-P3-W03,"least 11,10,5",5,5,PASS
+FR-109,C15-P3-W03,"gcd 11,11",11,11,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (11, 11, -5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 11,11",11,11,PASS
+FR-110,C15-P3-W03,"least 11,11,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 11,11",11,11,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (11, 11, 5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 11,12",1,1,PASS
+FR-110,C15-P3-W03,"least 11,12,-5",7,7,PASS
+FR-109,C15-P3-W03,"gcd 11,12",1,1,PASS
+FR-110,C15-P3-W03,"least 11,12,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 11,12",1,1,PASS
+FR-110,C15-P3-W03,"least 11,12,5",5,5,PASS
+FR-109,C15-P3-W03,"gcd 12,1",1,1,PASS
+FR-110,C15-P3-W03,"least 12,1,-5",0,0,PASS
+FR-109,C15-P3-W03,"gcd 12,1",1,1,PASS
+FR-110,C15-P3-W03,"least 12,1,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 12,1",1,1,PASS
+FR-110,C15-P3-W03,"least 12,1,5",0,0,PASS
+FR-109,C15-P3-W03,"gcd 12,2",2,2,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (12, 2, -5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 12,2",2,2,PASS
+FR-110,C15-P3-W03,"least 12,2,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 12,2",2,2,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (12, 2, 5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 12,3",3,3,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (12, 3, -5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 12,3",3,3,PASS
+FR-110,C15-P3-W03,"least 12,3,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 12,3",3,3,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (12, 3, 5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 12,4",4,4,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (12, 4, -5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 12,4",4,4,PASS
+FR-110,C15-P3-W03,"least 12,4,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 12,4",4,4,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (12, 4, 5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 12,5",1,1,PASS
+FR-110,C15-P3-W03,"least 12,5,-5",0,0,PASS
+FR-109,C15-P3-W03,"gcd 12,5",1,1,PASS
+FR-110,C15-P3-W03,"least 12,5,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 12,5",1,1,PASS
+FR-110,C15-P3-W03,"least 12,5,5",0,0,PASS
+FR-109,C15-P3-W03,"gcd 12,6",6,6,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (12, 6, -5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 12,6",6,6,PASS
+FR-110,C15-P3-W03,"least 12,6,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 12,6",6,6,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (12, 6, 5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 12,7",1,1,PASS
+FR-110,C15-P3-W03,"least 12,7,-5",1,1,PASS
+FR-109,C15-P3-W03,"gcd 12,7",1,1,PASS
+FR-110,C15-P3-W03,"least 12,7,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 12,7",1,1,PASS
+FR-110,C15-P3-W03,"least 12,7,5",6,6,PASS
+FR-109,C15-P3-W03,"gcd 12,8",4,4,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (12, 8, -5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 12,8",4,4,PASS
+FR-110,C15-P3-W03,"least 12,8,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 12,8",4,4,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (12, 8, 5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 12,9",3,3,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (12, 9, -5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 12,9",3,3,PASS
+FR-110,C15-P3-W03,"least 12,9,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 12,9",3,3,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (12, 9, 5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 12,10",2,2,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (12, 10, -5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 12,10",2,2,PASS
+FR-110,C15-P3-W03,"least 12,10,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 12,10",2,2,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (12, 10, 5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 12,11",1,1,PASS
+FR-110,C15-P3-W03,"least 12,11,-5",5,5,PASS
+FR-109,C15-P3-W03,"gcd 12,11",1,1,PASS
+FR-110,C15-P3-W03,"least 12,11,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 12,11",1,1,PASS
+FR-110,C15-P3-W03,"least 12,11,5",6,6,PASS
+FR-109,C15-P3-W03,"gcd 12,12",12,12,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (12, 12, -5)",True,True,PASS
+FR-109,C15-P3-W03,"gcd 12,12",12,12,PASS
+FR-110,C15-P3-W03,"least 12,12,0",0,0,PASS
+FR-109,C15-P3-W03,"gcd 12,12",12,12,PASS
+FR-110,C15-P3-W03,"kuttaka rejects (12, 12, 5)",True,True,PASS
+FR-111,C15-P3-W03,offset 2,-1,-1,PASS
+FR-112,C15-P3-W03,bhavana 2,"(-2, -2)","(-2, -2)",PASS
+FR-112,C15-P3-W03,bhavana_difference 2,"(-2, -2)","(-2, -2)",PASS
+FR-113,C15-P3-W03,final 2,1,1,PASS
+FR-113,C15-P3-W03,"transition 2,0","(2, 2, -2)","(2, 2, -2)",PASS
+FR-111,C15-P3-W03,offset 3,-2,-2,PASS
+FR-112,C15-P3-W03,bhavana 3,"(-2, -2)","(-2, -2)",PASS
+FR-112,C15-P3-W03,bhavana_difference 3,"(-2, -2)","(-2, -2)",PASS
+FR-113,C15-P3-W03,final 3,1,1,PASS
+FR-111,C15-P3-W03,offset 5,-4,-4,PASS
+FR-112,C15-P3-W03,bhavana 5,"(4, 4)","(4, 4)",PASS
+FR-112,C15-P3-W03,bhavana_difference 5,"(4, 4)","(4, 4)",PASS
+FR-113,C15-P3-W03,final 5,1,1,PASS
+FR-113,C15-P3-W03,"transition 5,1","(8, 4, -4)","(8, 4, -4)",PASS
+FR-111,C15-P3-W03,offset 6,-5,-5,PASS
+FR-112,C15-P3-W03,bhavana 6,"(10, 10)","(10, 10)",PASS
+FR-112,C15-P3-W03,bhavana_difference 6,"(10, 10)","(10, 10)",PASS
+FR-113,C15-P3-W03,final 6,1,1,PASS
+FR-113,C15-P3-W03,"transition 6,3","(15, 6, 3)","(15, 6, 3)",PASS
+FR-111,C15-P3-W03,offset 7,-6,-6,PASS
+FR-112,C15-P3-W03,bhavana 7,"(18, 18)","(18, 18)",PASS
+FR-112,C15-P3-W03,bhavana_difference 7,"(18, 18)","(18, 18)",PASS
+FR-113,C15-P3-W03,final 7,1,1,PASS
+FR-113,C15-P3-W03,"transition 7,3","(16, 6, 2)","(16, 6, 2)",PASS
+FR-111,C15-P3-W03,offset 8,-7,-7,PASS
+FR-112,C15-P3-W03,bhavana 8,"(28, 28)","(28, 28)",PASS
+FR-112,C15-P3-W03,bhavana_difference 8,"(28, 28)","(28, 28)",PASS
+FR-113,C15-P3-W03,final 8,1,1,PASS
+FR-111,C15-P3-W03,offset 10,-9,-9,PASS
+FR-112,C15-P3-W03,bhavana 10,"(54, 54)","(54, 54)",PASS
+FR-112,C15-P3-W03,bhavana_difference 10,"(54, 54)","(54, 54)",PASS
+FR-113,C15-P3-W03,final 10,1,1,PASS
+FR-113,C15-P3-W03,"transition 10,2","(18, 6, -6)","(18, 6, -6)",PASS
+FR-111,C15-P3-W03,offset 11,-10,-10,PASS
+FR-112,C15-P3-W03,bhavana 11,"(70, 70)","(70, 70)",PASS
+FR-112,C15-P3-W03,bhavana_difference 11,"(70, 70)","(70, 70)",PASS
+FR-113,C15-P3-W03,final 11,1,1,PASS
+FR-113,C15-P3-W03,"transition 11,1","(15, 5, -10)","(15, 5, -10)",PASS
+FR-113,C15-P3-W03,"transition 11,3","(20, 6, -2)","(20, 6, -2)",PASS
+FR-111,C15-P3-W03,offset 12,-11,-11,PASS
+FR-112,C15-P3-W03,bhavana 12,"(88, 88)","(88, 88)",PASS
+FR-112,C15-P3-W03,bhavana_difference 12,"(88, 88)","(88, 88)",PASS
+FR-113,C15-P3-W03,final 12,1,1,PASS
+FR-113,C15-P3-W03,"transition 12,4","(28, 8, 4)","(28, 8, 4)",PASS
+FR-111,C15-P3-W03,offset 13,-12,-12,PASS
+FR-112,C15-P3-W03,bhavana 13,"(108, 108)","(108, 108)",PASS
+FR-112,C15-P3-W03,bhavana_difference 13,"(108, 108)","(108, 108)",PASS
+FR-113,C15-P3-W03,final 13,1,1,PASS
+FR-113,C15-P3-W03,"transition 13,2","(21, 6, -9)","(21, 6, -9)",PASS
+FR-113,C15-P3-W03,"transition 13,4","(54, 15, 3)","(54, 15, 3)",PASS
+FR-111,C15-P3-W03,offset 14,-13,-13,PASS
+FR-112,C15-P3-W03,bhavana 14,"(130, 130)","(130, 130)",PASS
+FR-112,C15-P3-W03,bhavana_difference 14,"(130, 130)","(130, 130)",PASS
+FR-113,C15-P3-W03,final 14,1,1,PASS
+FR-113,C15-P3-W03,"transition 14,4","(30, 8, 2)","(30, 8, 2)",PASS
+FR-111,C15-P3-W03,offset 15,-14,-14,PASS
+FR-112,C15-P3-W03,bhavana 15,"(154, 154)","(154, 154)",PASS
+FR-112,C15-P3-W03,bhavana_difference 15,"(154, 154)","(154, 154)",PASS
+FR-113,C15-P3-W03,final 15,1,1,PASS
+FR-111,C15-P3-W03,offset 17,-16,-16,PASS
+FR-112,C15-P3-W03,bhavana 17,"(208, 208)","(208, 208)",PASS
+FR-112,C15-P3-W03,bhavana_difference 17,"(208, 208)","(208, 208)",PASS
+FR-113,C15-P3-W03,final 17,1,1,PASS
+FR-113,C15-P3-W03,"transition 17,3","(32, 8, -8)","(32, 8, -8)",PASS
+FR-111,C15-P3-W03,offset 18,-17,-17,PASS
+FR-112,C15-P3-W03,bhavana 18,"(238, 238)","(238, 238)",PASS
+FR-112,C15-P3-W03,bhavana_difference 18,"(238, 238)","(238, 238)",PASS
+FR-113,C15-P3-W03,final 18,1,1,PASS
+FR-113,C15-P3-W03,"transition 18,2","(28, 7, -14)","(28, 7, -14)",PASS
+FR-113,C15-P3-W03,"transition 18,4","(34, 8, -2)","(34, 8, -2)",PASS
+FR-111,C15-P3-W03,offset 19,-18,-18,PASS
+FR-112,C15-P3-W03,bhavana 19,"(270, 270)","(270, 270)",PASS
+FR-112,C15-P3-W03,bhavana_difference 19,"(270, 270)","(270, 270)",PASS
+FR-113,C15-P3-W03,final 19,1,1,PASS
+FR-113,C15-P3-W03,"transition 19,1","(24, 6, -18)","(24, 6, -18)",PASS
+FR-113,C15-P3-W03,"transition 19,5","(39, 9, 6)","(39, 9, 6)",PASS
+FR-113,C15-P3-W03,"transition 19,5","(122, 28, 6)","(122, 28, 6)",PASS
+FR-113,C15-P3-W03,"transition 19,4","(510, 117, -3)","(510, 117, -3)",PASS
+FR-111,C15-P3-W03,offset 20,-19,-19,PASS
+FR-112,C15-P3-W03,bhavana 20,"(304, 304)","(304, 304)",PASS
+FR-112,C15-P3-W03,bhavana_difference 20,"(304, 304)","(304, 304)",PASS
+FR-113,C15-P3-W03,final 20,1,1,PASS
+FR-113,C15-P3-W03,"transition 20,5","(45, 10, 5)","(45, 10, 5)",PASS
+FR-111,C15-P3-W03,offset 21,-20,-20,PASS
+FR-112,C15-P3-W03,bhavana 21,"(340, 340)","(340, 340)",PASS
+FR-112,C15-P3-W03,bhavana_difference 21,"(340, 340)","(340, 340)",PASS
+FR-113,C15-P3-W03,final 21,1,1,PASS
+FR-113,C15-P3-W03,"transition 21,3","(36, 8, -12)","(36, 8, -12)",PASS
+FR-113,C15-P3-W03,"transition 21,3","(69, 15, -12)","(69, 15, -12)",PASS
+FR-113,C15-P3-W03,"transition 21,5","(220, 48, 4)","(220, 48, 4)",PASS
+FR-111,C15-P3-W03,offset 22,-21,-21,PASS
+FR-112,C15-P3-W03,bhavana 22,"(378, 378)","(378, 378)",PASS
+FR-112,C15-P3-W03,bhavana_difference 22,"(378, 378)","(378, 378)",PASS
+FR-113,C15-P3-W03,final 22,1,1,PASS
+FR-113,C15-P3-W03,"transition 22,4","(42, 9, -6)","(42, 9, -6)",PASS
+FR-113,C15-P3-W03,"transition 22,4","(122, 26, -6)","(122, 26, -6)",PASS
+FR-113,C15-P3-W03,"transition 22,5","(591, 126, 3)","(591, 126, 3)",PASS
+FR-111,C15-P3-W03,offset 23,-22,-22,PASS
+FR-112,C15-P3-W03,bhavana 23,"(418, 418)","(418, 418)",PASS
+FR-112,C15-P3-W03,bhavana_difference 23,"(418, 418)","(418, 418)",PASS
+FR-113,C15-P3-W03,final 23,1,1,PASS
+FR-113,C15-P3-W03,"transition 23,5","(48, 10, 2)","(48, 10, 2)",PASS
+FR-111,C15-P3-W03,offset 24,-23,-23,PASS
+FR-112,C15-P3-W03,bhavana 24,"(460, 460)","(460, 460)",PASS
+FR-112,C15-P3-W03,bhavana_difference 24,"(460, 460)","(460, 460)",PASS
+FR-113,C15-P3-W03,final 24,1,1,PASS
+FR-111,C15-P3-W03,offset 26,-25,-25,PASS
+FR-112,C15-P3-W03,bhavana 26,"(550, 550)","(550, 550)",PASS
+FR-112,C15-P3-W03,bhavana_difference 26,"(550, 550)","(550, 550)",PASS
+FR-113,C15-P3-W03,final 26,1,1,PASS
+FR-113,C15-P3-W03,"transition 26,4","(50, 10, -10)","(50, 10, -10)",PASS
+FR-111,C15-P3-W03,offset 27,-26,-26,PASS
+FR-112,C15-P3-W03,bhavana 27,"(598, 598)","(598, 598)",PASS
+FR-112,C15-P3-W03,bhavana_difference 27,"(598, 598)","(598, 598)",PASS
+FR-113,C15-P3-W03,final 27,1,1,PASS
+FR-113,C15-P3-W03,"transition 27,3","(45, 9, -18)","(45, 9, -18)",PASS
+FR-113,C15-P3-W03,"transition 27,5","(52, 10, -2)","(52, 10, -2)",PASS
+FR-111,C15-P3-W03,offset 28,-27,-27,PASS
+FR-112,C15-P3-W03,bhavana 28,"(648, 648)","(648, 648)",PASS
+FR-112,C15-P3-W03,bhavana_difference 28,"(648, 648)","(648, 648)",PASS
+FR-113,C15-P3-W03,final 28,1,1,PASS
+FR-113,C15-P3-W03,"transition 28,2","(40, 8, -24)","(40, 8, -24)",PASS
+FR-113,C15-P3-W03,"transition 28,4","(48, 9, -12)","(48, 9, -12)",PASS
+FR-113,C15-P3-W03,"transition 28,4","(148, 28, -12)","(148, 28, -12)",PASS
+FR-113,C15-P3-W03,"transition 28,5","(381, 72, -3)","(381, 72, -3)",PASS
+FR-111,C15-P3-W03,offset 29,-28,-28,PASS
+FR-112,C15-P3-W03,bhavana 29,"(700, 700)","(700, 700)",PASS
+FR-112,C15-P3-W03,bhavana_difference 29,"(700, 700)","(700, 700)",PASS
+FR-113,C15-P3-W03,final 29,1,1,PASS
+FR-113,C15-P3-W03,"transition 29,1","(35, 7, -28)","(35, 7, -28)",PASS
+FR-113,C15-P3-W03,"transition 29,3","(44, 8, -20)","(44, 8, -20)",PASS
+FR-113,C15-P3-W03,"transition 29,7","(135, 25, 20)","(135, 25, 20)",PASS
+FR-113,C15-P3-W03,"transition 29,5","(280, 52, -4)","(280, 52, -4)",PASS
+FR-111,C15-P3-W03,offset 30,-29,-29,PASS
+FR-112,C15-P3-W03,bhavana 30,"(754, 754)","(754, 754)",PASS
+FR-112,C15-P3-W03,bhavana_difference 30,"(754, 754)","(754, 754)",PASS
+FR-113,C15-P3-W03,final 30,1,1,PASS
+FR-113,C15-P3-W03,"transition 30,6","(66, 12, 6)","(66, 12, 6)",PASS
+FR-111,C15-P3-W03,offset 31,-30,-30,PASS
+FR-112,C15-P3-W03,bhavana 31,"(810, 810)","(810, 810)",PASS
+FR-112,C15-P3-W03,bhavana_difference 31,"(810, 810)","(810, 810)",PASS
+FR-113,C15-P3-W03,final 31,1,1,PASS
+FR-113,C15-P3-W03,"transition 31,4","(55, 10, -15)","(55, 10, -15)",PASS
+FR-113,C15-P3-W03,"transition 31,5","(117, 21, -6)","(117, 21, -6)",PASS
+FR-113,C15-P3-W03,"transition 31,5","(412, 74, -6)","(412, 74, -6)",PASS
+FR-113,C15-P3-W03,"transition 31,4","(1971, 354, -15)","(1971, 354, -15)",PASS
+FR-113,C15-P3-W03,"transition 31,6","(7600, 1365, 5)","(7600, 1365, 5)",PASS
+FR-111,C15-P3-W03,offset 32,-31,-31,PASS
+FR-112,C15-P3-W03,bhavana 32,"(868, 868)","(868, 868)",PASS
+FR-112,C15-P3-W03,bhavana_difference 32,"(868, 868)","(868, 868)",PASS
+FR-113,C15-P3-W03,final 32,1,1,PASS
+FR-113,C15-P3-W03,"transition 32,6","(68, 12, 4)","(68, 12, 4)",PASS
+FR-111,C15-P3-W03,offset 33,-32,-32,PASS
+FR-112,C15-P3-W03,bhavana 33,"(928, 928)","(928, 928)",PASS
+FR-112,C15-P3-W03,bhavana_difference 33,"(928, 928)","(928, 928)",PASS
+FR-113,C15-P3-W03,final 33,1,1,PASS
+FR-113,C15-P3-W03,"transition 33,6","(69, 12, 3)","(69, 12, 3)",PASS
+FR-111,C15-P3-W03,offset 34,-33,-33,PASS
+FR-112,C15-P3-W03,bhavana 34,"(990, 990)","(990, 990)",PASS
+FR-112,C15-P3-W03,bhavana_difference 34,"(990, 990)","(990, 990)",PASS
+FR-113,C15-P3-W03,final 34,1,1,PASS
+FR-113,C15-P3-W03,"transition 34,6","(70, 12, 2)","(70, 12, 2)",PASS
+FR-111,C15-P3-W03,offset 35,-34,-34,PASS
+FR-112,C15-P3-W03,bhavana 35,"(1054, 1054)","(1054, 1054)",PASS
+FR-112,C15-P3-W03,bhavana_difference 35,"(1054, 1054)","(1054, 1054)",PASS
+FR-113,C15-P3-W03,final 35,1,1,PASS
+FR-111,C15-P3-W03,offset 37,-36,-36,PASS
+FR-112,C15-P3-W03,bhavana 37,"(1188, 1188)","(1188, 1188)",PASS
+FR-112,C15-P3-W03,bhavana_difference 37,"(1188, 1188)","(1188, 1188)",PASS
+FR-113,C15-P3-W03,final 37,1,1,PASS
+FR-113,C15-P3-W03,"transition 37,5","(72, 12, -12)","(72, 12, -12)",PASS
+FR-111,C15-P3-W03,offset 38,-37,-37,PASS
+FR-112,C15-P3-W03,bhavana 38,"(1258, 1258)","(1258, 1258)",PASS
+FR-112,C15-P3-W03,bhavana_difference 38,"(1258, 1258)","(1258, 1258)",PASS
+FR-113,C15-P3-W03,final 38,1,1,PASS
+FR-113,C15-P3-W03,"transition 38,4","(66, 11, -22)","(66, 11, -22)",PASS
+FR-113,C15-P3-W03,"transition 38,6","(74, 12, -2)","(74, 12, -2)",PASS
+FR-111,C15-P3-W03,offset 39,-38,-38,PASS
+FR-112,C15-P3-W03,bhavana 39,"(1330, 1330)","(1330, 1330)",PASS
+FR-112,C15-P3-W03,bhavana_difference 39,"(1330, 1330)","(1330, 1330)",PASS
+FR-113,C15-P3-W03,final 39,1,1,PASS
+FR-113,C15-P3-W03,"transition 39,3","(60, 10, -30)","(60, 10, -30)",PASS
+FR-113,C15-P3-W03,"transition 39,6","(75, 12, -3)","(75, 12, -3)",PASS
+FR-111,C15-P3-W03,offset 40,-39,-39,PASS
+FR-112,C15-P3-W03,bhavana 40,"(1404, 1404)","(1404, 1404)",PASS
+FR-112,C15-P3-W03,bhavana_difference 40,"(1404, 1404)","(1404, 1404)",PASS
+FR-113,C15-P3-W03,final 40,1,1,PASS
+FR-113,C15-P3-W03,"transition 40,2","(54, 9, -36)","(54, 9, -36)",PASS
+FR-113,C15-P3-W03,"transition 40,6","(76, 12, -4)","(76, 12, -4)",PASS
+FR-111,C15-P3-W03,offset 41,-40,-40,PASS
+FR-112,C15-P3-W03,bhavana 41,"(1480, 1480)","(1480, 1480)",PASS
+FR-112,C15-P3-W03,bhavana_difference 41,"(1480, 1480)","(1480, 1480)",PASS
+FR-113,C15-P3-W03,final 41,1,1,PASS
+FR-113,C15-P3-W03,"transition 41,1","(48, 8, -40)","(48, 8, -40)",PASS
+FR-113,C15-P3-W03,"transition 41,4","(65, 10, -25)","(65, 10, -25)",PASS
+FR-113,C15-P3-W03,"transition 41,6","(160, 25, -5)","(160, 25, -5)",PASS
+FR-111,C15-P3-W03,offset 42,-41,-41,PASS
+FR-112,C15-P3-W03,bhavana 42,"(1558, 1558)","(1558, 1558)",PASS
+FR-112,C15-P3-W03,bhavana_difference 42,"(1558, 1558)","(1558, 1558)",PASS
+FR-113,C15-P3-W03,final 42,1,1,PASS
+FR-113,C15-P3-W03,"transition 42,7","(91, 14, 7)","(91, 14, 7)",PASS
+FR-111,C15-P3-W03,offset 43,-42,-42,PASS
+FR-112,C15-P3-W03,bhavana 43,"(1638, 1638)","(1638, 1638)",PASS
+FR-112,C15-P3-W03,bhavana_difference 43,"(1638, 1638)","(1638, 1638)",PASS
+FR-113,C15-P3-W03,final 43,1,1,PASS
+FR-113,C15-P3-W03,"transition 43,5","(78, 12, -18)","(78, 12, -18)",PASS
+FR-113,C15-P3-W03,"transition 43,7","(177, 27, 6)","(177, 27, 6)",PASS
+FR-113,C15-P3-W03,"transition 43,7","(800, 122, 6)","(800, 122, 6)",PASS
+FR-113,C15-P3-W03,"transition 43,5","(4623, 705, -18)","(4623, 705, -18)",PASS
+FR-113,C15-P3-W03,"transition 43,7","(20892, 3186, 6)","(20892, 3186, 6)",PASS
+FR-111,C15-P3-W03,offset 44,-43,-43,PASS
+FR-112,C15-P3-W03,bhavana 44,"(1720, 1720)","(1720, 1720)",PASS
+FR-112,C15-P3-W03,bhavana_difference 44,"(1720, 1720)","(1720, 1720)",PASS
+FR-113,C15-P3-W03,final 44,1,1,PASS
+FR-113,C15-P3-W03,"transition 44,8","(100, 15, 20)","(100, 15, 20)",PASS
+FR-113,C15-P3-W03,"transition 44,8","(292, 44, 20)","(292, 44, 20)",PASS
+FR-113,C15-P3-W03,"transition 44,7","(995, 150, 5)","(995, 150, 5)",PASS
+FR-111,C15-P3-W03,offset 45,-44,-44,PASS
+FR-112,C15-P3-W03,bhavana 45,"(1804, 1804)","(1804, 1804)",PASS
+FR-112,C15-P3-W03,bhavana_difference 45,"(1804, 1804)","(1804, 1804)",PASS
+FR-113,C15-P3-W03,final 45,1,1,PASS
+FR-113,C15-P3-W03,"transition 45,5","(80, 12, -20)","(80, 12, -20)",PASS
+FR-113,C15-P3-W03,"transition 45,5","(235, 35, -20)","(235, 35, -20)",PASS
+FR-113,C15-P3-W03,"transition 45,7","(644, 96, 4)","(644, 96, 4)",PASS
+FR-111,C15-P3-W03,offset 46,-45,-45,PASS
+FR-112,C15-P3-W03,bhavana 46,"(1890, 1890)","(1890, 1890)",PASS
+FR-112,C15-P3-W03,bhavana_difference 46,"(1890, 1890)","(1890, 1890)",PASS
+FR-113,C15-P3-W03,final 46,1,1,PASS
+FR-113,C15-P3-W03,"transition 46,8","(102, 15, 18)","(102, 15, 18)",PASS
+FR-113,C15-P3-W03,"transition 46,4","(366, 54, -30)","(366, 54, -30)",PASS
+FR-113,C15-P3-W03,"transition 46,6","(780, 115, -10)","(780, 115, -10)",PASS
+FR-113,C15-P3-W03,"transition 46,6","(1994, 294, -10)","(1994, 294, -10)",PASS
+FR-113,C15-P3-W03,"transition 46,4","(10750, 1585, -30)","(10750, 1585, -30)",PASS
+FR-113,C15-P3-W03,"transition 46,8","(31782, 4686, 18)","(31782, 4686, 18)",PASS
+FR-113,C15-P3-W03,"transition 46,7","(73005, 10764, 3)","(73005, 10764, 3)",PASS
+FR-111,C15-P3-W03,offset 47,-46,-46,PASS
+FR-112,C15-P3-W03,bhavana 47,"(1978, 1978)","(1978, 1978)",PASS
+FR-112,C15-P3-W03,bhavana_difference 47,"(1978, 1978)","(1978, 1978)",PASS
+FR-113,C15-P3-W03,final 47,1,1,PASS
+FR-113,C15-P3-W03,"transition 47,7","(96, 14, 2)","(96, 14, 2)",PASS
+FR-111,C15-P3-W03,offset 48,-47,-47,PASS
+FR-112,C15-P3-W03,bhavana 48,"(2068, 2068)","(2068, 2068)",PASS
+FR-112,C15-P3-W03,bhavana_difference 48,"(2068, 2068)","(2068, 2068)",PASS
+FR-113,C15-P3-W03,final 48,1,1,PASS
+FR-111,C15-P3-W03,offset 50,-49,-49,PASS
+FR-112,C15-P3-W03,bhavana 50,"(2254, 2254)","(2254, 2254)",PASS
+FR-112,C15-P3-W03,bhavana_difference 50,"(2254, 2254)","(2254, 2254)",PASS
+FR-113,C15-P3-W03,final 50,1,1,PASS
+FR-113,C15-P3-W03,"transition 50,6","(98, 14, -14)","(98, 14, -14)",PASS
+FR-111,C15-P3-W03,offset 51,-50,-50,PASS
+FR-112,C15-P3-W03,bhavana 51,"(2350, 2350)","(2350, 2350)",PASS
+FR-112,C15-P3-W03,bhavana_difference 51,"(2350, 2350)","(2350, 2350)",PASS
+FR-113,C15-P3-W03,final 51,1,1,PASS
+FR-113,C15-P3-W03,"transition 51,5","(91, 13, -26)","(91, 13, -26)",PASS
+FR-113,C15-P3-W03,"transition 51,7","(100, 14, -2)","(100, 14, -2)",PASS
+FR-111,C15-P3-W03,offset 52,-51,-51,PASS
+FR-112,C15-P3-W03,bhavana 52,"(2448, 2448)","(2448, 2448)",PASS
+FR-112,C15-P3-W03,bhavana_difference 52,"(2448, 2448)","(2448, 2448)",PASS
+FR-113,C15-P3-W03,final 52,1,1,PASS
+FR-113,C15-P3-W03,"transition 52,4","(84, 12, -36)","(84, 12, -36)",PASS
+FR-113,C15-P3-W03,"transition 52,8","(108, 15, 12)","(108, 15, 12)",PASS
+FR-113,C15-P3-W03,"transition 52,8","(548, 76, 12)","(548, 76, 12)",PASS
+FR-113,C15-P3-W03,"transition 52,7","(1947, 270, -3)","(1947, 270, -3)",PASS
+FR-111,C15-P3-W03,offset 53,-52,-52,PASS
+FR-112,C15-P3-W03,bhavana 53,"(2548, 2548)","(2548, 2548)",PASS
+FR-112,C15-P3-W03,bhavana_difference 53,"(2548, 2548)","(2548, 2548)",PASS
+FR-113,C15-P3-W03,final 53,1,1,PASS
+FR-113,C15-P3-W03,"transition 53,3","(77, 11, -44)","(77, 11, -44)",PASS
+FR-113,C15-P3-W03,"transition 53,5","(88, 12, -28)","(88, 12, -28)",PASS
+FR-113,C15-P3-W03,"transition 53,9","(357, 49, 28)","(357, 49, 28)",PASS
+FR-113,C15-P3-W03,"transition 53,7","(728, 100, -4)","(728, 100, -4)",PASS
+FR-111,C15-P3-W03,offset 54,-53,-53,PASS
+FR-112,C15-P3-W03,bhavana 54,"(2650, 2650)","(2650, 2650)",PASS
+FR-112,C15-P3-W03,bhavana_difference 54,"(2650, 2650)","(2650, 2650)",PASS
+FR-113,C15-P3-W03,final 54,1,1,PASS
+FR-113,C15-P3-W03,"transition 54,2","(70, 10, -50)","(70, 10, -50)",PASS
+FR-113,C15-P3-W03,"transition 54,8","(110, 15, 10)","(110, 15, 10)",PASS
+FR-113,C15-P3-W03,"transition 54,8","(338, 46, 10)","(338, 46, 10)",PASS
+FR-113,C15-P3-W03,"transition 54,7","(2425, 330, -5)","(2425, 330, -5)",PASS
+FR-111,C15-P3-W03,offset 55,-54,-54,PASS
+FR-112,C15-P3-W03,bhavana 55,"(2754, 2754)","(2754, 2754)",PASS
+FR-112,C15-P3-W03,bhavana_difference 55,"(2754, 2754)","(2754, 2754)",PASS
+FR-113,C15-P3-W03,final 55,1,1,PASS
+FR-113,C15-P3-W03,"transition 55,10","(135, 18, 45)","(135, 18, 45)",PASS
+FR-113,C15-P3-W03,"transition 55,5","(185, 25, -30)","(185, 25, -30)",PASS
+FR-113,C15-P3-W03,"transition 55,7","(534, 72, -6)","(534, 72, -6)",PASS
+FR-111,C15-P3-W03,offset 56,-55,-55,PASS
+FR-112,C15-P3-W03,bhavana 56,"(2860, 2860)","(2860, 2860)",PASS
+FR-112,C15-P3-W03,bhavana_difference 56,"(2860, 2860)","(2860, 2860)",PASS
+FR-113,C15-P3-W03,final 56,1,1,PASS
+FR-113,C15-P3-W03,"transition 56,8","(120, 16, 8)","(120, 16, 8)",PASS
+FR-111,C15-P3-W03,offset 57,-56,-56,PASS
+FR-112,C15-P3-W03,bhavana 57,"(2968, 2968)","(2968, 2968)",PASS
+FR-112,C15-P3-W03,bhavana_difference 57,"(2968, 2968)","(2968, 2968)",PASS
+FR-113,C15-P3-W03,final 57,1,1,PASS
+FR-113,C15-P3-W03,"transition 57,6","(105, 14, -21)","(105, 14, -21)",PASS
+FR-113,C15-P3-W03,"transition 57,6","(204, 27, -21)","(204, 27, -21)",PASS
+FR-113,C15-P3-W03,"transition 57,8","(1057, 140, 7)","(1057, 140, 7)",PASS
+FR-111,C15-P3-W03,offset 58,-57,-57,PASS
+FR-112,C15-P3-W03,bhavana 58,"(3078, 3078)","(3078, 3078)",PASS
+FR-112,C15-P3-W03,bhavana_difference 58,"(3078, 3078)","(3078, 3078)",PASS
+FR-113,C15-P3-W03,final 58,1,1,PASS
+FR-113,C15-P3-W03,"transition 58,4","(90, 12, -42)","(90, 12, -42)",PASS
+FR-113,C15-P3-W03,"transition 58,10","(266, 35, 42)","(266, 35, 42)",PASS
+FR-113,C15-P3-W03,"transition 58,8","(594, 78, 6)","(594, 78, 6)",PASS
+FR-111,C15-P3-W03,offset 59,-58,-58,PASS
+FR-112,C15-P3-W03,bhavana 59,"(3190, 3190)","(3190, 3190)",PASS
+FR-112,C15-P3-W03,bhavana_difference 59,"(3190, 3190)","(3190, 3190)",PASS
+FR-113,C15-P3-W03,final 59,1,1,PASS
+FR-113,C15-P3-W03,"transition 59,7","(115, 15, -10)","(115, 15, -10)",PASS
+FR-113,C15-P3-W03,"transition 59,7","(338, 44, -10)","(338, 44, -10)",PASS
+FR-113,C15-P3-W03,"transition 59,8","(2650, 345, 5)","(2650, 345, 5)",PASS
+FR-111,C15-P3-W03,offset 60,-59,-59,PASS
+FR-112,C15-P3-W03,bhavana 60,"(3304, 3304)","(3304, 3304)",PASS
+FR-112,C15-P3-W03,bhavana_difference 60,"(3304, 3304)","(3304, 3304)",PASS
+FR-113,C15-P3-W03,final 60,1,1,PASS
+FR-113,C15-P3-W03,"transition 60,8","(124, 16, 4)","(124, 16, 4)",PASS
+FR-111,C15-P3-W03,offset 61,-60,-60,PASS
+FR-112,C15-P3-W03,bhavana 61,"(3420, 3420)","(3420, 3420)",PASS
+FR-112,C15-P3-W03,bhavana_difference 61,"(3420, 3420)","(3420, 3420)",PASS
+FR-113,C15-P3-W03,final 61,1,1,PASS
+FR-113,C15-P3-W03,"transition 61,7","(117, 15, -12)","(117, 15, -12)",PASS
+FR-113,C15-P3-W03,"transition 61,9","(656, 84, 20)","(656, 84, 20)",PASS
+FR-113,C15-P3-W03,"transition 61,6","(2265, 290, -25)","(2265, 290, -25)",PASS
+FR-113,C15-P3-W03,"transition 61,9","(7615, 975, 20)","(7615, 975, 20)",PASS
+FR-113,C15-P3-W03,"transition 61,7","(22556, 2888, -12)","(22556, 2888, -12)",PASS
+FR-113,C15-P3-W03,"transition 61,8","(89154, 11415, 3)","(89154, 11415, 3)",PASS
+FR-111,C15-P3-W03,offset 62,-61,-61,PASS
+FR-112,C15-P3-W03,bhavana 62,"(3538, 3538)","(3538, 3538)",PASS
+FR-112,C15-P3-W03,bhavana_difference 62,"(3538, 3538)","(3538, 3538)",PASS
+FR-113,C15-P3-W03,final 62,1,1,PASS
+FR-113,C15-P3-W03,"transition 62,8","(126, 16, 2)","(126, 16, 2)",PASS
+FR-111,C15-P3-W03,offset 63,-62,-62,PASS
+FR-112,C15-P3-W03,bhavana 63,"(3658, 3658)","(3658, 3658)",PASS
+FR-112,C15-P3-W03,bhavana_difference 63,"(3658, 3658)","(3658, 3658)",PASS
+FR-113,C15-P3-W03,final 63,1,1,PASS
+FR-111,C15-P3-W03,offset 65,-64,-64,PASS
+FR-112,C15-P3-W03,bhavana 65,"(3904, 3904)","(3904, 3904)",PASS
+FR-112,C15-P3-W03,bhavana_difference 65,"(3904, 3904)","(3904, 3904)",PASS
+FR-113,C15-P3-W03,final 65,1,1,PASS
+FR-113,C15-P3-W03,"transition 65,7","(128, 16, -16)","(128, 16, -16)",PASS
+FR-111,C15-P3-W03,offset 66,-65,-65,PASS
+FR-112,C15-P3-W03,bhavana 66,"(4030, 4030)","(4030, 4030)",PASS
+FR-112,C15-P3-W03,bhavana_difference 66,"(4030, 4030)","(4030, 4030)",PASS
+FR-113,C15-P3-W03,final 66,1,1,PASS
+FR-113,C15-P3-W03,"transition 66,6","(120, 15, -30)","(120, 15, -30)",PASS
+FR-113,C15-P3-W03,"transition 66,8","(130, 16, -2)","(130, 16, -2)",PASS
+FR-111,C15-P3-W03,offset 67,-66,-66,PASS
+FR-112,C15-P3-W03,bhavana 67,"(4158, 4158)","(4158, 4158)",PASS
+FR-112,C15-P3-W03,bhavana_difference 67,"(4158, 4158)","(4158, 4158)",PASS
+FR-113,C15-P3-W03,final 67,1,1,PASS
+FR-113,C15-P3-W03,"transition 67,5","(112, 14, -42)","(112, 14, -42)",PASS
+FR-113,C15-P3-W03,"transition 67,7","(123, 15, -18)","(123, 15, -18)",PASS
+FR-113,C15-P3-W03,"transition 67,5","(540, 66, -42)","(540, 66, -42)",PASS
+FR-113,C15-P3-W03,"transition 67,9","(1547, 189, 14)","(1547, 189, 14)",PASS
+FR-113,C15-P3-W03,"transition 67,9","(3798, 464, 14)","(3798, 464, 14)",PASS
+FR-113,C15-P3-W03,"transition 67,5","(25039, 3059, -42)","(25039, 3059, -42)",PASS
+FR-113,C15-P3-W03,"transition 67,7","(54318, 6636, -18)","(54318, 6636, -18)",PASS
+FR-113,C15-P3-W03,"transition 67,8","(146526, 17901, -3)","(146526, 17901, -3)",PASS
+FR-111,C15-P3-W03,offset 68,-67,-67,PASS
+FR-112,C15-P3-W03,bhavana 68,"(4288, 4288)","(4288, 4288)",PASS
+FR-112,C15-P3-W03,bhavana_difference 68,"(4288, 4288)","(4288, 4288)",PASS
+FR-113,C15-P3-W03,final 68,1,1,PASS
+FR-113,C15-P3-W03,"transition 68,4","(104, 13, -52)","(104, 13, -52)",PASS
+FR-113,C15-P3-W03,"transition 68,8","(132, 16, -4)","(132, 16, -4)",PASS
+FR-111,C15-P3-W03,offset 69,-68,-68,PASS
+FR-112,C15-P3-W03,bhavana 69,"(4420, 4420)","(4420, 4420)",PASS
+FR-112,C15-P3-W03,bhavana_difference 69,"(4420, 4420)","(4420, 4420)",PASS
+FR-113,C15-P3-W03,final 69,1,1,PASS
+FR-113,C15-P3-W03,"transition 69,3","(96, 12, -60)","(96, 12, -60)",PASS
+FR-113,C15-P3-W03,"transition 69,7","(125, 15, -20)","(125, 15, -20)",PASS
+FR-113,C15-P3-W03,"transition 69,9","(432, 52, 12)","(432, 52, 12)",PASS
+FR-113,C15-P3-W03,"transition 69,9","(1869, 225, 12)","(1869, 225, 12)",PASS
+FR-113,C15-P3-W03,"transition 69,7","(9536, 1148, -20)","(9536, 1148, -20)",PASS
+FR-113,C15-P3-W03,"transition 69,8","(38875, 4680, -5)","(38875, 4680, -5)",PASS
+FR-111,C15-P3-W03,offset 70,-69,-69,PASS
+FR-112,C15-P3-W03,bhavana 70,"(4554, 4554)","(4554, 4554)",PASS
+FR-112,C15-P3-W03,bhavana_difference 70,"(4554, 4554)","(4554, 4554)",PASS
+FR-113,C15-P3-W03,final 70,1,1,PASS
+FR-113,C15-P3-W03,"transition 70,2","(88, 11, -66)","(88, 11, -66)",PASS
+FR-113,C15-P3-W03,"transition 70,10","(150, 18, 30)","(150, 18, 30)",PASS
+FR-113,C15-P3-W03,"transition 70,10","(460, 55, 30)","(460, 55, 30)",PASS
+FR-113,C15-P3-W03,"transition 70,8","(1506, 180, -6)","(1506, 180, -6)",PASS
+FR-111,C15-P3-W03,offset 71,-70,-70,PASS
+FR-112,C15-P3-W03,bhavana 71,"(4690, 4690)","(4690, 4690)",PASS
+FR-112,C15-P3-W03,bhavana_difference 71,"(4690, 4690)","(4690, 4690)",PASS
+FR-113,C15-P3-W03,final 71,1,1,PASS
+FR-113,C15-P3-W03,"transition 71,11","(170, 20, 50)","(170, 20, 50)",PASS
+FR-113,C15-P3-W03,"transition 71,9","(295, 35, 10)","(295, 35, 10)",PASS
+FR-113,C15-P3-W03,"transition 71,9","(1028, 122, 10)","(1028, 122, 10)",PASS
+FR-113,C15-P3-W03,"transition 71,6","(7415, 880, -35)","(7415, 880, -35)",PASS
+FR-113,C15-P3-W03,"transition 71,8","(24360, 2891, -7)","(24360, 2891, -7)",PASS
+FR-111,C15-P3-W03,offset 72,-71,-71,PASS
+FR-112,C15-P3-W03,bhavana 72,"(4828, 4828)","(4828, 4828)",PASS
+FR-112,C15-P3-W03,bhavana_difference 72,"(4828, 4828)","(4828, 4828)",PASS
+FR-113,C15-P3-W03,final 72,1,1,PASS
+FR-113,C15-P3-W03,"transition 72,9","(153, 18, 9)","(153, 18, 9)",PASS
+FR-111,C15-P3-W03,offset 73,-72,-72,PASS
+FR-112,C15-P3-W03,bhavana 73,"(4968, 4968)","(4968, 4968)",PASS
+FR-112,C15-P3-W03,bhavana_difference 73,"(4968, 4968)","(4968, 4968)",PASS
+FR-113,C15-P3-W03,final 73,1,1,PASS
+FR-113,C15-P3-W03,"transition 73,7","(136, 16, -24)","(136, 16, -24)",PASS
+FR-113,C15-P3-W03,"transition 73,8","(282, 33, -9)","(282, 33, -9)",PASS
+FR-113,C15-P3-W03,"transition 73,7","(1461, 171, -24)","(1461, 171, -24)",PASS
+FR-113,C15-P3-W03,"transition 73,9","(8544, 1000, 8)","(8544, 1000, 8)",PASS
+FR-111,C15-P3-W03,offset 74,-73,-73,PASS
+FR-112,C15-P3-W03,bhavana 74,"(5110, 5110)","(5110, 5110)",PASS
+FR-112,C15-P3-W03,bhavana_difference 74,"(5110, 5110)","(5110, 5110)",PASS
+FR-113,C15-P3-W03,final 74,1,1,PASS
+FR-113,C15-P3-W03,"transition 74,5","(119, 14, -49)","(119, 14, -49)",PASS
+FR-113,C15-P3-W03,"transition 74,9","(301, 35, 7)","(301, 35, 7)",PASS
+FR-111,C15-P3-W03,offset 75,-74,-74,PASS
+FR-112,C15-P3-W03,bhavana 75,"(5254, 5254)","(5254, 5254)",PASS
+FR-112,C15-P3-W03,bhavana_difference 75,"(5254, 5254)","(5254, 5254)",PASS
+FR-113,C15-P3-W03,final 75,1,1,PASS
+FR-113,C15-P3-W03,"transition 75,9","(156, 18, 6)","(156, 18, 6)",PASS
+FR-111,C15-P3-W03,offset 76,-75,-75,PASS
+FR-112,C15-P3-W03,bhavana 76,"(5400, 5400)","(5400, 5400)",PASS
+FR-112,C15-P3-W03,bhavana_difference 76,"(5400, 5400)","(5400, 5400)",PASS
+FR-113,C15-P3-W03,final 76,1,1,PASS
+FR-113,C15-P3-W03,"transition 76,6","(130, 15, -40)","(130, 15, -40)",PASS
+FR-113,C15-P3-W03,"transition 76,10","(488, 56, 24)","(488, 56, 24)",PASS
+FR-113,C15-P3-W03,"transition 76,8","(1020, 117, -12)","(1020, 117, -12)",PASS
+FR-113,C15-P3-W03,"transition 76,8","(5684, 652, -12)","(5684, 652, -12)",PASS
+FR-113,C15-P3-W03,"transition 76,10","(26598, 3051, 24)","(26598, 3051, 24)",PASS
+FR-113,C15-P3-W03,"transition 76,6","(130488, 14968, -40)","(130488, 14968, -40)",PASS
+FR-113,C15-P3-W03,"transition 76,9","(288995, 33150, 5)","(288995, 33150, 5)",PASS
+FR-111,C15-P3-W03,offset 77,-76,-76,PASS
+FR-112,C15-P3-W03,bhavana 77,"(5548, 5548)","(5548, 5548)",PASS
+FR-112,C15-P3-W03,bhavana_difference 77,"(5548, 5548)","(5548, 5548)",PASS
+FR-113,C15-P3-W03,final 77,1,1,PASS
+FR-113,C15-P3-W03,"transition 77,7","(140, 16, -28)","(140, 16, -28)",PASS
+FR-113,C15-P3-W03,"transition 77,7","(553, 63, -28)","(553, 63, -28)",PASS
+FR-113,C15-P3-W03,"transition 77,9","(1404, 160, 4)","(1404, 160, 4)",PASS
+FR-111,C15-P3-W03,offset 78,-77,-77,PASS
+FR-112,C15-P3-W03,bhavana 78,"(5698, 5698)","(5698, 5698)",PASS
+FR-112,C15-P3-W03,bhavana_difference 78,"(5698, 5698)","(5698, 5698)",PASS
+FR-113,C15-P3-W03,final 78,1,1,PASS
+FR-113,C15-P3-W03,"transition 78,9","(159, 18, 3)","(159, 18, 3)",PASS
+FR-111,C15-P3-W03,offset 79,-78,-78,PASS
+FR-112,C15-P3-W03,bhavana 79,"(5850, 5850)","(5850, 5850)",PASS
+FR-112,C15-P3-W03,bhavana_difference 79,"(5850, 5850)","(5850, 5850)",PASS
+FR-113,C15-P3-W03,final 79,1,1,PASS
+FR-113,C15-P3-W03,"transition 79,9","(160, 18, 2)","(160, 18, 2)",PASS
+FR-111,C15-P3-W03,offset 80,-79,-79,PASS
+FR-112,C15-P3-W03,bhavana 80,"(6004, 6004)","(6004, 6004)",PASS
+FR-112,C15-P3-W03,bhavana_difference 80,"(6004, 6004)","(6004, 6004)",PASS
+FR-113,C15-P3-W03,final 80,1,1,PASS
+FR-111,C15-P3-W03,offset 82,-81,-81,PASS
+FR-112,C15-P3-W03,bhavana 82,"(6318, 6318)","(6318, 6318)",PASS
+FR-112,C15-P3-W03,bhavana_difference 82,"(6318, 6318)","(6318, 6318)",PASS
+FR-113,C15-P3-W03,final 82,1,1,PASS
+FR-113,C15-P3-W03,"transition 82,8","(162, 18, -18)","(162, 18, -18)",PASS
+FR-111,C15-P3-W03,offset 83,-82,-82,PASS
+FR-112,C15-P3-W03,bhavana 83,"(6478, 6478)","(6478, 6478)",PASS
+FR-112,C15-P3-W03,bhavana_difference 83,"(6478, 6478)","(6478, 6478)",PASS
+FR-113,C15-P3-W03,final 83,1,1,PASS
+FR-113,C15-P3-W03,"transition 83,7","(153, 17, -34)","(153, 17, -34)",PASS
+FR-113,C15-P3-W03,"transition 83,9","(164, 18, -2)","(164, 18, -2)",PASS
+FR-111,C15-P3-W03,offset 84,-83,-83,PASS
+FR-112,C15-P3-W03,bhavana 84,"(6640, 6640)","(6640, 6640)",PASS
+FR-112,C15-P3-W03,bhavana_difference 84,"(6640, 6640)","(6640, 6640)",PASS
+FR-113,C15-P3-W03,final 84,1,1,PASS
+FR-113,C15-P3-W03,"transition 84,6","(144, 16, -48)","(144, 16, -48)",PASS
+FR-113,C15-P3-W03,"transition 84,9","(165, 18, -3)","(165, 18, -3)",PASS
+FR-111,C15-P3-W03,offset 85,-84,-84,PASS
+FR-112,C15-P3-W03,bhavana 85,"(6804, 6804)","(6804, 6804)",PASS
+FR-112,C15-P3-W03,bhavana_difference 85,"(6804, 6804)","(6804, 6804)",PASS
+FR-113,C15-P3-W03,final 85,1,1,PASS
+FR-113,C15-P3-W03,"transition 85,5","(135, 15, -60)","(135, 15, -60)",PASS
+FR-113,C15-P3-W03,"transition 85,7","(148, 16, -36)","(148, 16, -36)",PASS
+FR-113,C15-P3-W03,"transition 85,11","(747, 81, 36)","(747, 81, 36)",PASS
+FR-113,C15-P3-W03,"transition 85,9","(1512, 164, -4)","(1512, 164, -4)",PASS
+FR-111,C15-P3-W03,offset 86,-85,-85,PASS
+FR-112,C15-P3-W03,bhavana 86,"(6970, 6970)","(6970, 6970)",PASS
+FR-112,C15-P3-W03,bhavana_difference 86,"(6970, 6970)","(6970, 6970)",PASS
+FR-113,C15-P3-W03,final 86,1,1,PASS
+FR-113,C15-P3-W03,"transition 86,4","(126, 14, -70)","(126, 14, -70)",PASS
+FR-113,C15-P3-W03,"transition 86,11","(185, 20, 35)","(185, 20, 35)",PASS
+FR-113,C15-P3-W03,"transition 86,10","(714, 77, 14)","(714, 77, 14)",PASS
+FR-113,C15-P3-W03,"transition 86,10","(1966, 212, 14)","(1966, 212, 14)",PASS
+FR-113,C15-P3-W03,"transition 86,11","(19929, 2149, 35)","(19929, 2149, 35)",PASS
+FR-113,C15-P3-W03,"transition 86,9","(52025, 5610, -5)","(52025, 5610, -5)",PASS
+FR-111,C15-P3-W03,offset 87,-86,-86,PASS
+FR-112,C15-P3-W03,bhavana 87,"(7138, 7138)","(7138, 7138)",PASS
+FR-112,C15-P3-W03,bhavana_difference 87,"(7138, 7138)","(7138, 7138)",PASS
+FR-113,C15-P3-W03,final 87,1,1,PASS
+FR-113,C15-P3-W03,"transition 87,3","(117, 13, -78)","(117, 13, -78)",PASS
+FR-113,C15-P3-W03,"transition 87,9","(168, 18, -6)","(168, 18, -6)",PASS
+FR-111,C15-P3-W03,offset 88,-87,-87,PASS
+FR-112,C15-P3-W03,bhavana 88,"(7308, 7308)","(7308, 7308)",PASS
+FR-112,C15-P3-W03,bhavana_difference 88,"(7308, 7308)","(7308, 7308)",PASS
+FR-113,C15-P3-W03,final 88,1,1,PASS
+FR-113,C15-P3-W03,"transition 88,2","(108, 12, -84)","(108, 12, -84)",PASS
+FR-113,C15-P3-W03,"transition 88,12","(196, 21, 56)","(196, 21, 56)",PASS
+FR-113,C15-P3-W03,"transition 88,12","(600, 64, 56)","(600, 64, 56)",PASS
+FR-113,C15-P3-W03,"transition 88,9","(1379, 147, -7)","(1379, 147, -7)",PASS
+FR-111,C15-P3-W03,offset 89,-88,-88,PASS
+FR-112,C15-P3-W03,bhavana 89,"(7480, 7480)","(7480, 7480)",PASS
+FR-112,C15-P3-W03,bhavana_difference 89,"(7480, 7480)","(7480, 7480)",PASS
+FR-113,C15-P3-W03,final 89,1,1,PASS
+FR-113,C15-P3-W03,"transition 89,12","(209, 22, 55)","(209, 22, 55)",PASS
+FR-113,C15-P3-W03,"transition 89,8","(330, 35, -25)","(330, 35, -25)",PASS
+FR-113,C15-P3-W03,"transition 89,7","(1085, 115, -40)","(1085, 115, -40)",PASS
+FR-113,C15-P3-W03,"transition 89,9","(4000, 424, -8)","(4000, 424, -8)",PASS
+FR-111,C15-P3-W03,offset 90,-89,-89,PASS
+FR-112,C15-P3-W03,bhavana 90,"(7654, 7654)","(7654, 7654)",PASS
+FR-112,C15-P3-W03,bhavana_difference 90,"(7654, 7654)","(7654, 7654)",PASS
+FR-113,C15-P3-W03,final 90,1,1,PASS
+FR-113,C15-P3-W03,"transition 90,10","(190, 20, 10)","(190, 20, 10)",PASS
+FR-111,C15-P3-W03,offset 91,-90,-90,PASS
+FR-112,C15-P3-W03,bhavana 91,"(7830, 7830)","(7830, 7830)",PASS
+FR-112,C15-P3-W03,bhavana_difference 91,"(7830, 7830)","(7830, 7830)",PASS
+FR-113,C15-P3-W03,final 91,1,1,PASS
+FR-113,C15-P3-W03,"transition 91,8","(171, 18, -27)","(171, 18, -27)",PASS
+FR-113,C15-P3-W03,"transition 91,10","(372, 39, 9)","(372, 39, 9)",PASS
+FR-113,C15-P3-W03,"transition 91,8","(2175, 228, -27)","(2175, 228, -27)",PASS
+FR-113,C15-P3-W03,"transition 91,10","(14166, 1485, 9)","(14166, 1485, 9)",PASS
+FR-111,C15-P3-W03,offset 92,-91,-91,PASS
+FR-112,C15-P3-W03,bhavana 92,"(8008, 8008)","(8008, 8008)",PASS
+FR-112,C15-P3-W03,bhavana_difference 92,"(8008, 8008)","(8008, 8008)",PASS
+FR-113,C15-P3-W03,final 92,1,1,PASS
+FR-113,C15-P3-W03,"transition 92,6","(152, 16, -56)","(152, 16, -56)",PASS
+FR-113,C15-P3-W03,"transition 92,8","(336, 35, -28)","(336, 35, -28)",PASS
+FR-113,C15-P3-W03,"transition 92,8","(844, 88, -28)","(844, 88, -28)",PASS
+FR-113,C15-P3-W03,"transition 92,6","(3290, 343, -56)","(3290, 343, -56)",PASS
+FR-113,C15-P3-W03,"transition 92,10","(9208, 960, 8)","(9208, 960, 8)",PASS
+FR-111,C15-P3-W03,offset 93,-92,-92,PASS
+FR-112,C15-P3-W03,bhavana 93,"(8188, 8188)","(8188, 8188)",PASS
+FR-112,C15-P3-W03,bhavana_difference 93,"(8188, 8188)","(8188, 8188)",PASS
+FR-113,C15-P3-W03,final 93,1,1,PASS
+FR-113,C15-P3-W03,"transition 93,11","(203, 21, 28)","(203, 21, 28)",PASS
+FR-113,C15-P3-W03,"transition 93,9","(540, 56, -12)","(540, 56, -12)",PASS
+FR-113,C15-P3-W03,"transition 93,9","(2517, 261, -12)","(2517, 261, -12)",PASS
+FR-113,C15-P3-W03,"transition 93,11","(17320, 1796, 28)","(17320, 1796, 28)",PASS
+FR-113,C15-P3-W03,"transition 93,10","(85057, 8820, 7)","(85057, 8820, 7)",PASS
+FR-111,C15-P3-W03,offset 94,-93,-93,PASS
+FR-112,C15-P3-W03,bhavana 94,"(8370, 8370)","(8370, 8370)",PASS
+FR-112,C15-P3-W03,bhavana_difference 94,"(8370, 8370)","(8370, 8370)",PASS
+FR-113,C15-P3-W03,final 94,1,1,PASS
+FR-113,C15-P3-W03,"transition 94,8","(174, 18, -30)","(174, 18, -30)",PASS
+FR-113,C15-P3-W03,"transition 94,7","(485, 50, -45)","(485, 50, -45)",PASS
+FR-113,C15-P3-W03,"transition 94,11","(2007, 207, 27)","(2007, 207, 27)",PASS
+FR-113,C15-P3-W03,"transition 94,10","(4392, 453, 6)","(4392, 453, 6)",PASS
+FR-113,C15-P3-W03,"transition 94,10","(28834, 2974, 6)","(28834, 2974, 6)",PASS
+FR-113,C15-P3-W03,"transition 94,11","(298365, 30774, 27)","(298365, 30774, 27)",PASS
+FR-113,C15-P3-W03,"transition 94,7","(1660437, 171261, -45)","(1660437, 171261, -45)",PASS
+FR-113,C15-P3-W03,"transition 94,8","(3264670, 336725, -30)","(3264670, 336725, -30)",PASS
+FR-113,C15-P3-W03,"transition 94,10","(12859770, 1326384, 6)","(12859770, 1326384, 6)",PASS
+FR-111,C15-P3-W03,offset 95,-94,-94,PASS
+FR-112,C15-P3-W03,bhavana 95,"(8554, 8554)","(8554, 8554)",PASS
+FR-112,C15-P3-W03,bhavana_difference 95,"(8554, 8554)","(8554, 8554)",PASS
+FR-113,C15-P3-W03,final 95,1,1,PASS
+FR-113,C15-P3-W03,"transition 95,10","(195, 20, 5)","(195, 20, 5)",PASS
+FR-111,C15-P3-W03,offset 96,-95,-95,PASS
+FR-112,C15-P3-W03,bhavana 96,"(8740, 8740)","(8740, 8740)",PASS
+FR-112,C15-P3-W03,bhavana_difference 96,"(8740, 8740)","(8740, 8740)",PASS
+FR-113,C15-P3-W03,final 96,1,1,PASS
+FR-113,C15-P3-W03,"transition 96,10","(196, 20, 4)","(196, 20, 4)",PASS
+FR-111,C15-P3-W03,offset 97,-96,-96,PASS
+FR-112,C15-P3-W03,bhavana 97,"(8928, 8928)","(8928, 8928)",PASS
+FR-112,C15-P3-W03,bhavana_difference 97,"(8928, 8928)","(8928, 8928)",PASS
+FR-113,C15-P3-W03,final 97,1,1,PASS
+FR-113,C15-P3-W03,"transition 97,11","(207, 21, 24)","(207, 21, 24)",PASS
+FR-113,C15-P3-W03,"transition 97,5","(1024, 104, -72)","(1024, 104, -72)",PASS
+FR-113,C15-P3-W03,"transition 97,13","(2925, 297, 72)","(2925, 297, 72)",PASS
+FR-113,C15-P3-W03,"transition 97,11","(6776, 688, 24)","(6776, 688, 24)",PASS
+FR-113,C15-P3-W03,"transition 97,10","(16812, 1707, 3)","(16812, 1707, 3)",PASS
+FR-111,C15-P3-W03,offset 98,-97,-97,PASS
+FR-112,C15-P3-W03,bhavana 98,"(9118, 9118)","(9118, 9118)",PASS
+FR-112,C15-P3-W03,bhavana_difference 98,"(9118, 9118)","(9118, 9118)",PASS
+FR-113,C15-P3-W03,final 98,1,1,PASS
+FR-113,C15-P3-W03,"transition 98,10","(198, 20, 2)","(198, 20, 2)",PASS
+FR-111,C15-P3-W03,offset 99,-98,-98,PASS
+FR-112,C15-P3-W03,bhavana 99,"(9310, 9310)","(9310, 9310)",PASS
+FR-112,C15-P3-W03,bhavana_difference 99,"(9310, 9310)","(9310, 9310)",PASS
+FR-113,C15-P3-W03,final 99,1,1,PASS
+FR-114,C15-P3-W04,"1,1,-1","(Fraction(2, 1), Karani(radicand=Fraction(4, 1), sign=-1))","(Fraction(2, 1), Karani(radicand=Fraction(4, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 1,1,-1","(Fraction(2, 1), Karani(radicand=Fraction(4, 1), sign=-1))","(Fraction(2, 1), Karani(radicand=Fraction(4, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"1,1,1","(Fraction(2, 1), Karani(radicand=Fraction(4, 1), sign=1))","(Fraction(2, 1), Karani(radicand=Fraction(4, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 1,1,1","(Fraction(2, 1), Karani(radicand=Fraction(4, 1), sign=1))","(Fraction(2, 1), Karani(radicand=Fraction(4, 1), sign=1))",PASS
+FR-114,C15-P3-W04,"1,2,-1","(Fraction(3, 1), Karani(radicand=Fraction(8, 1), sign=-1))","(Fraction(3, 1), Karani(radicand=Fraction(8, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 1,2,-1","(Fraction(3, 1), Karani(radicand=Fraction(8, 1), sign=-1))","(Fraction(3, 1), Karani(radicand=Fraction(8, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"1,2,1","(Fraction(3, 1), Karani(radicand=Fraction(8, 1), sign=1))","(Fraction(3, 1), Karani(radicand=Fraction(8, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 1,2,1","(Fraction(3, 1), Karani(radicand=Fraction(8, 1), sign=1))","(Fraction(3, 1), Karani(radicand=Fraction(8, 1), sign=1))",PASS
+FR-114,C15-P3-W04,"1,3,-1","(Fraction(4, 1), Karani(radicand=Fraction(12, 1), sign=-1))","(Fraction(4, 1), Karani(radicand=Fraction(12, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 1,3,-1","(Fraction(4, 1), Karani(radicand=Fraction(12, 1), sign=-1))","(Fraction(4, 1), Karani(radicand=Fraction(12, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"1,3,1","(Fraction(4, 1), Karani(radicand=Fraction(12, 1), sign=1))","(Fraction(4, 1), Karani(radicand=Fraction(12, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 1,3,1","(Fraction(4, 1), Karani(radicand=Fraction(12, 1), sign=1))","(Fraction(4, 1), Karani(radicand=Fraction(12, 1), sign=1))",PASS
+FR-114,C15-P3-W04,"1,4,-1","(Fraction(5, 1), Karani(radicand=Fraction(16, 1), sign=-1))","(Fraction(5, 1), Karani(radicand=Fraction(16, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 1,4,-1","(Fraction(5, 1), Karani(radicand=Fraction(16, 1), sign=-1))","(Fraction(5, 1), Karani(radicand=Fraction(16, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"1,4,1","(Fraction(5, 1), Karani(radicand=Fraction(16, 1), sign=1))","(Fraction(5, 1), Karani(radicand=Fraction(16, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 1,4,1","(Fraction(5, 1), Karani(radicand=Fraction(16, 1), sign=1))","(Fraction(5, 1), Karani(radicand=Fraction(16, 1), sign=1))",PASS
+FR-114,C15-P3-W04,"1,5,-1","(Fraction(6, 1), Karani(radicand=Fraction(20, 1), sign=-1))","(Fraction(6, 1), Karani(radicand=Fraction(20, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 1,5,-1","(Fraction(6, 1), Karani(radicand=Fraction(20, 1), sign=-1))","(Fraction(6, 1), Karani(radicand=Fraction(20, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"1,5,1","(Fraction(6, 1), Karani(radicand=Fraction(20, 1), sign=1))","(Fraction(6, 1), Karani(radicand=Fraction(20, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 1,5,1","(Fraction(6, 1), Karani(radicand=Fraction(20, 1), sign=1))","(Fraction(6, 1), Karani(radicand=Fraction(20, 1), sign=1))",PASS
+FR-114,C15-P3-W04,"1,6,-1","(Fraction(7, 1), Karani(radicand=Fraction(24, 1), sign=-1))","(Fraction(7, 1), Karani(radicand=Fraction(24, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 1,6,-1","(Fraction(7, 1), Karani(radicand=Fraction(24, 1), sign=-1))","(Fraction(7, 1), Karani(radicand=Fraction(24, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"1,6,1","(Fraction(7, 1), Karani(radicand=Fraction(24, 1), sign=1))","(Fraction(7, 1), Karani(radicand=Fraction(24, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 1,6,1","(Fraction(7, 1), Karani(radicand=Fraction(24, 1), sign=1))","(Fraction(7, 1), Karani(radicand=Fraction(24, 1), sign=1))",PASS
+FR-114,C15-P3-W04,"1,7,-1","(Fraction(8, 1), Karani(radicand=Fraction(28, 1), sign=-1))","(Fraction(8, 1), Karani(radicand=Fraction(28, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 1,7,-1","(Fraction(8, 1), Karani(radicand=Fraction(28, 1), sign=-1))","(Fraction(8, 1), Karani(radicand=Fraction(28, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"1,7,1","(Fraction(8, 1), Karani(radicand=Fraction(28, 1), sign=1))","(Fraction(8, 1), Karani(radicand=Fraction(28, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 1,7,1","(Fraction(8, 1), Karani(radicand=Fraction(28, 1), sign=1))","(Fraction(8, 1), Karani(radicand=Fraction(28, 1), sign=1))",PASS
+FR-114,C15-P3-W04,"1,8,-1","(Fraction(9, 1), Karani(radicand=Fraction(32, 1), sign=-1))","(Fraction(9, 1), Karani(radicand=Fraction(32, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 1,8,-1","(Fraction(9, 1), Karani(radicand=Fraction(32, 1), sign=-1))","(Fraction(9, 1), Karani(radicand=Fraction(32, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"1,8,1","(Fraction(9, 1), Karani(radicand=Fraction(32, 1), sign=1))","(Fraction(9, 1), Karani(radicand=Fraction(32, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 1,8,1","(Fraction(9, 1), Karani(radicand=Fraction(32, 1), sign=1))","(Fraction(9, 1), Karani(radicand=Fraction(32, 1), sign=1))",PASS
+FR-114,C15-P3-W04,"2,1,-1","(Fraction(3, 1), Karani(radicand=Fraction(8, 1), sign=-1))","(Fraction(3, 1), Karani(radicand=Fraction(8, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 2,1,-1","(Fraction(3, 1), Karani(radicand=Fraction(8, 1), sign=-1))","(Fraction(3, 1), Karani(radicand=Fraction(8, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"2,1,1","(Fraction(3, 1), Karani(radicand=Fraction(8, 1), sign=1))","(Fraction(3, 1), Karani(radicand=Fraction(8, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 2,1,1","(Fraction(3, 1), Karani(radicand=Fraction(8, 1), sign=1))","(Fraction(3, 1), Karani(radicand=Fraction(8, 1), sign=1))",PASS
+FR-114,C15-P3-W04,"2,2,-1","(Fraction(4, 1), Karani(radicand=Fraction(16, 1), sign=-1))","(Fraction(4, 1), Karani(radicand=Fraction(16, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 2,2,-1","(Fraction(4, 1), Karani(radicand=Fraction(16, 1), sign=-1))","(Fraction(4, 1), Karani(radicand=Fraction(16, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"2,2,1","(Fraction(4, 1), Karani(radicand=Fraction(16, 1), sign=1))","(Fraction(4, 1), Karani(radicand=Fraction(16, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 2,2,1","(Fraction(4, 1), Karani(radicand=Fraction(16, 1), sign=1))","(Fraction(4, 1), Karani(radicand=Fraction(16, 1), sign=1))",PASS
+FR-114,C15-P3-W04,"2,3,-1","(Fraction(5, 1), Karani(radicand=Fraction(24, 1), sign=-1))","(Fraction(5, 1), Karani(radicand=Fraction(24, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 2,3,-1","(Fraction(5, 1), Karani(radicand=Fraction(24, 1), sign=-1))","(Fraction(5, 1), Karani(radicand=Fraction(24, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"2,3,1","(Fraction(5, 1), Karani(radicand=Fraction(24, 1), sign=1))","(Fraction(5, 1), Karani(radicand=Fraction(24, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 2,3,1","(Fraction(5, 1), Karani(radicand=Fraction(24, 1), sign=1))","(Fraction(5, 1), Karani(radicand=Fraction(24, 1), sign=1))",PASS
+FR-114,C15-P3-W04,"2,4,-1","(Fraction(6, 1), Karani(radicand=Fraction(32, 1), sign=-1))","(Fraction(6, 1), Karani(radicand=Fraction(32, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 2,4,-1","(Fraction(6, 1), Karani(radicand=Fraction(32, 1), sign=-1))","(Fraction(6, 1), Karani(radicand=Fraction(32, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"2,4,1","(Fraction(6, 1), Karani(radicand=Fraction(32, 1), sign=1))","(Fraction(6, 1), Karani(radicand=Fraction(32, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 2,4,1","(Fraction(6, 1), Karani(radicand=Fraction(32, 1), sign=1))","(Fraction(6, 1), Karani(radicand=Fraction(32, 1), sign=1))",PASS
+FR-114,C15-P3-W04,"2,5,-1","(Fraction(7, 1), Karani(radicand=Fraction(40, 1), sign=-1))","(Fraction(7, 1), Karani(radicand=Fraction(40, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 2,5,-1","(Fraction(7, 1), Karani(radicand=Fraction(40, 1), sign=-1))","(Fraction(7, 1), Karani(radicand=Fraction(40, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"2,5,1","(Fraction(7, 1), Karani(radicand=Fraction(40, 1), sign=1))","(Fraction(7, 1), Karani(radicand=Fraction(40, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 2,5,1","(Fraction(7, 1), Karani(radicand=Fraction(40, 1), sign=1))","(Fraction(7, 1), Karani(radicand=Fraction(40, 1), sign=1))",PASS
+FR-114,C15-P3-W04,"2,6,-1","(Fraction(8, 1), Karani(radicand=Fraction(48, 1), sign=-1))","(Fraction(8, 1), Karani(radicand=Fraction(48, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 2,6,-1","(Fraction(8, 1), Karani(radicand=Fraction(48, 1), sign=-1))","(Fraction(8, 1), Karani(radicand=Fraction(48, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"2,6,1","(Fraction(8, 1), Karani(radicand=Fraction(48, 1), sign=1))","(Fraction(8, 1), Karani(radicand=Fraction(48, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 2,6,1","(Fraction(8, 1), Karani(radicand=Fraction(48, 1), sign=1))","(Fraction(8, 1), Karani(radicand=Fraction(48, 1), sign=1))",PASS
+FR-114,C15-P3-W04,"2,7,-1","(Fraction(9, 1), Karani(radicand=Fraction(56, 1), sign=-1))","(Fraction(9, 1), Karani(radicand=Fraction(56, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 2,7,-1","(Fraction(9, 1), Karani(radicand=Fraction(56, 1), sign=-1))","(Fraction(9, 1), Karani(radicand=Fraction(56, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"2,7,1","(Fraction(9, 1), Karani(radicand=Fraction(56, 1), sign=1))","(Fraction(9, 1), Karani(radicand=Fraction(56, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 2,7,1","(Fraction(9, 1), Karani(radicand=Fraction(56, 1), sign=1))","(Fraction(9, 1), Karani(radicand=Fraction(56, 1), sign=1))",PASS
+FR-114,C15-P3-W04,"2,8,-1","(Fraction(10, 1), Karani(radicand=Fraction(64, 1), sign=-1))","(Fraction(10, 1), Karani(radicand=Fraction(64, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 2,8,-1","(Fraction(10, 1), Karani(radicand=Fraction(64, 1), sign=-1))","(Fraction(10, 1), Karani(radicand=Fraction(64, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"2,8,1","(Fraction(10, 1), Karani(radicand=Fraction(64, 1), sign=1))","(Fraction(10, 1), Karani(radicand=Fraction(64, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 2,8,1","(Fraction(10, 1), Karani(radicand=Fraction(64, 1), sign=1))","(Fraction(10, 1), Karani(radicand=Fraction(64, 1), sign=1))",PASS
+FR-114,C15-P3-W04,"3,1,-1","(Fraction(4, 1), Karani(radicand=Fraction(12, 1), sign=-1))","(Fraction(4, 1), Karani(radicand=Fraction(12, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 3,1,-1","(Fraction(4, 1), Karani(radicand=Fraction(12, 1), sign=-1))","(Fraction(4, 1), Karani(radicand=Fraction(12, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"3,1,1","(Fraction(4, 1), Karani(radicand=Fraction(12, 1), sign=1))","(Fraction(4, 1), Karani(radicand=Fraction(12, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 3,1,1","(Fraction(4, 1), Karani(radicand=Fraction(12, 1), sign=1))","(Fraction(4, 1), Karani(radicand=Fraction(12, 1), sign=1))",PASS
+FR-114,C15-P3-W04,"3,2,-1","(Fraction(5, 1), Karani(radicand=Fraction(24, 1), sign=-1))","(Fraction(5, 1), Karani(radicand=Fraction(24, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 3,2,-1","(Fraction(5, 1), Karani(radicand=Fraction(24, 1), sign=-1))","(Fraction(5, 1), Karani(radicand=Fraction(24, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"3,2,1","(Fraction(5, 1), Karani(radicand=Fraction(24, 1), sign=1))","(Fraction(5, 1), Karani(radicand=Fraction(24, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 3,2,1","(Fraction(5, 1), Karani(radicand=Fraction(24, 1), sign=1))","(Fraction(5, 1), Karani(radicand=Fraction(24, 1), sign=1))",PASS
+FR-114,C15-P3-W04,"3,3,-1","(Fraction(6, 1), Karani(radicand=Fraction(36, 1), sign=-1))","(Fraction(6, 1), Karani(radicand=Fraction(36, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 3,3,-1","(Fraction(6, 1), Karani(radicand=Fraction(36, 1), sign=-1))","(Fraction(6, 1), Karani(radicand=Fraction(36, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"3,3,1","(Fraction(6, 1), Karani(radicand=Fraction(36, 1), sign=1))","(Fraction(6, 1), Karani(radicand=Fraction(36, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 3,3,1","(Fraction(6, 1), Karani(radicand=Fraction(36, 1), sign=1))","(Fraction(6, 1), Karani(radicand=Fraction(36, 1), sign=1))",PASS
+FR-114,C15-P3-W04,"3,4,-1","(Fraction(7, 1), Karani(radicand=Fraction(48, 1), sign=-1))","(Fraction(7, 1), Karani(radicand=Fraction(48, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 3,4,-1","(Fraction(7, 1), Karani(radicand=Fraction(48, 1), sign=-1))","(Fraction(7, 1), Karani(radicand=Fraction(48, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"3,4,1","(Fraction(7, 1), Karani(radicand=Fraction(48, 1), sign=1))","(Fraction(7, 1), Karani(radicand=Fraction(48, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 3,4,1","(Fraction(7, 1), Karani(radicand=Fraction(48, 1), sign=1))","(Fraction(7, 1), Karani(radicand=Fraction(48, 1), sign=1))",PASS
+FR-114,C15-P3-W04,"3,5,-1","(Fraction(8, 1), Karani(radicand=Fraction(60, 1), sign=-1))","(Fraction(8, 1), Karani(radicand=Fraction(60, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 3,5,-1","(Fraction(8, 1), Karani(radicand=Fraction(60, 1), sign=-1))","(Fraction(8, 1), Karani(radicand=Fraction(60, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"3,5,1","(Fraction(8, 1), Karani(radicand=Fraction(60, 1), sign=1))","(Fraction(8, 1), Karani(radicand=Fraction(60, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 3,5,1","(Fraction(8, 1), Karani(radicand=Fraction(60, 1), sign=1))","(Fraction(8, 1), Karani(radicand=Fraction(60, 1), sign=1))",PASS
+FR-114,C15-P3-W04,"3,6,-1","(Fraction(9, 1), Karani(radicand=Fraction(72, 1), sign=-1))","(Fraction(9, 1), Karani(radicand=Fraction(72, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 3,6,-1","(Fraction(9, 1), Karani(radicand=Fraction(72, 1), sign=-1))","(Fraction(9, 1), Karani(radicand=Fraction(72, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"3,6,1","(Fraction(9, 1), Karani(radicand=Fraction(72, 1), sign=1))","(Fraction(9, 1), Karani(radicand=Fraction(72, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 3,6,1","(Fraction(9, 1), Karani(radicand=Fraction(72, 1), sign=1))","(Fraction(9, 1), Karani(radicand=Fraction(72, 1), sign=1))",PASS
+FR-114,C15-P3-W04,"3,7,-1","(Fraction(10, 1), Karani(radicand=Fraction(84, 1), sign=-1))","(Fraction(10, 1), Karani(radicand=Fraction(84, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 3,7,-1","(Fraction(10, 1), Karani(radicand=Fraction(84, 1), sign=-1))","(Fraction(10, 1), Karani(radicand=Fraction(84, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"3,7,1","(Fraction(10, 1), Karani(radicand=Fraction(84, 1), sign=1))","(Fraction(10, 1), Karani(radicand=Fraction(84, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 3,7,1","(Fraction(10, 1), Karani(radicand=Fraction(84, 1), sign=1))","(Fraction(10, 1), Karani(radicand=Fraction(84, 1), sign=1))",PASS
+FR-114,C15-P3-W04,"3,8,-1","(Fraction(11, 1), Karani(radicand=Fraction(96, 1), sign=-1))","(Fraction(11, 1), Karani(radicand=Fraction(96, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 3,8,-1","(Fraction(11, 1), Karani(radicand=Fraction(96, 1), sign=-1))","(Fraction(11, 1), Karani(radicand=Fraction(96, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"3,8,1","(Fraction(11, 1), Karani(radicand=Fraction(96, 1), sign=1))","(Fraction(11, 1), Karani(radicand=Fraction(96, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 3,8,1","(Fraction(11, 1), Karani(radicand=Fraction(96, 1), sign=1))","(Fraction(11, 1), Karani(radicand=Fraction(96, 1), sign=1))",PASS
+FR-114,C15-P3-W04,"4,1,-1","(Fraction(5, 1), Karani(radicand=Fraction(16, 1), sign=-1))","(Fraction(5, 1), Karani(radicand=Fraction(16, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 4,1,-1","(Fraction(5, 1), Karani(radicand=Fraction(16, 1), sign=-1))","(Fraction(5, 1), Karani(radicand=Fraction(16, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"4,1,1","(Fraction(5, 1), Karani(radicand=Fraction(16, 1), sign=1))","(Fraction(5, 1), Karani(radicand=Fraction(16, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 4,1,1","(Fraction(5, 1), Karani(radicand=Fraction(16, 1), sign=1))","(Fraction(5, 1), Karani(radicand=Fraction(16, 1), sign=1))",PASS
+FR-114,C15-P3-W04,"4,2,-1","(Fraction(6, 1), Karani(radicand=Fraction(32, 1), sign=-1))","(Fraction(6, 1), Karani(radicand=Fraction(32, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 4,2,-1","(Fraction(6, 1), Karani(radicand=Fraction(32, 1), sign=-1))","(Fraction(6, 1), Karani(radicand=Fraction(32, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"4,2,1","(Fraction(6, 1), Karani(radicand=Fraction(32, 1), sign=1))","(Fraction(6, 1), Karani(radicand=Fraction(32, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 4,2,1","(Fraction(6, 1), Karani(radicand=Fraction(32, 1), sign=1))","(Fraction(6, 1), Karani(radicand=Fraction(32, 1), sign=1))",PASS
+FR-114,C15-P3-W04,"4,3,-1","(Fraction(7, 1), Karani(radicand=Fraction(48, 1), sign=-1))","(Fraction(7, 1), Karani(radicand=Fraction(48, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 4,3,-1","(Fraction(7, 1), Karani(radicand=Fraction(48, 1), sign=-1))","(Fraction(7, 1), Karani(radicand=Fraction(48, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"4,3,1","(Fraction(7, 1), Karani(radicand=Fraction(48, 1), sign=1))","(Fraction(7, 1), Karani(radicand=Fraction(48, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 4,3,1","(Fraction(7, 1), Karani(radicand=Fraction(48, 1), sign=1))","(Fraction(7, 1), Karani(radicand=Fraction(48, 1), sign=1))",PASS
+FR-114,C15-P3-W04,"4,4,-1","(Fraction(8, 1), Karani(radicand=Fraction(64, 1), sign=-1))","(Fraction(8, 1), Karani(radicand=Fraction(64, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 4,4,-1","(Fraction(8, 1), Karani(radicand=Fraction(64, 1), sign=-1))","(Fraction(8, 1), Karani(radicand=Fraction(64, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"4,4,1","(Fraction(8, 1), Karani(radicand=Fraction(64, 1), sign=1))","(Fraction(8, 1), Karani(radicand=Fraction(64, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 4,4,1","(Fraction(8, 1), Karani(radicand=Fraction(64, 1), sign=1))","(Fraction(8, 1), Karani(radicand=Fraction(64, 1), sign=1))",PASS
+FR-114,C15-P3-W04,"4,5,-1","(Fraction(9, 1), Karani(radicand=Fraction(80, 1), sign=-1))","(Fraction(9, 1), Karani(radicand=Fraction(80, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 4,5,-1","(Fraction(9, 1), Karani(radicand=Fraction(80, 1), sign=-1))","(Fraction(9, 1), Karani(radicand=Fraction(80, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"4,5,1","(Fraction(9, 1), Karani(radicand=Fraction(80, 1), sign=1))","(Fraction(9, 1), Karani(radicand=Fraction(80, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 4,5,1","(Fraction(9, 1), Karani(radicand=Fraction(80, 1), sign=1))","(Fraction(9, 1), Karani(radicand=Fraction(80, 1), sign=1))",PASS
+FR-114,C15-P3-W04,"4,6,-1","(Fraction(10, 1), Karani(radicand=Fraction(96, 1), sign=-1))","(Fraction(10, 1), Karani(radicand=Fraction(96, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 4,6,-1","(Fraction(10, 1), Karani(radicand=Fraction(96, 1), sign=-1))","(Fraction(10, 1), Karani(radicand=Fraction(96, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"4,6,1","(Fraction(10, 1), Karani(radicand=Fraction(96, 1), sign=1))","(Fraction(10, 1), Karani(radicand=Fraction(96, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 4,6,1","(Fraction(10, 1), Karani(radicand=Fraction(96, 1), sign=1))","(Fraction(10, 1), Karani(radicand=Fraction(96, 1), sign=1))",PASS
+FR-114,C15-P3-W04,"4,7,-1","(Fraction(11, 1), Karani(radicand=Fraction(112, 1), sign=-1))","(Fraction(11, 1), Karani(radicand=Fraction(112, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 4,7,-1","(Fraction(11, 1), Karani(radicand=Fraction(112, 1), sign=-1))","(Fraction(11, 1), Karani(radicand=Fraction(112, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"4,7,1","(Fraction(11, 1), Karani(radicand=Fraction(112, 1), sign=1))","(Fraction(11, 1), Karani(radicand=Fraction(112, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 4,7,1","(Fraction(11, 1), Karani(radicand=Fraction(112, 1), sign=1))","(Fraction(11, 1), Karani(radicand=Fraction(112, 1), sign=1))",PASS
+FR-114,C15-P3-W04,"4,8,-1","(Fraction(12, 1), Karani(radicand=Fraction(128, 1), sign=-1))","(Fraction(12, 1), Karani(radicand=Fraction(128, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 4,8,-1","(Fraction(12, 1), Karani(radicand=Fraction(128, 1), sign=-1))","(Fraction(12, 1), Karani(radicand=Fraction(128, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"4,8,1","(Fraction(12, 1), Karani(radicand=Fraction(128, 1), sign=1))","(Fraction(12, 1), Karani(radicand=Fraction(128, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 4,8,1","(Fraction(12, 1), Karani(radicand=Fraction(128, 1), sign=1))","(Fraction(12, 1), Karani(radicand=Fraction(128, 1), sign=1))",PASS
+FR-114,C15-P3-W04,"5,1,-1","(Fraction(6, 1), Karani(radicand=Fraction(20, 1), sign=-1))","(Fraction(6, 1), Karani(radicand=Fraction(20, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 5,1,-1","(Fraction(6, 1), Karani(radicand=Fraction(20, 1), sign=-1))","(Fraction(6, 1), Karani(radicand=Fraction(20, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"5,1,1","(Fraction(6, 1), Karani(radicand=Fraction(20, 1), sign=1))","(Fraction(6, 1), Karani(radicand=Fraction(20, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 5,1,1","(Fraction(6, 1), Karani(radicand=Fraction(20, 1), sign=1))","(Fraction(6, 1), Karani(radicand=Fraction(20, 1), sign=1))",PASS
+FR-114,C15-P3-W04,"5,2,-1","(Fraction(7, 1), Karani(radicand=Fraction(40, 1), sign=-1))","(Fraction(7, 1), Karani(radicand=Fraction(40, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 5,2,-1","(Fraction(7, 1), Karani(radicand=Fraction(40, 1), sign=-1))","(Fraction(7, 1), Karani(radicand=Fraction(40, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"5,2,1","(Fraction(7, 1), Karani(radicand=Fraction(40, 1), sign=1))","(Fraction(7, 1), Karani(radicand=Fraction(40, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 5,2,1","(Fraction(7, 1), Karani(radicand=Fraction(40, 1), sign=1))","(Fraction(7, 1), Karani(radicand=Fraction(40, 1), sign=1))",PASS
+FR-114,C15-P3-W04,"5,3,-1","(Fraction(8, 1), Karani(radicand=Fraction(60, 1), sign=-1))","(Fraction(8, 1), Karani(radicand=Fraction(60, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 5,3,-1","(Fraction(8, 1), Karani(radicand=Fraction(60, 1), sign=-1))","(Fraction(8, 1), Karani(radicand=Fraction(60, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"5,3,1","(Fraction(8, 1), Karani(radicand=Fraction(60, 1), sign=1))","(Fraction(8, 1), Karani(radicand=Fraction(60, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 5,3,1","(Fraction(8, 1), Karani(radicand=Fraction(60, 1), sign=1))","(Fraction(8, 1), Karani(radicand=Fraction(60, 1), sign=1))",PASS
+FR-114,C15-P3-W04,"5,4,-1","(Fraction(9, 1), Karani(radicand=Fraction(80, 1), sign=-1))","(Fraction(9, 1), Karani(radicand=Fraction(80, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 5,4,-1","(Fraction(9, 1), Karani(radicand=Fraction(80, 1), sign=-1))","(Fraction(9, 1), Karani(radicand=Fraction(80, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"5,4,1","(Fraction(9, 1), Karani(radicand=Fraction(80, 1), sign=1))","(Fraction(9, 1), Karani(radicand=Fraction(80, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 5,4,1","(Fraction(9, 1), Karani(radicand=Fraction(80, 1), sign=1))","(Fraction(9, 1), Karani(radicand=Fraction(80, 1), sign=1))",PASS
+FR-114,C15-P3-W04,"5,5,-1","(Fraction(10, 1), Karani(radicand=Fraction(100, 1), sign=-1))","(Fraction(10, 1), Karani(radicand=Fraction(100, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 5,5,-1","(Fraction(10, 1), Karani(radicand=Fraction(100, 1), sign=-1))","(Fraction(10, 1), Karani(radicand=Fraction(100, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"5,5,1","(Fraction(10, 1), Karani(radicand=Fraction(100, 1), sign=1))","(Fraction(10, 1), Karani(radicand=Fraction(100, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 5,5,1","(Fraction(10, 1), Karani(radicand=Fraction(100, 1), sign=1))","(Fraction(10, 1), Karani(radicand=Fraction(100, 1), sign=1))",PASS
+FR-114,C15-P3-W04,"5,6,-1","(Fraction(11, 1), Karani(radicand=Fraction(120, 1), sign=-1))","(Fraction(11, 1), Karani(radicand=Fraction(120, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 5,6,-1","(Fraction(11, 1), Karani(radicand=Fraction(120, 1), sign=-1))","(Fraction(11, 1), Karani(radicand=Fraction(120, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"5,6,1","(Fraction(11, 1), Karani(radicand=Fraction(120, 1), sign=1))","(Fraction(11, 1), Karani(radicand=Fraction(120, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 5,6,1","(Fraction(11, 1), Karani(radicand=Fraction(120, 1), sign=1))","(Fraction(11, 1), Karani(radicand=Fraction(120, 1), sign=1))",PASS
+FR-114,C15-P3-W04,"5,7,-1","(Fraction(12, 1), Karani(radicand=Fraction(140, 1), sign=-1))","(Fraction(12, 1), Karani(radicand=Fraction(140, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 5,7,-1","(Fraction(12, 1), Karani(radicand=Fraction(140, 1), sign=-1))","(Fraction(12, 1), Karani(radicand=Fraction(140, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"5,7,1","(Fraction(12, 1), Karani(radicand=Fraction(140, 1), sign=1))","(Fraction(12, 1), Karani(radicand=Fraction(140, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 5,7,1","(Fraction(12, 1), Karani(radicand=Fraction(140, 1), sign=1))","(Fraction(12, 1), Karani(radicand=Fraction(140, 1), sign=1))",PASS
+FR-114,C15-P3-W04,"5,8,-1","(Fraction(13, 1), Karani(radicand=Fraction(160, 1), sign=-1))","(Fraction(13, 1), Karani(radicand=Fraction(160, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 5,8,-1","(Fraction(13, 1), Karani(radicand=Fraction(160, 1), sign=-1))","(Fraction(13, 1), Karani(radicand=Fraction(160, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"5,8,1","(Fraction(13, 1), Karani(radicand=Fraction(160, 1), sign=1))","(Fraction(13, 1), Karani(radicand=Fraction(160, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 5,8,1","(Fraction(13, 1), Karani(radicand=Fraction(160, 1), sign=1))","(Fraction(13, 1), Karani(radicand=Fraction(160, 1), sign=1))",PASS
+FR-114,C15-P3-W04,"6,1,-1","(Fraction(7, 1), Karani(radicand=Fraction(24, 1), sign=-1))","(Fraction(7, 1), Karani(radicand=Fraction(24, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 6,1,-1","(Fraction(7, 1), Karani(radicand=Fraction(24, 1), sign=-1))","(Fraction(7, 1), Karani(radicand=Fraction(24, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"6,1,1","(Fraction(7, 1), Karani(radicand=Fraction(24, 1), sign=1))","(Fraction(7, 1), Karani(radicand=Fraction(24, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 6,1,1","(Fraction(7, 1), Karani(radicand=Fraction(24, 1), sign=1))","(Fraction(7, 1), Karani(radicand=Fraction(24, 1), sign=1))",PASS
+FR-114,C15-P3-W04,"6,2,-1","(Fraction(8, 1), Karani(radicand=Fraction(48, 1), sign=-1))","(Fraction(8, 1), Karani(radicand=Fraction(48, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 6,2,-1","(Fraction(8, 1), Karani(radicand=Fraction(48, 1), sign=-1))","(Fraction(8, 1), Karani(radicand=Fraction(48, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"6,2,1","(Fraction(8, 1), Karani(radicand=Fraction(48, 1), sign=1))","(Fraction(8, 1), Karani(radicand=Fraction(48, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 6,2,1","(Fraction(8, 1), Karani(radicand=Fraction(48, 1), sign=1))","(Fraction(8, 1), Karani(radicand=Fraction(48, 1), sign=1))",PASS
+FR-114,C15-P3-W04,"6,3,-1","(Fraction(9, 1), Karani(radicand=Fraction(72, 1), sign=-1))","(Fraction(9, 1), Karani(radicand=Fraction(72, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 6,3,-1","(Fraction(9, 1), Karani(radicand=Fraction(72, 1), sign=-1))","(Fraction(9, 1), Karani(radicand=Fraction(72, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"6,3,1","(Fraction(9, 1), Karani(radicand=Fraction(72, 1), sign=1))","(Fraction(9, 1), Karani(radicand=Fraction(72, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 6,3,1","(Fraction(9, 1), Karani(radicand=Fraction(72, 1), sign=1))","(Fraction(9, 1), Karani(radicand=Fraction(72, 1), sign=1))",PASS
+FR-114,C15-P3-W04,"6,4,-1","(Fraction(10, 1), Karani(radicand=Fraction(96, 1), sign=-1))","(Fraction(10, 1), Karani(radicand=Fraction(96, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 6,4,-1","(Fraction(10, 1), Karani(radicand=Fraction(96, 1), sign=-1))","(Fraction(10, 1), Karani(radicand=Fraction(96, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"6,4,1","(Fraction(10, 1), Karani(radicand=Fraction(96, 1), sign=1))","(Fraction(10, 1), Karani(radicand=Fraction(96, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 6,4,1","(Fraction(10, 1), Karani(radicand=Fraction(96, 1), sign=1))","(Fraction(10, 1), Karani(radicand=Fraction(96, 1), sign=1))",PASS
+FR-114,C15-P3-W04,"6,5,-1","(Fraction(11, 1), Karani(radicand=Fraction(120, 1), sign=-1))","(Fraction(11, 1), Karani(radicand=Fraction(120, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 6,5,-1","(Fraction(11, 1), Karani(radicand=Fraction(120, 1), sign=-1))","(Fraction(11, 1), Karani(radicand=Fraction(120, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"6,5,1","(Fraction(11, 1), Karani(radicand=Fraction(120, 1), sign=1))","(Fraction(11, 1), Karani(radicand=Fraction(120, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 6,5,1","(Fraction(11, 1), Karani(radicand=Fraction(120, 1), sign=1))","(Fraction(11, 1), Karani(radicand=Fraction(120, 1), sign=1))",PASS
+FR-114,C15-P3-W04,"6,6,-1","(Fraction(12, 1), Karani(radicand=Fraction(144, 1), sign=-1))","(Fraction(12, 1), Karani(radicand=Fraction(144, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 6,6,-1","(Fraction(12, 1), Karani(radicand=Fraction(144, 1), sign=-1))","(Fraction(12, 1), Karani(radicand=Fraction(144, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"6,6,1","(Fraction(12, 1), Karani(radicand=Fraction(144, 1), sign=1))","(Fraction(12, 1), Karani(radicand=Fraction(144, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 6,6,1","(Fraction(12, 1), Karani(radicand=Fraction(144, 1), sign=1))","(Fraction(12, 1), Karani(radicand=Fraction(144, 1), sign=1))",PASS
+FR-114,C15-P3-W04,"6,7,-1","(Fraction(13, 1), Karani(radicand=Fraction(168, 1), sign=-1))","(Fraction(13, 1), Karani(radicand=Fraction(168, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 6,7,-1","(Fraction(13, 1), Karani(radicand=Fraction(168, 1), sign=-1))","(Fraction(13, 1), Karani(radicand=Fraction(168, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"6,7,1","(Fraction(13, 1), Karani(radicand=Fraction(168, 1), sign=1))","(Fraction(13, 1), Karani(radicand=Fraction(168, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 6,7,1","(Fraction(13, 1), Karani(radicand=Fraction(168, 1), sign=1))","(Fraction(13, 1), Karani(radicand=Fraction(168, 1), sign=1))",PASS
+FR-114,C15-P3-W04,"6,8,-1","(Fraction(14, 1), Karani(radicand=Fraction(192, 1), sign=-1))","(Fraction(14, 1), Karani(radicand=Fraction(192, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 6,8,-1","(Fraction(14, 1), Karani(radicand=Fraction(192, 1), sign=-1))","(Fraction(14, 1), Karani(radicand=Fraction(192, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"6,8,1","(Fraction(14, 1), Karani(radicand=Fraction(192, 1), sign=1))","(Fraction(14, 1), Karani(radicand=Fraction(192, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 6,8,1","(Fraction(14, 1), Karani(radicand=Fraction(192, 1), sign=1))","(Fraction(14, 1), Karani(radicand=Fraction(192, 1), sign=1))",PASS
+FR-114,C15-P3-W04,"7,1,-1","(Fraction(8, 1), Karani(radicand=Fraction(28, 1), sign=-1))","(Fraction(8, 1), Karani(radicand=Fraction(28, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 7,1,-1","(Fraction(8, 1), Karani(radicand=Fraction(28, 1), sign=-1))","(Fraction(8, 1), Karani(radicand=Fraction(28, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"7,1,1","(Fraction(8, 1), Karani(radicand=Fraction(28, 1), sign=1))","(Fraction(8, 1), Karani(radicand=Fraction(28, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 7,1,1","(Fraction(8, 1), Karani(radicand=Fraction(28, 1), sign=1))","(Fraction(8, 1), Karani(radicand=Fraction(28, 1), sign=1))",PASS
+FR-114,C15-P3-W04,"7,2,-1","(Fraction(9, 1), Karani(radicand=Fraction(56, 1), sign=-1))","(Fraction(9, 1), Karani(radicand=Fraction(56, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 7,2,-1","(Fraction(9, 1), Karani(radicand=Fraction(56, 1), sign=-1))","(Fraction(9, 1), Karani(radicand=Fraction(56, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"7,2,1","(Fraction(9, 1), Karani(radicand=Fraction(56, 1), sign=1))","(Fraction(9, 1), Karani(radicand=Fraction(56, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 7,2,1","(Fraction(9, 1), Karani(radicand=Fraction(56, 1), sign=1))","(Fraction(9, 1), Karani(radicand=Fraction(56, 1), sign=1))",PASS
+FR-114,C15-P3-W04,"7,3,-1","(Fraction(10, 1), Karani(radicand=Fraction(84, 1), sign=-1))","(Fraction(10, 1), Karani(radicand=Fraction(84, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 7,3,-1","(Fraction(10, 1), Karani(radicand=Fraction(84, 1), sign=-1))","(Fraction(10, 1), Karani(radicand=Fraction(84, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"7,3,1","(Fraction(10, 1), Karani(radicand=Fraction(84, 1), sign=1))","(Fraction(10, 1), Karani(radicand=Fraction(84, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 7,3,1","(Fraction(10, 1), Karani(radicand=Fraction(84, 1), sign=1))","(Fraction(10, 1), Karani(radicand=Fraction(84, 1), sign=1))",PASS
+FR-114,C15-P3-W04,"7,4,-1","(Fraction(11, 1), Karani(radicand=Fraction(112, 1), sign=-1))","(Fraction(11, 1), Karani(radicand=Fraction(112, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 7,4,-1","(Fraction(11, 1), Karani(radicand=Fraction(112, 1), sign=-1))","(Fraction(11, 1), Karani(radicand=Fraction(112, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"7,4,1","(Fraction(11, 1), Karani(radicand=Fraction(112, 1), sign=1))","(Fraction(11, 1), Karani(radicand=Fraction(112, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 7,4,1","(Fraction(11, 1), Karani(radicand=Fraction(112, 1), sign=1))","(Fraction(11, 1), Karani(radicand=Fraction(112, 1), sign=1))",PASS
+FR-114,C15-P3-W04,"7,5,-1","(Fraction(12, 1), Karani(radicand=Fraction(140, 1), sign=-1))","(Fraction(12, 1), Karani(radicand=Fraction(140, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 7,5,-1","(Fraction(12, 1), Karani(radicand=Fraction(140, 1), sign=-1))","(Fraction(12, 1), Karani(radicand=Fraction(140, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"7,5,1","(Fraction(12, 1), Karani(radicand=Fraction(140, 1), sign=1))","(Fraction(12, 1), Karani(radicand=Fraction(140, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 7,5,1","(Fraction(12, 1), Karani(radicand=Fraction(140, 1), sign=1))","(Fraction(12, 1), Karani(radicand=Fraction(140, 1), sign=1))",PASS
+FR-114,C15-P3-W04,"7,6,-1","(Fraction(13, 1), Karani(radicand=Fraction(168, 1), sign=-1))","(Fraction(13, 1), Karani(radicand=Fraction(168, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 7,6,-1","(Fraction(13, 1), Karani(radicand=Fraction(168, 1), sign=-1))","(Fraction(13, 1), Karani(radicand=Fraction(168, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"7,6,1","(Fraction(13, 1), Karani(radicand=Fraction(168, 1), sign=1))","(Fraction(13, 1), Karani(radicand=Fraction(168, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 7,6,1","(Fraction(13, 1), Karani(radicand=Fraction(168, 1), sign=1))","(Fraction(13, 1), Karani(radicand=Fraction(168, 1), sign=1))",PASS
+FR-114,C15-P3-W04,"7,7,-1","(Fraction(14, 1), Karani(radicand=Fraction(196, 1), sign=-1))","(Fraction(14, 1), Karani(radicand=Fraction(196, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 7,7,-1","(Fraction(14, 1), Karani(radicand=Fraction(196, 1), sign=-1))","(Fraction(14, 1), Karani(radicand=Fraction(196, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"7,7,1","(Fraction(14, 1), Karani(radicand=Fraction(196, 1), sign=1))","(Fraction(14, 1), Karani(radicand=Fraction(196, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 7,7,1","(Fraction(14, 1), Karani(radicand=Fraction(196, 1), sign=1))","(Fraction(14, 1), Karani(radicand=Fraction(196, 1), sign=1))",PASS
+FR-114,C15-P3-W04,"7,8,-1","(Fraction(15, 1), Karani(radicand=Fraction(224, 1), sign=-1))","(Fraction(15, 1), Karani(radicand=Fraction(224, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 7,8,-1","(Fraction(15, 1), Karani(radicand=Fraction(224, 1), sign=-1))","(Fraction(15, 1), Karani(radicand=Fraction(224, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"7,8,1","(Fraction(15, 1), Karani(radicand=Fraction(224, 1), sign=1))","(Fraction(15, 1), Karani(radicand=Fraction(224, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 7,8,1","(Fraction(15, 1), Karani(radicand=Fraction(224, 1), sign=1))","(Fraction(15, 1), Karani(radicand=Fraction(224, 1), sign=1))",PASS
+FR-114,C15-P3-W04,"8,1,-1","(Fraction(9, 1), Karani(radicand=Fraction(32, 1), sign=-1))","(Fraction(9, 1), Karani(radicand=Fraction(32, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 8,1,-1","(Fraction(9, 1), Karani(radicand=Fraction(32, 1), sign=-1))","(Fraction(9, 1), Karani(radicand=Fraction(32, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"8,1,1","(Fraction(9, 1), Karani(radicand=Fraction(32, 1), sign=1))","(Fraction(9, 1), Karani(radicand=Fraction(32, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 8,1,1","(Fraction(9, 1), Karani(radicand=Fraction(32, 1), sign=1))","(Fraction(9, 1), Karani(radicand=Fraction(32, 1), sign=1))",PASS
+FR-114,C15-P3-W04,"8,2,-1","(Fraction(10, 1), Karani(radicand=Fraction(64, 1), sign=-1))","(Fraction(10, 1), Karani(radicand=Fraction(64, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 8,2,-1","(Fraction(10, 1), Karani(radicand=Fraction(64, 1), sign=-1))","(Fraction(10, 1), Karani(radicand=Fraction(64, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"8,2,1","(Fraction(10, 1), Karani(radicand=Fraction(64, 1), sign=1))","(Fraction(10, 1), Karani(radicand=Fraction(64, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 8,2,1","(Fraction(10, 1), Karani(radicand=Fraction(64, 1), sign=1))","(Fraction(10, 1), Karani(radicand=Fraction(64, 1), sign=1))",PASS
+FR-114,C15-P3-W04,"8,3,-1","(Fraction(11, 1), Karani(radicand=Fraction(96, 1), sign=-1))","(Fraction(11, 1), Karani(radicand=Fraction(96, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 8,3,-1","(Fraction(11, 1), Karani(radicand=Fraction(96, 1), sign=-1))","(Fraction(11, 1), Karani(radicand=Fraction(96, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"8,3,1","(Fraction(11, 1), Karani(radicand=Fraction(96, 1), sign=1))","(Fraction(11, 1), Karani(radicand=Fraction(96, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 8,3,1","(Fraction(11, 1), Karani(radicand=Fraction(96, 1), sign=1))","(Fraction(11, 1), Karani(radicand=Fraction(96, 1), sign=1))",PASS
+FR-114,C15-P3-W04,"8,4,-1","(Fraction(12, 1), Karani(radicand=Fraction(128, 1), sign=-1))","(Fraction(12, 1), Karani(radicand=Fraction(128, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 8,4,-1","(Fraction(12, 1), Karani(radicand=Fraction(128, 1), sign=-1))","(Fraction(12, 1), Karani(radicand=Fraction(128, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"8,4,1","(Fraction(12, 1), Karani(radicand=Fraction(128, 1), sign=1))","(Fraction(12, 1), Karani(radicand=Fraction(128, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 8,4,1","(Fraction(12, 1), Karani(radicand=Fraction(128, 1), sign=1))","(Fraction(12, 1), Karani(radicand=Fraction(128, 1), sign=1))",PASS
+FR-114,C15-P3-W04,"8,5,-1","(Fraction(13, 1), Karani(radicand=Fraction(160, 1), sign=-1))","(Fraction(13, 1), Karani(radicand=Fraction(160, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 8,5,-1","(Fraction(13, 1), Karani(radicand=Fraction(160, 1), sign=-1))","(Fraction(13, 1), Karani(radicand=Fraction(160, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"8,5,1","(Fraction(13, 1), Karani(radicand=Fraction(160, 1), sign=1))","(Fraction(13, 1), Karani(radicand=Fraction(160, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 8,5,1","(Fraction(13, 1), Karani(radicand=Fraction(160, 1), sign=1))","(Fraction(13, 1), Karani(radicand=Fraction(160, 1), sign=1))",PASS
+FR-114,C15-P3-W04,"8,6,-1","(Fraction(14, 1), Karani(radicand=Fraction(192, 1), sign=-1))","(Fraction(14, 1), Karani(radicand=Fraction(192, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 8,6,-1","(Fraction(14, 1), Karani(radicand=Fraction(192, 1), sign=-1))","(Fraction(14, 1), Karani(radicand=Fraction(192, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"8,6,1","(Fraction(14, 1), Karani(radicand=Fraction(192, 1), sign=1))","(Fraction(14, 1), Karani(radicand=Fraction(192, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 8,6,1","(Fraction(14, 1), Karani(radicand=Fraction(192, 1), sign=1))","(Fraction(14, 1), Karani(radicand=Fraction(192, 1), sign=1))",PASS
+FR-114,C15-P3-W04,"8,7,-1","(Fraction(15, 1), Karani(radicand=Fraction(224, 1), sign=-1))","(Fraction(15, 1), Karani(radicand=Fraction(224, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 8,7,-1","(Fraction(15, 1), Karani(radicand=Fraction(224, 1), sign=-1))","(Fraction(15, 1), Karani(radicand=Fraction(224, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"8,7,1","(Fraction(15, 1), Karani(radicand=Fraction(224, 1), sign=1))","(Fraction(15, 1), Karani(radicand=Fraction(224, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 8,7,1","(Fraction(15, 1), Karani(radicand=Fraction(224, 1), sign=1))","(Fraction(15, 1), Karani(radicand=Fraction(224, 1), sign=1))",PASS
+FR-114,C15-P3-W04,"8,8,-1","(Fraction(16, 1), Karani(radicand=Fraction(256, 1), sign=-1))","(Fraction(16, 1), Karani(radicand=Fraction(256, 1), sign=-1))",PASS
+FR-115,C15-P3-W04,"inverse 8,8,-1","(Fraction(16, 1), Karani(radicand=Fraction(256, 1), sign=-1))","(Fraction(16, 1), Karani(radicand=Fraction(256, 1), sign=-1))",PASS
+FR-114,C15-P3-W04,"8,8,1","(Fraction(16, 1), Karani(radicand=Fraction(256, 1), sign=1))","(Fraction(16, 1), Karani(radicand=Fraction(256, 1), sign=1))",PASS
+FR-115,C15-P3-W04,"inverse 8,8,1","(Fraction(16, 1), Karani(radicand=Fraction(256, 1), sign=1))","(Fraction(16, 1), Karani(radicand=Fraction(256, 1), sign=1))",PASS
+FR-116,C15-P3-W04,"arrangement_count(1, 0)",1,1,PASS
+FR-117,C15-P3-W04,"choice_count(1, 0)",1,1,PASS
+FR-116,C15-P3-W04,"arrangement_count(1, 1)",1,1,PASS
+FR-117,C15-P3-W04,"choice_count(1, 1)",1,1,PASS
+FR-116,C15-P3-W04,"arrangement_count(2, 0)",1,1,PASS
+FR-117,C15-P3-W04,"choice_count(2, 0)",1,1,PASS
+FR-116,C15-P3-W04,"arrangement_count(2, 1)",2,2,PASS
+FR-117,C15-P3-W04,"choice_count(2, 1)",2,2,PASS
+FR-116,C15-P3-W04,"arrangement_count(2, 2)",2,2,PASS
+FR-117,C15-P3-W04,"choice_count(2, 2)",1,1,PASS
+FR-116,C15-P3-W04,"arrangement_count(3, 0)",1,1,PASS
+FR-117,C15-P3-W04,"choice_count(3, 0)",1,1,PASS
+FR-116,C15-P3-W04,"arrangement_count(3, 1)",3,3,PASS
+FR-117,C15-P3-W04,"choice_count(3, 1)",3,3,PASS
+FR-116,C15-P3-W04,"arrangement_count(3, 2)",6,6,PASS
+FR-117,C15-P3-W04,"choice_count(3, 2)",3,3,PASS
+FR-116,C15-P3-W04,"arrangement_count(3, 3)",6,6,PASS
+FR-117,C15-P3-W04,"choice_count(3, 3)",1,1,PASS
+FR-116,C15-P3-W04,"arrangement_count(4, 0)",1,1,PASS
+FR-117,C15-P3-W04,"choice_count(4, 0)",1,1,PASS
+FR-116,C15-P3-W04,"arrangement_count(4, 1)",4,4,PASS
+FR-117,C15-P3-W04,"choice_count(4, 1)",4,4,PASS
+FR-116,C15-P3-W04,"arrangement_count(4, 2)",12,12,PASS
+FR-117,C15-P3-W04,"choice_count(4, 2)",6,6,PASS
+FR-116,C15-P3-W04,"arrangement_count(4, 3)",24,24,PASS
+FR-117,C15-P3-W04,"choice_count(4, 3)",4,4,PASS
+FR-116,C15-P3-W04,"arrangement_count(4, 4)",24,24,PASS
+FR-117,C15-P3-W04,"choice_count(4, 4)",1,1,PASS
+FR-116,C15-P3-W04,"arrangement_count(5, 0)",1,1,PASS
+FR-117,C15-P3-W04,"choice_count(5, 0)",1,1,PASS
+FR-116,C15-P3-W04,"arrangement_count(5, 1)",5,5,PASS
+FR-117,C15-P3-W04,"choice_count(5, 1)",5,5,PASS
+FR-116,C15-P3-W04,"arrangement_count(5, 2)",20,20,PASS
+FR-117,C15-P3-W04,"choice_count(5, 2)",10,10,PASS
+FR-116,C15-P3-W04,"arrangement_count(5, 3)",60,60,PASS
+FR-117,C15-P3-W04,"choice_count(5, 3)",10,10,PASS
+FR-116,C15-P3-W04,"arrangement_count(5, 4)",120,120,PASS
+FR-117,C15-P3-W04,"choice_count(5, 4)",5,5,PASS
+FR-116,C15-P3-W04,"arrangement_count(5, 5)",120,120,PASS
+FR-117,C15-P3-W04,"choice_count(5, 5)",1,1,PASS
+FR-116,C15-P3-W04,"arrangement_count(6, 0)",1,1,PASS
+FR-117,C15-P3-W04,"choice_count(6, 0)",1,1,PASS
+FR-116,C15-P3-W04,"arrangement_count(6, 1)",6,6,PASS
+FR-117,C15-P3-W04,"choice_count(6, 1)",6,6,PASS
+FR-116,C15-P3-W04,"arrangement_count(6, 2)",30,30,PASS
+FR-117,C15-P3-W04,"choice_count(6, 2)",15,15,PASS
+FR-116,C15-P3-W04,"arrangement_count(6, 3)",120,120,PASS
+FR-117,C15-P3-W04,"choice_count(6, 3)",20,20,PASS
+FR-116,C15-P3-W04,"arrangement_count(6, 4)",360,360,PASS
+FR-117,C15-P3-W04,"choice_count(6, 4)",15,15,PASS
+FR-116,C15-P3-W04,"arrangement_count(6, 5)",720,720,PASS
+FR-117,C15-P3-W04,"choice_count(6, 5)",6,6,PASS
+FR-116,C15-P3-W04,"arrangement_count(6, 6)",720,720,PASS
+FR-117,C15-P3-W04,"choice_count(6, 6)",1,1,PASS
+FR-116,C15-P3-W04,"arrangement_count(7, 0)",1,1,PASS
+FR-117,C15-P3-W04,"choice_count(7, 0)",1,1,PASS
+FR-116,C15-P3-W04,"arrangement_count(7, 1)",7,7,PASS
+FR-117,C15-P3-W04,"choice_count(7, 1)",7,7,PASS
+FR-116,C15-P3-W04,"arrangement_count(7, 2)",42,42,PASS
+FR-117,C15-P3-W04,"choice_count(7, 2)",21,21,PASS
+FR-116,C15-P3-W04,"arrangement_count(7, 3)",210,210,PASS
+FR-117,C15-P3-W04,"choice_count(7, 3)",35,35,PASS
+FR-116,C15-P3-W04,"arrangement_count(7, 4)",840,840,PASS
+FR-117,C15-P3-W04,"choice_count(7, 4)",35,35,PASS
+FR-116,C15-P3-W04,"arrangement_count(7, 5)",2520,2520,PASS
+FR-117,C15-P3-W04,"choice_count(7, 5)",21,21,PASS
+FR-116,C15-P3-W04,"arrangement_count(7, 6)",5040,5040,PASS
+FR-117,C15-P3-W04,"choice_count(7, 6)",7,7,PASS
+FR-116,C15-P3-W04,"arrangement_count(7, 7)",5040,5040,PASS
+FR-117,C15-P3-W04,"choice_count(7, 7)",1,1,PASS
+FR-116,C15-P3-W04,"arrangement_count(8, 0)",1,1,PASS
+FR-117,C15-P3-W04,"choice_count(8, 0)",1,1,PASS
+FR-116,C15-P3-W04,"arrangement_count(8, 1)",8,8,PASS
+FR-117,C15-P3-W04,"choice_count(8, 1)",8,8,PASS
+FR-116,C15-P3-W04,"arrangement_count(8, 2)",56,56,PASS
+FR-117,C15-P3-W04,"choice_count(8, 2)",28,28,PASS
+FR-116,C15-P3-W04,"arrangement_count(8, 3)",336,336,PASS
+FR-117,C15-P3-W04,"choice_count(8, 3)",56,56,PASS
+FR-116,C15-P3-W04,"arrangement_count(8, 4)",1680,1680,PASS
+FR-117,C15-P3-W04,"choice_count(8, 4)",70,70,PASS
+FR-116,C15-P3-W04,"arrangement_count(8, 5)",6720,6720,PASS
+FR-117,C15-P3-W04,"choice_count(8, 5)",56,56,PASS
+FR-116,C15-P3-W04,"arrangement_count(8, 6)",20160,20160,PASS
+FR-117,C15-P3-W04,"choice_count(8, 6)",28,28,PASS
+FR-116,C15-P3-W04,"arrangement_count(8, 7)",40320,40320,PASS
+FR-117,C15-P3-W04,"choice_count(8, 7)",8,8,PASS
+FR-116,C15-P3-W04,"arrangement_count(8, 8)",40320,40320,PASS
+FR-117,C15-P3-W04,"choice_count(8, 8)",1,1,PASS
+FR-116,C15-P3-W04,"arrangement_count(9, 0)",1,1,PASS
+FR-117,C15-P3-W04,"choice_count(9, 0)",1,1,PASS
+FR-116,C15-P3-W04,"arrangement_count(9, 1)",9,9,PASS
+FR-117,C15-P3-W04,"choice_count(9, 1)",9,9,PASS
+FR-116,C15-P3-W04,"arrangement_count(9, 2)",72,72,PASS
+FR-117,C15-P3-W04,"choice_count(9, 2)",36,36,PASS
+FR-116,C15-P3-W04,"arrangement_count(9, 3)",504,504,PASS
+FR-117,C15-P3-W04,"choice_count(9, 3)",84,84,PASS
+FR-116,C15-P3-W04,"arrangement_count(9, 4)",3024,3024,PASS
+FR-117,C15-P3-W04,"choice_count(9, 4)",126,126,PASS
+FR-116,C15-P3-W04,"arrangement_count(9, 5)",15120,15120,PASS
+FR-117,C15-P3-W04,"choice_count(9, 5)",126,126,PASS
+FR-116,C15-P3-W04,"arrangement_count(9, 6)",60480,60480,PASS
+FR-117,C15-P3-W04,"choice_count(9, 6)",84,84,PASS
+FR-116,C15-P3-W04,"arrangement_count(9, 7)",181440,181440,PASS
+FR-117,C15-P3-W04,"choice_count(9, 7)",36,36,PASS
+FR-116,C15-P3-W04,"arrangement_count(9, 8)",362880,362880,PASS
+FR-117,C15-P3-W04,"choice_count(9, 8)",9,9,PASS
+FR-116,C15-P3-W04,"arrangement_count(9, 9)",362880,362880,PASS
+FR-117,C15-P3-W04,"choice_count(9, 9)",1,1,PASS
+FR-116,C15-P3-W04,"arrangement_count(10, 0)",1,1,PASS
+FR-117,C15-P3-W04,"choice_count(10, 0)",1,1,PASS
+FR-116,C15-P3-W04,"arrangement_count(10, 1)",10,10,PASS
+FR-117,C15-P3-W04,"choice_count(10, 1)",10,10,PASS
+FR-116,C15-P3-W04,"arrangement_count(10, 2)",90,90,PASS
+FR-117,C15-P3-W04,"choice_count(10, 2)",45,45,PASS
+FR-116,C15-P3-W04,"arrangement_count(10, 3)",720,720,PASS
+FR-117,C15-P3-W04,"choice_count(10, 3)",120,120,PASS
+FR-116,C15-P3-W04,"arrangement_count(10, 4)",5040,5040,PASS
+FR-117,C15-P3-W04,"choice_count(10, 4)",210,210,PASS
+FR-116,C15-P3-W04,"arrangement_count(10, 5)",30240,30240,PASS
+FR-117,C15-P3-W04,"choice_count(10, 5)",252,252,PASS
+FR-116,C15-P3-W04,"arrangement_count(10, 6)",151200,151200,PASS
+FR-117,C15-P3-W04,"choice_count(10, 6)",210,210,PASS
+FR-116,C15-P3-W04,"arrangement_count(10, 7)",604800,604800,PASS
+FR-117,C15-P3-W04,"choice_count(10, 7)",120,120,PASS
+FR-116,C15-P3-W04,"arrangement_count(10, 8)",1814400,1814400,PASS
+FR-117,C15-P3-W04,"choice_count(10, 8)",45,45,PASS
+FR-116,C15-P3-W04,"arrangement_count(10, 9)",3628800,3628800,PASS
+FR-117,C15-P3-W04,"choice_count(10, 9)",10,10,PASS
+FR-116,C15-P3-W04,"arrangement_count(10, 10)",3628800,3628800,PASS
+FR-117,C15-P3-W04,"choice_count(10, 10)",1,1,PASS
+FR-116,C15-P3-W04,"arrangement_count(11, 0)",1,1,PASS
+FR-117,C15-P3-W04,"choice_count(11, 0)",1,1,PASS
+FR-116,C15-P3-W04,"arrangement_count(11, 1)",11,11,PASS
+FR-117,C15-P3-W04,"choice_count(11, 1)",11,11,PASS
+FR-116,C15-P3-W04,"arrangement_count(11, 2)",110,110,PASS
+FR-117,C15-P3-W04,"choice_count(11, 2)",55,55,PASS
+FR-116,C15-P3-W04,"arrangement_count(11, 3)",990,990,PASS
+FR-117,C15-P3-W04,"choice_count(11, 3)",165,165,PASS
+FR-116,C15-P3-W04,"arrangement_count(11, 4)",7920,7920,PASS
+FR-117,C15-P3-W04,"choice_count(11, 4)",330,330,PASS
+FR-116,C15-P3-W04,"arrangement_count(11, 5)",55440,55440,PASS
+FR-117,C15-P3-W04,"choice_count(11, 5)",462,462,PASS
+FR-116,C15-P3-W04,"arrangement_count(11, 6)",332640,332640,PASS
+FR-117,C15-P3-W04,"choice_count(11, 6)",462,462,PASS
+FR-116,C15-P3-W04,"arrangement_count(11, 7)",1663200,1663200,PASS
+FR-117,C15-P3-W04,"choice_count(11, 7)",330,330,PASS
+FR-116,C15-P3-W04,"arrangement_count(11, 8)",6652800,6652800,PASS
+FR-117,C15-P3-W04,"choice_count(11, 8)",165,165,PASS
+FR-116,C15-P3-W04,"arrangement_count(11, 9)",19958400,19958400,PASS
+FR-117,C15-P3-W04,"choice_count(11, 9)",55,55,PASS
+FR-116,C15-P3-W04,"arrangement_count(11, 10)",39916800,39916800,PASS
+FR-117,C15-P3-W04,"choice_count(11, 10)",11,11,PASS
+FR-116,C15-P3-W04,"arrangement_count(11, 11)",39916800,39916800,PASS
+FR-117,C15-P3-W04,"choice_count(11, 11)",1,1,PASS
+FR-116,C15-P3-W04,"arrangement_count(12, 0)",1,1,PASS
+FR-117,C15-P3-W04,"choice_count(12, 0)",1,1,PASS
+FR-116,C15-P3-W04,"arrangement_count(12, 1)",12,12,PASS
+FR-117,C15-P3-W04,"choice_count(12, 1)",12,12,PASS
+FR-116,C15-P3-W04,"arrangement_count(12, 2)",132,132,PASS
+FR-117,C15-P3-W04,"choice_count(12, 2)",66,66,PASS
+FR-116,C15-P3-W04,"arrangement_count(12, 3)",1320,1320,PASS
+FR-117,C15-P3-W04,"choice_count(12, 3)",220,220,PASS
+FR-116,C15-P3-W04,"arrangement_count(12, 4)",11880,11880,PASS
+FR-117,C15-P3-W04,"choice_count(12, 4)",495,495,PASS
+FR-116,C15-P3-W04,"arrangement_count(12, 5)",95040,95040,PASS
+FR-117,C15-P3-W04,"choice_count(12, 5)",792,792,PASS
+FR-116,C15-P3-W04,"arrangement_count(12, 6)",665280,665280,PASS
+FR-117,C15-P3-W04,"choice_count(12, 6)",924,924,PASS
+FR-116,C15-P3-W04,"arrangement_count(12, 7)",3991680,3991680,PASS
+FR-117,C15-P3-W04,"choice_count(12, 7)",792,792,PASS
+FR-116,C15-P3-W04,"arrangement_count(12, 8)",19958400,19958400,PASS
+FR-117,C15-P3-W04,"choice_count(12, 8)",495,495,PASS
+FR-116,C15-P3-W04,"arrangement_count(12, 9)",79833600,79833600,PASS
+FR-117,C15-P3-W04,"choice_count(12, 9)",220,220,PASS
+FR-116,C15-P3-W04,"arrangement_count(12, 10)",239500800,239500800,PASS
+FR-117,C15-P3-W04,"choice_count(12, 10)",66,66,PASS
+FR-116,C15-P3-W04,"arrangement_count(12, 11)",479001600,479001600,PASS
+FR-117,C15-P3-W04,"choice_count(12, 11)",12,12,PASS
+FR-116,C15-P3-W04,"arrangement_count(12, 12)",479001600,479001600,PASS
+FR-117,C15-P3-W04,"choice_count(12, 12)",1,1,PASS
+FR-116,C15-P3-W04,"arrangement_count(13, 0)",1,1,PASS
+FR-117,C15-P3-W04,"choice_count(13, 0)",1,1,PASS
+FR-116,C15-P3-W04,"arrangement_count(13, 1)",13,13,PASS
+FR-117,C15-P3-W04,"choice_count(13, 1)",13,13,PASS
+FR-116,C15-P3-W04,"arrangement_count(13, 2)",156,156,PASS
+FR-117,C15-P3-W04,"choice_count(13, 2)",78,78,PASS
+FR-116,C15-P3-W04,"arrangement_count(13, 3)",1716,1716,PASS
+FR-117,C15-P3-W04,"choice_count(13, 3)",286,286,PASS
+FR-116,C15-P3-W04,"arrangement_count(13, 4)",17160,17160,PASS
+FR-117,C15-P3-W04,"choice_count(13, 4)",715,715,PASS
+FR-116,C15-P3-W04,"arrangement_count(13, 5)",154440,154440,PASS
+FR-117,C15-P3-W04,"choice_count(13, 5)",1287,1287,PASS
+FR-116,C15-P3-W04,"arrangement_count(13, 6)",1235520,1235520,PASS
+FR-117,C15-P3-W04,"choice_count(13, 6)",1716,1716,PASS
+FR-116,C15-P3-W04,"arrangement_count(13, 7)",8648640,8648640,PASS
+FR-117,C15-P3-W04,"choice_count(13, 7)",1716,1716,PASS
+FR-116,C15-P3-W04,"arrangement_count(13, 8)",51891840,51891840,PASS
+FR-117,C15-P3-W04,"choice_count(13, 8)",1287,1287,PASS
+FR-116,C15-P3-W04,"arrangement_count(13, 9)",259459200,259459200,PASS
+FR-117,C15-P3-W04,"choice_count(13, 9)",715,715,PASS
+FR-116,C15-P3-W04,"arrangement_count(13, 10)",1037836800,1037836800,PASS
+FR-117,C15-P3-W04,"choice_count(13, 10)",286,286,PASS
+FR-116,C15-P3-W04,"arrangement_count(13, 11)",3113510400,3113510400,PASS
+FR-117,C15-P3-W04,"choice_count(13, 11)",78,78,PASS
+FR-116,C15-P3-W04,"arrangement_count(13, 12)",6227020800,6227020800,PASS
+FR-117,C15-P3-W04,"choice_count(13, 12)",13,13,PASS
+FR-116,C15-P3-W04,"arrangement_count(13, 13)",6227020800,6227020800,PASS
+FR-117,C15-P3-W04,"choice_count(13, 13)",1,1,PASS
+FR-116,C15-P3-W04,"arrangement_count(14, 0)",1,1,PASS
+FR-117,C15-P3-W04,"choice_count(14, 0)",1,1,PASS
+FR-116,C15-P3-W04,"arrangement_count(14, 1)",14,14,PASS
+FR-117,C15-P3-W04,"choice_count(14, 1)",14,14,PASS
+FR-116,C15-P3-W04,"arrangement_count(14, 2)",182,182,PASS
+FR-117,C15-P3-W04,"choice_count(14, 2)",91,91,PASS
+FR-116,C15-P3-W04,"arrangement_count(14, 3)",2184,2184,PASS
+FR-117,C15-P3-W04,"choice_count(14, 3)",364,364,PASS
+FR-116,C15-P3-W04,"arrangement_count(14, 4)",24024,24024,PASS
+FR-117,C15-P3-W04,"choice_count(14, 4)",1001,1001,PASS
+FR-116,C15-P3-W04,"arrangement_count(14, 5)",240240,240240,PASS
+FR-117,C15-P3-W04,"choice_count(14, 5)",2002,2002,PASS
+FR-116,C15-P3-W04,"arrangement_count(14, 6)",2162160,2162160,PASS
+FR-117,C15-P3-W04,"choice_count(14, 6)",3003,3003,PASS
+FR-116,C15-P3-W04,"arrangement_count(14, 7)",17297280,17297280,PASS
+FR-117,C15-P3-W04,"choice_count(14, 7)",3432,3432,PASS
+FR-116,C15-P3-W04,"arrangement_count(14, 8)",121080960,121080960,PASS
+FR-117,C15-P3-W04,"choice_count(14, 8)",3003,3003,PASS
+FR-116,C15-P3-W04,"arrangement_count(14, 9)",726485760,726485760,PASS
+FR-117,C15-P3-W04,"choice_count(14, 9)",2002,2002,PASS
+FR-116,C15-P3-W04,"arrangement_count(14, 10)",3632428800,3632428800,PASS
+FR-117,C15-P3-W04,"choice_count(14, 10)",1001,1001,PASS
+FR-116,C15-P3-W04,"arrangement_count(14, 11)",14529715200,14529715200,PASS
+FR-117,C15-P3-W04,"choice_count(14, 11)",364,364,PASS
+FR-116,C15-P3-W04,"arrangement_count(14, 12)",43589145600,43589145600,PASS
+FR-117,C15-P3-W04,"choice_count(14, 12)",91,91,PASS
+FR-116,C15-P3-W04,"arrangement_count(14, 13)",87178291200,87178291200,PASS
+FR-117,C15-P3-W04,"choice_count(14, 13)",14,14,PASS
+FR-116,C15-P3-W04,"arrangement_count(14, 14)",87178291200,87178291200,PASS
+FR-117,C15-P3-W04,"choice_count(14, 14)",1,1,PASS
+FR-116,C15-P3-W04,"arrangement_count(15, 0)",1,1,PASS
+FR-117,C15-P3-W04,"choice_count(15, 0)",1,1,PASS
+FR-116,C15-P3-W04,"arrangement_count(15, 1)",15,15,PASS
+FR-117,C15-P3-W04,"choice_count(15, 1)",15,15,PASS
+FR-116,C15-P3-W04,"arrangement_count(15, 2)",210,210,PASS
+FR-117,C15-P3-W04,"choice_count(15, 2)",105,105,PASS
+FR-116,C15-P3-W04,"arrangement_count(15, 3)",2730,2730,PASS
+FR-117,C15-P3-W04,"choice_count(15, 3)",455,455,PASS
+FR-116,C15-P3-W04,"arrangement_count(15, 4)",32760,32760,PASS
+FR-117,C15-P3-W04,"choice_count(15, 4)",1365,1365,PASS
+FR-116,C15-P3-W04,"arrangement_count(15, 5)",360360,360360,PASS
+FR-117,C15-P3-W04,"choice_count(15, 5)",3003,3003,PASS
+FR-116,C15-P3-W04,"arrangement_count(15, 6)",3603600,3603600,PASS
+FR-117,C15-P3-W04,"choice_count(15, 6)",5005,5005,PASS
+FR-116,C15-P3-W04,"arrangement_count(15, 7)",32432400,32432400,PASS
+FR-117,C15-P3-W04,"choice_count(15, 7)",6435,6435,PASS
+FR-116,C15-P3-W04,"arrangement_count(15, 8)",259459200,259459200,PASS
+FR-117,C15-P3-W04,"choice_count(15, 8)",6435,6435,PASS
+FR-116,C15-P3-W04,"arrangement_count(15, 9)",1816214400,1816214400,PASS
+FR-117,C15-P3-W04,"choice_count(15, 9)",5005,5005,PASS
+FR-116,C15-P3-W04,"arrangement_count(15, 10)",10897286400,10897286400,PASS
+FR-117,C15-P3-W04,"choice_count(15, 10)",3003,3003,PASS
+FR-116,C15-P3-W04,"arrangement_count(15, 11)",54486432000,54486432000,PASS
+FR-117,C15-P3-W04,"choice_count(15, 11)",1365,1365,PASS
+FR-116,C15-P3-W04,"arrangement_count(15, 12)",217945728000,217945728000,PASS
+FR-117,C15-P3-W04,"choice_count(15, 12)",455,455,PASS
+FR-116,C15-P3-W04,"arrangement_count(15, 13)",653837184000,653837184000,PASS
+FR-117,C15-P3-W04,"choice_count(15, 13)",105,105,PASS
+FR-116,C15-P3-W04,"arrangement_count(15, 14)",1307674368000,1307674368000,PASS
+FR-117,C15-P3-W04,"choice_count(15, 14)",15,15,PASS
+FR-116,C15-P3-W04,"arrangement_count(15, 15)",1307674368000,1307674368000,PASS
+FR-117,C15-P3-W04,"choice_count(15, 15)",1,1,PASS
+FR-116,C15-P3-W04,"fixed_digit_count([1, 1, 2, 2],)",6,6,PASS
+FR-118,C15-P3-W04,"uddishta('G',)",1,1,PASS
+FR-119,C15-P3-W04,"nashta(1, 1)",G,G,PASS
+FR-118,C15-P3-W04,"uddishta('L',)",2,2,PASS
+FR-119,C15-P3-W04,"nashta(1, 2)",L,L,PASS
+FR-120,C15-P3-W04,"pattern_count(1,)",2,2,PASS
+FR-118,C15-P3-W04,"uddishta('GG',)",1,1,PASS
+FR-119,C15-P3-W04,"nashta(2, 1)",GG,GG,PASS
+FR-118,C15-P3-W04,"uddishta('LG',)",2,2,PASS
+FR-119,C15-P3-W04,"nashta(2, 2)",LG,LG,PASS
+FR-118,C15-P3-W04,"uddishta('GL',)",3,3,PASS
+FR-119,C15-P3-W04,"nashta(2, 3)",GL,GL,PASS
+FR-118,C15-P3-W04,"uddishta('LL',)",4,4,PASS
+FR-119,C15-P3-W04,"nashta(2, 4)",LL,LL,PASS
+FR-120,C15-P3-W04,"pattern_count(2,)",4,4,PASS
+FR-118,C15-P3-W04,"uddishta('GGG',)",1,1,PASS
+FR-119,C15-P3-W04,"nashta(3, 1)",GGG,GGG,PASS
+FR-118,C15-P3-W04,"uddishta('LGG',)",2,2,PASS
+FR-119,C15-P3-W04,"nashta(3, 2)",LGG,LGG,PASS
+FR-118,C15-P3-W04,"uddishta('GLG',)",3,3,PASS
+FR-119,C15-P3-W04,"nashta(3, 3)",GLG,GLG,PASS
+FR-118,C15-P3-W04,"uddishta('LLG',)",4,4,PASS
+FR-119,C15-P3-W04,"nashta(3, 4)",LLG,LLG,PASS
+FR-118,C15-P3-W04,"uddishta('GGL',)",5,5,PASS
+FR-119,C15-P3-W04,"nashta(3, 5)",GGL,GGL,PASS
+FR-118,C15-P3-W04,"uddishta('LGL',)",6,6,PASS
+FR-119,C15-P3-W04,"nashta(3, 6)",LGL,LGL,PASS
+FR-118,C15-P3-W04,"uddishta('GLL',)",7,7,PASS
+FR-119,C15-P3-W04,"nashta(3, 7)",GLL,GLL,PASS
+FR-118,C15-P3-W04,"uddishta('LLL',)",8,8,PASS
+FR-119,C15-P3-W04,"nashta(3, 8)",LLL,LLL,PASS
+FR-120,C15-P3-W04,"pattern_count(3,)",8,8,PASS
+FR-118,C15-P3-W04,"uddishta('GGGG',)",1,1,PASS
+FR-119,C15-P3-W04,"nashta(4, 1)",GGGG,GGGG,PASS
+FR-118,C15-P3-W04,"uddishta('LGGG',)",2,2,PASS
+FR-119,C15-P3-W04,"nashta(4, 2)",LGGG,LGGG,PASS
+FR-118,C15-P3-W04,"uddishta('GLGG',)",3,3,PASS
+FR-119,C15-P3-W04,"nashta(4, 3)",GLGG,GLGG,PASS
+FR-118,C15-P3-W04,"uddishta('LLGG',)",4,4,PASS
+FR-119,C15-P3-W04,"nashta(4, 4)",LLGG,LLGG,PASS
+FR-118,C15-P3-W04,"uddishta('GGLG',)",5,5,PASS
+FR-119,C15-P3-W04,"nashta(4, 5)",GGLG,GGLG,PASS
+FR-118,C15-P3-W04,"uddishta('LGLG',)",6,6,PASS
+FR-119,C15-P3-W04,"nashta(4, 6)",LGLG,LGLG,PASS
+FR-118,C15-P3-W04,"uddishta('GLLG',)",7,7,PASS
+FR-119,C15-P3-W04,"nashta(4, 7)",GLLG,GLLG,PASS
+FR-118,C15-P3-W04,"uddishta('LLLG',)",8,8,PASS
+FR-119,C15-P3-W04,"nashta(4, 8)",LLLG,LLLG,PASS
+FR-118,C15-P3-W04,"uddishta('GGGL',)",9,9,PASS
+FR-119,C15-P3-W04,"nashta(4, 9)",GGGL,GGGL,PASS
+FR-118,C15-P3-W04,"uddishta('LGGL',)",10,10,PASS
+FR-119,C15-P3-W04,"nashta(4, 10)",LGGL,LGGL,PASS
+FR-118,C15-P3-W04,"uddishta('GLGL',)",11,11,PASS
+FR-119,C15-P3-W04,"nashta(4, 11)",GLGL,GLGL,PASS
+FR-118,C15-P3-W04,"uddishta('LLGL',)",12,12,PASS
+FR-119,C15-P3-W04,"nashta(4, 12)",LLGL,LLGL,PASS
+FR-118,C15-P3-W04,"uddishta('GGLL',)",13,13,PASS
+FR-119,C15-P3-W04,"nashta(4, 13)",GGLL,GGLL,PASS
+FR-118,C15-P3-W04,"uddishta('LGLL',)",14,14,PASS
+FR-119,C15-P3-W04,"nashta(4, 14)",LGLL,LGLL,PASS
+FR-118,C15-P3-W04,"uddishta('GLLL',)",15,15,PASS
+FR-119,C15-P3-W04,"nashta(4, 15)",GLLL,GLLL,PASS
+FR-118,C15-P3-W04,"uddishta('LLLL',)",16,16,PASS
+FR-119,C15-P3-W04,"nashta(4, 16)",LLLL,LLLL,PASS
+FR-120,C15-P3-W04,"pattern_count(4,)",16,16,PASS
+FR-118,C15-P3-W04,"uddishta('GGGGG',)",1,1,PASS
+FR-119,C15-P3-W04,"nashta(5, 1)",GGGGG,GGGGG,PASS
+FR-118,C15-P3-W04,"uddishta('LGGGG',)",2,2,PASS
+FR-119,C15-P3-W04,"nashta(5, 2)",LGGGG,LGGGG,PASS
+FR-118,C15-P3-W04,"uddishta('GLGGG',)",3,3,PASS
+FR-119,C15-P3-W04,"nashta(5, 3)",GLGGG,GLGGG,PASS
+FR-118,C15-P3-W04,"uddishta('LLGGG',)",4,4,PASS
+FR-119,C15-P3-W04,"nashta(5, 4)",LLGGG,LLGGG,PASS
+FR-118,C15-P3-W04,"uddishta('GGLGG',)",5,5,PASS
+FR-119,C15-P3-W04,"nashta(5, 5)",GGLGG,GGLGG,PASS
+FR-118,C15-P3-W04,"uddishta('LGLGG',)",6,6,PASS
+FR-119,C15-P3-W04,"nashta(5, 6)",LGLGG,LGLGG,PASS
+FR-118,C15-P3-W04,"uddishta('GLLGG',)",7,7,PASS
+FR-119,C15-P3-W04,"nashta(5, 7)",GLLGG,GLLGG,PASS
+FR-118,C15-P3-W04,"uddishta('LLLGG',)",8,8,PASS
+FR-119,C15-P3-W04,"nashta(5, 8)",LLLGG,LLLGG,PASS
+FR-118,C15-P3-W04,"uddishta('GGGLG',)",9,9,PASS
+FR-119,C15-P3-W04,"nashta(5, 9)",GGGLG,GGGLG,PASS
+FR-118,C15-P3-W04,"uddishta('LGGLG',)",10,10,PASS
+FR-119,C15-P3-W04,"nashta(5, 10)",LGGLG,LGGLG,PASS
+FR-118,C15-P3-W04,"uddishta('GLGLG',)",11,11,PASS
+FR-119,C15-P3-W04,"nashta(5, 11)",GLGLG,GLGLG,PASS
+FR-118,C15-P3-W04,"uddishta('LLGLG',)",12,12,PASS
+FR-119,C15-P3-W04,"nashta(5, 12)",LLGLG,LLGLG,PASS
+FR-118,C15-P3-W04,"uddishta('GGLLG',)",13,13,PASS
+FR-119,C15-P3-W04,"nashta(5, 13)",GGLLG,GGLLG,PASS
+FR-118,C15-P3-W04,"uddishta('LGLLG',)",14,14,PASS
+FR-119,C15-P3-W04,"nashta(5, 14)",LGLLG,LGLLG,PASS
+FR-118,C15-P3-W04,"uddishta('GLLLG',)",15,15,PASS
+FR-119,C15-P3-W04,"nashta(5, 15)",GLLLG,GLLLG,PASS
+FR-118,C15-P3-W04,"uddishta('LLLLG',)",16,16,PASS
+FR-119,C15-P3-W04,"nashta(5, 16)",LLLLG,LLLLG,PASS
+FR-118,C15-P3-W04,"uddishta('GGGGL',)",17,17,PASS
+FR-119,C15-P3-W04,"nashta(5, 17)",GGGGL,GGGGL,PASS
+FR-118,C15-P3-W04,"uddishta('LGGGL',)",18,18,PASS
+FR-119,C15-P3-W04,"nashta(5, 18)",LGGGL,LGGGL,PASS
+FR-118,C15-P3-W04,"uddishta('GLGGL',)",19,19,PASS
+FR-119,C15-P3-W04,"nashta(5, 19)",GLGGL,GLGGL,PASS
+FR-118,C15-P3-W04,"uddishta('LLGGL',)",20,20,PASS
+FR-119,C15-P3-W04,"nashta(5, 20)",LLGGL,LLGGL,PASS
+FR-118,C15-P3-W04,"uddishta('GGLGL',)",21,21,PASS
+FR-119,C15-P3-W04,"nashta(5, 21)",GGLGL,GGLGL,PASS
+FR-118,C15-P3-W04,"uddishta('LGLGL',)",22,22,PASS
+FR-119,C15-P3-W04,"nashta(5, 22)",LGLGL,LGLGL,PASS
+FR-118,C15-P3-W04,"uddishta('GLLGL',)",23,23,PASS
+FR-119,C15-P3-W04,"nashta(5, 23)",GLLGL,GLLGL,PASS
+FR-118,C15-P3-W04,"uddishta('LLLGL',)",24,24,PASS
+FR-119,C15-P3-W04,"nashta(5, 24)",LLLGL,LLLGL,PASS
+FR-118,C15-P3-W04,"uddishta('GGGLL',)",25,25,PASS
+FR-119,C15-P3-W04,"nashta(5, 25)",GGGLL,GGGLL,PASS
+FR-118,C15-P3-W04,"uddishta('LGGLL',)",26,26,PASS
+FR-119,C15-P3-W04,"nashta(5, 26)",LGGLL,LGGLL,PASS
+FR-118,C15-P3-W04,"uddishta('GLGLL',)",27,27,PASS
+FR-119,C15-P3-W04,"nashta(5, 27)",GLGLL,GLGLL,PASS
+FR-118,C15-P3-W04,"uddishta('LLGLL',)",28,28,PASS
+FR-119,C15-P3-W04,"nashta(5, 28)",LLGLL,LLGLL,PASS
+FR-118,C15-P3-W04,"uddishta('GGLLL',)",29,29,PASS
+FR-119,C15-P3-W04,"nashta(5, 29)",GGLLL,GGLLL,PASS
+FR-118,C15-P3-W04,"uddishta('LGLLL',)",30,30,PASS
+FR-119,C15-P3-W04,"nashta(5, 30)",LGLLL,LGLLL,PASS
+FR-118,C15-P3-W04,"uddishta('GLLLL',)",31,31,PASS
+FR-119,C15-P3-W04,"nashta(5, 31)",GLLLL,GLLLL,PASS
+FR-118,C15-P3-W04,"uddishta('LLLLL',)",32,32,PASS
+FR-119,C15-P3-W04,"nashta(5, 32)",LLLLL,LLLLL,PASS
+FR-120,C15-P3-W04,"pattern_count(5,)",32,32,PASS
+FR-118,C15-P3-W04,"uddishta('GGGGGG',)",1,1,PASS
+FR-119,C15-P3-W04,"nashta(6, 1)",GGGGGG,GGGGGG,PASS
+FR-118,C15-P3-W04,"uddishta('LGGGGG',)",2,2,PASS
+FR-119,C15-P3-W04,"nashta(6, 2)",LGGGGG,LGGGGG,PASS
+FR-118,C15-P3-W04,"uddishta('GLGGGG',)",3,3,PASS
+FR-119,C15-P3-W04,"nashta(6, 3)",GLGGGG,GLGGGG,PASS
+FR-118,C15-P3-W04,"uddishta('LLGGGG',)",4,4,PASS
+FR-119,C15-P3-W04,"nashta(6, 4)",LLGGGG,LLGGGG,PASS
+FR-118,C15-P3-W04,"uddishta('GGLGGG',)",5,5,PASS
+FR-119,C15-P3-W04,"nashta(6, 5)",GGLGGG,GGLGGG,PASS
+FR-118,C15-P3-W04,"uddishta('LGLGGG',)",6,6,PASS
+FR-119,C15-P3-W04,"nashta(6, 6)",LGLGGG,LGLGGG,PASS
+FR-118,C15-P3-W04,"uddishta('GLLGGG',)",7,7,PASS
+FR-119,C15-P3-W04,"nashta(6, 7)",GLLGGG,GLLGGG,PASS
+FR-118,C15-P3-W04,"uddishta('LLLGGG',)",8,8,PASS
+FR-119,C15-P3-W04,"nashta(6, 8)",LLLGGG,LLLGGG,PASS
+FR-118,C15-P3-W04,"uddishta('GGGLGG',)",9,9,PASS
+FR-119,C15-P3-W04,"nashta(6, 9)",GGGLGG,GGGLGG,PASS
+FR-118,C15-P3-W04,"uddishta('LGGLGG',)",10,10,PASS
+FR-119,C15-P3-W04,"nashta(6, 10)",LGGLGG,LGGLGG,PASS
+FR-118,C15-P3-W04,"uddishta('GLGLGG',)",11,11,PASS
+FR-119,C15-P3-W04,"nashta(6, 11)",GLGLGG,GLGLGG,PASS
+FR-118,C15-P3-W04,"uddishta('LLGLGG',)",12,12,PASS
+FR-119,C15-P3-W04,"nashta(6, 12)",LLGLGG,LLGLGG,PASS
+FR-118,C15-P3-W04,"uddishta('GGLLGG',)",13,13,PASS
+FR-119,C15-P3-W04,"nashta(6, 13)",GGLLGG,GGLLGG,PASS
+FR-118,C15-P3-W04,"uddishta('LGLLGG',)",14,14,PASS
+FR-119,C15-P3-W04,"nashta(6, 14)",LGLLGG,LGLLGG,PASS
+FR-118,C15-P3-W04,"uddishta('GLLLGG',)",15,15,PASS
+FR-119,C15-P3-W04,"nashta(6, 15)",GLLLGG,GLLLGG,PASS
+FR-118,C15-P3-W04,"uddishta('LLLLGG',)",16,16,PASS
+FR-119,C15-P3-W04,"nashta(6, 16)",LLLLGG,LLLLGG,PASS
+FR-118,C15-P3-W04,"uddishta('GGGGLG',)",17,17,PASS
+FR-119,C15-P3-W04,"nashta(6, 17)",GGGGLG,GGGGLG,PASS
+FR-118,C15-P3-W04,"uddishta('LGGGLG',)",18,18,PASS
+FR-119,C15-P3-W04,"nashta(6, 18)",LGGGLG,LGGGLG,PASS
+FR-118,C15-P3-W04,"uddishta('GLGGLG',)",19,19,PASS
+FR-119,C15-P3-W04,"nashta(6, 19)",GLGGLG,GLGGLG,PASS
+FR-118,C15-P3-W04,"uddishta('LLGGLG',)",20,20,PASS
+FR-119,C15-P3-W04,"nashta(6, 20)",LLGGLG,LLGGLG,PASS
+FR-118,C15-P3-W04,"uddishta('GGLGLG',)",21,21,PASS
+FR-119,C15-P3-W04,"nashta(6, 21)",GGLGLG,GGLGLG,PASS
+FR-118,C15-P3-W04,"uddishta('LGLGLG',)",22,22,PASS
+FR-119,C15-P3-W04,"nashta(6, 22)",LGLGLG,LGLGLG,PASS
+FR-118,C15-P3-W04,"uddishta('GLLGLG',)",23,23,PASS
+FR-119,C15-P3-W04,"nashta(6, 23)",GLLGLG,GLLGLG,PASS
+FR-118,C15-P3-W04,"uddishta('LLLGLG',)",24,24,PASS
+FR-119,C15-P3-W04,"nashta(6, 24)",LLLGLG,LLLGLG,PASS
+FR-118,C15-P3-W04,"uddishta('GGGLLG',)",25,25,PASS
+FR-119,C15-P3-W04,"nashta(6, 25)",GGGLLG,GGGLLG,PASS
+FR-118,C15-P3-W04,"uddishta('LGGLLG',)",26,26,PASS
+FR-119,C15-P3-W04,"nashta(6, 26)",LGGLLG,LGGLLG,PASS
+FR-118,C15-P3-W04,"uddishta('GLGLLG',)",27,27,PASS
+FR-119,C15-P3-W04,"nashta(6, 27)",GLGLLG,GLGLLG,PASS
+FR-118,C15-P3-W04,"uddishta('LLGLLG',)",28,28,PASS
+FR-119,C15-P3-W04,"nashta(6, 28)",LLGLLG,LLGLLG,PASS
+FR-118,C15-P3-W04,"uddishta('GGLLLG',)",29,29,PASS
+FR-119,C15-P3-W04,"nashta(6, 29)",GGLLLG,GGLLLG,PASS
+FR-118,C15-P3-W04,"uddishta('LGLLLG',)",30,30,PASS
+FR-119,C15-P3-W04,"nashta(6, 30)",LGLLLG,LGLLLG,PASS
+FR-118,C15-P3-W04,"uddishta('GLLLLG',)",31,31,PASS
+FR-119,C15-P3-W04,"nashta(6, 31)",GLLLLG,GLLLLG,PASS
+FR-118,C15-P3-W04,"uddishta('LLLLLG',)",32,32,PASS
+FR-119,C15-P3-W04,"nashta(6, 32)",LLLLLG,LLLLLG,PASS
+FR-118,C15-P3-W04,"uddishta('GGGGGL',)",33,33,PASS
+FR-119,C15-P3-W04,"nashta(6, 33)",GGGGGL,GGGGGL,PASS
+FR-118,C15-P3-W04,"uddishta('LGGGGL',)",34,34,PASS
+FR-119,C15-P3-W04,"nashta(6, 34)",LGGGGL,LGGGGL,PASS
+FR-118,C15-P3-W04,"uddishta('GLGGGL',)",35,35,PASS
+FR-119,C15-P3-W04,"nashta(6, 35)",GLGGGL,GLGGGL,PASS
+FR-118,C15-P3-W04,"uddishta('LLGGGL',)",36,36,PASS
+FR-119,C15-P3-W04,"nashta(6, 36)",LLGGGL,LLGGGL,PASS
+FR-118,C15-P3-W04,"uddishta('GGLGGL',)",37,37,PASS
+FR-119,C15-P3-W04,"nashta(6, 37)",GGLGGL,GGLGGL,PASS
+FR-118,C15-P3-W04,"uddishta('LGLGGL',)",38,38,PASS
+FR-119,C15-P3-W04,"nashta(6, 38)",LGLGGL,LGLGGL,PASS
+FR-118,C15-P3-W04,"uddishta('GLLGGL',)",39,39,PASS
+FR-119,C15-P3-W04,"nashta(6, 39)",GLLGGL,GLLGGL,PASS
+FR-118,C15-P3-W04,"uddishta('LLLGGL',)",40,40,PASS
+FR-119,C15-P3-W04,"nashta(6, 40)",LLLGGL,LLLGGL,PASS
+FR-118,C15-P3-W04,"uddishta('GGGLGL',)",41,41,PASS
+FR-119,C15-P3-W04,"nashta(6, 41)",GGGLGL,GGGLGL,PASS
+FR-118,C15-P3-W04,"uddishta('LGGLGL',)",42,42,PASS
+FR-119,C15-P3-W04,"nashta(6, 42)",LGGLGL,LGGLGL,PASS
+FR-118,C15-P3-W04,"uddishta('GLGLGL',)",43,43,PASS
+FR-119,C15-P3-W04,"nashta(6, 43)",GLGLGL,GLGLGL,PASS
+FR-118,C15-P3-W04,"uddishta('LLGLGL',)",44,44,PASS
+FR-119,C15-P3-W04,"nashta(6, 44)",LLGLGL,LLGLGL,PASS
+FR-118,C15-P3-W04,"uddishta('GGLLGL',)",45,45,PASS
+FR-119,C15-P3-W04,"nashta(6, 45)",GGLLGL,GGLLGL,PASS
+FR-118,C15-P3-W04,"uddishta('LGLLGL',)",46,46,PASS
+FR-119,C15-P3-W04,"nashta(6, 46)",LGLLGL,LGLLGL,PASS
+FR-118,C15-P3-W04,"uddishta('GLLLGL',)",47,47,PASS
+FR-119,C15-P3-W04,"nashta(6, 47)",GLLLGL,GLLLGL,PASS
+FR-118,C15-P3-W04,"uddishta('LLLLGL',)",48,48,PASS
+FR-119,C15-P3-W04,"nashta(6, 48)",LLLLGL,LLLLGL,PASS
+FR-118,C15-P3-W04,"uddishta('GGGGLL',)",49,49,PASS
+FR-119,C15-P3-W04,"nashta(6, 49)",GGGGLL,GGGGLL,PASS
+FR-118,C15-P3-W04,"uddishta('LGGGLL',)",50,50,PASS
+FR-119,C15-P3-W04,"nashta(6, 50)",LGGGLL,LGGGLL,PASS
+FR-118,C15-P3-W04,"uddishta('GLGGLL',)",51,51,PASS
+FR-119,C15-P3-W04,"nashta(6, 51)",GLGGLL,GLGGLL,PASS
+FR-118,C15-P3-W04,"uddishta('LLGGLL',)",52,52,PASS
+FR-119,C15-P3-W04,"nashta(6, 52)",LLGGLL,LLGGLL,PASS
+FR-118,C15-P3-W04,"uddishta('GGLGLL',)",53,53,PASS
+FR-119,C15-P3-W04,"nashta(6, 53)",GGLGLL,GGLGLL,PASS
+FR-118,C15-P3-W04,"uddishta('LGLGLL',)",54,54,PASS
+FR-119,C15-P3-W04,"nashta(6, 54)",LGLGLL,LGLGLL,PASS
+FR-118,C15-P3-W04,"uddishta('GLLGLL',)",55,55,PASS
+FR-119,C15-P3-W04,"nashta(6, 55)",GLLGLL,GLLGLL,PASS
+FR-118,C15-P3-W04,"uddishta('LLLGLL',)",56,56,PASS
+FR-119,C15-P3-W04,"nashta(6, 56)",LLLGLL,LLLGLL,PASS
+FR-118,C15-P3-W04,"uddishta('GGGLLL',)",57,57,PASS
+FR-119,C15-P3-W04,"nashta(6, 57)",GGGLLL,GGGLLL,PASS
+FR-118,C15-P3-W04,"uddishta('LGGLLL',)",58,58,PASS
+FR-119,C15-P3-W04,"nashta(6, 58)",LGGLLL,LGGLLL,PASS
+FR-118,C15-P3-W04,"uddishta('GLGLLL',)",59,59,PASS
+FR-119,C15-P3-W04,"nashta(6, 59)",GLGLLL,GLGLLL,PASS
+FR-118,C15-P3-W04,"uddishta('LLGLLL',)",60,60,PASS
+FR-119,C15-P3-W04,"nashta(6, 60)",LLGLLL,LLGLLL,PASS
+FR-118,C15-P3-W04,"uddishta('GGLLLL',)",61,61,PASS
+FR-119,C15-P3-W04,"nashta(6, 61)",GGLLLL,GGLLLL,PASS
+FR-118,C15-P3-W04,"uddishta('LGLLLL',)",62,62,PASS
+FR-119,C15-P3-W04,"nashta(6, 62)",LGLLLL,LGLLLL,PASS
+FR-118,C15-P3-W04,"uddishta('GLLLLL',)",63,63,PASS
+FR-119,C15-P3-W04,"nashta(6, 63)",GLLLLL,GLLLLL,PASS
+FR-118,C15-P3-W04,"uddishta('LLLLLL',)",64,64,PASS
+FR-119,C15-P3-W04,"nashta(6, 64)",LLLLLL,LLLLLL,PASS
+FR-120,C15-P3-W04,"pattern_count(6,)",64,64,PASS
+FR-121,C15-P3-W04,"geometric_sum(2, -2, 7)",86,86,PASS
+FR-121,C15-P3-W04,"geometric_sum(2, 0, 7)",2,2,PASS
+FR-121,C15-P3-W04,"geometric_sum(2, 1, 7)",14,14,PASS
+FR-121,C15-P3-W04,"geometric_sum(2, 2, 7)",254,254,PASS
+FR-121,C15-P3-W04,"geometric_sum(2, 3, 7)",2186,2186,PASS
+FR-122,C15-P3-W04,"progression_first(105, 7, 3)",6,6,PASS
+FR-123,C15-P3-W04,sthula,22,22,PASS
+FR-124,C15-P3-W04,sthula,"(Fraction(77, 2), Fraction(154, 1), Fraction(539, 3))","(Fraction(77, 2), Fraction(154, 1), Fraction(539, 3))",PASS
+FR-123,C15-P3-W04,sukshma,27489/1250,27489/1250,PASS
+FR-124,C15-P3-W04,sukshma,"(Fraction(192423, 5000), Fraction(192423, 1250), Fraction(448987, 2500))","(Fraction(192423, 5000), Fraction(192423, 1250), Fraction(448987, 2500))",PASS
+FR-125,C15-P3-W04,"full_chord(10, 1)","Karani(radicand=Fraction(36, 1), sign=1)","Karani(radicand=Fraction(36, 1), sign=1)",PASS
+FR-125,C15-P3-W04,"diameter_from_chord(6, 1)",10,10,PASS
+FR-126,C15-P3-W04,"brick_count(40, 3, Fraction(1, 8))",960,960,PASS
+FR-127,C15-P3-W05,"square_shift(19, 3)",361,361,PASS
+FR-128,C15-P3-W05,"fraction_adjust(Fraction(1, 4), Fraction(1, 3))",1/3,1/3,PASS
+FR-129,C15-P3-W05,"reverse_operations(289, [('multiply', 3), ('add', 2), ('square', None)])",5,5,PASS
+FR-130,C15-P3-W05,"ishta_scale(3, Fraction(17, 4), 68)",48,48,PASS
+FR-131,C15-P3-W05,"square_difference_pair(400, 8)","(Fraction(29, 1), Fraction(21, 1))","(29, 21)",PASS
+FR-132,C15-P3-W05,"root_quantity_solutions(1240, 9)","(Fraction(961, 1),)","(961,)",PASS
+FR-133,C15-P3-W05,"rule_of_three(7, 100, 5)",500/7,500/7,PASS
+FR-133,C15-P3-W05,"inverse_proportion(7, 100, 5)",140,140,PASS
+FR-134,C15-P3-W05,"inverse_proportion(7, 100, 5)",140,140,PASS
+FR-135,C15-P3-W05,"compound_proportion(5, [(1, 12), (100, 16)])",48/5,48/5,PASS
+FR-136,C15-P3-W05,"allocate_proportion(300, [51, 68, 85])","(Fraction(75, 1), Fraction(100, 1), Fraction(125, 1))","(75, 100, 125)",PASS
+FR-137,C15-P3-W05,"filling_time([1, Fraction(1, 2), Fraction(1, 3), Fraction(1, 6)],)",1/12,1/12,PASS
+FR-138,C15-P3-W05,"alloy_ratio(10, 16, 12)","(Fraction(4, 1), Fraction(2, 1))","(4, 2)",PASS
+FR-139,C15-P3-W05,"accumulated_sums(9,)","(45, 165)","(45, 165)",PASS
+FR-140,C15-P3-W05,right triple sorted,"[Fraction(5, 1), Fraction(12, 1), Fraction(13, 1)]","[5, 12, 13]",PASS
+FR-141,C15-P3-W05,triangle,"(Fraction(5, 1), Fraction(9, 1), Fraction(144, 1), Fraction(7056, 1))","(5, 9, 144, 7056)",PASS
+FR-142,C15-P3-W05,triangle exact,7056,7056,PASS
+FR-143,C15-P3-W05,"approximate_chord(240, 18, 1)",4080/97,4080/97,PASS
+FR-144,C15-P3-W05,"excavation_volume(10, 12, 5, 6, 7)",490,490,PASS
+FR-145,C15-P3-W05,"lamp_shadow(12, 66, 72)",16,16,PASS
+FR-146,C15-P3-W05,"lamp_height(12, 72, 16)",66,66,PASS
+FR-147,C15-P3-W05,"fraction_add((1, 3), (1, 4))","(7, 12)","(7, 12)",PASS
+FR-147,C15-P3-W05,"fraction_multiply((2, 3), (3, 5))","(6, 15)","(6, 15)",PASS
+FR-147,C15-P3-W05,"fraction_divide((2, 3), (4, 5))","(10, 12)","(10, 12)",PASS
+FR-148,C15-P3-W05,"shadow_pair(19, 13)","(Fraction(7, 2), Fraction(45, 2), Fraction(25, 2), Fraction(51, 2))","(Fraction(7, 2), Fraction(45, 2), Fraction(25, 2), Fraction(51, 2))",PASS
+FR-149,C15-P3-W05,"lamp_shadow(12, 66, 72)",16,16,PASS
+FR-149,C15-P3-W05,"lamp_height(12, 72, 16)",66,66,PASS
+FR-150,C15-P3-W05,"two_shadow_height(12, 8, 12, 52)","(Fraction(156, 1), (Fraction(104, 1), Fraction(156, 1)), (Fraction(96, 1), Fraction(144, 1)))","(156, (104, 156), (96, 144))",PASS
+FR-152,C15-P3-W05,"reverse_operations(8, [('self_share', Fraction(-1, 3))])",12,12,PASS
+FR-153,C15-P3-W05,"ishta_scale(6, 15, 35)",14,14,PASS
+FR-154,C15-P3-W06,"square_pair_first(1,)","(Fraction(7, 2), Fraction(57, 8))","(Fraction(7, 2), Fraction(57, 8))",PASS
+FR-155,C15-P3-W06,"square_pair_second(2,)","(Fraction(1, 1), Fraction(9, 4))","(1, Fraction(9, 4))",PASS
+FR-156,C15-P3-W06,"square_pair_third(2,)","(Fraction(64, 1), Fraction(129, 1))","(64, 129)",PASS
+FR-157,C15-P3-W06,"pair_cancel(100, 63, 90, 'dividend')","(18, 30)","(18, 30)",PASS
+FR-157,C15-P3-W06,"pair_cancel(100, 63, 90, 'divisor')","(18, 30)","(18, 30)",PASS
+FR-157,C15-P3-W06,"pair_cancel(100, 63, 90, 'both')","(18, 30)","(18, 30)",PASS
+FR-158,C15-P3-W06,"complement_subtraction(100, 63, 90)","(45, 70)","(45, 70)",PASS
+FR-159,C15-P3-W06,"offset_reduction(5, 3, -23)","(1, -6)","(1, -6)",PASS
+FR-160,C15-P3-W06,"fixed_unit(17, 15, 5)","(5, 6)","(5, 6)",PASS
+FR-161,C15-P3-W06,"shift_family(5, 3, 1, -6, 2)","(7, 4)","(7, 4)",PASS
+FR-162,C15-P3-W06,root 961 included,True,True,PASS
+FR-163,C15-P3-W06,"source_unit_parts(Fraction(182, 9), (16, 16, 4, 20))","((20, 3, 8, 3, 11), Fraction(1, 9))","((20, 3, 8, 3, 11), Fraction(1, 9))",PASS
+FR-164,C15-P3-W06,remainder step 60,533,533,PASS
+FR-164,C15-P3-W06,remainder step 60,351,351,PASS
+FR-164,C15-P3-W06,remainder step 30,234,234,PASS
+FR-164,C15-P3-W06,remainder step 12,52,52,PASS
+FR-165,C15-P3-W06,"merged_remainder_candidates(5, 10, 63, 7, 14)","(14, 21, (14,))","(14, 21, (14,))",PASS
+FR-166,C15-P3-W06,"positive_digit_sum_count(13, 5)",495,495,PASS
+FR-166,C15-P3-W06,"positive_digit_sum_count rejects (14, 5)",True,True,PASS
+FR-166,C15-P3-W06,"fixed_digit_count([2, 2, 1, 1],)",6,6,PASS
+FR-167,C15-P3-W06,"compound_proportion(5, [(1, 12), (100, 16)])",48/5,48/5,PASS
+FR-168,C15-P3-W06,"exchanged_quantity(10, 16, 300, 1, 30)",16,16,PASS
+FR-169,C15-P3-W06,"split_principal_interest(1000, 100, 1, 5, 12)","(Fraction(625, 1), Fraction(375, 1))","(625, 375)",PASS
+FR-170,C15-P3-W06,"equal_interest_allocation(94, [(100, 1, 5, 7), (100, 1, 3, 10), (100, 1, 4, 5)])","((Fraction(24, 1), Fraction(28, 1), Fraction(42, 1)), Fraction(42, 5))","((24, 28, 42), Fraction(42, 5))",PASS
+FR-171,C15-P3-W07,"triangle_components(75, 68, 77)","(Fraction(144, 5), Fraction(94864, 25))","(Fraction(144, 5), Fraction(94864, 25))",PASS
+FR-172,C15-P3-W07,"quadrilateral_diagonal_exact(77, 68, 75, 51, 40)","(Fraction(32, 1), Fraction(45, 1), Fraction(60, 1), Fraction(24, 1), Fraction(7225, 1), Fraction(3234, 1))","(32, 45, 60, 24, 7225, 3234)",PASS
+FR-173,C15-P3-W07,"parallel_side_geometry(60, 25, 52, 39)","(Fraction(172, 5), Fraction(38016, 25), Fraction(5049, 1), Fraction(2176, 1), Fraction(2746656, 1))","(Fraction(172, 5), Fraction(38016, 25), 5049, 2176, Fraction(2746656, 1))",PASS
+FR-174,C15-P3-W07,"proportional_shares(300, [51, 68, 85])","(Fraction(75, 1), Fraction(100, 1), Fraction(125, 1))","(75, 100, 125)",PASS
+FR-175,C15-P3-W07,"commodity_bundle(Fraction(13, 64), [(1, Fraction(7, 2), 2), (1, 8, 1)])","((Fraction(7, 12), Fraction(7, 24)), (Fraction(1, 6), Fraction(7, 192)))","((Fraction(7, 12), Fraction(7, 24)), (Fraction(1, 6), Fraction(7, 192)))",PASS
+FR-176,C15-P3-W07,"equal_gem_values([8, 10, 100, 5], 1, 96)","((Fraction(24, 1), Fraction(16, 1), Fraction(1, 1), Fraction(96, 1)), Fraction(233, 1))","((24, 16, 1, 96), 233)",PASS
+FR-177,C15-P3-W07,"gold_grade([(10, 13), (4, 12), (2, 11), (4, 10)],)","(Fraction(20, 1), Fraction(12, 1), Fraction(240, 1))","(20, 12, 240)",PASS
+FR-178,C15-P3-W07,refined grade,15,15,PASS
+FR-178,C15-P3-W07,refined mass,15,15,PASS
+FR-179,C15-P3-W07,"unknown_gold_grade([(8, 10), (2, 11)], 6, 12)",15,15,PASS
+FR-180,C15-P3-W07,"unknown_gold_mass([(3, 10), (1, 14)], 16, 12)",1,1,PASS
+FR-181,C15-P3-W07,"two_gold_weights(10, 16, 12)","(Fraction(4, 1), Fraction(2, 1))","(4, 2)",PASS
+FR-182,C15-P3-W07,"prescribed_diagonal_squares([25, 39, 60, 52],)","(Fraction(3136, 1), Fraction(3969, 1))","(3136, 3969)",PASS
+FR-183,C15-P3-W07,"constructed_quad_from_right_triangles((3, 4, 5), (5, 12, 13))","((Fraction(25, 1), Fraction(39, 1), Fraction(60, 1), Fraction(52, 1)), (Fraction(56, 1), Fraction(63, 1)), Fraction(65, 1))","((25, 39, 60, 52), (56, 63), 65)",PASS
+FR-184,C15-P3-W07,"commentary_circumradius_squared([25, 39, 60, 52],)",4225/4,4225/4,PASS
+FR-185,C15-P3-W07,"sandhi_segments(300, (189, 224), (195, 260), (315, 280), (48, 132))","((Fraction(252, 1), Fraction(168, 1)), (Fraction(64, 1), Fraction(99, 1)), (Fraction(80, 1), Fraction(165, 1)))","((252, 168), (64, 99), (80, 165))",PASS
+FR-186,C15-P3-W07,"diagonal_crossing(300, (189, 224), (48, 132))","((Fraction(225, 1), Fraction(400, 1)), Fraction(144, 1), (Fraction(108, 1), Fraction(192, 1)))","((225, 400), 144, (108, 192))",PASS
+FR-187,C15-P3-W07,"suchi_extension(300, (189, 224), (48, 132), (195, 260))","((Fraction(1536, 17), Fraction(3564, 17)), Fraction(6048, 17), (Fraction(6240, 17), Fraction(7020, 17)))","((Fraction(1536, 17), Fraction(3564, 17)), Fraction(6048, 17), (Fraction(6240, 17), Fraction(7020, 17)))",PASS
+FR-188,C15-P3-W08,"selection_row(6,)","(1, 6, 15, 20, 15, 6, 1)","(1, 6, 15, 20, 15, 6, 1)",PASS
+FR-189,C15-P3-W08,"accumulated_sums(9,)","(45, 165)","(45, 165)",PASS
+FR-190,C15-P3-W08,"square_sum(9,)",285,285,PASS
+FR-190,C15-P3-W08,"cube_sum(9,)",2025,2025,PASS
+FR-190,C15-P3-W08,"progression_sum(7, 5, 8)",196,196,PASS
+FR-191,C15-P3-W08,"circle_measures(7, 'sthula')","(Fraction(22, 1), Fraction(77, 2), Fraction(154, 1), Fraction(539, 3))","(22, Fraction(77, 2), 154, Fraction(539, 3))",PASS
+FR-192,C15-P3-W08,"alternate_area_and_volume(7, 'sthula')","(Fraction(77, 2), Fraction(539, 3))","(Fraction(77, 2), Fraction(539, 3))",PASS
+FR-193,C15-P3-W08,sagitta,1,1,PASS
+FR-194,C15-P3-W08,seven coefficients,"(Fraction(34641, 20), Fraction(84853, 60), Fraction(35267, 30), Fraction(1000, 1), Fraction(10411, 12), Fraction(22961, 30), Fraction(13677, 20))","(Fraction(34641, 20), Fraction(84853, 60), Fraction(35267, 30), Fraction(1000, 1), Fraction(10411, 12), Fraction(22961, 30), Fraction(13677, 20))",PASS
+FR-195,C15-P3-W08,"approximate_chord(240, 18, 9)",240,240,PASS
+FR-196,C15-P3-W08,inverse minor arc,1,1,PASS
+FR-197,C15-P3-W08,"sampled_excavation_volume([10, 11, 12], [6, 5, 7], [2, 4, 3])",198,198,PASS
+FR-198,C15-P3-W08,"progression_increment(80, 7, 2)",22/7,22/7,PASS
+FR-199,C15-P3-W08,"progression_count(360, 3, 2)",18,18,PASS
+FR-200,C15-P3-W08,"geometric_sum(2, 2, 30)",2147483646,2147483646,PASS
+FR-201,C15-P3-W08,"source_unit_parts(Fraction(1073741823, 10240), (16, 16, 4, 20))","((104857, 9, 9, 2, 6), Fraction(0, 1))","((104857, 9, 9, 2, 6), Fraction(0, 1))",PASS
+FR-202,C15-P3-W08,"metre_class_counts(8,)","(256, 65280, 4294901760)","(256, 65280, 4294901760)",PASS
+FR-203,C15-P3-W08,right side square,25,25,PASS
+FR-204,C15-P3-W08,"sampled_excavation_volume([10, 11, 12], [6, 5, 7], [2, 4, 3])",198,198,PASS
+FR-205,C15-P3-W08,"excavation_volume(10, 12, 5, 6, 7)",490,490,PASS
+FR-206,C15-P3-W08,"pointed_excavation(144, 9)","(Fraction(1296, 1), Fraction(432, 1))","(1296, 432)",PASS
+FR-207,C15-P3-W08,"brick_course_measure(8, 5, 3, 18, 12, 3)","(Fraction(120, 1), Fraction(3, 64), Fraction(2560, 1), Fraction(24, 1))","(120, Fraction(3, 64), 2560, 24)",PASS
+FR-215,C15-P3-W09,"equal_path_meeting(9, 27)","(Fraction(12, 1), Fraction(15, 1))","(12, 15)",PASS
+FR-216,C15-P3-W09,"leg_and_hypotenuse_difference(2, Fraction(1, 2))","(Fraction(15, 4), Fraction(17, 4))","(Fraction(15, 4), Fraction(17, 4))",PASS
+FR-217,C15-P3-W09,"equal_journey_rise(100, 200)","(Fraction(50, 1), Fraction(250, 1))","(50, 250)",PASS
+FR-218,C15-P3-W09,"legs_from_hypotenuse(17, 23)","(Fraction(8, 1), Fraction(15, 1))","(8, 15)",PASS
+FR-219,C15-P3-W09,"crossed_cords(15, 10, 5)","(Fraction(6, 1), Fraction(3, 1), Fraction(2, 1))","(6, 3, 2)",PASS
+FR-220,C15-P3-W09,"admissible_straight_sides([3, 6, 9],)",False,False,PASS
+FR-221,C15-P3-W09,"pcl_half_sum_legs(17, 23)","(Fraction(8, 1), Fraction(15, 1))","(8, 15)",PASS
+FR-223,C15-P3-W09,"admissible_straight_sides([3, 4, 5],)",True,True,PASS
+FR-224,C15-P3-W09,signed projection,"(Fraction(-6, 1), Fraction(15, 1), Fraction(64, 1), Fraction(1296, 1))","(-6, 15, 64, 1296)",PASS
+FR-225,C15-P3-W09,four-side estimate,19800,19800,PASS
+FR-226,C15-P3-W09,rhombus,"(Fraction(1600, 1), Fraction(360000, 1))","(1600, 360000)",PASS
+FR-227,C15-P3-W09,"equal_height_area(22, 11, 12)",198,198,PASS
+FR-228,C15-P3-W09,"equal_diagonal_rectangle(6, 8)","(Karani(radicand=Fraction(100, 1), sign=1), Fraction(48, 1))","(Karani(radicand=Fraction(100, 1), sign=1), 48)",PASS

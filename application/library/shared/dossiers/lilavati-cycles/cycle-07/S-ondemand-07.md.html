@@ -1,0 +1,85 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Source worker — cycle 07</title><link rel="stylesheet" href="/application/style.css"></head><body class="reader"><nav class="readerbar"><a href="/">← Research workbench</a><a href="/shared/dossiers/lilavati-cycles/cycle-07/S-ondemand-07.md">Original Markdown</a></nav><article><h1 id="source-worker-cycle-07">Source worker — cycle 07</h1>
+<h2 id="evidence-actually-inspected">Evidence actually inspected</h2>
+<ul>
+<li><a href="https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm" rel="noopener noreferrer" target="_blank">Hayashi root witness, GRETIL mirror</a>, lines 484–547 and 853–918. The <a href="https://sa.wikisource.org/wiki/%E0%A4%B2%E0%A5%80%E0%A4%B2%E0%A4%BE%E0%A4%B5%E0%A4%A4%E0%A5%80_2" rel="noopener noreferrer" target="_blank">Devanagari conversion</a> is derived from the same electronic witness; not an independent manuscript.</li>
+<li><a href="https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content" rel="noopener noreferrer" target="_blank">Paramēśvara Sanskrit commentary, Anil Narayanan N., University of Calicut, 2017 edition</a>. Visually inspected PDF pages with zero-based indices 79–83 and 103–107, printed pp.70–74 and 94–98. Composition predates 1500 CE; modern printed edition is the transmission carrier. Editorial apparatus is evidence of reported readings only. No later commentary is used to define any rule.</li>
+</ul>
+<h2 id="concordance-and-native-commentary-findings">Concordance and native commentary findings</h2>
+<table>
+<thead>
+<tr>
+<th>Printed page</th>
+<th>Local incipit or rule</th>
+<th>Continuous root loci</th>
+<th>Evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>70–71</td>
+<td>साध्येनोन; एकाद्येकोत्तरा</td>
+<td>110–116</td>
+<td>Opposite grade differences; descending/ascending rows; counts applicable to metre, architectural alternatives and taste combinations.</td>
+</tr>
+<tr>
+<td>72</td>
+<td>सैकपदघ्न</td>
+<td>117–119</td>
+<td>Successive accumulations and cumulative-sum rule; square and cube accumulation begins.</td>
+</tr>
+<tr>
+<td>73</td>
+<td>द्विघ्नपद; व्येकपदघ्नचय</td>
+<td>119–123</td>
+<td>Middle term means the average of the central two terms when the number of terms is even.</td>
+</tr>
+<tr>
+<td>74</td>
+<td>गच्छहृते; गच्छहृतं धनम्</td>
+<td>124–127</td>
+<td>First and increment recovered through intermediate average; contextual example identifies initial two yojanas.</td>
+</tr>
+<tr>
+<td>94–95</td>
+<td>वृत्तक्षेत्रे परिधि; व्यासस्य वर्ग</td>
+<td>201–203</td>
+<td>Area and sphere surface distinguished from interior volume; alternative volume starts with half the cubed diameter, not cubed radius.</td>
+</tr>
+<tr>
+<td>95–96</td>
+<td>ज्याव्यासयोगान्तरघात</td>
+<td>204–205</td>
+<td>Full chord used; perpendicular and complementary segments explain the three operations.</td>
+</tr>
+<tr>
+<td>96</td>
+<td>polygon coefficient rule; चापोननिघ्नपरिधि</td>
+<td>206–211</td>
+<td>Polygon sides are full chords; scaling the arc and circumference without scaling the diameter is explained.</td>
+</tr>
+<tr>
+<td>97</td>
+<td>व्यासाब्धिघात</td>
+<td>212–213</td>
+<td>The inverse is explicitly rough, not exact physical arc recovery.</td>
+</tr>
+<tr>
+<td>97–98</td>
+<td>गणयित्वा</td>
+<td>214–216</td>
+<td>Equal-interval measurements averaged for irregular excavation.</td>
+</tr>
+</tbody>
+</table>
+<p>The source's distinction between full and half chords is particularly important. On p.96 the commentary says, <strong>अत्र समस्तजीवा गृह्यते, नत्वर्धज्या ।</strong> On p.97 it describes the approximate inverse as <strong>एवं स्थूलजीवातः स्थूलधनुः साध्यम् ।</strong> These two short excerpts directly support the native domain contract in the code. They do not turn the approximate relation into an exact geometrical identity.</p>
+<h2 id="textual-and-numerical-audit">Textual and numerical audit</h2>
+<ul>
+<li>LIL-122: root electronic numerical layout has 575 despite its own middle amount 39 and 15 terms. Independent multiplication gives 585. Prior source-worker report described a provisional handwritten 585 reading; no fresh visual manuscript inspection in this pass. A separate electronic source of a printed Sanskrit text also displays 585 (<a href="https://sa.wikisource.org/wiki/%E0%A4%B2%E0%A5%80%E0%A4%B2%E0%A4%BE%E0%A4%B5%E0%A4%A4%E0%A5%80" rel="noopener noreferrer" target="_blank">Wikisource Līlāvatī</a>, search for the donation example); its OCR is noisy and not accepted as diplomatic evidence. A further Sanskrit commentary acquisition lead is <a href="https://plit.ac.in/wp-content/uploads/2024/05/Ganitmrtalahari-03.02.2021.pdf" rel="noopener noreferrer" target="_blank">Gaṇitāmṛtalaharī, electronic search result</a>, printed p.75; search text displays 585, but this PDF page has not been visually checked and commentary chronology is not established here. Do not use that lead as authoritative supplementary evidence.</li>
+<li>LIL-211: transmitted row 42,82,120,154,184,208,226,236,240. Original text supplies rounded lengths C=754 and a=42i as well as normalized C=18 and a=i. Using normalized inputs, seventh entry ≈225.36585; rounded-length route ≈225.63308. Conversely second rounded-length entry ≈82.56676, not 82 under nearest-integer rounding. This demonstrates sensitivity to intermediate approximation; it does not establish how the historical table was rounded or prove a transcription error. Preserve all three profiles and do not harmonize. A separate printed witness is identified in <a href="https://www.sanskrit.nic.in/DigitalBook/L/lilawati.pdf" rel="noopener noreferrer" target="_blank">Sanskrit Sansthan scanned edition</a>, printed p.215, electronic page index not established in this pass; search extraction also displays 226. Treat that extraction as provisional, not new visually verified witness evidence.</li>
+<li>LIL-213: inverse of rounded chord data returns approximate arc indices. The first source example rounds the intermediate fraction 2835/167 to 17 before taking root of 64. Do not silently round inside the exact-arithmetic API. The other eight integer indices are independently recovered within half a unit.</li>
+<li>LIL-115: this particular received prose explicitly counts 24 positions as four pādas of six. Retain it as a specific prosodic model, not a universal definition of Vedic Gāyatrī.</li>
+<li>p.95 fn.521 reports B and C read दलम् where the edited commentary has फलम्. p.96 fn.524 reports A omits शरहीन in the chord reasoning; p.97 fn.531 reports A omits the two supplementary verses numbered प.57–58. These are reported variants in the commentary, not direct root-text manuscript readings. Their exact context requires further collation.</li>
+</ul>
+<h2 id="manuscript-acquisition">Manuscript acquisition</h2>
+<p>No new handwritten folio was obtained or transcribed in this pass. A catalogue lead for an incomplete root-text manuscript, No.1063 (shelf entry 597(ii), dated Śaka 1613), is <a href="https://www.jainqq.org/booktext/Descriptive_Catalogue_Of_Manuscripts_Vol_03_Part_04/018122" rel="noopener noreferrer" target="_blank">Descriptive Catalogue, Vol.3 Part 4</a>. The entry describes folios 37–48, beginning with the normalized circumference 18 chord calculation. The late copying date does not exclude root-text witness evidence; images and exact institutional shelfmark must be acquired before use. This is a candidate, not completed manuscript collation. No dates assigned to unidentified commentaries. All chronology and reference-only policies retained.</p>
+</article></body></html>

@@ -1,0 +1,431 @@
+id,case,actual,expected,result,kind
+FR-001,signed vikala roundtrip,-91,-91,PASS,formula_specific_arithmetic
+FR-001,one kala,60,60,PASS,formula_specific_arithmetic
+FR-002,one bhaga,60,60,PASS,formula_specific_arithmetic
+FR-003,rasi,1800,1800,PASS,formula_specific_arithmetic
+FR-004,"bhagana kala, vikala","(21600, Fraction(1296000, 1))","(21600, 1296000)",PASS,formula_specific_arithmetic
+FR-005,equal angular sector; not star extent,800,800,PASS,formula_specific_arithmetic
+FR-006,quadrant,5400,5400,PASS,formula_specific_arithmetic
+FR-007,step and count,"(225, Fraction(24, 1))","(225, 24)",PASS,formula_specific_arithmetic
+FR-008,signed nonintegral roundtrip,-7/3,-7/3,PASS,formula_specific_arithmetic
+FR-009,negative wrap,21599,21599,PASS,formula_specific_arithmetic
+FR-010,two vinadi,12,12,PASS,formula_specific_arithmetic
+FR-011,nadi and inverse,"(Fraction(360, 1), Fraction(3, 2))","(360, Fraction(3, 2))",PASS,formula_specific_arithmetic
+FR-012,60 nadi,21600,21600,PASS,formula_specific_arithmetic
+FR-013,uniform rotational mapping,19/3,19/3,PASS,formula_specific_arithmetic
+FR-014,kalamsa,5/2,5/2,PASS,formula_specific_arithmetic
+FR-015,explicit time model,19/3,19/3,PASS,formula_specific_arithmetic
+FR-016,AB 2.10 prescribed diameter,62832,62832,PASS,formula_specific_arithmetic
+FR-023,zero sagitta,0,0,PASS,formula_specific_arithmetic
+FR-024,complementary sagittas,6876,6876,PASS,formula_specific_arithmetic
+FR-025,sagitta product at diameter,11819844,11819844,PASS,formula_specific_arithmetic
+FR-026,sagitta to jya at center,3438,3438,PASS,formula_specific_arithmetic
+FR-027,minor and major at jya zero,"(Decimal('0'), Decimal('6876'))","(0, 6876)",PASS,formula_specific_arithmetic
+FR-028,stable minor zero,0,0,PASS,formula_specific_arithmetic
+FR-030,"geometric node 30 degrees, numerical tolerance",True,True,PASS,formula_specific_arithmetic
+FR-031,half-angle from K=-R,3438,3438,PASS,formula_specific_arithmetic
+FR-032,"quarter turn rotates (0,R)",3438,3438,PASS,formula_specific_arithmetic
+FR-033,quarter turn complementary,0,0,PASS,formula_specific_arithmetic
+FR-034,node 0,0,0,PASS,formula_specific_arithmetic
+FR-038,complement node 0,3438,3438,PASS,formula_specific_arithmetic
+FR-039,versed node 0,0,0,PASS,formula_specific_arithmetic
+FR-034,node 1,225,225,PASS,formula_specific_arithmetic
+FR-038,complement node 1,3431,3431,PASS,formula_specific_arithmetic
+FR-039,versed node 1,7,7,PASS,formula_specific_arithmetic
+FR-035,AB first difference 1,225,225,PASS,formula_specific_arithmetic
+FR-034,node 2,450,450,PASS,formula_specific_arithmetic
+FR-038,complement node 2,3409,3409,PASS,formula_specific_arithmetic
+FR-039,versed node 2,29,29,PASS,formula_specific_arithmetic
+FR-035,AB first difference 2,224,224,PASS,formula_specific_arithmetic
+FR-034,node 3,675,675,PASS,formula_specific_arithmetic
+FR-038,complement node 3,3372,3372,PASS,formula_specific_arithmetic
+FR-039,versed node 3,66,66,PASS,formula_specific_arithmetic
+FR-035,AB first difference 3,222,222,PASS,formula_specific_arithmetic
+FR-034,node 4,900,900,PASS,formula_specific_arithmetic
+FR-038,complement node 4,3321,3321,PASS,formula_specific_arithmetic
+FR-039,versed node 4,117,117,PASS,formula_specific_arithmetic
+FR-035,AB first difference 4,219,219,PASS,formula_specific_arithmetic
+FR-034,node 5,1125,1125,PASS,formula_specific_arithmetic
+FR-038,complement node 5,3256,3256,PASS,formula_specific_arithmetic
+FR-039,versed node 5,182,182,PASS,formula_specific_arithmetic
+FR-035,AB first difference 5,215,215,PASS,formula_specific_arithmetic
+FR-034,node 6,1350,1350,PASS,formula_specific_arithmetic
+FR-038,complement node 6,3177,3177,PASS,formula_specific_arithmetic
+FR-039,versed node 6,261,261,PASS,formula_specific_arithmetic
+FR-035,AB first difference 6,210,210,PASS,formula_specific_arithmetic
+FR-034,node 7,1575,1575,PASS,formula_specific_arithmetic
+FR-038,complement node 7,3084,3084,PASS,formula_specific_arithmetic
+FR-039,versed node 7,354,354,PASS,formula_specific_arithmetic
+FR-035,AB first difference 7,205,205,PASS,formula_specific_arithmetic
+FR-034,node 8,1800,1800,PASS,formula_specific_arithmetic
+FR-038,complement node 8,2978,2978,PASS,formula_specific_arithmetic
+FR-039,versed node 8,460,460,PASS,formula_specific_arithmetic
+FR-035,AB first difference 8,199,199,PASS,formula_specific_arithmetic
+FR-034,node 9,2025,2025,PASS,formula_specific_arithmetic
+FR-038,complement node 9,2859,2859,PASS,formula_specific_arithmetic
+FR-039,versed node 9,579,579,PASS,formula_specific_arithmetic
+FR-035,AB first difference 9,191,191,PASS,formula_specific_arithmetic
+FR-034,node 10,2250,2250,PASS,formula_specific_arithmetic
+FR-038,complement node 10,2728,2728,PASS,formula_specific_arithmetic
+FR-039,versed node 10,710,710,PASS,formula_specific_arithmetic
+FR-035,AB first difference 10,183,183,PASS,formula_specific_arithmetic
+FR-034,node 11,2475,2475,PASS,formula_specific_arithmetic
+FR-038,complement node 11,2585,2585,PASS,formula_specific_arithmetic
+FR-039,versed node 11,853,853,PASS,formula_specific_arithmetic
+FR-035,AB first difference 11,174,174,PASS,formula_specific_arithmetic
+FR-034,node 12,2700,2700,PASS,formula_specific_arithmetic
+FR-038,complement node 12,2431,2431,PASS,formula_specific_arithmetic
+FR-039,versed node 12,1007,1007,PASS,formula_specific_arithmetic
+FR-035,AB first difference 12,164,164,PASS,formula_specific_arithmetic
+FR-034,node 13,2925,2925,PASS,formula_specific_arithmetic
+FR-038,complement node 13,2267,2267,PASS,formula_specific_arithmetic
+FR-039,versed node 13,1171,1171,PASS,formula_specific_arithmetic
+FR-035,AB first difference 13,154,154,PASS,formula_specific_arithmetic
+FR-034,node 14,3150,3150,PASS,formula_specific_arithmetic
+FR-038,complement node 14,2093,2093,PASS,formula_specific_arithmetic
+FR-039,versed node 14,1345,1345,PASS,formula_specific_arithmetic
+FR-035,AB first difference 14,143,143,PASS,formula_specific_arithmetic
+FR-034,node 15,3375,3375,PASS,formula_specific_arithmetic
+FR-038,complement node 15,1910,1910,PASS,formula_specific_arithmetic
+FR-039,versed node 15,1528,1528,PASS,formula_specific_arithmetic
+FR-035,AB first difference 15,131,131,PASS,formula_specific_arithmetic
+FR-034,node 16,3600,3600,PASS,formula_specific_arithmetic
+FR-038,complement node 16,1719,1719,PASS,formula_specific_arithmetic
+FR-039,versed node 16,1719,1719,PASS,formula_specific_arithmetic
+FR-035,AB first difference 16,119,119,PASS,formula_specific_arithmetic
+FR-034,node 17,3825,3825,PASS,formula_specific_arithmetic
+FR-038,complement node 17,1520,1520,PASS,formula_specific_arithmetic
+FR-039,versed node 17,1918,1918,PASS,formula_specific_arithmetic
+FR-035,AB first difference 17,106,106,PASS,formula_specific_arithmetic
+FR-034,node 18,4050,4050,PASS,formula_specific_arithmetic
+FR-038,complement node 18,1315,1315,PASS,formula_specific_arithmetic
+FR-039,versed node 18,2123,2123,PASS,formula_specific_arithmetic
+FR-035,AB first difference 18,93,93,PASS,formula_specific_arithmetic
+FR-034,node 19,4275,4275,PASS,formula_specific_arithmetic
+FR-038,complement node 19,1105,1105,PASS,formula_specific_arithmetic
+FR-039,versed node 19,2333,2333,PASS,formula_specific_arithmetic
+FR-035,AB first difference 19,79,79,PASS,formula_specific_arithmetic
+FR-034,node 20,4500,4500,PASS,formula_specific_arithmetic
+FR-038,complement node 20,890,890,PASS,formula_specific_arithmetic
+FR-039,versed node 20,2548,2548,PASS,formula_specific_arithmetic
+FR-035,AB first difference 20,65,65,PASS,formula_specific_arithmetic
+FR-034,node 21,4725,4725,PASS,formula_specific_arithmetic
+FR-038,complement node 21,671,671,PASS,formula_specific_arithmetic
+FR-039,versed node 21,2767,2767,PASS,formula_specific_arithmetic
+FR-035,AB first difference 21,51,51,PASS,formula_specific_arithmetic
+FR-034,node 22,4950,4950,PASS,formula_specific_arithmetic
+FR-038,complement node 22,449,449,PASS,formula_specific_arithmetic
+FR-039,versed node 22,2989,2989,PASS,formula_specific_arithmetic
+FR-035,AB first difference 22,37,37,PASS,formula_specific_arithmetic
+FR-034,node 23,5175,5175,PASS,formula_specific_arithmetic
+FR-038,complement node 23,225,225,PASS,formula_specific_arithmetic
+FR-039,versed node 23,3213,3213,PASS,formula_specific_arithmetic
+FR-035,AB first difference 23,22,22,PASS,formula_specific_arithmetic
+FR-034,node 24,5400,5400,PASS,formula_specific_arithmetic
+FR-038,complement node 24,0,0,PASS,formula_specific_arithmetic
+FR-039,versed node 24,3438,3438,PASS,formula_specific_arithmetic
+FR-035,AB first difference 24,7,7,PASS,formula_specific_arithmetic
+FR-036,cumulative AB,"(0, 225, 449, 671, 890, 1105, 1315, 1520, 1719, 1910, 2093, 2267, 2431, 2585, 2728, 2859, 2978, 3084, 3177, 3256, 3321, 3372, 3409, 3431, 3438)","(0, 225, 449, 671, 890, 1105, 1315, 1520, 1719, 1910, 2093, 2267, 2431, 2585, 2728, 2859, 2978, 3084, 3177, 3256, 3321, 3372, 3409, 3431, 3438)",PASS,formula_specific_arithmetic
+FR-040,initial values,"(Fraction(0, 1), Fraction(225, 1))","(0, 225)",PASS,formula_specific_arithmetic
+FR-041,increment 1,224,224,PASS,formula_specific_arithmetic
+FR-042,cumulative 1,449,449,PASS,formula_specific_arithmetic
+FR-043,equivalent 1,449,449,PASS,formula_specific_arithmetic
+FR-041,increment 2,49951/225,49951/225,PASS,formula_specific_arithmetic
+FR-042,cumulative 2,150976/225,150976/225,PASS,formula_specific_arithmetic
+FR-043,equivalent 2,150976/225,150976/225,PASS,formula_specific_arithmetic
+FR-041,increment 3,11087999/50625,11087999/50625,PASS,formula_specific_arithmetic
+FR-042,cumulative 3,45057599/50625,45057599/50625,PASS,formula_specific_arithmetic
+FR-043,equivalent 3,45057599/50625,45057599/50625,PASS,formula_specific_arithmetic
+FR-041,increment 4,2449742176/11390625,2449742176/11390625,PASS,formula_specific_arithmetic
+FR-042,cumulative 4,12587701951/11390625,12587701951/11390625,PASS,formula_specific_arithmetic
+FR-043,equivalent 4,12587701951/11390625,12587701951/11390625,PASS,formula_specific_arithmetic
+FR-041,increment 5,538604287649/2562890625,538604287649/2562890625,PASS,formula_specific_arithmetic
+FR-042,cumulative 5,3370837226624/2562890625,3370837226624/2562890625,PASS,formula_specific_arithmetic
+FR-043,equivalent 5,3370837226624/2562890625,3370837226624/2562890625,PASS,formula_specific_arithmetic
+FR-041,increment 6,117815127494401/576650390625,117815127494401/576650390625,PASS,formula_specific_arithmetic
+FR-042,cumulative 6,876253503484801/576650390625,876253503484801/576650390625,PASS,formula_specific_arithmetic
+FR-043,equivalent 6,876253503484801/576650390625,876253503484801/576650390625,PASS,formula_specific_arithmetic
+FR-041,increment 7,25632150182755424/129746337890625,25632150182755424/129746337890625,PASS,formula_specific_arithmetic
+FR-042,cumulative 7,222789188466835649/129746337890625,222789188466835649/129746337890625,PASS,formula_specific_arithmetic
+FR-043,equivalent 7,222789188466835649/129746337890625,222789188466835649/129746337890625,PASS,formula_specific_arithmetic
+FR-041,increment 8,5544444602653134751/29192926025390625,5544444602653134751/29192926025390625,PASS,formula_specific_arithmetic
+FR-042,cumulative 8,55672012007691155776/29192926025390625,55672012007691155776/29192926025390625,PASS,formula_specific_arithmetic
+FR-043,equivalent 8,55672012007691155776/29192926025390625,55672012007691155776/29192926025390625,PASS,formula_specific_arithmetic
+FR-041,increment 9,1191828023589264163199/6568408355712890625,1191828023589264163199/6568408355712890625,PASS,formula_specific_arithmetic
+FR-042,cumulative 9,13718030725319774212799/6568408355712890625,13718030725319774212799/6568408355712890625,PASS,formula_specific_arithmetic
+FR-043,equivalent 9,13718030725319774212799/6568408355712890625,13718030725319774212799/6568408355712890625,PASS,formula_specific_arithmetic
+FR-041,increment 10,254443274582264662506976/1477891880035400390625,254443274582264662506976/1477891880035400390625,PASS,formula_specific_arithmetic
+FR-042,cumulative 10,3341000187779213860386751/1477891880035400390625,3341000187779213860386751/1477891880035400390625,PASS,formula_specific_arithmetic
+FR-043,equivalent 10,3341000187779213860386751/1477891880035400390625,3341000187779213860386751/1477891880035400390625,PASS,formula_specific_arithmetic
+FR-041,increment 11,53908736593230335203682849/332525673007965087890625,53908736593230335203682849/332525673007965087890625,PASS,formula_specific_arithmetic
+FR-042,cumulative 11,805633778843553453790701824/332525673007965087890625,805633778843553453790701824/332525673007965087890625,PASS,formula_specific_arithmetic
+FR-043,equivalent 11,805633778843553453790701824/332525673007965087890625,805633778843553453790701824/332525673007965087890625,PASS,formula_specific_arithmetic
+FR-041,increment 12,11323831954633271967037939201/74818276426792144775390625,11323831954633271967037939201/74818276426792144775390625,PASS,formula_specific_arithmetic
+FR-042,cumulative 12,192591432194432799069945849601/74818276426792144775390625,192591432194432799069945849601/74818276426792144775390625,PASS,formula_specific_arithmetic
+FR-043,equivalent 12,192591432194432799069945849601/74818276426792144775390625,192591432194432799069945849601/74818276426792144775390625,PASS,formula_specific_arithmetic
+FR-041,increment 13,2355270757598053393513590470624/16834112196028232574462890625,2355270757598053393513590470624/16834112196028232574462890625,PASS,formula_specific_arithmetic
+FR-042,cumulative 13,45688343001345433184251406630849/16834112196028232574462890625,45688343001345433184251406630849/16834112196028232574462890625,PASS,formula_specific_arithmetic
+FR-043,equivalent 13,45688343001345433184251406630849/16834112196028232574462890625,45688343001345433184251406630849/16834112196028232574462890625,PASS,formula_specific_arithmetic
+FR-041,increment 14,484247577458216580356306449259551/3787675244106352329254150390625,484247577458216580356306449259551/3787675244106352329254150390625,PASS,formula_specific_arithmetic
+FR-042,cumulative 14,10764124752760939046812872941200576/3787675244106352329254150390625,10764124752760939046812872941200576/3787675244106352329254150390625,PASS,formula_specific_arithmetic
+FR-043,equivalent 14,10764124752760939046812872941200576/3787675244106352329254150390625,10764124752760939046812872941200576/3787675244106352329254150390625,PASS,formula_specific_arithmetic
+FR-041,increment 15,98191580175337791533356078142198399/852226929923929274082183837890625,98191580175337791533356078142198399/852226929923929274082183837890625,PASS,formula_specific_arithmetic
+FR-042,cumulative 15,2520119649546549077066252489912327999/852226929923929274082183837890625,2520119649546549077066252489912327999/852226929923929274082183837890625,PASS,formula_specific_arithmetic
+FR-043,equivalent 15,2520119649546549077066252489912327999/852226929923929274082183837890625,2520119649546549077066252489912327999/852226929923929274082183837890625,PASS,formula_specific_arithmetic
+FR-041,increment 16,19572985889904454017938865092082311776/191751059232884086668491363525390625,19572985889904454017938865092082311776/191751059232884086668491363525390625,PASS,formula_specific_arithmetic
+FR-042,cumulative 16,586599907037877996357845675322356111551/191751059232884086668491363525390625,586599907037877996357845675322356111551/191751059232884086668491363525390625,PASS,formula_specific_arithmetic
+FR-043,equivalent 16,586599907037877996357845675322356111551/191751059232884086668491363525390625,586599907037877996357845675322356111551/191751059232884086668491363525390625,PASS,formula_specific_arithmetic
+FR-041,increment 17,3817321918190624157678398970396164038049/43143988327398919500410556793212890625,3817321918190624157678398970396164038049/43143988327398919500410556793212890625,PASS,formula_specific_arithmetic
+FR-042,cumulative 17,135802301001713173338193675917926289137024/43143988327398919500410556793212890625,135802301001713173338193675917926289137024/43143988327398919500410556793212890625,PASS,formula_specific_arithmetic
+FR-043,equivalent 17,135802301001713173338193675917926289137024/43143988327398919500410556793212890625,135802301001713173338193675917926289137024/43143988327398919500410556793212890625,PASS,formula_specific_arithmetic
+FR-041,increment 18,723095130591177262139446092421210619424001/9707397373664756887592375278472900390625,723095130591177262139446092421210619424001/9707397373664756887592375278472900390625,PASS,formula_specific_arithmetic
+FR-042,cumulative 18,31278612855976641263233023173954625675254401/9707397373664756887592375278472900390625,31278612855976641263233023173954625675254401/9707397373664756887592375278472900390625,PASS,formula_specific_arithmetic
+FR-043,equivalent 18,31278612855976641263233023173954625675254401/9707397373664756887592375278472900390625,31278612855976641263233023173954625675254401/9707397373664756887592375278472900390625,PASS,formula_specific_arithmetic
+FR-041,increment 19,131417791527038242718142347620817763695145824/2184164409074570299708284437656402587890625,131417791527038242718142347620817763695145824/2184164409074570299708284437656402587890625,PASS,formula_specific_arithmetic
+FR-042,cumulative 19,7169105684121782526945572561760608540627386049/2184164409074570299708284437656402587890625,7169105684121782526945572561760608540627386049/2184164409074570299708284437656402587890625,PASS,formula_specific_arithmetic
+FR-043,equivalent 19,7169105684121782526945572561760608540627386049/2184164409074570299708284437656402587890625,7169105684121782526945572561760608540627386049/2184164409074570299708284437656402587890625,PASS,formula_specific_arithmetic
+FR-041,increment 20,22399897409461822084636455652923388290780424351/491436992041778317434363998472690582275390625,22399897409461822084636455652923388290780424351/491436992041778317434363998472690582275390625,PASS,formula_specific_arithmetic
+FR-042,cumulative 20,1635448676336862890647390282049060309931942285376/491436992041778317434363998472690582275390625,1635448676336862890647390282049060309931942285376/491436992041778317434363998472690582275390625,PASS,formula_specific_arithmetic
+FR-043,equivalent 20,1635448676336862890647390282049060309931942285376/491436992041778317434363998472690582275390625,1635448676336862890647390282049060309931942285376/491436992041778317434363998472690582275390625,PASS,formula_specific_arithmetic
+FR-041,increment 21,3404528240792047078395812239858702055493653193599/110573323209400121422731899656355381011962890625,3404528240792047078395812239858702055493653193599/110573323209400121422731899656355381011962890625,PASS,formula_specific_arithmetic
+FR-042,cumulative 21,371380480416586197474058625700897271790180667403199/110573323209400121422731899656355381011962890625,371380480416586197474058625700897271790180667403199/110573323209400121422731899656355381011962890625,PASS,formula_specific_arithmetic
+FR-043,equivalent 21,371380480416586197474058625700897271790180667403199/110573323209400121422731899656355381011962890625,371380480416586197474058625700897271790180667403199/110573323209400121422731899656355381011962890625,PASS,formula_specific_arithmetic
+FR-041,increment 22,394638373761624395164999128267310690695891301156576/24878997722115027320114677422679960727691650390625,394638373761624395164999128267310690695891301156576/24878997722115027320114677422679960727691650390625,PASS,formula_specific_arithmetic
+FR-042,cumulative 22,83955246467493518826828189910969196843486541466876351/24878997722115027320114677422679960727691650390625,83955246467493518826828189910969196843486541466876351/24878997722115027320114677422679960727691650390625,PASS,formula_specific_arithmetic
+FR-043,equivalent 22,83955246467493518826828189910969196843486541466876351/24878997722115027320114677422679960727691650390625,83955246467493518826828189910969196843486541466876351/24878997722115027320114677422679960727691650390625,PASS,formula_specific_arithmetic
+FR-041,increment 23,4838387628871970085296613949175708563089001293353249/5597774487475881147025802420102991163730621337890625,4838387628871970085296613949175708563089001293353249/5597774487475881147025802420102991163730621337890625,PASS,formula_specific_arithmetic
+FR-042,cumulative 23,18894768842814913706121639343917244998347560831340532224/5597774487475881147025802420102991163730621337890625,18894768842814913706121639343917244998347560831340532224/5597774487475881147025802420102991163730621337890625,PASS,formula_specific_arithmetic
+FR-043,equivalent 23,18894768842814913706121639343917244998347560831340532224/5597774487475881147025802420102991163730621337890625,18894768842814913706121639343917244998347560831340532224/5597774487475881147025802420102991163730621337890625,PASS,formula_specific_arithmetic
+FR-045,cell 0,"(0, Fraction(225, 2))","(0, Fraction(225, 2))",PASS,formula_specific_arithmetic
+FR-046,midpoint 0,225/2,225/2,PASS,formula_specific_arithmetic
+FR-047,versed midpoint 0,7/2,7/2,PASS,formula_specific_arithmetic
+FR-048,inverse midpoint 0,225/2,225/2,PASS,formula_specific_arithmetic
+FR-051,quadrant 0,225/2,225/2,PASS,formula_specific_arithmetic
+FR-052,quadrant 0,225/2,225/2,PASS,formula_specific_arithmetic
+FR-053,quadrant 0,-225/2,-225/2,PASS,formula_specific_arithmetic
+FR-054,quadrant 0,-225/2,-225/2,PASS,formula_specific_arithmetic
+FR-045,cell 1,"(1, Fraction(225, 2))","(1, Fraction(225, 2))",PASS,formula_specific_arithmetic
+FR-046,midpoint 1,337,337,PASS,formula_specific_arithmetic
+FR-047,versed midpoint 1,18,18,PASS,formula_specific_arithmetic
+FR-048,inverse midpoint 1,675/2,675/2,PASS,formula_specific_arithmetic
+FR-051,quadrant 1,337,337,PASS,formula_specific_arithmetic
+FR-052,quadrant 1,337,337,PASS,formula_specific_arithmetic
+FR-053,quadrant 1,-337,-337,PASS,formula_specific_arithmetic
+FR-054,quadrant 1,-337,-337,PASS,formula_specific_arithmetic
+FR-045,cell 2,"(2, Fraction(225, 2))","(2, Fraction(225, 2))",PASS,formula_specific_arithmetic
+FR-046,midpoint 2,560,560,PASS,formula_specific_arithmetic
+FR-047,versed midpoint 2,95/2,95/2,PASS,formula_specific_arithmetic
+FR-048,inverse midpoint 2,1125/2,1125/2,PASS,formula_specific_arithmetic
+FR-051,quadrant 2,560,560,PASS,formula_specific_arithmetic
+FR-052,quadrant 2,560,560,PASS,formula_specific_arithmetic
+FR-053,quadrant 2,-560,-560,PASS,formula_specific_arithmetic
+FR-054,quadrant 2,-560,-560,PASS,formula_specific_arithmetic
+FR-045,cell 3,"(3, Fraction(225, 2))","(3, Fraction(225, 2))",PASS,formula_specific_arithmetic
+FR-046,midpoint 3,1561/2,1561/2,PASS,formula_specific_arithmetic
+FR-047,versed midpoint 3,183/2,183/2,PASS,formula_specific_arithmetic
+FR-048,inverse midpoint 3,1575/2,1575/2,PASS,formula_specific_arithmetic
+FR-051,quadrant 3,1561/2,1561/2,PASS,formula_specific_arithmetic
+FR-052,quadrant 3,1561/2,1561/2,PASS,formula_specific_arithmetic
+FR-053,quadrant 3,-1561/2,-1561/2,PASS,formula_specific_arithmetic
+FR-054,quadrant 3,-1561/2,-1561/2,PASS,formula_specific_arithmetic
+FR-045,cell 4,"(4, Fraction(225, 2))","(4, Fraction(225, 2))",PASS,formula_specific_arithmetic
+FR-046,midpoint 4,1995/2,1995/2,PASS,formula_specific_arithmetic
+FR-047,versed midpoint 4,299/2,299/2,PASS,formula_specific_arithmetic
+FR-048,inverse midpoint 4,2025/2,2025/2,PASS,formula_specific_arithmetic
+FR-051,quadrant 4,1995/2,1995/2,PASS,formula_specific_arithmetic
+FR-052,quadrant 4,1995/2,1995/2,PASS,formula_specific_arithmetic
+FR-053,quadrant 4,-1995/2,-1995/2,PASS,formula_specific_arithmetic
+FR-054,quadrant 4,-1995/2,-1995/2,PASS,formula_specific_arithmetic
+FR-045,cell 5,"(5, Fraction(225, 2))","(5, Fraction(225, 2))",PASS,formula_specific_arithmetic
+FR-046,midpoint 5,1210,1210,PASS,formula_specific_arithmetic
+FR-047,versed midpoint 5,443/2,443/2,PASS,formula_specific_arithmetic
+FR-048,inverse midpoint 5,2475/2,2475/2,PASS,formula_specific_arithmetic
+FR-051,quadrant 5,1210,1210,PASS,formula_specific_arithmetic
+FR-052,quadrant 5,1210,1210,PASS,formula_specific_arithmetic
+FR-053,quadrant 5,-1210,-1210,PASS,formula_specific_arithmetic
+FR-054,quadrant 5,-1210,-1210,PASS,formula_specific_arithmetic
+FR-045,cell 6,"(6, Fraction(225, 2))","(6, Fraction(225, 2))",PASS,formula_specific_arithmetic
+FR-046,midpoint 6,2835/2,2835/2,PASS,formula_specific_arithmetic
+FR-047,versed midpoint 6,615/2,615/2,PASS,formula_specific_arithmetic
+FR-048,inverse midpoint 6,2925/2,2925/2,PASS,formula_specific_arithmetic
+FR-051,quadrant 6,2835/2,2835/2,PASS,formula_specific_arithmetic
+FR-052,quadrant 6,2835/2,2835/2,PASS,formula_specific_arithmetic
+FR-053,quadrant 6,-2835/2,-2835/2,PASS,formula_specific_arithmetic
+FR-054,quadrant 6,-2835/2,-2835/2,PASS,formula_specific_arithmetic
+FR-045,cell 7,"(7, Fraction(225, 2))","(7, Fraction(225, 2))",PASS,formula_specific_arithmetic
+FR-046,midpoint 7,3239/2,3239/2,PASS,formula_specific_arithmetic
+FR-047,versed midpoint 7,407,407,PASS,formula_specific_arithmetic
+FR-048,inverse midpoint 7,3375/2,3375/2,PASS,formula_specific_arithmetic
+FR-051,quadrant 7,3239/2,3239/2,PASS,formula_specific_arithmetic
+FR-052,quadrant 7,3239/2,3239/2,PASS,formula_specific_arithmetic
+FR-053,quadrant 7,-3239/2,-3239/2,PASS,formula_specific_arithmetic
+FR-054,quadrant 7,-3239/2,-3239/2,PASS,formula_specific_arithmetic
+FR-045,cell 8,"(8, Fraction(225, 2))","(8, Fraction(225, 2))",PASS,formula_specific_arithmetic
+FR-046,midpoint 8,3629/2,3629/2,PASS,formula_specific_arithmetic
+FR-047,versed midpoint 8,1039/2,1039/2,PASS,formula_specific_arithmetic
+FR-048,inverse midpoint 8,3825/2,3825/2,PASS,formula_specific_arithmetic
+FR-051,quadrant 8,3629/2,3629/2,PASS,formula_specific_arithmetic
+FR-052,quadrant 8,3629/2,3629/2,PASS,formula_specific_arithmetic
+FR-053,quadrant 8,-3629/2,-3629/2,PASS,formula_specific_arithmetic
+FR-054,quadrant 8,-3629/2,-3629/2,PASS,formula_specific_arithmetic
+FR-045,cell 9,"(9, Fraction(225, 2))","(9, Fraction(225, 2))",PASS,formula_specific_arithmetic
+FR-046,midpoint 9,4003/2,4003/2,PASS,formula_specific_arithmetic
+FR-047,versed midpoint 9,1289/2,1289/2,PASS,formula_specific_arithmetic
+FR-048,inverse midpoint 9,4275/2,4275/2,PASS,formula_specific_arithmetic
+FR-051,quadrant 9,4003/2,4003/2,PASS,formula_specific_arithmetic
+FR-052,quadrant 9,4003/2,4003/2,PASS,formula_specific_arithmetic
+FR-053,quadrant 9,-4003/2,-4003/2,PASS,formula_specific_arithmetic
+FR-054,quadrant 9,-4003/2,-4003/2,PASS,formula_specific_arithmetic
+FR-045,cell 10,"(10, Fraction(225, 2))","(10, Fraction(225, 2))",PASS,formula_specific_arithmetic
+FR-046,midpoint 10,2180,2180,PASS,formula_specific_arithmetic
+FR-047,versed midpoint 10,1563/2,1563/2,PASS,formula_specific_arithmetic
+FR-048,inverse midpoint 10,4725/2,4725/2,PASS,formula_specific_arithmetic
+FR-051,quadrant 10,2180,2180,PASS,formula_specific_arithmetic
+FR-052,quadrant 10,2180,2180,PASS,formula_specific_arithmetic
+FR-053,quadrant 10,-2180,-2180,PASS,formula_specific_arithmetic
+FR-054,quadrant 10,-2180,-2180,PASS,formula_specific_arithmetic
+FR-045,cell 11,"(11, Fraction(225, 2))","(11, Fraction(225, 2))",PASS,formula_specific_arithmetic
+FR-046,midpoint 11,2349,2349,PASS,formula_specific_arithmetic
+FR-047,versed midpoint 11,930,930,PASS,formula_specific_arithmetic
+FR-048,inverse midpoint 11,5175/2,5175/2,PASS,formula_specific_arithmetic
+FR-051,quadrant 11,2349,2349,PASS,formula_specific_arithmetic
+FR-052,quadrant 11,2349,2349,PASS,formula_specific_arithmetic
+FR-053,quadrant 11,-2349,-2349,PASS,formula_specific_arithmetic
+FR-054,quadrant 11,-2349,-2349,PASS,formula_specific_arithmetic
+FR-045,cell 12,"(12, Fraction(225, 2))","(12, Fraction(225, 2))",PASS,formula_specific_arithmetic
+FR-046,midpoint 12,2508,2508,PASS,formula_specific_arithmetic
+FR-047,versed midpoint 12,1089,1089,PASS,formula_specific_arithmetic
+FR-048,inverse midpoint 12,5625/2,5625/2,PASS,formula_specific_arithmetic
+FR-051,quadrant 12,2508,2508,PASS,formula_specific_arithmetic
+FR-052,quadrant 12,2508,2508,PASS,formula_specific_arithmetic
+FR-053,quadrant 12,-2508,-2508,PASS,formula_specific_arithmetic
+FR-054,quadrant 12,-2508,-2508,PASS,formula_specific_arithmetic
+FR-045,cell 13,"(13, Fraction(225, 2))","(13, Fraction(225, 2))",PASS,formula_specific_arithmetic
+FR-046,midpoint 13,5313/2,5313/2,PASS,formula_specific_arithmetic
+FR-047,versed midpoint 13,1258,1258,PASS,formula_specific_arithmetic
+FR-048,inverse midpoint 13,6075/2,6075/2,PASS,formula_specific_arithmetic
+FR-051,quadrant 13,5313/2,5313/2,PASS,formula_specific_arithmetic
+FR-052,quadrant 13,5313/2,5313/2,PASS,formula_specific_arithmetic
+FR-053,quadrant 13,-5313/2,-5313/2,PASS,formula_specific_arithmetic
+FR-054,quadrant 13,-5313/2,-5313/2,PASS,formula_specific_arithmetic
+FR-045,cell 14,"(14, Fraction(225, 2))","(14, Fraction(225, 2))",PASS,formula_specific_arithmetic
+FR-046,midpoint 14,5587/2,5587/2,PASS,formula_specific_arithmetic
+FR-047,versed midpoint 14,2873/2,2873/2,PASS,formula_specific_arithmetic
+FR-048,inverse midpoint 14,6525/2,6525/2,PASS,formula_specific_arithmetic
+FR-051,quadrant 14,5587/2,5587/2,PASS,formula_specific_arithmetic
+FR-052,quadrant 14,5587/2,5587/2,PASS,formula_specific_arithmetic
+FR-053,quadrant 14,-5587/2,-5587/2,PASS,formula_specific_arithmetic
+FR-054,quadrant 14,-5587/2,-5587/2,PASS,formula_specific_arithmetic
+FR-045,cell 15,"(15, Fraction(225, 2))","(15, Fraction(225, 2))",PASS,formula_specific_arithmetic
+FR-046,midpoint 15,5837/2,5837/2,PASS,formula_specific_arithmetic
+FR-047,versed midpoint 15,3247/2,3247/2,PASS,formula_specific_arithmetic
+FR-048,inverse midpoint 15,6975/2,6975/2,PASS,formula_specific_arithmetic
+FR-051,quadrant 15,5837/2,5837/2,PASS,formula_specific_arithmetic
+FR-052,quadrant 15,5837/2,5837/2,PASS,formula_specific_arithmetic
+FR-053,quadrant 15,-5837/2,-5837/2,PASS,formula_specific_arithmetic
+FR-054,quadrant 15,-5837/2,-5837/2,PASS,formula_specific_arithmetic
+FR-045,cell 16,"(16, Fraction(225, 2))","(16, Fraction(225, 2))",PASS,formula_specific_arithmetic
+FR-046,midpoint 16,3031,3031,PASS,formula_specific_arithmetic
+FR-047,versed midpoint 16,3637/2,3637/2,PASS,formula_specific_arithmetic
+FR-048,inverse midpoint 16,7425/2,7425/2,PASS,formula_specific_arithmetic
+FR-051,quadrant 16,3031,3031,PASS,formula_specific_arithmetic
+FR-052,quadrant 16,3031,3031,PASS,formula_specific_arithmetic
+FR-053,quadrant 16,-3031,-3031,PASS,formula_specific_arithmetic
+FR-054,quadrant 16,-3031,-3031,PASS,formula_specific_arithmetic
+FR-045,cell 17,"(17, Fraction(225, 2))","(17, Fraction(225, 2))",PASS,formula_specific_arithmetic
+FR-046,midpoint 17,6261/2,6261/2,PASS,formula_specific_arithmetic
+FR-047,versed midpoint 17,4041/2,4041/2,PASS,formula_specific_arithmetic
+FR-048,inverse midpoint 17,7875/2,7875/2,PASS,formula_specific_arithmetic
+FR-051,quadrant 17,6261/2,6261/2,PASS,formula_specific_arithmetic
+FR-052,quadrant 17,6261/2,6261/2,PASS,formula_specific_arithmetic
+FR-053,quadrant 17,-6261/2,-6261/2,PASS,formula_specific_arithmetic
+FR-054,quadrant 17,-6261/2,-6261/2,PASS,formula_specific_arithmetic
+FR-045,cell 18,"(18, Fraction(225, 2))","(18, Fraction(225, 2))",PASS,formula_specific_arithmetic
+FR-046,midpoint 18,6433/2,6433/2,PASS,formula_specific_arithmetic
+FR-047,versed midpoint 18,2228,2228,PASS,formula_specific_arithmetic
+FR-048,inverse midpoint 18,8325/2,8325/2,PASS,formula_specific_arithmetic
+FR-051,quadrant 18,6433/2,6433/2,PASS,formula_specific_arithmetic
+FR-052,quadrant 18,6433/2,6433/2,PASS,formula_specific_arithmetic
+FR-053,quadrant 18,-6433/2,-6433/2,PASS,formula_specific_arithmetic
+FR-054,quadrant 18,-6433/2,-6433/2,PASS,formula_specific_arithmetic
+FR-045,cell 19,"(19, Fraction(225, 2))","(19, Fraction(225, 2))",PASS,formula_specific_arithmetic
+FR-046,midpoint 19,6577/2,6577/2,PASS,formula_specific_arithmetic
+FR-047,versed midpoint 19,4881/2,4881/2,PASS,formula_specific_arithmetic
+FR-048,inverse midpoint 19,8775/2,8775/2,PASS,formula_specific_arithmetic
+FR-051,quadrant 19,6577/2,6577/2,PASS,formula_specific_arithmetic
+FR-052,quadrant 19,6577/2,6577/2,PASS,formula_specific_arithmetic
+FR-053,quadrant 19,-6577/2,-6577/2,PASS,formula_specific_arithmetic
+FR-054,quadrant 19,-6577/2,-6577/2,PASS,formula_specific_arithmetic
+FR-045,cell 20,"(20, Fraction(225, 2))","(20, Fraction(225, 2))",PASS,formula_specific_arithmetic
+FR-046,midpoint 20,6693/2,6693/2,PASS,formula_specific_arithmetic
+FR-047,versed midpoint 20,5315/2,5315/2,PASS,formula_specific_arithmetic
+FR-048,inverse midpoint 20,9225/2,9225/2,PASS,formula_specific_arithmetic
+FR-051,quadrant 20,6693/2,6693/2,PASS,formula_specific_arithmetic
+FR-052,quadrant 20,6693/2,6693/2,PASS,formula_specific_arithmetic
+FR-053,quadrant 20,-6693/2,-6693/2,PASS,formula_specific_arithmetic
+FR-054,quadrant 20,-6693/2,-6693/2,PASS,formula_specific_arithmetic
+FR-045,cell 21,"(21, Fraction(225, 2))","(21, Fraction(225, 2))",PASS,formula_specific_arithmetic
+FR-046,midpoint 21,6781/2,6781/2,PASS,formula_specific_arithmetic
+FR-047,versed midpoint 21,2878,2878,PASS,formula_specific_arithmetic
+FR-048,inverse midpoint 21,9675/2,9675/2,PASS,formula_specific_arithmetic
+FR-051,quadrant 21,6781/2,6781/2,PASS,formula_specific_arithmetic
+FR-052,quadrant 21,6781/2,6781/2,PASS,formula_specific_arithmetic
+FR-053,quadrant 21,-6781/2,-6781/2,PASS,formula_specific_arithmetic
+FR-054,quadrant 21,-6781/2,-6781/2,PASS,formula_specific_arithmetic
+FR-045,cell 22,"(22, Fraction(225, 2))","(22, Fraction(225, 2))",PASS,formula_specific_arithmetic
+FR-046,midpoint 22,3420,3420,PASS,formula_specific_arithmetic
+FR-047,versed midpoint 22,3101,3101,PASS,formula_specific_arithmetic
+FR-048,inverse midpoint 22,10125/2,10125/2,PASS,formula_specific_arithmetic
+FR-051,quadrant 22,3420,3420,PASS,formula_specific_arithmetic
+FR-052,quadrant 22,3420,3420,PASS,formula_specific_arithmetic
+FR-053,quadrant 22,-3420,-3420,PASS,formula_specific_arithmetic
+FR-054,quadrant 22,-3420,-3420,PASS,formula_specific_arithmetic
+FR-045,cell 23,"(23, Fraction(225, 2))","(23, Fraction(225, 2))",PASS,formula_specific_arithmetic
+FR-046,midpoint 23,6869/2,6869/2,PASS,formula_specific_arithmetic
+FR-047,versed midpoint 23,6651/2,6651/2,PASS,formula_specific_arithmetic
+FR-048,inverse midpoint 23,10575/2,10575/2,PASS,formula_specific_arithmetic
+FR-051,quadrant 23,6869/2,6869/2,PASS,formula_specific_arithmetic
+FR-052,quadrant 23,6869/2,6869/2,PASS,formula_specific_arithmetic
+FR-053,quadrant 23,-6869/2,-6869/2,PASS,formula_specific_arithmetic
+FR-054,quadrant 23,-6869/2,-6869/2,PASS,formula_specific_arithmetic
+FR-049,complement,3431,3431,PASS,formula_specific_arithmetic
+FR-050,versine half turn,6876,6876,PASS,formula_specific_arithmetic
+FR-055,source constant,1397,1397,PASS,formula_specific_arithmetic
+FR-056,ordinate at 1800 kala,1397/2,1397/2,PASS,formula_specific_arithmetic
+FR-057,declination extrema,"(Fraction(1440, 1), Fraction(-1440, 1))","(1440, -1440)",PASS,formula_specific_arithmetic
+FR-060,shadow triangle 3/4,5,5,PASS,formula_specific_arithmetic
+FR-074,received terrestrial days,1577917828,1577917828,PASS,formula_specific_arithmetic
+FR-081,lunar_months,53433336,53433336,PASS,formula_specific_arithmetic
+FR-082,solar_months,51840000,51840000,PASS,formula_specific_arithmetic
+FR-083,intercalary_months,1593336,1593336,PASS,formula_specific_arithmetic
+FR-084,lunar_days,1603000080,1603000080,PASS,formula_specific_arithmetic
+FR-085,omitted_tithis,25082252,25082252,PASS,formula_specific_arithmetic
+FR-086,"supplied motion 60 kala, rising 1800 prana",21660,21660,PASS,formula_specific_arithmetic
+FR-088,equator zero declination,"(Fraction(10800, 1), Fraction(10800, 1))","(10800, 10800)",PASS,formula_specific_arithmetic
+FR-090,decimal places,307,307,PASS,formula_specific_arithmetic
+FR-091,square cube,"(49, 343)","(49, 343)",PASS,formula_specific_arithmetic
+FR-092,digit extraction nonperfect,"(12, 13)","(12, 13)",PASS,formula_specific_arithmetic
+FR-093,digit extraction nonperfect,"(5, 5)","(5, 5)",PASS,formula_specific_arithmetic
+FR-094,unreduced cross product,"(7, 12)","(7, 12)",PASS,formula_specific_arithmetic
+FR-095,fraction product,"(6, 15)","(6, 15)",PASS,formula_specific_arithmetic
+FR-096,fraction quotient,"(-10, 12)","(-10, 12)",PASS,formula_specific_arithmetic
+FR-097,signed division,-3/2,-3/2,PASS,formula_specific_arithmetic
+FR-098,finite progression,196,196,PASS,formula_specific_arithmetic
+FR-099,finite square sum,285,285,PASS,formula_specific_arithmetic
+FR-100,finite cube sum,2025,2025,PASS,formula_specific_arithmetic
+FR-101,pair products,26,26,PASS,formula_specific_arithmetic
+FR-106,rope diagonal square,25,25,PASS,formula_specific_arithmetic
+FR-107,finite dvikarani,577/408,577/408,PASS,formula_specific_arithmetic
+FR-108,triangle and cyclic square area,"(Fraction(36, 1), Fraction(256, 1))","(36, 256)",PASS,formula_specific_arithmetic
+FR-208,alternate squares,"(Fraction(58, 1), Fraction(40, 1))","(58, 40)",PASS,formula_specific_arithmetic
+FR-209,approximate root policy,7/5,7/5,PASS,formula_specific_arithmetic
+FR-210,triangle_given_leg,"(Fraction(3, 1), Fraction(9, 4), Fraction(15, 4))","(3, Fraction(9, 4), Fraction(15, 4))",PASS,formula_specific_arithmetic
+FR-211,triangle_given_leg,"(Fraction(3, 1), Fraction(4, 1), Fraction(5, 1))","(3, 4, 5)",PASS,formula_specific_arithmetic
+FR-212,triangle_given_hypotenuse,"(Fraction(3, 1), Fraction(4, 1), Fraction(5, 1))","(3, 4, 5)",PASS,formula_specific_arithmetic
+FR-213,triangle_given_hypotenuse,"(Fraction(4, 1), Fraction(3, 1), Fraction(5, 1))","(4, 3, 5)",PASS,formula_specific_arithmetic
+FR-214,broken_bamboo,"(Fraction(12, 1), Fraction(20, 1))","(12, 20)",PASS,formula_specific_arithmetic
+FR-229,longitudinal_saw_area,25/2,25/2,PASS,formula_specific_arithmetic
+FR-230,transverse_saw_area,8,8,PASS,formula_specific_arithmetic
+FR-231,grain_heap_estimate,600,600,PASS,formula_specific_arithmetic
+FR-232,grain_heap_estimate,300,300,PASS,formula_specific_arithmetic
+FR-233,lamp_ground_distance,72,72,PASS,formula_specific_arithmetic

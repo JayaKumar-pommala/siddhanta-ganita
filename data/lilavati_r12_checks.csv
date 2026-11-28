@@ -1,0 +1,1204 @@
+worker,locus,case,actual,expected,status
+W01,LIL-002,0 kakini to varataka,0,0,PASS
+W01,LIL-002,inverse,0,0,PASS
+W01,LIL-002,1 kakini to varataka,20,20,PASS
+W01,LIL-002,inverse,1,1,PASS
+W01,LIL-002,7/3 kakini to varataka,140/3,140/3,PASS
+W01,LIL-002,inverse,7/3,7/3,PASS
+W01,LIL-002,123 kakini to varataka,2460,2460,PASS
+W01,LIL-002,inverse,123,123,PASS
+W01,LIL-002,0 pana to kakini,0,0,PASS
+W01,LIL-002,inverse,0,0,PASS
+W01,LIL-002,1 pana to kakini,4,4,PASS
+W01,LIL-002,inverse,1,1,PASS
+W01,LIL-002,7/3 pana to kakini,28/3,28/3,PASS
+W01,LIL-002,inverse,7/3,7/3,PASS
+W01,LIL-002,123 pana to kakini,492,492,PASS
+W01,LIL-002,inverse,123,123,PASS
+W01,LIL-002,0 dramma to pana,0,0,PASS
+W01,LIL-002,inverse,0,0,PASS
+W01,LIL-002,1 dramma to pana,16,16,PASS
+W01,LIL-002,inverse,1,1,PASS
+W01,LIL-002,7/3 dramma to pana,112/3,112/3,PASS
+W01,LIL-002,inverse,7/3,7/3,PASS
+W01,LIL-002,123 dramma to pana,1968,1968,PASS
+W01,LIL-002,inverse,123,123,PASS
+W01,LIL-002,0 niska to dramma,0,0,PASS
+W01,LIL-002,inverse,0,0,PASS
+W01,LIL-002,1 niska to dramma,16,16,PASS
+W01,LIL-002,inverse,1,1,PASS
+W01,LIL-002,7/3 niska to dramma,112/3,112/3,PASS
+W01,LIL-002,inverse,7/3,7/3,PASS
+W01,LIL-002,123 niska to dramma,1968,1968,PASS
+W01,LIL-002,inverse,123,123,PASS
+W01,LIL-003,0 gunja to yava,0,0,PASS
+W01,LIL-003,inverse,0,0,PASS
+W01,LIL-003,1 gunja to yava,2,2,PASS
+W01,LIL-003,inverse,1,1,PASS
+W01,LIL-003,7/3 gunja to yava,14/3,14/3,PASS
+W01,LIL-003,inverse,7/3,7/3,PASS
+W01,LIL-003,123 gunja to yava,246,246,PASS
+W01,LIL-003,inverse,123,123,PASS
+W01,LIL-003,0 valla to gunja,0,0,PASS
+W01,LIL-003,inverse,0,0,PASS
+W01,LIL-003,1 valla to gunja,3,3,PASS
+W01,LIL-003,inverse,1,1,PASS
+W01,LIL-003,7/3 valla to gunja,7,7,PASS
+W01,LIL-003,inverse,7/3,7/3,PASS
+W01,LIL-003,123 valla to gunja,369,369,PASS
+W01,LIL-003,inverse,123,123,PASS
+W01,LIL-003,0 dharana to valla,0,0,PASS
+W01,LIL-003,inverse,0,0,PASS
+W01,LIL-003,1 dharana to valla,8,8,PASS
+W01,LIL-003,inverse,1,1,PASS
+W01,LIL-003,7/3 dharana to valla,56/3,56/3,PASS
+W01,LIL-003,inverse,7/3,7/3,PASS
+W01,LIL-003,123 dharana to valla,984,984,PASS
+W01,LIL-003,inverse,123,123,PASS
+W01,LIL-003,0 gadyanaka to dharana,0,0,PASS
+W01,LIL-003,inverse,0,0,PASS
+W01,LIL-003,1 gadyanaka to dharana,2,2,PASS
+W01,LIL-003,inverse,1,1,PASS
+W01,LIL-003,7/3 gadyanaka to dharana,14/3,14/3,PASS
+W01,LIL-003,inverse,7/3,7/3,PASS
+W01,LIL-003,123 gadyanaka to dharana,246,246,PASS
+W01,LIL-003,inverse,123,123,PASS
+W01,LIL-003,0 ghataka to valla,0,0,PASS
+W01,LIL-003,inverse,0,0,PASS
+W01,LIL-003,1 ghataka to valla,14,14,PASS
+W01,LIL-003,inverse,1,1,PASS
+W01,LIL-003,7/3 ghataka to valla,98/3,98/3,PASS
+W01,LIL-003,inverse,7/3,7/3,PASS
+W01,LIL-003,123 ghataka to valla,1722,1722,PASS
+W01,LIL-003,inverse,123,123,PASS
+W01,LIL-004,0 masa to gunja,0,0,PASS
+W01,LIL-004,inverse,0,0,PASS
+W01,LIL-004,1 masa to gunja,5,5,PASS
+W01,LIL-004,inverse,1,1,PASS
+W01,LIL-004,7/3 masa to gunja,35/3,35/3,PASS
+W01,LIL-004,inverse,7/3,7/3,PASS
+W01,LIL-004,123 masa to gunja,615,615,PASS
+W01,LIL-004,inverse,123,123,PASS
+W01,LIL-004,0 karsa to masa,0,0,PASS
+W01,LIL-004,inverse,0,0,PASS
+W01,LIL-004,1 karsa to masa,16,16,PASS
+W01,LIL-004,inverse,1,1,PASS
+W01,LIL-004,7/3 karsa to masa,112/3,112/3,PASS
+W01,LIL-004,inverse,7/3,7/3,PASS
+W01,LIL-004,123 karsa to masa,1968,1968,PASS
+W01,LIL-004,inverse,123,123,PASS
+W01,LIL-004,0 pala to karsa,0,0,PASS
+W01,LIL-004,inverse,0,0,PASS
+W01,LIL-004,1 pala to karsa,4,4,PASS
+W01,LIL-004,inverse,1,1,PASS
+W01,LIL-004,7/3 pala to karsa,28/3,28/3,PASS
+W01,LIL-004,inverse,7/3,7/3,PASS
+W01,LIL-004,123 pala to karsa,492,492,PASS
+W01,LIL-004,inverse,123,123,PASS
+W01,LIL-004,0 suvarna to karsa,0,0,PASS
+W01,LIL-004,inverse,0,0,PASS
+W01,LIL-004,1 suvarna to karsa,1,1,PASS
+W01,LIL-004,inverse,1,1,PASS
+W01,LIL-004,7/3 suvarna to karsa,7/3,7/3,PASS
+W01,LIL-004,inverse,7/3,7/3,PASS
+W01,LIL-004,123 suvarna to karsa,123,123,PASS
+W01,LIL-004,inverse,123,123,PASS
+W01,LIL-005,0 angula to yavodara,0,0,PASS
+W01,LIL-005,inverse,0,0,PASS
+W01,LIL-005,1 angula to yavodara,8,8,PASS
+W01,LIL-005,inverse,1,1,PASS
+W01,LIL-005,7/3 angula to yavodara,56/3,56/3,PASS
+W01,LIL-005,inverse,7/3,7/3,PASS
+W01,LIL-005,123 angula to yavodara,984,984,PASS
+W01,LIL-005,inverse,123,123,PASS
+W01,LIL-005,0 hasta to angula,0,0,PASS
+W01,LIL-005,inverse,0,0,PASS
+W01,LIL-005,1 hasta to angula,24,24,PASS
+W01,LIL-005,inverse,1,1,PASS
+W01,LIL-005,7/3 hasta to angula,56,56,PASS
+W01,LIL-005,inverse,7/3,7/3,PASS
+W01,LIL-005,123 hasta to angula,2952,2952,PASS
+W01,LIL-005,inverse,123,123,PASS
+W01,LIL-005,0 danda to hasta,0,0,PASS
+W01,LIL-005,inverse,0,0,PASS
+W01,LIL-005,1 danda to hasta,4,4,PASS
+W01,LIL-005,inverse,1,1,PASS
+W01,LIL-005,7/3 danda to hasta,28/3,28/3,PASS
+W01,LIL-005,inverse,7/3,7/3,PASS
+W01,LIL-005,123 danda to hasta,492,492,PASS
+W01,LIL-005,inverse,123,123,PASS
+W01,LIL-005,0 krosa to danda,0,0,PASS
+W01,LIL-005,inverse,0,0,PASS
+W01,LIL-005,1 krosa to danda,2000,2000,PASS
+W01,LIL-005,inverse,1,1,PASS
+W01,LIL-005,7/3 krosa to danda,14000/3,14000/3,PASS
+W01,LIL-005,inverse,7/3,7/3,PASS
+W01,LIL-005,123 krosa to danda,246000,246000,PASS
+W01,LIL-005,inverse,123,123,PASS
+W01,LIL-006,0 yojana to krosa,0,0,PASS
+W01,LIL-006,inverse,0,0,PASS
+W01,LIL-006,1 yojana to krosa,4,4,PASS
+W01,LIL-006,inverse,1,1,PASS
+W01,LIL-006,7/3 yojana to krosa,28/3,28/3,PASS
+W01,LIL-006,inverse,7/3,7/3,PASS
+W01,LIL-006,123 yojana to krosa,492,492,PASS
+W01,LIL-006,inverse,123,123,PASS
+W01,LIL-006,0 vamsa to hasta,0,0,PASS
+W01,LIL-006,inverse,0,0,PASS
+W01,LIL-006,1 vamsa to hasta,10,10,PASS
+W01,LIL-006,inverse,1,1,PASS
+W01,LIL-006,7/3 vamsa to hasta,70/3,70/3,PASS
+W01,LIL-006,inverse,7/3,7/3,PASS
+W01,LIL-006,123 vamsa to hasta,1230,1230,PASS
+W01,LIL-006,inverse,123,123,PASS
+W01,LIL-007,0 cubic_hasta to khari,0,0,PASS
+W01,LIL-007,inverse,0,0,PASS
+W01,LIL-007,1 cubic_hasta to khari,1,1,PASS
+W01,LIL-007,inverse,1,1,PASS
+W01,LIL-007,7/3 cubic_hasta to khari,7/3,7/3,PASS
+W01,LIL-007,inverse,7/3,7/3,PASS
+W01,LIL-007,123 cubic_hasta to khari,123,123,PASS
+W01,LIL-007,inverse,123,123,PASS
+W01,LIL-008,0 khari to drona,0,0,PASS
+W01,LIL-008,inverse,0,0,PASS
+W01,LIL-008,1 khari to drona,16,16,PASS
+W01,LIL-008,inverse,1,1,PASS
+W01,LIL-008,7/3 khari to drona,112/3,112/3,PASS
+W01,LIL-008,inverse,7/3,7/3,PASS
+W01,LIL-008,123 khari to drona,1968,1968,PASS
+W01,LIL-008,inverse,123,123,PASS
+W01,LIL-008,0 drona to adhaka,0,0,PASS
+W01,LIL-008,inverse,0,0,PASS
+W01,LIL-008,1 drona to adhaka,4,4,PASS
+W01,LIL-008,inverse,1,1,PASS
+W01,LIL-008,7/3 drona to adhaka,28/3,28/3,PASS
+W01,LIL-008,inverse,7/3,7/3,PASS
+W01,LIL-008,123 drona to adhaka,492,492,PASS
+W01,LIL-008,inverse,123,123,PASS
+W01,LIL-008,0 adhaka to prastha,0,0,PASS
+W01,LIL-008,inverse,0,0,PASS
+W01,LIL-008,1 adhaka to prastha,4,4,PASS
+W01,LIL-008,inverse,1,1,PASS
+W01,LIL-008,7/3 adhaka to prastha,28/3,28/3,PASS
+W01,LIL-008,inverse,7/3,7/3,PASS
+W01,LIL-008,123 adhaka to prastha,492,492,PASS
+W01,LIL-008,inverse,123,123,PASS
+W01,LIL-008,0 prastha to kudava,0,0,PASS
+W01,LIL-008,inverse,0,0,PASS
+W01,LIL-008,1 prastha to kudava,4,4,PASS
+W01,LIL-008,inverse,1,1,PASS
+W01,LIL-008,7/3 prastha to kudava,28/3,28/3,PASS
+W01,LIL-008,inverse,7/3,7/3,PASS
+W01,LIL-008,123 prastha to kudava,492,492,PASS
+W01,LIL-008,inverse,123,123,PASS
+W01,LIL-006,square nivartana,400,400,PASS
+W01,LIL-006,yojana in angula,768000,768000,PASS
+W01,LIL-003,cross profile,True,True,PASS
+W01,LIL-002,negative,True,True,PASS
+W01,LIL-010,एक,1,1,PASS
+W01,LIL-010,दश,10,10,PASS
+W01,LIL-010,शत,100,100,PASS
+W01,LIL-010,सहस्र,1000,1000,PASS
+W01,LIL-010,अयुत,10000,10000,PASS
+W01,LIL-010,लक्ष,100000,100000,PASS
+W01,LIL-010,प्रयुत,1000000,1000000,PASS
+W01,LIL-010,कोटि,10000000,10000000,PASS
+W01,LIL-010,अर्बुद,100000000,100000000,PASS
+W01,LIL-010,अब्ज,1000000000,1000000000,PASS
+W01,LIL-010,खर्व,10000000000,10000000000,PASS
+W01,LIL-010,निखर्व,100000000000,100000000000,PASS
+W01,LIL-010,महापद्म,1000000000000,1000000000000,PASS
+W01,LIL-010,शङ्कु,10000000000000,10000000000000,PASS
+W01,LIL-011,जलधि,100000000000000,100000000000000,PASS
+W01,LIL-011,अन्त्य,1000000000000000,1000000000000000,PASS
+W01,LIL-011,मध्य,10000000000000000,10000000000000000,PASS
+W01,LIL-011,परार्ध,100000000000000000,100000000000000000,PASS
+W02,LIL-013,sum,360,360,PASS
+W02,LIL-013,difference,9640,9640,PASS
+W02,LIL-017,place multiplication,1620,1620,PASS
+W02,LIL-017,"(4, 8)",1620,1620,PASS
+W02,LIL-017,"(10, 2)",1620,1620,PASS
+W02,LIL-017,"(20, -8)",1620,1620,PASS
+W02,LIL-017,factor split,1620,1620,PASS
+W02,LIL-017,factor split,1620,1620,PASS
+W02,LIL-017,factor split,1620,1620,PASS
+W02,LIL-017,factor split,1620,1620,PASS
+W02,LIL-017,division,"(135, 0)","(135, 0)",PASS
+W02,LIL-017,division,"(135, 0)","(135, 0)",PASS
+W02,LIL-017,division,"(135, 0)","(135, 0)",PASS
+W02,LIL-021,9,81,81,PASS
+W02,LIL-023,81,"(9, 0)","(9, 0)",PASS
+W02,LIL-021,14,196,196,PASS
+W02,LIL-023,196,"(14, 0)","(14, 0)",PASS
+W02,LIL-021,297,88209,88209,PASS
+W02,LIL-023,88209,"(297, 0)","(297, 0)",PASS
+W02,LIL-021,10005,100100025,100100025,PASS
+W02,LIL-023,100100025,"(10005, 0)","(10005, 0)",PASS
+W02,LIL-023,4,2,2,PASS
+W02,LIL-023,9,3,3,PASS
+W02,LIL-027,cube,729,729,PASS
+W02,LIL-027,cube root,9,9,PASS
+W02,LIL-027,cube,19683,19683,PASS
+W02,LIL-027,cube root,27,27,PASS
+W02,LIL-027,cube,1953125,1953125,PASS
+W02,LIL-027,cube root,125,125,PASS
+W02,LIL-021,split,81,81,PASS
+W02,LIL-021,split,196,196,PASS
+W02,LIL-021,split,196,196,PASS
+W03,LIL-031,difference,1/18,1/18,PASS
+W03,LIL-031,sum,53/15,53/15,PASS
+W03,LIL-033,nested portion,1/1280,1/1280,PASS
+W03,LIL-038,sum and remainder,"(Fraction(29, 20), Fraction(31, 20))","(Fraction(29, 20), Fraction(31, 20))",PASS
+W03,LIL-040,fraction,5,5,PASS
+W03,LIL-040,fraction,1/6,1/6,PASS
+W03,LIL-042,fraction,15/7,15/7,PASS
+W03,LIL-042,fraction,1/2,1/2,PASS
+W03,LIL-044,power,49/4,49/4,PASS
+W03,LIL-044,root,7/2,7/2,PASS
+W03,LIL-044,power,343/8,343/8,PASS
+W03,LIL-044,root,7/2,7/2,PASS
+W03,LIL-045,zero magnitude,"(5, 0, 0, 0)","(5, 0, 0, 0)",PASS
+W03,LIL-045,ordinary division by zero,True,True,PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(-180, 1))","(0, Fraction(-180, 1))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(-351, 2))","(0, Fraction(-351, 2))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(-171, 1))","(0, Fraction(-171, 1))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(-333, 2))","(0, Fraction(-333, 2))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(-162, 1))","(0, Fraction(-162, 1))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(-315, 2))","(0, Fraction(-315, 2))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(-153, 1))","(0, Fraction(-153, 1))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(-297, 2))","(0, Fraction(-297, 2))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(-144, 1))","(0, Fraction(-144, 1))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(-279, 2))","(0, Fraction(-279, 2))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(-135, 1))","(0, Fraction(-135, 1))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(-261, 2))","(0, Fraction(-261, 2))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(-126, 1))","(0, Fraction(-126, 1))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(-243, 2))","(0, Fraction(-243, 2))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(-117, 1))","(0, Fraction(-117, 1))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(-225, 2))","(0, Fraction(-225, 2))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(-108, 1))","(0, Fraction(-108, 1))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(-207, 2))","(0, Fraction(-207, 2))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(-99, 1))","(0, Fraction(-99, 1))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(-189, 2))","(0, Fraction(-189, 2))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(-90, 1))","(0, Fraction(-90, 1))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(-171, 2))","(0, Fraction(-171, 2))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(-81, 1))","(0, Fraction(-81, 1))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(-153, 2))","(0, Fraction(-153, 2))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(-72, 1))","(0, Fraction(-72, 1))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(-135, 2))","(0, Fraction(-135, 2))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(-63, 1))","(0, Fraction(-63, 1))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(-117, 2))","(0, Fraction(-117, 2))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(-54, 1))","(0, Fraction(-54, 1))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(-99, 2))","(0, Fraction(-99, 2))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(-45, 1))","(0, Fraction(-45, 1))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(-81, 2))","(0, Fraction(-81, 2))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(-36, 1))","(0, Fraction(-36, 1))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(-63, 2))","(0, Fraction(-63, 2))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(-27, 1))","(0, Fraction(-27, 1))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(-45, 2))","(0, Fraction(-45, 2))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(-18, 1))","(0, Fraction(-18, 1))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(-27, 2))","(0, Fraction(-27, 2))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(-9, 1))","(0, Fraction(-9, 1))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(-9, 2))","(0, Fraction(-9, 2))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(0, 1))","(0, Fraction(0, 1))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(9, 2))","(0, Fraction(9, 2))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(9, 1))","(0, Fraction(9, 1))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(27, 2))","(0, Fraction(27, 2))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(18, 1))","(0, Fraction(18, 1))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(45, 2))","(0, Fraction(45, 2))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(27, 1))","(0, Fraction(27, 1))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(63, 2))","(0, Fraction(63, 2))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(36, 1))","(0, Fraction(36, 1))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(81, 2))","(0, Fraction(81, 2))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(45, 1))","(0, Fraction(45, 1))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(99, 2))","(0, Fraction(99, 2))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(54, 1))","(0, Fraction(54, 1))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(117, 2))","(0, Fraction(117, 2))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(63, 1))","(0, Fraction(63, 1))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(135, 2))","(0, Fraction(135, 2))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(72, 1))","(0, Fraction(72, 1))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(153, 2))","(0, Fraction(153, 2))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(81, 1))","(0, Fraction(81, 1))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(171, 2))","(0, Fraction(171, 2))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(90, 1))","(0, Fraction(90, 1))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(189, 2))","(0, Fraction(189, 2))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(99, 1))","(0, Fraction(99, 1))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(207, 2))","(0, Fraction(207, 2))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(108, 1))","(0, Fraction(108, 1))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(225, 2))","(0, Fraction(225, 2))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(117, 1))","(0, Fraction(117, 1))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(243, 2))","(0, Fraction(243, 2))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(126, 1))","(0, Fraction(126, 1))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(261, 2))","(0, Fraction(261, 2))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(135, 1))","(0, Fraction(135, 1))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(279, 2))","(0, Fraction(279, 2))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(144, 1))","(0, Fraction(144, 1))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(297, 2))","(0, Fraction(297, 2))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(153, 1))","(0, Fraction(153, 1))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(315, 2))","(0, Fraction(315, 2))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(162, 1))","(0, Fraction(162, 1))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(333, 2))","(0, Fraction(333, 2))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(171, 1))","(0, Fraction(171, 1))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(351, 2))","(0, Fraction(351, 2))",PASS
+W03,LIL-046,retained trace,"(Fraction(0, 1), Fraction(180, 1))","(0, Fraction(180, 1))",PASS
+W03,LIL-047,specified restoration,14,14,PASS
+W03,LIL-047,zero roots,"(0, 0)","(0, 0)",PASS
+W04,LIL-050,reverse,28,28,PASS
+W04,LIL-050,forward,144,144,PASS
+W04,LIL-052,trial,48,48,PASS
+W04,LIL-053,lotus,120,120,PASS
+W04,LIL-054,remaining,540,540,PASS
+W04,LIL-055,bees,15,15,PASS
+W04,LIL-062,first construction,"(Fraction(1, 1), Fraction(3, 2))","(1, Fraction(3, 2))",PASS
+W04,LIL-062,first construction,"(Fraction(7, 2), Fraction(57, 8))","(Fraction(7, 2), Fraction(57, 8))",PASS
+W04,LIL-062,first construction,"(Fraction(31, 4), Fraction(993, 32))","(Fraction(31, 4), Fraction(993, 32))",PASS
+W04,LIL-062,second construction,"(Fraction(1, 1), Fraction(3, 2))","(1, Fraction(3, 2))",PASS
+W04,LIL-062,second construction,"(Fraction(1, 1), Fraction(9, 4))","(1, Fraction(9, 4))",PASS
+W04,LIL-062,second construction,"(Fraction(1, 1), Fraction(19, 6))","(1, Fraction(19, 6))",PASS
+W04,LIL-062,second construction,"(Fraction(1, 1), Fraction(11, 6))","(1, Fraction(11, 6))",PASS
+W04,LIL-067,root solution includes original,True,True,PASS
+W04,LIL-067,independent forward,2,2,PASS
+W04,LIL-068,root solution includes original,True,True,PASS
+W04,LIL-068,independent forward,1240,1240,PASS
+W04,LIL-069,root solution includes original,True,True,PASS
+W04,LIL-069,independent forward,6,6,PASS
+W04,LIL-070,root solution includes original,True,True,PASS
+W04,LIL-070,independent forward,10,10,PASS
+W04,LIL-071,root solution includes original,True,True,PASS
+W04,LIL-071,independent forward,1,1,PASS
+W04,LIL-072,root solution includes original,True,True,PASS
+W04,LIL-072,independent forward,1200,1200,PASS
+W04,LIL-071,double half,72,72,PASS
+W05,LIL-089,exchange,16,16,PASS
+W05,LIL-091,principal fruit,"(Fraction(625, 1), Fraction(375, 1))","(625, 375)",PASS
+W05,LIL-093,principal shares,"(Fraction(24, 1), Fraction(28, 1), Fraction(42, 1))","(24, 28, 42)",PASS
+W05,LIL-093,fruit,"(Fraction(42, 5), Fraction(42, 5), Fraction(42, 5))","(Fraction(42, 5), Fraction(42, 5), Fraction(42, 5))",PASS
+W05,LIL-118,sum,"(1, 1)","(1, 1)",PASS
+W05,LIL-120,square/cube sums,"(1, 1)","(1, 1)",PASS
+W05,LIL-118,sum,"(3, 4)","(3, 4)",PASS
+W05,LIL-120,square/cube sums,"(5, 9)","(5, 9)",PASS
+W05,LIL-118,sum,"(6, 10)","(6, 10)",PASS
+W05,LIL-120,square/cube sums,"(14, 36)","(14, 36)",PASS
+W05,LIL-118,sum,"(10, 20)","(10, 20)",PASS
+W05,LIL-120,square/cube sums,"(30, 100)","(30, 100)",PASS
+W05,LIL-118,sum,"(15, 35)","(15, 35)",PASS
+W05,LIL-120,square/cube sums,"(55, 225)","(55, 225)",PASS
+W05,LIL-118,sum,"(21, 56)","(21, 56)",PASS
+W05,LIL-120,square/cube sums,"(91, 441)","(91, 441)",PASS
+W05,LIL-118,sum,"(28, 84)","(28, 84)",PASS
+W05,LIL-120,square/cube sums,"(140, 784)","(140, 784)",PASS
+W05,LIL-118,sum,"(36, 120)","(36, 120)",PASS
+W05,LIL-120,square/cube sums,"(204, 1296)","(204, 1296)",PASS
+W05,LIL-118,sum,"(45, 165)","(45, 165)",PASS
+W05,LIL-120,square/cube sums,"(285, 2025)","(285, 2025)",PASS
+W05,LIL-122,progression,"(Fraction(74, 1), Fraction(39, 1), Fraction(585, 1))","(74, 39, 585)",PASS
+W05,LIL-123,progression,"(Fraction(42, 1), Fraction(49, 2), Fraction(196, 1))","(42, Fraction(49, 2), 196)",PASS
+W05,LIL-125,first,6,6,PASS
+W05,LIL-127,increment,22/7,22/7,PASS
+W05,LIL-129,count,18,18,PASS
+W05,LIL-131,geometric total,2147483646,2147483646,PASS
+W05,LIL-133,four-pada enumeration 1,"(2, 2, 12)","(2, 2, 12)",PASS
+W05,LIL-133,four-pada enumeration 2,"(4, 12, 240)","(4, 12, 240)",PASS
+W05,LIL-133,four-pada enumeration 3,"(8, 56, 4032)","(8, 56, 4032)",PASS
+W05,LIL-134,eight positions,"(256, 65280, 4294901760)","(256, 65280, 4294901760)",PASS
+W06,LIL-137,karna,5,5,PASS
+W06,LIL-137,koti,4,4,PASS
+W06,LIL-137,bhuja,3,3,PASS
+W06,LIL-139,squared diagonal,169/8,169/8,PASS
+W06,LIL-139,near root,3677/800,3677/800,PASS
+W06,LIL-140,floor interval,True,True,PASS
+W06,LIL-140,floor interval,True,True,PASS
+W06,LIL-140,floor interval,True,True,PASS
+W06,LIL-140,floor interval,True,True,PASS
+W06,LIL-140,floor interval,True,True,PASS
+W06,LIL-140,floor interval,True,True,PASS
+W06,LIL-140,floor interval,True,True,PASS
+W06,LIL-140,floor interval,True,True,PASS
+W06,LIL-140,floor interval,True,True,PASS
+W06,LIL-140,floor interval,True,True,PASS
+W06,LIL-140,floor interval,True,True,PASS
+W06,LIL-140,floor interval,True,True,PASS
+W06,LIL-140,floor interval,True,True,PASS
+W06,LIL-140,floor interval,True,True,PASS
+W06,LIL-140,floor interval,True,True,PASS
+W06,LIL-140,floor interval,True,True,PASS
+W06,LIL-140,floor interval,True,True,PASS
+W06,LIL-140,floor interval,True,True,PASS
+W06,LIL-140,floor interval,True,True,PASS
+W06,LIL-143,ratio,"(Fraction(12, 1), Fraction(16, 1), Fraction(20, 1))","(12, 16, 20)",PASS
+W06,LIL-143,ratio,"(Fraction(12, 1), Fraction(9, 1), Fraction(15, 1))","(12, 9, 15)",PASS
+W06,LIL-143,ratio,"(Fraction(12, 1), Fraction(5, 1), Fraction(13, 1))","(12, 5, 13)",PASS
+W06,LIL-143,difference,"(Fraction(12, 1), Fraction(35, 1), Fraction(37, 1))","(12, 35, 37)",PASS
+W06,LIL-143,difference,"(Fraction(12, 1), Fraction(16, 1), Fraction(20, 1))","(12, 16, 20)",PASS
+W06,LIL-143,difference,"(Fraction(12, 1), Fraction(9, 1), Fraction(15, 1))","(12, 9, 15)",PASS
+W06,LIL-145,hypotenuse,"(Fraction(51, 1), Fraction(68, 1), Fraction(85, 1))","(51, 68, 85)",PASS
+W06,LIL-145,hypotenuse,"(Fraction(75, 1), Fraction(40, 1), Fraction(85, 1))","(75, 40, 85)",PASS
+W06,LIL-147,square identity,25,25,PASS
+W06,LIL-147,square identity,100,100,PASS
+W06,LIL-147,square identity,169,169,PASS
+W06,LIL-147,square identity,289,289,PASS
+W06,LIL-147,square identity,400,400,PASS
+W06,LIL-147,square identity,625,625,PASS
+W06,LIL-147,square identity,676,676,PASS
+W06,LIL-147,square identity,841,841,PASS
+W06,LIL-147,square identity,1156,1156,PASS
+W06,LIL-147,square identity,1681,1681,PASS
+W06,LIL-147,square identity,1369,1369,PASS
+W06,LIL-147,square identity,1600,1600,PASS
+W06,LIL-147,square identity,2025,2025,PASS
+W06,LIL-147,square identity,2704,2704,PASS
+W06,LIL-147,square identity,3721,3721,PASS
+W06,LIL-147,square identity,2500,2500,PASS
+W06,LIL-147,square identity,2809,2809,PASS
+W06,LIL-147,square identity,3364,3364,PASS
+W06,LIL-147,square identity,4225,4225,PASS
+W06,LIL-147,square identity,5476,5476,PASS
+W06,LIL-147,square identity,7225,7225,PASS
+W06,LIL-147,square identity,4225,4225,PASS
+W06,LIL-147,square identity,4624,4624,PASS
+W06,LIL-147,square identity,5329,5329,PASS
+W06,LIL-147,square identity,6400,6400,PASS
+W06,LIL-147,square identity,7921,7921,PASS
+W06,LIL-147,square identity,10000,10000,PASS
+W06,LIL-147,square identity,12769,12769,PASS
+W06,LIL-147,square identity,6724,6724,PASS
+W06,LIL-147,square identity,7225,7225,PASS
+W06,LIL-147,square identity,8100,8100,PASS
+W06,LIL-147,square identity,9409,9409,PASS
+W06,LIL-147,square identity,11236,11236,PASS
+W06,LIL-147,square identity,13689,13689,PASS
+W06,LIL-147,square identity,16900,16900,PASS
+W06,LIL-147,square identity,21025,21025,PASS
+W06,LIL-147,square identity,10201,10201,PASS
+W06,LIL-147,square identity,10816,10816,PASS
+W06,LIL-147,square identity,11881,11881,PASS
+W06,LIL-147,square identity,13456,13456,PASS
+W06,LIL-147,square identity,15625,15625,PASS
+W06,LIL-147,square identity,18496,18496,PASS
+W06,LIL-147,square identity,22201,22201,PASS
+W06,LIL-147,square identity,26896,26896,PASS
+W06,LIL-147,square identity,32761,32761,PASS
+W06,LIL-147,square identity,14884,14884,PASS
+W06,LIL-147,square identity,15625,15625,PASS
+W06,LIL-147,square identity,16900,16900,PASS
+W06,LIL-147,square identity,18769,18769,PASS
+W06,LIL-147,square identity,21316,21316,PASS
+W06,LIL-147,square identity,24649,24649,PASS
+W06,LIL-147,square identity,28900,28900,PASS
+W06,LIL-147,square identity,34225,34225,PASS
+W06,LIL-147,square identity,40804,40804,PASS
+W06,LIL-147,square identity,48841,48841,PASS
+W06,LIL-147,square identity,21025,21025,PASS
+W06,LIL-147,square identity,21904,21904,PASS
+W06,LIL-147,square identity,23409,23409,PASS
+W06,LIL-147,square identity,25600,25600,PASS
+W06,LIL-147,square identity,28561,28561,PASS
+W06,LIL-147,square identity,32400,32400,PASS
+W06,LIL-147,square identity,37249,37249,PASS
+W06,LIL-147,square identity,43264,43264,PASS
+W06,LIL-147,square identity,50625,50625,PASS
+W06,LIL-147,square identity,59536,59536,PASS
+W06,LIL-147,square identity,70225,70225,PASS
+W06,LIL-147,square identity,28900,28900,PASS
+W06,LIL-147,square identity,29929,29929,PASS
+W06,LIL-147,square identity,31684,31684,PASS
+W06,LIL-147,square identity,34225,34225,PASS
+W06,LIL-147,square identity,37636,37636,PASS
+W06,LIL-147,square identity,42025,42025,PASS
+W06,LIL-147,square identity,47524,47524,PASS
+W06,LIL-147,square identity,54289,54289,PASS
+W06,LIL-147,square identity,62500,62500,PASS
+W06,LIL-147,square identity,72361,72361,PASS
+W06,LIL-147,square identity,84100,84100,PASS
+W06,LIL-147,square identity,97969,97969,PASS
+W06,LIL-147,square identity,38809,38809,PASS
+W06,LIL-147,square identity,40000,40000,PASS
+W06,LIL-147,square identity,42025,42025,PASS
+W06,LIL-147,square identity,44944,44944,PASS
+W06,LIL-147,square identity,48841,48841,PASS
+W06,LIL-147,square identity,53824,53824,PASS
+W06,LIL-147,square identity,60025,60025,PASS
+W06,LIL-147,square identity,67600,67600,PASS
+W06,LIL-147,square identity,76729,76729,PASS
+W06,LIL-147,square identity,87616,87616,PASS
+W06,LIL-147,square identity,100489,100489,PASS
+W06,LIL-147,square identity,115600,115600,PASS
+W06,LIL-147,square identity,133225,133225,PASS
+W06,LIL-147,square identity,51076,51076,PASS
+W06,LIL-147,square identity,52441,52441,PASS
+W06,LIL-147,square identity,54756,54756,PASS
+W06,LIL-147,square identity,58081,58081,PASS
+W06,LIL-147,square identity,62500,62500,PASS
+W06,LIL-147,square identity,68121,68121,PASS
+W06,LIL-147,square identity,75076,75076,PASS
+W06,LIL-147,square identity,83521,83521,PASS
+W06,LIL-147,square identity,93636,93636,PASS
+W06,LIL-147,square identity,105625,105625,PASS
+W06,LIL-147,square identity,119716,119716,PASS
+W06,LIL-147,square identity,136161,136161,PASS
+W06,LIL-147,square identity,155236,155236,PASS
+W06,LIL-147,square identity,177241,177241,PASS
+W06,LIL-147,square identity,66049,66049,PASS
+W06,LIL-147,square identity,67600,67600,PASS
+W06,LIL-147,square identity,70225,70225,PASS
+W06,LIL-147,square identity,73984,73984,PASS
+W06,LIL-147,square identity,78961,78961,PASS
+W06,LIL-147,square identity,85264,85264,PASS
+W06,LIL-147,square identity,93025,93025,PASS
+W06,LIL-147,square identity,102400,102400,PASS
+W06,LIL-147,square identity,113569,113569,PASS
+W06,LIL-147,square identity,126736,126736,PASS
+W06,LIL-147,square identity,142129,142129,PASS
+W06,LIL-147,square identity,160000,160000,PASS
+W06,LIL-147,square identity,180625,180625,PASS
+W06,LIL-147,square identity,204304,204304,PASS
+W06,LIL-147,square identity,231361,231361,PASS
+W06,LIL-147,square identity,84100,84100,PASS
+W06,LIL-147,square identity,85849,85849,PASS
+W06,LIL-147,square identity,88804,88804,PASS
+W06,LIL-147,square identity,93025,93025,PASS
+W06,LIL-147,square identity,98596,98596,PASS
+W06,LIL-147,square identity,105625,105625,PASS
+W06,LIL-147,square identity,114244,114244,PASS
+W06,LIL-147,square identity,124609,124609,PASS
+W06,LIL-147,square identity,136900,136900,PASS
+W06,LIL-147,square identity,151321,151321,PASS
+W06,LIL-147,square identity,168100,168100,PASS
+W06,LIL-147,square identity,187489,187489,PASS
+W06,LIL-147,square identity,209764,209764,PASS
+W06,LIL-147,square identity,235225,235225,PASS
+W06,LIL-147,square identity,264196,264196,PASS
+W06,LIL-147,square identity,297025,297025,PASS
+W06,LIL-147,square identity,105625,105625,PASS
+W06,LIL-147,square identity,107584,107584,PASS
+W06,LIL-147,square identity,110889,110889,PASS
+W06,LIL-147,square identity,115600,115600,PASS
+W06,LIL-147,square identity,121801,121801,PASS
+W06,LIL-147,square identity,129600,129600,PASS
+W06,LIL-147,square identity,139129,139129,PASS
+W06,LIL-147,square identity,150544,150544,PASS
+W06,LIL-147,square identity,164025,164025,PASS
+W06,LIL-147,square identity,179776,179776,PASS
+W06,LIL-147,square identity,198025,198025,PASS
+W06,LIL-147,square identity,219024,219024,PASS
+W06,LIL-147,square identity,243049,243049,PASS
+W06,LIL-147,square identity,270400,270400,PASS
+W06,LIL-147,square identity,301401,301401,PASS
+W06,LIL-147,square identity,336400,336400,PASS
+W06,LIL-147,square identity,375769,375769,PASS
+W06,LIL-147,square identity,131044,131044,PASS
+W06,LIL-147,square identity,133225,133225,PASS
+W06,LIL-147,square identity,136900,136900,PASS
+W06,LIL-147,square identity,142129,142129,PASS
+W06,LIL-147,square identity,148996,148996,PASS
+W06,LIL-147,square identity,157609,157609,PASS
+W06,LIL-147,square identity,168100,168100,PASS
+W06,LIL-147,square identity,180625,180625,PASS
+W06,LIL-147,square identity,195364,195364,PASS
+W06,LIL-147,square identity,212521,212521,PASS
+W06,LIL-147,square identity,232324,232324,PASS
+W06,LIL-147,square identity,255025,255025,PASS
+W06,LIL-147,square identity,280900,280900,PASS
+W06,LIL-147,square identity,310249,310249,PASS
+W06,LIL-147,square identity,343396,343396,PASS
+W06,LIL-147,square identity,380689,380689,PASS
+W06,LIL-147,square identity,422500,422500,PASS
+W06,LIL-147,square identity,469225,469225,PASS
+W06,LIL-147,square identity,160801,160801,PASS
+W06,LIL-147,square identity,163216,163216,PASS
+W06,LIL-147,square identity,167281,167281,PASS
+W06,LIL-147,square identity,173056,173056,PASS
+W06,LIL-147,square identity,180625,180625,PASS
+W06,LIL-147,square identity,190096,190096,PASS
+W06,LIL-147,square identity,201601,201601,PASS
+W06,LIL-147,square identity,215296,215296,PASS
+W06,LIL-147,square identity,231361,231361,PASS
+W06,LIL-147,square identity,250000,250000,PASS
+W06,LIL-147,square identity,271441,271441,PASS
+W06,LIL-147,square identity,295936,295936,PASS
+W06,LIL-147,square identity,323761,323761,PASS
+W06,LIL-147,square identity,355216,355216,PASS
+W06,LIL-147,square identity,390625,390625,PASS
+W06,LIL-147,square identity,430336,430336,PASS
+W06,LIL-147,square identity,474721,474721,PASS
+W06,LIL-147,square identity,524176,524176,PASS
+W06,LIL-147,square identity,579121,579121,PASS
+W06,LIL-147,square identity,195364,195364,PASS
+W06,LIL-147,square identity,198025,198025,PASS
+W06,LIL-147,square identity,202500,202500,PASS
+W06,LIL-147,square identity,208849,208849,PASS
+W06,LIL-147,square identity,217156,217156,PASS
+W06,LIL-147,square identity,227529,227529,PASS
+W06,LIL-147,square identity,240100,240100,PASS
+W06,LIL-147,square identity,255025,255025,PASS
+W06,LIL-147,square identity,272484,272484,PASS
+W06,LIL-147,square identity,292681,292681,PASS
+W06,LIL-147,square identity,315844,315844,PASS
+W06,LIL-147,square identity,342225,342225,PASS
+W06,LIL-147,square identity,372100,372100,PASS
+W06,LIL-147,square identity,405769,405769,PASS
+W06,LIL-147,square identity,443556,443556,PASS
+W06,LIL-147,square identity,485809,485809,PASS
+W06,LIL-147,square identity,532900,532900,PASS
+W06,LIL-147,square identity,585225,585225,PASS
+W06,LIL-147,square identity,643204,643204,PASS
+W06,LIL-147,square identity,707281,707281,PASS
+W06,LIL-147,square identity,235225,235225,PASS
+W06,LIL-147,square identity,238144,238144,PASS
+W06,LIL-147,square identity,243049,243049,PASS
+W06,LIL-147,square identity,250000,250000,PASS
+W06,LIL-147,square identity,259081,259081,PASS
+W06,LIL-147,square identity,270400,270400,PASS
+W06,LIL-147,square identity,284089,284089,PASS
+W06,LIL-147,square identity,300304,300304,PASS
+W06,LIL-147,square identity,319225,319225,PASS
+W06,LIL-147,square identity,341056,341056,PASS
+W06,LIL-147,square identity,366025,366025,PASS
+W06,LIL-147,square identity,394384,394384,PASS
+W06,LIL-147,square identity,426409,426409,PASS
+W06,LIL-147,square identity,462400,462400,PASS
+W06,LIL-147,square identity,502681,502681,PASS
+W06,LIL-147,square identity,547600,547600,PASS
+W06,LIL-147,square identity,597529,597529,PASS
+W06,LIL-147,square identity,652864,652864,PASS
+W06,LIL-147,square identity,714025,714025,PASS
+W06,LIL-147,square identity,781456,781456,PASS
+W06,LIL-147,square identity,855625,855625,PASS
+W06,LIL-147,square identity,280900,280900,PASS
+W06,LIL-147,square identity,284089,284089,PASS
+W06,LIL-147,square identity,289444,289444,PASS
+W06,LIL-147,square identity,297025,297025,PASS
+W06,LIL-147,square identity,306916,306916,PASS
+W06,LIL-147,square identity,319225,319225,PASS
+W06,LIL-147,square identity,334084,334084,PASS
+W06,LIL-147,square identity,351649,351649,PASS
+W06,LIL-147,square identity,372100,372100,PASS
+W06,LIL-147,square identity,395641,395641,PASS
+W06,LIL-147,square identity,422500,422500,PASS
+W06,LIL-147,square identity,452929,452929,PASS
+W06,LIL-147,square identity,487204,487204,PASS
+W06,LIL-147,square identity,525625,525625,PASS
+W06,LIL-147,square identity,568516,568516,PASS
+W06,LIL-147,square identity,616225,616225,PASS
+W06,LIL-147,square identity,669124,669124,PASS
+W06,LIL-147,square identity,727609,727609,PASS
+W06,LIL-147,square identity,792100,792100,PASS
+W06,LIL-147,square identity,863041,863041,PASS
+W06,LIL-147,square identity,940900,940900,PASS
+W06,LIL-147,square identity,1026169,1026169,PASS
+W06,LIL-147,square identity,332929,332929,PASS
+W06,LIL-147,square identity,336400,336400,PASS
+W06,LIL-147,square identity,342225,342225,PASS
+W06,LIL-147,square identity,350464,350464,PASS
+W06,LIL-147,square identity,361201,361201,PASS
+W06,LIL-147,square identity,374544,374544,PASS
+W06,LIL-147,square identity,390625,390625,PASS
+W06,LIL-147,square identity,409600,409600,PASS
+W06,LIL-147,square identity,431649,431649,PASS
+W06,LIL-147,square identity,456976,456976,PASS
+W06,LIL-147,square identity,485809,485809,PASS
+W06,LIL-147,square identity,518400,518400,PASS
+W06,LIL-147,square identity,555025,555025,PASS
+W06,LIL-147,square identity,595984,595984,PASS
+W06,LIL-147,square identity,641601,641601,PASS
+W06,LIL-147,square identity,692224,692224,PASS
+W06,LIL-147,square identity,748225,748225,PASS
+W06,LIL-147,square identity,810000,810000,PASS
+W06,LIL-147,square identity,877969,877969,PASS
+W06,LIL-147,square identity,952576,952576,PASS
+W06,LIL-147,square identity,1034289,1034289,PASS
+W06,LIL-147,square identity,1123600,1123600,PASS
+W06,LIL-147,square identity,1221025,1221025,PASS
+W06,LIL-147,square identity,391876,391876,PASS
+W06,LIL-147,square identity,395641,395641,PASS
+W06,LIL-147,square identity,401956,401956,PASS
+W06,LIL-147,square identity,410881,410881,PASS
+W06,LIL-147,square identity,422500,422500,PASS
+W06,LIL-147,square identity,436921,436921,PASS
+W06,LIL-147,square identity,454276,454276,PASS
+W06,LIL-147,square identity,474721,474721,PASS
+W06,LIL-147,square identity,498436,498436,PASS
+W06,LIL-147,square identity,525625,525625,PASS
+W06,LIL-147,square identity,556516,556516,PASS
+W06,LIL-147,square identity,591361,591361,PASS
+W06,LIL-147,square identity,630436,630436,PASS
+W06,LIL-147,square identity,674041,674041,PASS
+W06,LIL-147,square identity,722500,722500,PASS
+W06,LIL-147,square identity,776161,776161,PASS
+W06,LIL-147,square identity,835396,835396,PASS
+W06,LIL-147,square identity,900601,900601,PASS
+W06,LIL-147,square identity,972196,972196,PASS
+W06,LIL-147,square identity,1050625,1050625,PASS
+W06,LIL-147,square identity,1136356,1136356,PASS
+W06,LIL-147,square identity,1229881,1229881,PASS
+W06,LIL-147,square identity,1331716,1331716,PASS
+W06,LIL-147,square identity,1442401,1442401,PASS
+W06,LIL-147,square identity,458329,458329,PASS
+W06,LIL-147,square identity,462400,462400,PASS
+W06,LIL-147,square identity,469225,469225,PASS
+W06,LIL-147,square identity,478864,478864,PASS
+W06,LIL-147,square identity,491401,491401,PASS
+W06,LIL-147,square identity,506944,506944,PASS
+W06,LIL-147,square identity,525625,525625,PASS
+W06,LIL-147,square identity,547600,547600,PASS
+W06,LIL-147,square identity,573049,573049,PASS
+W06,LIL-147,square identity,602176,602176,PASS
+W06,LIL-147,square identity,635209,635209,PASS
+W06,LIL-147,square identity,672400,672400,PASS
+W06,LIL-147,square identity,714025,714025,PASS
+W06,LIL-147,square identity,760384,760384,PASS
+W06,LIL-147,square identity,811801,811801,PASS
+W06,LIL-147,square identity,868624,868624,PASS
+W06,LIL-147,square identity,931225,931225,PASS
+W06,LIL-147,square identity,1000000,1000000,PASS
+W06,LIL-147,square identity,1075369,1075369,PASS
+W06,LIL-147,square identity,1157776,1157776,PASS
+W06,LIL-147,square identity,1247689,1247689,PASS
+W06,LIL-147,square identity,1345600,1345600,PASS
+W06,LIL-147,square identity,1452025,1452025,PASS
+W06,LIL-147,square identity,1567504,1567504,PASS
+W06,LIL-147,square identity,1692601,1692601,PASS
+W06,LIL-147,square identity,532900,532900,PASS
+W06,LIL-147,square identity,537289,537289,PASS
+W06,LIL-147,square identity,544644,544644,PASS
+W06,LIL-147,square identity,555025,555025,PASS
+W06,LIL-147,square identity,568516,568516,PASS
+W06,LIL-147,square identity,585225,585225,PASS
+W06,LIL-147,square identity,605284,605284,PASS
+W06,LIL-147,square identity,628849,628849,PASS
+W06,LIL-147,square identity,656100,656100,PASS
+W06,LIL-147,square identity,687241,687241,PASS
+W06,LIL-147,square identity,722500,722500,PASS
+W06,LIL-147,square identity,762129,762129,PASS
+W06,LIL-147,square identity,806404,806404,PASS
+W06,LIL-147,square identity,855625,855625,PASS
+W06,LIL-147,square identity,910116,910116,PASS
+W06,LIL-147,square identity,970225,970225,PASS
+W06,LIL-147,square identity,1036324,1036324,PASS
+W06,LIL-147,square identity,1108809,1108809,PASS
+W06,LIL-147,square identity,1188100,1188100,PASS
+W06,LIL-147,square identity,1274641,1274641,PASS
+W06,LIL-147,square identity,1368900,1368900,PASS
+W06,LIL-147,square identity,1471369,1471369,PASS
+W06,LIL-147,square identity,1582564,1582564,PASS
+W06,LIL-147,square identity,1703025,1703025,PASS
+W06,LIL-147,square identity,1833316,1833316,PASS
+W06,LIL-147,square identity,1974025,1974025,PASS
+W06,LIL-147,square identity,616225,616225,PASS
+W06,LIL-147,square identity,620944,620944,PASS
+W06,LIL-147,square identity,628849,628849,PASS
+W06,LIL-147,square identity,640000,640000,PASS
+W06,LIL-147,square identity,654481,654481,PASS
+W06,LIL-147,square identity,672400,672400,PASS
+W06,LIL-147,square identity,693889,693889,PASS
+W06,LIL-147,square identity,719104,719104,PASS
+W06,LIL-147,square identity,748225,748225,PASS
+W06,LIL-147,square identity,781456,781456,PASS
+W06,LIL-147,square identity,819025,819025,PASS
+W06,LIL-147,square identity,861184,861184,PASS
+W06,LIL-147,square identity,908209,908209,PASS
+W06,LIL-147,square identity,960400,960400,PASS
+W06,LIL-147,square identity,1018081,1018081,PASS
+W06,LIL-147,square identity,1081600,1081600,PASS
+W06,LIL-147,square identity,1151329,1151329,PASS
+W06,LIL-147,square identity,1227664,1227664,PASS
+W06,LIL-147,square identity,1311025,1311025,PASS
+W06,LIL-147,square identity,1401856,1401856,PASS
+W06,LIL-147,square identity,1500625,1500625,PASS
+W06,LIL-147,square identity,1607824,1607824,PASS
+W06,LIL-147,square identity,1723969,1723969,PASS
+W06,LIL-147,square identity,1849600,1849600,PASS
+W06,LIL-147,square identity,1985281,1985281,PASS
+W06,LIL-147,square identity,2131600,2131600,PASS
+W06,LIL-147,square identity,2289169,2289169,PASS
+W06,LIL-147,square identity,708964,708964,PASS
+W06,LIL-147,square identity,714025,714025,PASS
+W06,LIL-147,square identity,722500,722500,PASS
+W06,LIL-147,square identity,734449,734449,PASS
+W06,LIL-147,square identity,749956,749956,PASS
+W06,LIL-147,square identity,769129,769129,PASS
+W06,LIL-147,square identity,792100,792100,PASS
+W06,LIL-147,square identity,819025,819025,PASS
+W06,LIL-147,square identity,850084,850084,PASS
+W06,LIL-147,square identity,885481,885481,PASS
+W06,LIL-147,square identity,925444,925444,PASS
+W06,LIL-147,square identity,970225,970225,PASS
+W06,LIL-147,square identity,1020100,1020100,PASS
+W06,LIL-147,square identity,1075369,1075369,PASS
+W06,LIL-147,square identity,1136356,1136356,PASS
+W06,LIL-147,square identity,1203409,1203409,PASS
+W06,LIL-147,square identity,1276900,1276900,PASS
+W06,LIL-147,square identity,1357225,1357225,PASS
+W06,LIL-147,square identity,1444804,1444804,PASS
+W06,LIL-147,square identity,1540081,1540081,PASS
+W06,LIL-147,square identity,1643524,1643524,PASS
+W06,LIL-147,square identity,1755625,1755625,PASS
+W06,LIL-147,square identity,1876900,1876900,PASS
+W06,LIL-147,square identity,2007889,2007889,PASS
+W06,LIL-147,square identity,2149156,2149156,PASS
+W06,LIL-147,square identity,2301289,2301289,PASS
+W06,LIL-147,square identity,2464900,2464900,PASS
+W06,LIL-147,square identity,2640625,2640625,PASS
+W06,LIL-148,three sides,"(Fraction(3, 1), Fraction(4, 1), Fraction(5, 1))","(3, 4, 5)",PASS
+W06,LIL-148,three sides,"(Fraction(5, 1), Fraction(12, 1), Fraction(13, 1))","(5, 12, 13)",PASS
+W06,LIL-148,three sides,"(Fraction(12, 1), Fraction(16, 1), Fraction(20, 1))","(12, 16, 20)",PASS
+W06,LIL-150,bamboo,"(Fraction(12, 1), Fraction(20, 1))","(12, 20)",PASS
+W06,LIL-152,meeting,"(Fraction(12, 1), Fraction(15, 1))","(12, 15)",PASS
+W06,LIL-155,lotus,"(Fraction(15, 4), Fraction(17, 4))","(Fraction(15, 4), Fraction(17, 4))",PASS
+W06,LIL-157,journey,"(Fraction(50, 1), Fraction(250, 1))","(50, 250)",PASS
+W06,LIL-159,sum,"(Fraction(8, 1), Fraction(15, 1))","(8, 15)",PASS
+W06,LIL-160,difference,"(Fraction(5, 1), Fraction(12, 1))","(5, 12)",PASS
+W06,LIL-162,crossed cords,"(Fraction(6, 1), Fraction(3, 1), Fraction(2, 1))","(6, 3, 2)",PASS
+W06,LIL-162,crossed cords,"(Fraction(6, 1), Fraction(6, 1), Fraction(4, 1))","(6, 6, 4)",PASS
+W06,LIL-162,crossed cords,"(Fraction(6, 1), Fraction(9, 1), Fraction(6, 1))","(6, 9, 6)",PASS
+W06,LIL-162,crossed cords,"(Fraction(6, 1), Fraction(12, 1), Fraction(8, 1))","(6, 12, 8)",PASS
+W06,LIL-164,impossible field,True,True,PASS
+W06,LIL-164,impossible field,True,True,PASS
+W06,LIL-167,interior,"(Fraction(5, 1), Fraction(9, 1), Karani(radicand=Fraction(144, 1), sign=1), Karani(radicand=Fraction(7056, 1), sign=1))","(5, 9, Karani(radicand=Fraction(144, 1), sign=1), Karani(radicand=Fraction(7056, 1), sign=1))",PASS
+W06,LIL-168,exterior,"(Fraction(-6, 1), Fraction(15, 1), Karani(radicand=Fraction(64, 1), sign=1), Karani(radicand=Fraction(1296, 1), sign=1))","(-6, 15, Karani(radicand=Fraction(64, 1), sign=1), Karani(radicand=Fraction(1296, 1), sign=1))",PASS
+W06,LIL-170,actual area,138,138,PASS
+W06,LIL-174,rhombus,"(Karani(radicand=Fraction(1600, 1), sign=1), Karani(radicand=Fraction(360000, 1), sign=1))","(Karani(radicand=Fraction(1600, 1), sign=1), Karani(radicand=Fraction(360000, 1), sign=1))",PASS
+W06,LIL-174,rhombus,"(Karani(radicand=Fraction(2304, 1), sign=1), Karani(radicand=Fraction(112896, 1), sign=1))","(Karani(radicand=Fraction(2304, 1), sign=1), Karani(radicand=Fraction(112896, 1), sign=1))",PASS
+W06,LIL-174,square,"(Karani(radicand=Fraction(1250, 1), sign=1), Fraction(625, 1))","(Karani(radicand=Fraction(1250, 1), sign=1), 625)",PASS
+W06,LIL-174,rectangle,"(Karani(radicand=Fraction(100, 1), sign=1), Fraction(48, 1))","(Karani(radicand=Fraction(100, 1), sign=1), 48)",PASS
+W06,LIL-175,trapezium,198,198,PASS
+W06,LIL-176,admissible diagonal 77,True,True,PASS
+W06,LIL-176,admissible diagonal 77,True,True,PASS
+W06,LIL-176,admissible diagonal 80,True,True,PASS
+W06,LIL-176,admissible diagonal 80,True,True,PASS
+W07,LIL-211,rounded chord profile,"(42, 82, 120, 154, 184, 208, 225, 236, 240)","(42, 82, 120, 154, 184, 208, 225, 236, 240)",PASS
+W07,LIL-211,rounded chord profile,"(42, 83, 120, 154, 184, 208, 226, 236, 240)","(42, 83, 120, 154, 184, 208, 226, 236, 240)",PASS
+W07,LIL-213,inverse nearest index,True,True,PASS
+W07,LIL-213,inverse nearest index,True,True,PASS
+W07,LIL-213,inverse nearest index,True,True,PASS
+W07,LIL-213,inverse nearest index,True,True,PASS
+W07,LIL-213,inverse nearest index,True,True,PASS
+W07,LIL-213,inverse nearest index,True,True,PASS
+W07,LIL-213,inverse nearest index,True,True,PASS
+W07,LIL-213,inverse nearest index,True,True,PASS
+W07,LIL-213,inverse nearest index,True,True,PASS
+W07,LIL-215,mean volume,198,198,PASS
+W07,LIL-216,mean volume,198,198,PASS
+W07,LIL-218,tapered excavation,490,490,PASS
+W07,LIL-219,pointed square,"(Fraction(1296, 1), Fraction(432, 1))","(1296, 432)",PASS
+W07,LIL-219,circular sukshma,"(Fraction(3927, 10), Fraction(1309, 10))","(Fraction(3927, 10), Fraction(1309, 10))",PASS
+W07,LIL-219,circular sthula,"(Fraction(2750, 7), Fraction(2750, 21))","(Fraction(2750, 7), Fraction(2750, 21))",PASS
+W07,LIL-222,brick quantities,"(Fraction(120, 1), Fraction(3, 64), Fraction(2560, 1), Fraction(24, 1))","(120, Fraction(3, 64), 2560, 24)",PASS
+W07,LIL-224,longitudinal,25/2,25/2,PASS
+W07,LIL-226,transverse,8,8,PASS
+W07,LIL-228,open coarse,600,600,PASS
+W07,LIL-228,open fine,6000/11,6000/11,PASS
+W07,LIL-228,open awned,2000/3,2000/3,PASS
+W07,LIL-230,wall coarse,300,300,PASS
+W07,LIL-230,wall fine,3000/11,3000/11,PASS
+W07,LIL-230,wall awned,1000/3,1000/3,PASS
+W07,LIL-230,inner coarse,150,150,PASS
+W07,LIL-230,inner fine,1500/11,1500/11,PASS
+W07,LIL-230,inner awned,500/3,500/3,PASS
+W07,LIL-231,outer coarse,450,450,PASS
+W07,LIL-231,outer fine,4500/11,4500/11,PASS
+W07,LIL-231,outer awned,500,500,PASS
+W07,LIL-237,lamp height,66,66,PASS
+W07,LIL-233,shadows,"(Fraction(7, 2), Fraction(45, 2), Fraction(25, 2), Fraction(51, 2))","(Fraction(7, 2), Fraction(45, 2), Fraction(25, 2), Fraction(51, 2))",PASS
+W07,LIL-240,two shadow,"(Fraction(156, 1), (Fraction(104, 1), Fraction(156, 1)), (Fraction(96, 1), Fraction(144, 1)))","(156, (104, 156), (96, 144))",PASS
+W08,LIL-249,dividend,"(18, 30)","(18, 30)",PASS
+W08,LIL-249,divisor,"(18, 30)","(18, 30)",PASS
+W08,LIL-249,both,"(18, 30)","(18, 30)",PASS
+W08,LIL-249,negative offset,"(45, 70)","(45, 70)",PASS
+W08,LIL-251,plus,"(11, 52)","(11, 52)",PASS
+W08,LIL-251,minus,"(2, 8)","(2, 8)",PASS
+W08,LIL-253,plus,"(2, 11)","(2, 11)",PASS
+W08,LIL-253,minus,"(1, -6)","(1, -6)",PASS
+W08,LIL-253,positive shift,"(7, 4)","(7, 4)",PASS
+W08,LIL-254,divisible offset,"(0, -4)","(0, -4)",PASS
+W08,LIL-254,divisible offset,"(0, -3)","(0, -3)",PASS
+W08,LIL-254,divisible offset,"(0, -2)","(0, -2)",PASS
+W08,LIL-254,divisible offset,"(0, -1)","(0, -1)",PASS
+W08,LIL-254,divisible offset,"(0, 0)","(0, 0)",PASS
+W08,LIL-254,divisible offset,"(0, 1)","(0, 1)",PASS
+W08,LIL-254,divisible offset,"(0, 2)","(0, 2)",PASS
+W08,LIL-254,divisible offset,"(0, 3)","(0, 3)",PASS
+W08,LIL-254,divisible offset,"(0, 4)","(0, 4)",PASS
+W08,LIL-254,divisible offset,"(0, -4)","(0, -4)",PASS
+W08,LIL-254,divisible offset,"(0, -3)","(0, -3)",PASS
+W08,LIL-254,divisible offset,"(0, -2)","(0, -2)",PASS
+W08,LIL-254,divisible offset,"(0, -1)","(0, -1)",PASS
+W08,LIL-254,divisible offset,"(0, 0)","(0, 0)",PASS
+W08,LIL-254,divisible offset,"(0, 1)","(0, 1)",PASS
+W08,LIL-254,divisible offset,"(0, 2)","(0, 2)",PASS
+W08,LIL-254,divisible offset,"(0, 3)","(0, 3)",PASS
+W08,LIL-254,divisible offset,"(0, 4)","(0, 4)",PASS
+W08,LIL-254,divisible offset,"(0, -4)","(0, -4)",PASS
+W08,LIL-254,divisible offset,"(0, -3)","(0, -3)",PASS
+W08,LIL-254,divisible offset,"(0, -2)","(0, -2)",PASS
+W08,LIL-254,divisible offset,"(0, -1)","(0, -1)",PASS
+W08,LIL-254,divisible offset,"(0, 0)","(0, 0)",PASS
+W08,LIL-254,divisible offset,"(0, 1)","(0, 1)",PASS
+W08,LIL-254,divisible offset,"(0, 2)","(0, 2)",PASS
+W08,LIL-254,divisible offset,"(0, 3)","(0, 3)",PASS
+W08,LIL-254,divisible offset,"(0, 4)","(0, 4)",PASS
+W08,LIL-254,divisible offset,"(0, -4)","(0, -4)",PASS
+W08,LIL-254,divisible offset,"(0, -3)","(0, -3)",PASS
+W08,LIL-254,divisible offset,"(0, -2)","(0, -2)",PASS
+W08,LIL-254,divisible offset,"(0, -1)","(0, -1)",PASS
+W08,LIL-254,divisible offset,"(0, 0)","(0, 0)",PASS
+W08,LIL-254,divisible offset,"(0, 1)","(0, 1)",PASS
+W08,LIL-254,divisible offset,"(0, 2)","(0, 2)",PASS
+W08,LIL-254,divisible offset,"(0, 3)","(0, 3)",PASS
+W08,LIL-254,divisible offset,"(0, 4)","(0, 4)",PASS
+W08,LIL-254,divisible offset,"(0, -4)","(0, -4)",PASS
+W08,LIL-254,divisible offset,"(0, -3)","(0, -3)",PASS
+W08,LIL-254,divisible offset,"(0, -2)","(0, -2)",PASS
+W08,LIL-254,divisible offset,"(0, -1)","(0, -1)",PASS
+W08,LIL-254,divisible offset,"(0, 0)","(0, 0)",PASS
+W08,LIL-254,divisible offset,"(0, 1)","(0, 1)",PASS
+W08,LIL-254,divisible offset,"(0, 2)","(0, 2)",PASS
+W08,LIL-254,divisible offset,"(0, 3)","(0, 3)",PASS
+W08,LIL-254,divisible offset,"(0, 4)","(0, 4)",PASS
+W08,LIL-254,divisible offset,"(0, -4)","(0, -4)",PASS
+W08,LIL-254,divisible offset,"(0, -3)","(0, -3)",PASS
+W08,LIL-254,divisible offset,"(0, -2)","(0, -2)",PASS
+W08,LIL-254,divisible offset,"(0, -1)","(0, -1)",PASS
+W08,LIL-254,divisible offset,"(0, 0)","(0, 0)",PASS
+W08,LIL-254,divisible offset,"(0, 1)","(0, 1)",PASS
+W08,LIL-254,divisible offset,"(0, 2)","(0, 2)",PASS
+W08,LIL-254,divisible offset,"(0, 3)","(0, 3)",PASS
+W08,LIL-254,divisible offset,"(0, 4)","(0, 4)",PASS
+W08,LIL-254,divisible offset,"(0, -4)","(0, -4)",PASS
+W08,LIL-254,divisible offset,"(0, -3)","(0, -3)",PASS
+W08,LIL-254,divisible offset,"(0, -2)","(0, -2)",PASS
+W08,LIL-254,divisible offset,"(0, -1)","(0, -1)",PASS
+W08,LIL-254,divisible offset,"(0, 0)","(0, 0)",PASS
+W08,LIL-254,divisible offset,"(0, 1)","(0, 1)",PASS
+W08,LIL-254,divisible offset,"(0, 2)","(0, 2)",PASS
+W08,LIL-254,divisible offset,"(0, 3)","(0, 3)",PASS
+W08,LIL-254,divisible offset,"(0, 4)","(0, 4)",PASS
+W08,LIL-254,divisible offset,"(0, -4)","(0, -4)",PASS
+W08,LIL-254,divisible offset,"(0, -3)","(0, -3)",PASS
+W08,LIL-254,divisible offset,"(0, -2)","(0, -2)",PASS
+W08,LIL-254,divisible offset,"(0, -1)","(0, -1)",PASS
+W08,LIL-254,divisible offset,"(0, 0)","(0, 0)",PASS
+W08,LIL-254,divisible offset,"(0, 1)","(0, 1)",PASS
+W08,LIL-254,divisible offset,"(0, 2)","(0, 2)",PASS
+W08,LIL-254,divisible offset,"(0, 3)","(0, 3)",PASS
+W08,LIL-254,divisible offset,"(0, 4)","(0, 4)",PASS
+W08,LIL-254,divisible offset,"(0, -4)","(0, -4)",PASS
+W08,LIL-254,divisible offset,"(0, -3)","(0, -3)",PASS
+W08,LIL-254,divisible offset,"(0, -2)","(0, -2)",PASS
+W08,LIL-254,divisible offset,"(0, -1)","(0, -1)",PASS
+W08,LIL-254,divisible offset,"(0, 0)","(0, 0)",PASS
+W08,LIL-254,divisible offset,"(0, 1)","(0, 1)",PASS
+W08,LIL-254,divisible offset,"(0, 2)","(0, 2)",PASS
+W08,LIL-254,divisible offset,"(0, 3)","(0, 3)",PASS
+W08,LIL-254,divisible offset,"(0, 4)","(0, 4)",PASS
+W08,LIL-254,divisible offset,"(0, -4)","(0, -4)",PASS
+W08,LIL-254,divisible offset,"(0, -3)","(0, -3)",PASS
+W08,LIL-254,divisible offset,"(0, -2)","(0, -2)",PASS
+W08,LIL-254,divisible offset,"(0, -1)","(0, -1)",PASS
+W08,LIL-254,divisible offset,"(0, 0)","(0, 0)",PASS
+W08,LIL-254,divisible offset,"(0, 1)","(0, 1)",PASS
+W08,LIL-254,divisible offset,"(0, 2)","(0, 2)",PASS
+W08,LIL-254,divisible offset,"(0, 3)","(0, 3)",PASS
+W08,LIL-254,divisible offset,"(0, 4)","(0, 4)",PASS
+W08,LIL-254,divisible offset,"(0, -4)","(0, -4)",PASS
+W08,LIL-254,divisible offset,"(0, -3)","(0, -3)",PASS
+W08,LIL-254,divisible offset,"(0, -2)","(0, -2)",PASS
+W08,LIL-254,divisible offset,"(0, -1)","(0, -1)",PASS
+W08,LIL-254,divisible offset,"(0, 0)","(0, 0)",PASS
+W08,LIL-254,divisible offset,"(0, 1)","(0, 1)",PASS
+W08,LIL-254,divisible offset,"(0, 2)","(0, 2)",PASS
+W08,LIL-254,divisible offset,"(0, 3)","(0, 3)",PASS
+W08,LIL-254,divisible offset,"(0, 4)","(0, 4)",PASS
+W08,LIL-254,divisible offset,"(0, -4)","(0, -4)",PASS
+W08,LIL-254,divisible offset,"(0, -3)","(0, -3)",PASS
+W08,LIL-254,divisible offset,"(0, -2)","(0, -2)",PASS
+W08,LIL-254,divisible offset,"(0, -1)","(0, -1)",PASS
+W08,LIL-254,divisible offset,"(0, 0)","(0, 0)",PASS
+W08,LIL-254,divisible offset,"(0, 1)","(0, 1)",PASS
+W08,LIL-254,divisible offset,"(0, 2)","(0, 2)",PASS
+W08,LIL-254,divisible offset,"(0, 3)","(0, 3)",PASS
+W08,LIL-254,divisible offset,"(0, 4)","(0, 4)",PASS
+W08,LIL-254,divisible offset,"(0, -4)","(0, -4)",PASS
+W08,LIL-254,divisible offset,"(0, -3)","(0, -3)",PASS
+W08,LIL-254,divisible offset,"(0, -2)","(0, -2)",PASS
+W08,LIL-254,divisible offset,"(0, -1)","(0, -1)",PASS
+W08,LIL-254,divisible offset,"(0, 0)","(0, 0)",PASS
+W08,LIL-254,divisible offset,"(0, 1)","(0, 1)",PASS
+W08,LIL-254,divisible offset,"(0, 2)","(0, 2)",PASS
+W08,LIL-254,divisible offset,"(0, 3)","(0, 3)",PASS
+W08,LIL-254,divisible offset,"(0, 4)","(0, 4)",PASS
+W08,LIL-254,divisible offset,"(0, -4)","(0, -4)",PASS
+W08,LIL-254,divisible offset,"(0, -3)","(0, -3)",PASS
+W08,LIL-254,divisible offset,"(0, -2)","(0, -2)",PASS
+W08,LIL-254,divisible offset,"(0, -1)","(0, -1)",PASS
+W08,LIL-254,divisible offset,"(0, 0)","(0, 0)",PASS
+W08,LIL-254,divisible offset,"(0, 1)","(0, 1)",PASS
+W08,LIL-254,divisible offset,"(0, 2)","(0, 2)",PASS
+W08,LIL-254,divisible offset,"(0, 3)","(0, 3)",PASS
+W08,LIL-254,divisible offset,"(0, 4)","(0, 4)",PASS
+W08,LIL-254,divisible offset,"(0, -4)","(0, -4)",PASS
+W08,LIL-254,divisible offset,"(0, -3)","(0, -3)",PASS
+W08,LIL-254,divisible offset,"(0, -2)","(0, -2)",PASS
+W08,LIL-254,divisible offset,"(0, -1)","(0, -1)",PASS
+W08,LIL-254,divisible offset,"(0, 0)","(0, 0)",PASS
+W08,LIL-254,divisible offset,"(0, 1)","(0, 1)",PASS
+W08,LIL-254,divisible offset,"(0, 2)","(0, 2)",PASS
+W08,LIL-254,divisible offset,"(0, 3)","(0, 3)",PASS
+W08,LIL-254,divisible offset,"(0, 4)","(0, 4)",PASS
+W08,LIL-254,divisible offset,"(0, -4)","(0, -4)",PASS
+W08,LIL-254,divisible offset,"(0, -3)","(0, -3)",PASS
+W08,LIL-254,divisible offset,"(0, -2)","(0, -2)",PASS
+W08,LIL-254,divisible offset,"(0, -1)","(0, -1)",PASS
+W08,LIL-254,divisible offset,"(0, 0)","(0, 0)",PASS
+W08,LIL-254,divisible offset,"(0, 1)","(0, 1)",PASS
+W08,LIL-254,divisible offset,"(0, 2)","(0, 2)",PASS
+W08,LIL-254,divisible offset,"(0, 3)","(0, 3)",PASS
+W08,LIL-254,divisible offset,"(0, 4)","(0, 4)",PASS
+W08,LIL-254,divisible offset,"(0, -4)","(0, -4)",PASS
+W08,LIL-254,divisible offset,"(0, -3)","(0, -3)",PASS
+W08,LIL-254,divisible offset,"(0, -2)","(0, -2)",PASS
+W08,LIL-254,divisible offset,"(0, -1)","(0, -1)",PASS
+W08,LIL-254,divisible offset,"(0, 0)","(0, 0)",PASS
+W08,LIL-254,divisible offset,"(0, 1)","(0, 1)",PASS
+W08,LIL-254,divisible offset,"(0, 2)","(0, 2)",PASS
+W08,LIL-254,divisible offset,"(0, 3)","(0, 3)",PASS
+W08,LIL-254,divisible offset,"(0, 4)","(0, 4)",PASS
+W08,LIL-254,divisible offset,"(0, -4)","(0, -4)",PASS
+W08,LIL-254,divisible offset,"(0, -3)","(0, -3)",PASS
+W08,LIL-254,divisible offset,"(0, -2)","(0, -2)",PASS
+W08,LIL-254,divisible offset,"(0, -1)","(0, -1)",PASS
+W08,LIL-254,divisible offset,"(0, 0)","(0, 0)",PASS
+W08,LIL-254,divisible offset,"(0, 1)","(0, 1)",PASS
+W08,LIL-254,divisible offset,"(0, 2)","(0, 2)",PASS
+W08,LIL-254,divisible offset,"(0, 3)","(0, 3)",PASS
+W08,LIL-254,divisible offset,"(0, 4)","(0, 4)",PASS
+W08,LIL-254,divisible offset,"(0, -4)","(0, -4)",PASS
+W08,LIL-254,divisible offset,"(0, -3)","(0, -3)",PASS
+W08,LIL-254,divisible offset,"(0, -2)","(0, -2)",PASS
+W08,LIL-254,divisible offset,"(0, -1)","(0, -1)",PASS
+W08,LIL-254,divisible offset,"(0, 0)","(0, 0)",PASS
+W08,LIL-254,divisible offset,"(0, 1)","(0, 1)",PASS
+W08,LIL-254,divisible offset,"(0, 2)","(0, 2)",PASS
+W08,LIL-254,divisible offset,"(0, 3)","(0, 3)",PASS
+W08,LIL-254,divisible offset,"(0, 4)","(0, 4)",PASS
+W08,LIL-254,divisible offset,"(0, -4)","(0, -4)",PASS
+W08,LIL-254,divisible offset,"(0, -3)","(0, -3)",PASS
+W08,LIL-254,divisible offset,"(0, -2)","(0, -2)",PASS
+W08,LIL-254,divisible offset,"(0, -1)","(0, -1)",PASS
+W08,LIL-254,divisible offset,"(0, 0)","(0, 0)",PASS
+W08,LIL-254,divisible offset,"(0, 1)","(0, 1)",PASS
+W08,LIL-254,divisible offset,"(0, 2)","(0, 2)",PASS
+W08,LIL-254,divisible offset,"(0, 3)","(0, 3)",PASS
+W08,LIL-254,divisible offset,"(0, 4)","(0, 4)",PASS
+W08,LIL-254,divisible offset,"(0, -4)","(0, -4)",PASS
+W08,LIL-254,divisible offset,"(0, -3)","(0, -3)",PASS
+W08,LIL-254,divisible offset,"(0, -2)","(0, -2)",PASS
+W08,LIL-254,divisible offset,"(0, -1)","(0, -1)",PASS
+W08,LIL-254,divisible offset,"(0, 0)","(0, 0)",PASS
+W08,LIL-254,divisible offset,"(0, 1)","(0, 1)",PASS
+W08,LIL-254,divisible offset,"(0, 2)","(0, 2)",PASS
+W08,LIL-254,divisible offset,"(0, 3)","(0, 3)",PASS
+W08,LIL-254,divisible offset,"(0, 4)","(0, 4)",PASS
+W08,LIL-254,divisible offset,"(0, -4)","(0, -4)",PASS
+W08,LIL-254,divisible offset,"(0, -3)","(0, -3)",PASS
+W08,LIL-254,divisible offset,"(0, -2)","(0, -2)",PASS
+W08,LIL-254,divisible offset,"(0, -1)","(0, -1)",PASS
+W08,LIL-254,divisible offset,"(0, 0)","(0, 0)",PASS
+W08,LIL-254,divisible offset,"(0, 1)","(0, 1)",PASS
+W08,LIL-254,divisible offset,"(0, 2)","(0, 2)",PASS
+W08,LIL-254,divisible offset,"(0, 3)","(0, 3)",PASS
+W08,LIL-254,divisible offset,"(0, 4)","(0, 4)",PASS
+W08,LIL-254,divisible offset,"(0, -4)","(0, -4)",PASS
+W08,LIL-254,divisible offset,"(0, -3)","(0, -3)",PASS
+W08,LIL-254,divisible offset,"(0, -2)","(0, -2)",PASS
+W08,LIL-254,divisible offset,"(0, -1)","(0, -1)",PASS
+W08,LIL-254,divisible offset,"(0, 0)","(0, 0)",PASS
+W08,LIL-254,divisible offset,"(0, 1)","(0, 1)",PASS
+W08,LIL-254,divisible offset,"(0, 2)","(0, 2)",PASS
+W08,LIL-254,divisible offset,"(0, 3)","(0, 3)",PASS
+W08,LIL-254,divisible offset,"(0, 4)","(0, 4)",PASS
+W08,LIL-254,divisible offset,"(0, -4)","(0, -4)",PASS
+W08,LIL-254,divisible offset,"(0, -3)","(0, -3)",PASS
+W08,LIL-254,divisible offset,"(0, -2)","(0, -2)",PASS
+W08,LIL-254,divisible offset,"(0, -1)","(0, -1)",PASS
+W08,LIL-254,divisible offset,"(0, 0)","(0, 0)",PASS
+W08,LIL-254,divisible offset,"(0, 1)","(0, 1)",PASS
+W08,LIL-254,divisible offset,"(0, 2)","(0, 2)",PASS
+W08,LIL-254,divisible offset,"(0, 3)","(0, 3)",PASS
+W08,LIL-254,divisible offset,"(0, 4)","(0, 4)",PASS
+W08,LIL-254,divisible offset,"(0, -4)","(0, -4)",PASS
+W08,LIL-254,divisible offset,"(0, -3)","(0, -3)",PASS
+W08,LIL-254,divisible offset,"(0, -2)","(0, -2)",PASS
+W08,LIL-254,divisible offset,"(0, -1)","(0, -1)",PASS
+W08,LIL-254,divisible offset,"(0, 0)","(0, 0)",PASS
+W08,LIL-254,divisible offset,"(0, 1)","(0, 1)",PASS
+W08,LIL-254,divisible offset,"(0, 2)","(0, 2)",PASS
+W08,LIL-254,divisible offset,"(0, 3)","(0, 3)",PASS
+W08,LIL-254,divisible offset,"(0, 4)","(0, 4)",PASS
+W08,LIL-254,divisible offset,"(0, -4)","(0, -4)",PASS
+W08,LIL-254,divisible offset,"(0, -3)","(0, -3)",PASS
+W08,LIL-254,divisible offset,"(0, -2)","(0, -2)",PASS
+W08,LIL-254,divisible offset,"(0, -1)","(0, -1)",PASS
+W08,LIL-254,divisible offset,"(0, 0)","(0, 0)",PASS
+W08,LIL-254,divisible offset,"(0, 1)","(0, 1)",PASS
+W08,LIL-254,divisible offset,"(0, 2)","(0, 2)",PASS
+W08,LIL-254,divisible offset,"(0, 3)","(0, 3)",PASS
+W08,LIL-254,divisible offset,"(0, 4)","(0, 4)",PASS
+W08,LIL-254,divisible offset,"(0, -4)","(0, -4)",PASS
+W08,LIL-254,divisible offset,"(0, -3)","(0, -3)",PASS
+W08,LIL-254,divisible offset,"(0, -2)","(0, -2)",PASS
+W08,LIL-254,divisible offset,"(0, -1)","(0, -1)",PASS
+W08,LIL-254,divisible offset,"(0, 0)","(0, 0)",PASS
+W08,LIL-254,divisible offset,"(0, 1)","(0, 1)",PASS
+W08,LIL-254,divisible offset,"(0, 2)","(0, 2)",PASS
+W08,LIL-254,divisible offset,"(0, 3)","(0, 3)",PASS
+W08,LIL-254,divisible offset,"(0, 4)","(0, 4)",PASS
+W08,LIL-254,divisible offset,"(0, -4)","(0, -4)",PASS
+W08,LIL-254,divisible offset,"(0, -3)","(0, -3)",PASS
+W08,LIL-254,divisible offset,"(0, -2)","(0, -2)",PASS
+W08,LIL-254,divisible offset,"(0, -1)","(0, -1)",PASS
+W08,LIL-254,divisible offset,"(0, 0)","(0, 0)",PASS
+W08,LIL-254,divisible offset,"(0, 1)","(0, 1)",PASS
+W08,LIL-254,divisible offset,"(0, 2)","(0, 2)",PASS
+W08,LIL-254,divisible offset,"(0, 3)","(0, 3)",PASS
+W08,LIL-254,divisible offset,"(0, 4)","(0, 4)",PASS
+W08,LIL-254,divisible offset,"(0, -4)","(0, -4)",PASS
+W08,LIL-254,divisible offset,"(0, -3)","(0, -3)",PASS
+W08,LIL-254,divisible offset,"(0, -2)","(0, -2)",PASS
+W08,LIL-254,divisible offset,"(0, -1)","(0, -1)",PASS
+W08,LIL-254,divisible offset,"(0, 0)","(0, 0)",PASS
+W08,LIL-254,divisible offset,"(0, 1)","(0, 1)",PASS
+W08,LIL-254,divisible offset,"(0, 2)","(0, 2)",PASS
+W08,LIL-254,divisible offset,"(0, 3)","(0, 3)",PASS
+W08,LIL-254,divisible offset,"(0, 4)","(0, 4)",PASS
+W08,LIL-255,solution family,"(0, 0)","(0, 0)",PASS
+W08,LIL-255,solution family,"(13, 5)","(13, 5)",PASS
+W08,LIL-255,solution family,"(26, 10)","(26, 10)",PASS
+W08,LIL-255,solution family,"(0, 5)","(0, 5)",PASS
+W08,LIL-255,solution family,"(13, 10)","(13, 10)",PASS
+W08,LIL-255,solution family,"(26, 15)","(26, 15)",PASS
+W08,LIL-258,remainder level,533,533,PASS
+W08,LIL-258,remainder level,351,351,PASS
+W08,LIL-258,remainder level,234,234,PASS
+W08,LIL-258,remainder level,52,52,PASS
+W08,LIL-260,simultaneous remainders,"(14, 21, (14,))","(14, 21, (14,))",PASS
+W09,LIL-262,count,2,2,PASS
+W09,LIL-262,sum,110,110,PASS
+W09,LIL-262,independent enumeration,"(2, 110)","(2, 110)",PASS
+W09,LIL-262,count,6,6,PASS
+W09,LIL-262,sum,4440,4440,PASS
+W09,LIL-262,independent enumeration,"(6, 4440)","(6, 4440)",PASS
+W09,LIL-262,count,40320,40320,PASS
+W09,LIL-262,sum,2463999975360,2463999975360,PASS
+W09,LIL-262,independent enumeration,"(40320, 2463999975360)","(40320, 2463999975360)",PASS
+W09,LIL-265,count,6,6,PASS
+W09,LIL-265,sum,9999,9999,PASS
+W09,LIL-265,independent enumeration,"(6, 9999)","(6, 9999)",PASS
+W09,LIL-265,count,20,20,PASS
+W09,LIL-265,sum,1199988,1199988,PASS
+W09,LIL-265,independent enumeration,"(20, 1199988)","(20, 1199988)",PASS
+W09,LIL-263,distinguished emblems,3628800,3628800,PASS
+W09,LIL-263,distinguished emblems,24,24,PASS
+W09,LIL-267,six distinct digits,60480,60480,PASS
+W09,LIL-267,enumeration,60480,60480,PASS
+W09,LIL-270,five positions sum 13,495,495,PASS
+W09,LIL-270,enumeration,495,495,PASS

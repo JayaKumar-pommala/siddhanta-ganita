@@ -1,0 +1,81 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ग्रहगणितम् — Planetary mathematics</title><link rel="stylesheet" href="/application/style.css"></head><body class="reader"><nav class="readerbar"><a href="/">← Research workbench</a><a href="/shared/dossiers/baseline/research/PLANETARY_MATHEMATICS.md">Original Markdown</a></nav><article><h1 id="गरहगणतम-planetary-mathematics">ग्रहगणितम् — Planetary mathematics</h1>
+<p><a href="/application/library/shared/dossiers/baseline/research/RESEARCH_INDEX.md.html">Research index</a> · <a href="/application/library/shared/dossiers/baseline/research/SANSKRIT_VERSES.md.html">Complete Sanskrit anthology</a> · <a href="/application/library/shared/dossiers/baseline/docs/FORMULAS.md.html">Formula register</a></p>
+<p><strong>Evidence policy.</strong> Original Sanskrit is primary. Pre-1500 Sanskrit commentary is supplementary when actually checked; uncertain and 1500–1600 dating is held, post-1600 is reference only. All derivations below distinguish the textual prescription from derived arithmetic and engineering. Figures are newly authored explanations, not manuscript illustrations. Modern comparisons are outside the native procedure.</p>
+<p><strong>Primary loci:</strong> <a href="/application/library/shared/dossiers/baseline/research/SANSKRIT_VERSES.md.html#ss-2-14">SS 2.14</a>, <a href="/application/library/shared/dossiers/baseline/research/SANSKRIT_VERSES.md.html#ss-2-29">SS 2.29</a>, <a href="/application/library/shared/dossiers/baseline/research/SANSKRIT_VERSES.md.html#ss-1-29">SS 1.29</a>, <a href="/application/library/shared/dossiers/baseline/research/SANSKRIT_VERSES.md.html#ss-1-30">SS 1.30</a>, <a href="/application/library/shared/dossiers/baseline/research/SANSKRIT_VERSES.md.html#ss-1-31">SS 1.31</a>, <a href="/application/library/shared/dossiers/baseline/research/SANSKRIT_VERSES.md.html#ss-1-32">SS 1.32</a>, <a href="/application/library/shared/dossiers/baseline/research/SANSKRIT_VERSES.md.html#ss-1-33">SS 1.33</a>, <a href="/application/library/shared/dossiers/baseline/research/SANSKRIT_VERSES.md.html#ss-1-39">SS 1.39</a>, <a href="/application/library/shared/dossiers/baseline/research/SANSKRIT_VERSES.md.html#ss-1-53">SS 1.53</a>, <a href="/application/library/shared/dossiers/baseline/research/SANSKRIT_VERSES.md.html#ss-1-54">SS 1.54</a>, <a href="/application/library/shared/dossiers/baseline/research/SANSKRIT_VERSES.md.html#ss-2-38">SS 2.38</a>, <a href="/application/library/shared/dossiers/baseline/research/SANSKRIT_VERSES.md.html#ss-2-39">SS 2.39</a>. See each linked मूलश्लोक for the full quotation, translation, lexical notes, working अन्वय or procedural sense and source status.</p>
+<h2 id="distinct-model-registers">Distinct model registers</h2>
+<p>SS 1.29–39 list a received युग cycle profile. Keep each count with its witness and denominator. In particular, mean बुध and शुक्र share the solar count, whereas their शीघ्र references have separate counts. चन्द्रोच्च and चन्द्रपात are additional registers; the latter is explicitly reverse-moving. The signed representation is an engineering implementation of that direction, not a new numerical witness.</p>
+<table>
+<thead>
+<tr>
+<th>Body/register</th>
+<th style="text-align:right">Cycles per युग</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>sun</code></td>
+<td style="text-align:right">4320000</td>
+<td>SS 1.29–33, 1.54</td>
+</tr>
+<tr>
+<td><code>moon</code></td>
+<td style="text-align:right">57753336</td>
+<td>SS 1.29–33, 1.54</td>
+</tr>
+<tr>
+<td><code>mars</code></td>
+<td style="text-align:right">2296832</td>
+<td>SS 1.29–33, 1.54</td>
+</tr>
+<tr>
+<td><code>mercury_mean</code></td>
+<td style="text-align:right">4320000</td>
+<td>SS 1.29–33, 1.54</td>
+</tr>
+<tr>
+<td><code>mercury_sighra</code></td>
+<td style="text-align:right">17937060</td>
+<td>SS 1.29–33, 1.54</td>
+</tr>
+<tr>
+<td><code>jupiter</code></td>
+<td style="text-align:right">364220</td>
+<td>SS 1.29–33, 1.54</td>
+</tr>
+<tr>
+<td><code>venus_mean</code></td>
+<td style="text-align:right">4320000</td>
+<td>SS 1.29–33, 1.54</td>
+</tr>
+<tr>
+<td><code>venus_sighra</code></td>
+<td style="text-align:right">7022376</td>
+<td>SS 1.29–33, 1.54</td>
+</tr>
+<tr>
+<td><code>saturn</code></td>
+<td style="text-align:right">146568</td>
+<td>SS 1.29–33, 1.54</td>
+</tr>
+<tr>
+<td><code>moon_apogee</code></td>
+<td style="text-align:right">488203</td>
+<td>SS 1.29–33, 1.54</td>
+</tr>
+<tr>
+<td><code>moon_node</code></td>
+<td style="text-align:right">-232238</td>
+<td>SS 1.29–33, 1.54</td>
+</tr>
+</tbody>
+</table>
+<p>D=1582237828−4320000=1577917828 terrestrial days from the stated stellar/solar counts. The native rule SS 1.53 is multiply elapsed दिनराशि by स्वभगण and divide by D; the fractional cycle is converted to भगण subdivisions. With a supplied origin A0 the code expresses this as (A0+21600 Nd/D) mod 21600. At d=0 return A0; at d=D the count is integral, so the normalized result returns A0. This is closure by construction, not a test of the historical epoch or observed positions. For d=1 and zero origin, the solar mean advance is 23328000000/394479457≈59.136159 कला. The reverse node is represented by a small negative advance and its positive cyclic representative.</p>
+<p><img alt="Separate mean-motion and correction stages" src="/shared/dossiers/baseline/assets/images/planetary-stages.svg"/></p>
+<h2 id="कनदर-and-मनद-magnitude">केन्द्र and मान्द magnitude</h2>
+<p>SS 2.29 forms anomalies by subtracting the ग्रह from मन्दोच्च and शीघ्र reference; SS 2.30 gives component magnitudes by quarter. SS 2.38 interpolates between the stated odd/even periphery values. In the bounded magnitude function, supply endpoints e,o in भाग, form j=abs(J(A)), p=e+(o−e)j/R. At j=0 and j=R this returns e and o respectively. SS 2.39 scales the भुज and कोटि components by p/360, then recovers the arc of the भुज component.</p>
+<p>Example (illustrative supplied endpoints, not historical planetary constants): A=1800, e=30,o=40; j=1719, p=35, j p/360=1337/8=167.125. Since this lies in the first table interval, its inverse is 1337/8 कला. The intermediate complementary component, correction sign, and iteration order must be obtained from the native sequence rather than inferred from this magnitude.</p>
+<h2 id="pending-computational-milestones">Pending computational milestones</h2>
+<p>The current implementation does not select historical epoch, calculate absolute अहर्गण from a date, implement complete शीघ्र correction, the source's correction sign/iteration sequence, corrected daily motion, वक्रगति or ग्रहविक्षेप. These belong to the subsequent verses (see <a href="/shared/dossiers/baseline/data/milestone_status.csv">milestone ledger</a>). Do not report this mean-position function as a full स्फुट ग्रह calculation. SS 2.14's observational aim does not by itself establish accuracy or fill missing formulas.</p>
+<p><strong>API:</strong> <a href="/shared/dossiers/baseline/src/astronomy_math.py"><code>src/astronomy_math.py</code></a> <code>mean_position</code>, <code>manda_magnitude</code>. The native tests check origin and cycle closure for the modeled counts.</p>
+</article></body></html>

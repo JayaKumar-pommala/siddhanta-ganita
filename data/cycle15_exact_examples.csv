@@ -1,0 +1,48 @@
+worker,case,actual,expected,example_ids,locus,source,result
+C15-W01,sum and difference,"(360, 9640)","(360, 9640)",E-013-01,LIL-013,research/ARITHMETIC.md#living-opening-lil-013,PASS
+C15-W02,LIL-021 root roundtrip,9,9,,LIL-021,research/ARITHMETIC.md#living-opening-lil-021,PASS
+C15-W02,LIL-021 root roundtrip,14,14,,LIL-021,research/ARITHMETIC.md#living-opening-lil-021,PASS
+C15-W02,LIL-021 root roundtrip,297,297,,LIL-021,research/ARITHMETIC.md#living-opening-lil-021,PASS
+C15-W02,LIL-021 root roundtrip,10005,10005,,LIL-021,research/ARITHMETIC.md#living-opening-lil-021,PASS
+C15-W03,addition common denominator,53/15,53/15,E-031-01-01,LIL-031,research/FRACTIONS.md#living-opening-lil-031,PASS
+C15-W03,subtraction common denominator,1/18,1/18,E-031-01-02,LIL-031,research/FRACTIONS.md#living-opening-lil-031,PASS
+C15-W03,addition of absolute quarter,9/4,9/4,E-035-01-01,LIL-035,research/FRACTIONS.md#living-opening-lil-035,PASS
+C15-W03,subtraction of absolute quarter,11/4,11/4,E-035-01-02,LIL-035,research/FRACTIONS.md#living-opening-lil-035,PASS
+C15-W04,reverse original,28,28,E-050-01,LIL-050,research/ALGEBRA.md#living-opening-lil-050,PASS
+C15-W04,sum difference,"(Fraction(63, 1), Fraction(38, 1))","(63, 38)",E-057-01,LIL-057,research/ALGEBRA.md#living-03-lil-057,PASS
+C15-W04,square difference,"(Fraction(29, 1), Fraction(21, 1))","(29, 21)",E-059-01,LIL-059,research/ALGEBRA.md#living-03-lil-059,PASS
+C15-W05,saffron quantity and units,"(Fraction(105, 2), ((52, 2), Fraction(0, 1)))","(Fraction(105, 2), ((52, 2), Fraction(0, 1)))",E-074-01,LIL-074,research/PROPORTIONAL_MATHEMATICS.md#living-04-lil-074,PASS
+C15-W05,camphor price and units,"(Fraction(182, 9), ((20, 3, 8, 3, 11), Fraction(1, 9)))","(Fraction(182, 9), ((20, 3, 8, 3, 11), Fraction(1, 9)))",E-075-01,LIL-075,research/PROPORTIONAL_MATHEMATICS.md#living-04-lil-075,PASS
+C15-W06,four streams,1/12,1/12,E-097-01,LIL-097,research/MIXTURE_MATHEMATICS.md#living-06-lil-097,PASS
+C15-W07,nine rows successive sums,"((1, 1), (3, 4), (6, 10), (10, 20), (15, 35), (21, 56), (28, 84), (36, 120), (45, 165))","((1, 1), (3, 4), (6, 10), (10, 20), (15, 35), (21, 56), (28, 84), (36, 120), (45, 165))",E-118-01,LIL-118,research/SERIES.md#living-07-lil-118,PASS
+C15-W07,nine rows square/cube sums,"((1, 1), (5, 9), (14, 36), (30, 100), (55, 225), (91, 441), (140, 784), (204, 1296), (285, 2025))","((1, 1), (5, 9), (14, 36), (30, 100), (55, 225), (91, 441), (140, 784), (204, 1296), (285, 2025))",E-120-01,LIL-120,research/SERIES.md#living-07-lil-120,PASS
+C15-W07,"last, middle and total","(42, Fraction(49, 2), Fraction(196, 1))","(42, Fraction(49, 2), 196)",E-123-01,LIL-123,research/SERIES.md#living-07-lil-123,PASS
+C15-W08,right triangle 1,5,5,E-137-01-01,LIL-137,research/PLANE_GEOMETRY.md#living-09-lil-137,PASS
+C15-W08,right triangle 2,4,4,E-137-01-02,LIL-137,research/PLANE_GEOMETRY.md#living-09-lil-137,PASS
+C15-W08,right triangle 3,3,3,E-137-01-03,LIL-137,research/PLANE_GEOMETRY.md#living-09-lil-137,PASS
+C15-W08,circumference,"(Fraction(27489, 1250), Fraction(22, 1))","(Fraction(27489, 1250), 22)",E-200-01-01,LIL-200,research/CIRCULAR_GEOMETRY.md#living-06-lil-200,PASS
+C15-W08,reverse diameter,"(Fraction(2500, 357), Fraction(7, 1))","(Fraction(2500, 357), 7)",E-200-01-02,LIL-200,research/CIRCULAR_GEOMETRY.md#living-06-lil-200,PASS
+C15-W08,minor sagitta,1,1,E-205-01-01,LIL-205,research/CIRCULAR_GEOMETRY.md#living-07-lil-205,PASS
+C15-W08,chord,6,6,E-205-01-02,LIL-205,research/CIRCULAR_GEOMETRY.md#living-07-lil-205,PASS
+C15-W08,diameter,10,10,E-205-01-03,LIL-205,research/CIRCULAR_GEOMETRY.md#living-07-lil-205,PASS
+C15-W09,sampled irregular excavation,198,198,E-215-01,LIL-215,research/SOLID_GEOMETRY.md#living-07-lil-215,PASS
+C15-W09,tapered excavation,490,490,E-218-01,LIL-218,research/SOLID_GEOMETRY.md#living-08-lil-218,PASS
+C15-W09,pointed square,"(Fraction(1296, 1), Fraction(432, 1))","(1296, 432)",E-219-01-01,LIL-219,research/SOLID_GEOMETRY.md#living-08-lil-219,PASS
+C15-W09,pointed circle both profiles,"((Fraction(3927, 10), Fraction(1309, 10)), (Fraction(2750, 7), Fraction(2750, 21)))","((Fraction(3927, 10), Fraction(1309, 10)), (Fraction(2750, 7), Fraction(2750, 21)))",E-219-01-02,LIL-219,research/SOLID_GEOMETRY.md#living-08-lil-219,PASS
+C15-W10,"construction, brick, count, courses","(Fraction(120, 1), Fraction(3, 64), Fraction(2560, 1), Fraction(24, 1))","(120, Fraction(3, 64), 2560, 24)",E-222-01,LIL-222,research/SOLID_GEOMETRY.md#living-08-lil-222,PASS
+C15-W10,longitudinal cut,25/2,25/2,E-224-01,LIL-224,research/MEASUREMENT_SYSTEMS.md#living-12-lil-224,PASS
+C15-W10,transverse cut,8,8,E-226-01,LIL-226,research/MEASUREMENT_SYSTEMS.md#living-12-lil-226,PASS
+C15-W11,coarse,600,600,E-228-01-01,LIL-228,research/SOLID_GEOMETRY.md#living-12-lil-228,PASS
+C15-W11,fine,6000/11,6000/11,E-228-01-02,LIL-228,research/SOLID_GEOMETRY.md#living-12-lil-228,PASS
+C15-W11,awned,2000/3,2000/3,E-228-01-03,LIL-228,research/SOLID_GEOMETRY.md#living-12-lil-228,PASS
+C15-W12,lamp shadow,1/2,1/2,E-235-01,LIL-235,research/SHADOW_MATHEMATICS.md#living-01-lil-235,PASS
+C15-W12,lamp height,66,66,E-237-01,LIL-237,research/SHADOW_MATHEMATICS.md#living-12-lil-237,PASS
+C15-W13,combined remainder,"(14, 21, (14,))","(14, 21, (14,))",E-260-01,LIL-260,research/KUTTAKA.md#living-04-lil-260,PASS
+C15-W14,E-262-01-01,"(2, 110)","(2, 110)",E-262-01-01,LIL-262,research/COMBINATORICS.md#living-04-lil-262,PASS
+C15-W14,E-262-01-02,"(6, 4440)","(6, 4440)",E-262-01-02,LIL-262,research/COMBINATORICS.md#living-04-lil-262,PASS
+C15-W14,E-262-01-03,"(40320, 2463999975360)","(40320, 2463999975360)",E-262-01-03,LIL-262,research/COMBINATORICS.md#living-04-lil-262,PASS
+C15-W14,E-265-01-01,"(6, 9999)","(6, 9999)",E-265-01-01,LIL-265,research/COMBINATORICS.md#living-04-lil-265,PASS
+C15-W14,E-265-01-02,"(20, 1199988)","(20, 1199988)",E-265-01-02,LIL-265,research/COMBINATORICS.md#living-04-lil-265,PASS
+C15-W14,ten attributes,3628800,3628800,E-263-01-01,LIL-263,research/COMBINATORICS.md#living-04-lil-263,PASS
+C15-W14,four attributes,24,24,E-263-01-02,LIL-263,research/COMBINATORICS.md#living-04-lil-263,PASS
+C15-W14,six distinct nonzero digits,60480,60480,E-267-01,LIL-267,research/COMBINATORICS.md#living-04-lil-267,PASS

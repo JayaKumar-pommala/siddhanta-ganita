@@ -1,0 +1,300 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>गणनाविधिः — Native algorithm register</title><link rel="stylesheet" href="/application/style.css"></head><body class="reader"><nav class="readerbar"><a href="/">← Research workbench</a><a href="/research/NATIVE_ALGORITHMS.md">Original Markdown</a></nav><article><h1 id="गणनवध-native-algorithm-register">गणनाविधिः — Native algorithm register</h1>
+<p><a href="/application/library/research/RESEARCH_INDEX.md.html">Research index</a> · <a href="/application/library/research/SANSKRIT_VERSES.md.html">Sanskrit anthology</a> · <a href="/application/library/docs/FORMULAS.md.html">Formula register</a> · <a href="/application/library/docs/API.md.html">API</a></p>
+<h2 id="data-contracts-and-evidence">Data contracts and evidence</h2>
+<p>Use native कला for arcs, scaled circle lengths for J/K/V, प्राण or नाडी for durations, and the specified day or revolution counts for planetary motion. <code>Fraction</code> preserves rational calculations; <code>Decimal</code> square roots have declared precision. A numeric argument does not identify its unit. Select an immutable textual table profile before calculating; the AB profile uses the explicitly stated interpolation policy from SS. Never silently substitute a modern procedure or overwrite a witness. Inputs such as a selected latitude, apparent diameter, epoch or anomaly reference must be supplied by the caller or by a separately established native procedure.</p>
+<h2 id="a01-tabular-forward-and-inverse">A01 — Tabular forward and inverse</h2>
+<p><strong>Loci:</strong> <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-2-29">SS 2.29–33</a>. <a href="/src/jya.py"><code>src/jya.py</code></a>.</p>
+<pre><code class="language-text">forward(A):
+  normalize A into one turn when full-circle output is requested
+  determine quadrant, folded arc q, and sign
+  if q == 5400: return sign * table[24]
+  n, r := quotient and remainder of q / 225
+  return sign * (table[n] + r * (table[n+1]-table[n])/225)
+
+inverse(y):
+  require abs(y) &lt;= 3438
+  choose principal sign and magnitude
+  if magnitude == 3438: return sign * 5400
+  choose n such that table[n] &lt;= magnitude &lt; table[n+1]
+  return sign * (225*n + 225*(magnitude-table[n])/(table[n+1]-table[n]))
+</code></pre>
+<p>Signs are an explicit engine representation; the source's anomaly correction directions remain separate. The lower-level one-quadrant API rejects out-of-domain arcs. The versed table can be independently interpolated; K and V full-circle extensions use the complement relationships. Example forward(1440)=1397; inverse(1397)=1440. See <a href="/application/library/research/TRIGONOMETRY.md.html">trigonometry</a> for full tables and figures.</p>
+<h2 id="a02-decode-and-reconstruct">A02 — Decode and reconstruct</h2>
+<p><strong>Loci:</strong> <a href="/application/library/research/SANSKRIT_VERSES.md.html#ab-1-2">AB 1.2 and 1.12</a>, <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-2-15">SS 2.15–22</a>. <a href="/src/numerals.py"><code>src/numerals.py</code></a>, <a href="/src/profiles.py"><code>src/profiles.py</code></a>, <a href="/src/recurrence.py"><code>src/recurrence.py</code></a>.</p>
+<ol>
+<li>Parse one supported consonant cluster at a time; sum constituent consonant values. Multiply by the attached supported vowel factor (inherent अ or इ). Sum the resulting syllable groups to obtain an encoded difference.</li>
+<li>Accumulate the 24 differences from J[0]=0. Verify integer, strictly increasing nodes and endpoint R=3438; retain the source identifier.</li>
+<li>The separate recurrence initializes d=225 and J=225, repeatedly subtracts J/225 from d and adds the new d to J. Its result is research only and cannot construct a validated canonical table when the endpoint differs.</li>
+<li>The SS word-numeral decodings are a curated register, not a universal implemented parser. Verify witness word forms separately; the 710 lexical compound remains an open reading.</li>
+</ol>
+<h2 id="a03-exact-circle-geometric-reconstruction">A03 — Exact-circle geometric reconstruction</h2>
+<p><strong>Loci:</strong> <a href="/application/library/research/SANSKRIT_VERSES.md.html#ab-2-9">AB 2.9–11</a>, <a href="/application/library/research/SANSKRIT_VERSES.md.html#ab-2-17">AB 2.17</a>. <a href="/src/geometry.py"><code>src/geometry.py</code></a>.</p>
+<ul>
+<li>Given sagitta V in [0,2R], form V(2R−V) and take its nonnegative square root. Given J in [−R,R], choose minor or major branch before computing the sagitta.</li>
+<li>For the derived half-arc construction, compute the positive square root of R(R−K)/2. The geometric table begins with J(1800)=R/2, halves three times to the 225-कला step and applies derived component composition. Use stated Decimal precision; do not round to the integer witness.</li>
+<li>Inputs outside geometric domain are rejected. See <a href="/application/library/research/CIRCULAR_GEOMETRY.md.html">circular geometry</a> for proofs and the two-sagitta illustration.</li>
+</ul>
+<h2 id="a04-time-angle-conversion">A04 — Time-angle conversion</h2>
+<p><strong>Loci:</strong> <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-1-11">SS 1.11–13</a>, <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-1-28">SS 1.28</a>, <a href="/application/library/research/SANSKRIT_VERSES.md.html#ab-1-6">AB 1.6</a>, <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-9-5">SS 9.5</a>. <a href="/src/prana.py"><code>src/prana.py</code></a>, <a href="/src/units.py"><code>src/units.py</code></a>.</p>
+<p>Multiply विनाडी by 6, नाडी by 360, and cycles by 21600 to represent durations in प्राण. For the specified uniform rotation correspondence return the same numeric count in कला; do not normalize an elapsed increment unless explicitly requested. Divide a prescribed lagna interval in प्राण by 60 for कालांश. Any conversion to another time scale takes an explicit day duration and belongs to a separate reference boundary. Cycle month counts are documented in <a href="/application/library/research/TIME_MATHEMATICS.md.html">time mathematics</a>, but per-date calendar assignment is not implemented.</p>
+<h2 id="a05-करनत-and-day-circle-duration">A05 — क्रान्ति and day-circle duration</h2>
+<p><strong>Loci:</strong> <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-2-28">SS 2.28</a>, <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-2-60">SS 2.60–63</a>. <a href="/src/declination.py"><code>src/declination.py</code></a>, <a href="/src/astronomy_math.py"><code>src/astronomy_math.py</code></a>.</p>
+<pre><code class="language-text">Q := 1397*J(lambda)/3438
+return inverse(Q)                        # prescribed zero-viksepa path
+
+H := R - V(delta)
+Q := R*J(phi)*J(delta)/(K(phi)*H)         # composed shadow relationship
+C := inverse(Q)                         # ordinary in-domain case
+return (A/2 + 2*C, A/2 - 2*C)
+</code></pre>
+<p>The signed direction and polar saturation are labelled engineering boundary rules. If the denominator vanishes and numerator also vanishes, the horizon condition is indeterminate. With an explicit A, reject inconsistent half-duration. SS 2.59's moving-body calculation is recorded but not implemented. See <a href="/application/library/research/SPHERICAL_MATHEMATICS.md.html">spherical mathematics</a>.</p>
+<h2 id="a06-shadow-triangle-and-अकष">A06 — Shadow triangle and अक्ष</h2>
+<p><strong>Loci:</strong> <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-3-8">SS 3.8</a>, <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-3-12">SS 3.12–14</a>, <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-3-20">SS 3.20–22</a>. <a href="/src/astronomy_math.py"><code>src/astronomy_math.py</code></a>.</p>
+<ol>
+<li>Require positive gnomon and valid common length scale. H=√(g²+s²), with direction separate from magnitude.</li>
+<li>For equinoctial noon, return (inverse(Rs/H), Rs/H, Rg/H) with signed shadow. For a supplied noon latitude and declination, construct z=φ−δ in the declared sign convention and return (gJ(z)/K(z),gR/K(z)) only for illuminated finite geometry.</li>
+<li>The correction before SS 3.12 and the iterative solar correction in 3.20 are not implemented. Do not feed arbitrary off-noon measurements into the equinoctial solver.</li>
+</ol>
+<h2 id="a07-rising-periods-and-लगन">A07 — Rising periods and लग्न</h2>
+<p><strong>Loci:</strong> <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-3-43">SS 3.43–48</a>, <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-9-5">SS 9.5–9</a>. <a href="/src/astronomy_math.py"><code>src/astronomy_math.py</code></a>.</p>
+<p>Given three signed चर increments c_i and reference e_i=(1670,1795,1935), build first=(e_i−c_i) and plus=(e_i+c_i). Join first, reverse(plus), plus, reverse(first). Require twelve positive durations summing to 21600. Local increments can be formed by composing the native declination and day/night procedures at the one-, two- and three-sign reference arcs. This is an explicitly derived composition.</p>
+<p>For lagna traversal, map starting arc to elapsed cumulative time within the appropriate sign using its own rising period. Add signed elapsed प्राण, wrap by 21600, subtract full intervals until the residual belongs to the next sign, then scale the residual by 1800/period. Return the cyclic arc. A date and sunrise reference are not supplied by the API. For visibility, use the specified branch and a supplied lagna interval; compare with the threshold, preserving an equality state rather than claiming atmospheric visibility.</p>
+<h2 id="a08-fixed-eclipse-and-अवनत-magnitudes">A08 — Fixed eclipse and अवनति magnitudes</h2>
+<p><strong>Loci:</strong> <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-4-10">SS 4.10–13</a>, <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-5-10">SS 5.10–12</a>. <a href="/src/astronomy_math.py"><code>src/astronomy_math.py</code></a>.</p>
+<pre><code class="language-text">S := (a+b)/2; D := abs(a-b)/2; x := abs(viksepa)
+require a,b,v &gt; 0
+if x &gt; S: return no eclipse
+outer := sqrt(S*S - x*x)*60/v
+inner := sqrt(D*D - x*x)*60/v if x &lt;= D else absent
+grasp := min(a, S-x)
+classify external tangency / partial / total / contained smaller
+</code></pre>
+<p>The classification and clipping are explicit geometric extensions; outputs are half-duration नाडी and linear grasp, not area. Return alternative अवनति magnitudes as (Xv/(15R), X/70, 49X/R) with no averaging. Dated conjunction, sign, लम्बन, apparent sizes and iterative contacts remain open. See <a href="/application/library/research/ECLIPSE_MATHEMATICS.md.html">eclipse mathematics</a>.</p>
+<h2 id="a09-mean-गरह-and-मनद-magnitude">A09 — Mean ग्रह and मान्द magnitude</h2>
+<p><strong>Loci:</strong> <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-1-29">SS 1.29–39</a>, <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-1-53">SS 1.53–54</a>, <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-2-38">SS 2.38–39</a>.</p>
+<p>From the selected profile, compute D=भोदया−सूर्यभगण. For body's count N, return (origin+21600 N d/D) modulo 21600; the reverse node uses negative N. Do not conflate mean बुध/शुक्र with their शीघ्र references. For a supplied anomaly A and periphery endpoints e,o, take j=abs(J(A)), p=e+(o−e)j/R, and return inverse(jp/360). No sign or correction order is selected. This is not a completed ग्रह engine. See <a href="/application/library/research/PLANETARY_MATHEMATICS.md.html">planetary mathematics</a>.</p>
+<h2 id="a10-instrument-timing-and-geometrical-projection">A10 — Instrument timing and geometrical projection</h2>
+<p><strong>Loci:</strong> <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-13-23">SS 13.23</a>, <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-6-2">SS 6.2–3</a>, <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-6-14">SS 6.14–16</a>.</p>
+<p>The calibrated count of sinkings is returned as नाडी; physical water flow is not modeled. For projection, return fixed reference radius 49 अङ्गुल, scale×(a+b)/2, scale×a/2. The scale applies to the angular diameters, not to the already defined reference radius. To draw through three supplied points, solve the two equal-distance equations from the <a href="/application/library/research/MATHEMATICAL_PROOFS.md.html#13-three-point-circle-construction">मत्स्य proof</a>. Reject duplicate or collinear points. No dated contact path or complete directional diagram is inferred.</p>
+<h2 id="cross-domain-and-publication-gates">Cross-domain and publication gates</h2>
+<p>The code modules above have bounded unit contracts. Root-text coverage, direct handwritten witness verification, early commentary corroboration, algorithmic verification and a complete-domain milestone are independent acceptance gates. The <a href="/data/milestone_status.csv">milestone ledger</a> retains partial/full-domain status; the expanded documentation is not a claim that all outstanding astronomical procedures are implemented. See <a href="/application/library/research/NUMERICAL_EXAMPLES.md.html">the checked numerical examples</a> and <a href="../tests/"><code>tests/</code></a>.</p>
+<h2 id="general-mathematics-integrated-algorithm-families-through-cycle-09">General mathematics — integrated algorithm families through Cycle 09</h2>
+<p>The executable contracts, input restrictions and exact/approximate distinctions are in the individual topic chapters and actual code. No new algorithms are inferred merely from a source title.</p>
+<table>
+<thead>
+<tr>
+<th>Subject</th>
+<th>Integrated code</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="/application/library/research/MEASUREMENT_SYSTEMS.md.html">MEASUREMENT_SYSTEMS</a></td>
+<td><a href="/src/units.py">units</a> · <a href="/src/lilavati_root_and_remainder.py">lilavati_root_and_remainder</a> · <a href="/src/lilavati_progression_and_solids.py">lilavati_progression_and_solids</a></td>
+</tr>
+<tr>
+<td><a href="/application/library/research/ARITHMETIC.md.html">ARITHMETIC</a></td>
+<td><a href="/src/arithmetic.py">arithmetic</a> · <a href="/src/lilavati_arithmetic.py">lilavati_arithmetic</a> · <a href="/src/lilavati_procedures.py">lilavati_procedures</a> · <a href="/src/lilavati_triangle_constructions.py">lilavati_triangle_constructions</a></td>
+</tr>
+<tr>
+<td><a href="/application/library/research/ROOT_EXTRACTION.md.html">ROOT_EXTRACTION</a></td>
+<td><a href="/src/roots.py">roots</a> · <a href="/src/lilavati_arithmetic.py">lilavati_arithmetic</a> · <a href="/src/lilavati_triangle_constructions.py">lilavati_triangle_constructions</a></td>
+</tr>
+<tr>
+<td><a href="/application/library/research/FRACTIONS.md.html">FRACTIONS</a></td>
+<td><a href="/src/arithmetic.py">arithmetic</a> · <a href="/src/lilavati_arithmetic.py">lilavati_arithmetic</a></td>
+</tr>
+<tr>
+<td><a href="/application/library/research/ZERO_OPERATIONS.md.html">ZERO_OPERATIONS</a></td>
+<td>Textual only; no unrestricted zero division</td>
+</tr>
+<tr>
+<td><a href="/application/library/research/ALGEBRA.md.html">ALGEBRA</a></td>
+<td><a href="/src/algebra.py">algebra</a> · <a href="/src/lilavati_procedures.py">lilavati_procedures</a> · <a href="/src/lilavati_square_constructions.py">lilavati_square_constructions</a> · <a href="/src/lilavati_root_and_remainder.py">lilavati_root_and_remainder</a></td>
+</tr>
+<tr>
+<td><a href="/application/library/research/PROPORTIONAL_MATHEMATICS.md.html">PROPORTIONAL_MATHEMATICS</a></td>
+<td><a href="/src/algebra.py">algebra</a> · <a href="/src/lilavati_procedures.py">lilavati_procedures</a> · <a href="/src/lilavati_proportion_and_geometry.py">lilavati_proportion_and_geometry</a> · <a href="/src/lilavati_root_and_remainder.py">lilavati_root_and_remainder</a></td>
+</tr>
+<tr>
+<td><a href="/application/library/research/MIXTURE_MATHEMATICS.md.html">MIXTURE_MATHEMATICS</a></td>
+<td><a href="/src/lilavati_procedures.py">lilavati_procedures</a> · <a href="/src/lilavati_proportion_and_geometry.py">lilavati_proportion_and_geometry</a> · <a href="/src/lilavati_mixtures_and_constructions.py">lilavati_mixtures_and_constructions</a></td>
+</tr>
+<tr>
+<td><a href="/application/library/research/COMBINATORICS.md.html">COMBINATORICS</a></td>
+<td><a href="/src/combinatorics.py">combinatorics</a> · <a href="/src/lilavati_series_and_circle.py">lilavati_series_and_circle</a></td>
+</tr>
+<tr>
+<td><a href="/application/library/research/SERIES.md.html">SERIES</a></td>
+<td><a href="/src/series.py">series</a> · <a href="/src/lilavati_math.py">lilavati_math</a> · <a href="/src/lilavati_series_and_circle.py">lilavati_series_and_circle</a> · <a href="/src/lilavati_progression_and_solids.py">lilavati_progression_and_solids</a></td>
+</tr>
+<tr>
+<td><a href="/application/library/research/PROSODY_MATHEMATICS.md.html">PROSODY_MATHEMATICS</a></td>
+<td><a href="/src/prosody.py">prosody</a> · <a href="/src/lilavati_series_and_circle.py">lilavati_series_and_circle</a> · <a href="/src/lilavati_progression_and_solids.py">lilavati_progression_and_solids</a></td>
+</tr>
+<tr>
+<td><a href="/application/library/research/PLANE_GEOMETRY.md.html">PLANE_GEOMETRY</a></td>
+<td><a href="/src/plane_geometry.py">plane_geometry</a> · <a href="/src/lilavati_procedures.py">lilavati_procedures</a> · <a href="/src/lilavati_triangle_constructions.py">lilavati_triangle_constructions</a> · <a href="/src/lilavati_proportion_and_geometry.py">lilavati_proportion_and_geometry</a> · <a href="/src/lilavati_mixtures_and_constructions.py">lilavati_mixtures_and_constructions</a> · <a href="/src/lilavati_progression_and_solids.py">lilavati_progression_and_solids</a></td>
+</tr>
+<tr>
+<td><a href="/application/library/research/CIRCULAR_GEOMETRY.md.html">CIRCULAR_GEOMETRY</a></td>
+<td><a href="/src/geometry.py">geometry</a> · <a href="/src/lilavati_math.py">lilavati_math</a> · <a href="/src/lilavati_procedures.py">lilavati_procedures</a> · <a href="/src/lilavati_series_and_circle.py">lilavati_series_and_circle</a> · <a href="/src/lilavati_mixtures_and_constructions.py">lilavati_mixtures_and_constructions</a></td>
+</tr>
+<tr>
+<td><a href="/application/library/research/SOLID_GEOMETRY.md.html">SOLID_GEOMETRY</a></td>
+<td><a href="/src/lilavati_math.py">lilavati_math</a> · <a href="/src/lilavati_procedures.py">lilavati_procedures</a> · <a href="/src/lilavati_series_and_circle.py">lilavati_series_and_circle</a> · <a href="/src/lilavati_progression_and_solids.py">lilavati_progression_and_solids</a></td>
+</tr>
+<tr>
+<td><a href="/application/library/research/SHADOW_MATHEMATICS.md.html">SHADOW_MATHEMATICS</a></td>
+<td><a href="/src/lilavati_procedures.py">lilavati_procedures</a> · <a href="/src/lilavati_two_shadow.py">lilavati_two_shadow</a></td>
+</tr>
+<tr>
+<td><a href="/application/library/research/KUTTAKA.md.html">KUTTAKA</a></td>
+<td><a href="/src/kuttaka.py">kuttaka</a> · <a href="/src/lilavati_kuttaka_variants.py">lilavati_kuttaka_variants</a> · <a href="/src/lilavati_root_and_remainder.py">lilavati_root_and_remainder</a></td>
+</tr>
+</tbody>
+</table>
+<p><a href="/application/library/docs/LILAVATI_CYCLE_FORMULAS.md.html">Formula conditions</a> · <a href="/application/library/docs/IMPLEMENTATION_REGISTER.md.html">Callable register</a> · <a href="/application/library/research/NUMBER_THEORY.md.html">Separate derived prime experiment</a>.</p>
+<h2 id="cycle-13-integration-working-mathematical-evidence">Cycle 13 integration — working mathematical evidence</h2>
+<p>All 272 numbered slots now have working reviews. This is not a complete critical edition or all-example audit.</p>
+<h2 id="cycles-1012-verified-accessible-procedures">Cycles 10–12: verified accessible procedures</h2>
+<table>
+<thead>
+<tr>
+<th>Loci</th>
+<th>Native arithmetic realization</th>
+<th>Conditions and implementation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>151–152</td>
+<td>x=(D−h²/D)/2</td>
+<td>Equal paths, D&gt;h&gt;0; <code>equal_path_meeting</code></td>
+</tr>
+<tr>
+<td>153–155</td>
+<td>k=(b²/d−d)/2, c=(b²/d+d)/2</td>
+<td>0&lt;d&lt;b; <code>leg_and_hypotenuse_difference</code></td>
+</tr>
+<tr>
+<td>156–157</td>
+<td>r=hb/(b+2h)</td>
+<td>Positive height and horizontal length; <code>equal_journey_rise</code></td>
+</tr>
+<tr>
+<td>158–160</td>
+<td>Auxiliary square 2c²−s² or 2c²−d²; halve sum/difference</td>
+<td>Positive legs, rational auxiliary root for this API; <code>legs_from_hypotenuse</code></td>
+</tr>
+<tr>
+<td>161–162</td>
+<td>h=ab/(a+b); segments aL/(a+b), bL/(a+b)</td>
+<td>Uprights on level ground; <code>crossed_cords</code></td>
+</tr>
+<tr>
+<td>163–164</td>
+<td>longest side &lt; sum of other sides</td>
+<td>Positive lengths; <code>admissible_straight_sides</code></td>
+</tr>
+<tr>
+<td>165–168</td>
+<td>p=(b²+l²−r²)/(2b), q=b−p, h²=l²−p², A=bh/2</td>
+<td>Signed segments; <code>field_triangle</code></td>
+</tr>
+<tr>
+<td>169–170</td>
+<td>√[s(s−a)(s−b)(s−c)] (triangle); √∏(s−side) (four sides)</td>
+<td>Three sides exact; four sides labelled अस्फुट in general; <code>side_product_area</code></td>
+</tr>
+<tr>
+<td>172–174</td>
+<td>e²=4a²−d²; A=de/2</td>
+<td>Equal sides and 0&lt;d&lt;2a; <code>equal_side_diagonals</code></td>
+</tr>
+<tr>
+<td>173–175</td>
+<td>A=h(b+t)/2</td>
+<td>Parallel sides and common perpendicular; <code>equal_height_area</code></td>
+</tr>
+<tr>
+<td>223–226</td>
+<td>Mean thickness × length × cuts /576; width × thickness × cuts /576</td>
+<td>Inputs angula; outputs square hasta; <code>longitudinal_saw_area</code>, <code>transverse_saw_area</code></td>
+</tr>
+<tr>
+<td>227–231</td>
+<td>h=C/k, Q=(C/6)²h; wall multipliers 2,4,4/3</td>
+<td>Source-specific heap estimate, not general volume; <code>grain_heap_estimate</code></td>
+</tr>
+<tr>
+<td>237–238</td>
+<td>D=s(H−g)/g</td>
+<td>Level ground and H&gt;g&gt;0; <code>lamp_ground_distance</code></td>
+</tr>
+</tbody>
+</table>
+<p>Sources: <a href="/application/library/research/lilavati/LILAVATI_CYCLE_10.md.html">Cycle 10</a>, <a href="/application/library/research/lilavati/LILAVATI_CYCLE_11.md.html">Cycle 11</a>, <a href="/application/library/research/lilavati/LILAVATI_CYCLE_12.md.html">Cycle 12</a>. Historical evidence remains partial; the enhanced scheduled commentary output is not present in this build.</p>
+<h2 id="cycle-10-native-geometry-algorithms">Cycle 10 — native geometry algorithms</h2>
+<table>
+<thead>
+<tr>
+<th>Locus</th>
+<th>Original or supplementary procedure</th>
+<th>Formula / scope</th>
+<th>Callable</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>151–152</td>
+<td>स्तम्भ–अहिबिलान्तर</td>
+<td>x=(D−h²/D)/2; c=D−x; D&gt;h&gt;0</td>
+<td><code>equal_path_meeting</code></td>
+</tr>
+<tr>
+<td>153–155</td>
+<td>कोटिकर्णान्तर; पद्म</td>
+<td>k=(b²/d−d)/2, c=(b²/d+d)/2; 0&lt;d&lt;b</td>
+<td><code>leg_and_hypotenuse_difference</code></td>
+</tr>
+<tr>
+<td>156–157</td>
+<td>उड्डीनमान</td>
+<td>r=hb/(b+2h); c=h+b−r; h,b&gt;0</td>
+<td><code>equal_journey_rise</code></td>
+</tr>
+<tr>
+<td>158–160</td>
+<td>भुजकोटियोग/अन्तर</td>
+<td>auxiliary root of 2c²−v², sum/difference halving; positive rational legs</td>
+<td><code>legs_from_hypotenuse</code></td>
+</tr>
+<tr>
+<td>161–162</td>
+<td>अन्योन्यमूलाग्रगसूत्र</td>
+<td>h=ab/(a+b); x=aL/(a+b), y=bL/(a+b)</td>
+<td><code>crossed_cords</code></td>
+</tr>
+<tr>
+<td>163</td>
+<td>अक्षेत्र</td>
+<td>2 max(sides)&lt;sum(sides); positive straight sides</td>
+<td><code>admissible_straight_sides</code></td>
+</tr>
+<tr>
+<td>PCL प.53, not root</td>
+<td>अर्धयोग</td>
+<td>legs=S/2±√(c²/2−S²/4); positive rational legs</td>
+<td><code>pcl_half_sum_legs</code></td>
+</tr>
+<tr>
+<td>PCL प.50–51</td>
+<td>आसन्नमूल supplements</td>
+<td>text and variants inspected, operation unresolved</td>
+<td>None (hold)</td>
+</tr>
+</tbody>
+</table>
+<p><a href="/application/library/research/lilavati/LILAVATI_CYCLE_10.md.html">Detailed evidence</a>.</p>
+</article></body></html>

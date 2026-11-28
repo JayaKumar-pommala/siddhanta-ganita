@@ -1,0 +1,14 @@
+{
+  "worker_id": "C14-W13",
+  "scope": "केशव",
+  "online_review": "COMPLETE",
+  "historical_status": "PARTIAL",
+  "evidence": "CESS A2 printed p.64: Tanjore D 11592 = BL 4251, 63 folios incomplete; NCC confirms D 11592.",
+  "remaining": "No folio images, no independent composition date or surviving topic range; PDF screenshot exceeds size limit.",
+  "urls": [
+    "https://vmlt.in/ncc/5?page=31",
+    "https://mc.dlib.nyu.edu/files/books/isaw_aphs000004/isaw_aphs000004_lo.pdf"
+  ],
+  "execution": "Sequential local work package, not independent agent",
+  "date": "2026-11-28"
+}

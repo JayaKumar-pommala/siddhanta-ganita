@@ -1,0 +1,17 @@
+loci,case,input,expected,unit,status
+223–224,longitudinal,20;16;100;4,25/2,square हस्त,tested
+225–226,transverse,32;16;9,8,square हस्त,tested
+227–231,open coarse,60,600,घनहस्त (native estimate),tested
+227–231,open fine,60,6000/11,घनहस्त (native estimate),tested
+227–231,open awned,60,2000/3,घनहस्त (native estimate),tested
+227–231,wall coarse,30,300,घनहस्त (native estimate),tested
+227–231,wall fine,30,3000/11,घनहस्त (native estimate),tested
+227–231,wall awned,30,1000/3,घनहस्त (native estimate),tested
+227–231,inner coarse,15,150,घनहस्त (native estimate),tested
+227–231,inner fine,15,1500/11,घनहस्त (native estimate),tested
+227–231,inner awned,15,500/3,घनहस्त (native estimate),tested
+227–231,outer coarse,45,450,घनहस्त (native estimate),tested
+227–231,outer fine,45,4500/11,घनहस्त (native estimate),tested
+227–231,outer awned,45,500,घनहस्त (native estimate),tested
+237,lamp height,12;72;16,66,अङ्गुल,tested
+238,ground distance,12;66;16,72,अङ्गुल,tested

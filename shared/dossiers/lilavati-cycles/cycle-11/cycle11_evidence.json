@@ -1,0 +1,127 @@
+{
+  "cycle": 11,
+  "type": "working_review_proposal",
+  "historical_gate_promotions": 0,
+  "loci": [
+    {
+      "locus": "LIL-164",
+      "status": "PARTIAL",
+      "evidence": "research/lilavati/LILAVATI_CYCLE_11.md#lil-164",
+      "working_translation": true,
+      "full_transcription": false,
+      "independent_proofreading": false,
+      "direct_manuscript": false,
+      "implementation": "admissible_straight_sides"
+    },
+    {
+      "locus": "LIL-165",
+      "status": "PARTIAL",
+      "evidence": "research/lilavati/LILAVATI_CYCLE_11.md#lil-165",
+      "working_translation": true,
+      "full_transcription": false,
+      "independent_proofreading": false,
+      "direct_manuscript": false,
+      "implementation": "field_triangle"
+    },
+    {
+      "locus": "LIL-166",
+      "status": "PARTIAL",
+      "evidence": "research/lilavati/LILAVATI_CYCLE_11.md#lil-166",
+      "working_translation": true,
+      "full_transcription": false,
+      "independent_proofreading": false,
+      "direct_manuscript": false,
+      "implementation": "field_triangle"
+    },
+    {
+      "locus": "LIL-167",
+      "status": "PARTIAL",
+      "evidence": "research/lilavati/LILAVATI_CYCLE_11.md#lil-167",
+      "working_translation": true,
+      "full_transcription": false,
+      "independent_proofreading": false,
+      "direct_manuscript": false,
+      "implementation": "field_triangle"
+    },
+    {
+      "locus": "LIL-168",
+      "status": "PARTIAL",
+      "evidence": "research/lilavati/LILAVATI_CYCLE_11.md#lil-168",
+      "working_translation": true,
+      "full_transcription": false,
+      "independent_proofreading": false,
+      "direct_manuscript": false,
+      "implementation": "field_triangle"
+    },
+    {
+      "locus": "LIL-169",
+      "status": "PARTIAL",
+      "evidence": "research/lilavati/LILAVATI_CYCLE_11.md#lil-169",
+      "working_translation": true,
+      "full_transcription": false,
+      "independent_proofreading": false,
+      "direct_manuscript": false,
+      "implementation": "side_product_area"
+    },
+    {
+      "locus": "LIL-170",
+      "status": "PARTIAL",
+      "evidence": "research/lilavati/LILAVATI_CYCLE_11.md#lil-170",
+      "working_translation": true,
+      "full_transcription": false,
+      "independent_proofreading": false,
+      "direct_manuscript": false,
+      "implementation": "side_product_area; equal_height_area"
+    },
+    {
+      "locus": "LIL-171",
+      "status": "PARTIAL",
+      "evidence": "research/lilavati/LILAVATI_CYCLE_11.md#lil-171",
+      "working_translation": true,
+      "full_transcription": false,
+      "independent_proofreading": false,
+      "direct_manuscript": false,
+      "implementation": "equal_side_diagonals"
+    },
+    {
+      "locus": "LIL-172",
+      "status": "PARTIAL",
+      "evidence": "research/lilavati/LILAVATI_CYCLE_11.md#lil-172",
+      "working_translation": true,
+      "full_transcription": false,
+      "independent_proofreading": false,
+      "direct_manuscript": false,
+      "implementation": "equal_side_diagonals"
+    },
+    {
+      "locus": "LIL-173",
+      "status": "PARTIAL",
+      "evidence": "research/lilavati/LILAVATI_CYCLE_11.md#lil-173",
+      "working_translation": true,
+      "full_transcription": false,
+      "independent_proofreading": false,
+      "direct_manuscript": false,
+      "implementation": "equal_side_diagonals; equal_height_area"
+    },
+    {
+      "locus": "LIL-174",
+      "status": "PARTIAL",
+      "evidence": "research/lilavati/LILAVATI_CYCLE_11.md#lil-174",
+      "working_translation": true,
+      "full_transcription": false,
+      "independent_proofreading": false,
+      "direct_manuscript": false,
+      "implementation": "equal_side_diagonals; side_product_area; equal_height_area"
+    },
+    {
+      "locus": "LIL-175",
+      "status": "PARTIAL",
+      "evidence": "research/lilavati/LILAVATI_CYCLE_11.md#lil-175",
+      "working_translation": true,
+      "full_transcription": false,
+      "independent_proofreading": false,
+      "direct_manuscript": false,
+      "implementation": "side_product_area; equal_height_area"
+    }
+  ]
+}

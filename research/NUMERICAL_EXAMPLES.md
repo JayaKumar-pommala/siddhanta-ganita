@@ -70,3 +70,74 @@ python -m unittest discover -s tests -v
 ```
 
 The example script checks 45 arithmetic cases; the original unit suite remains separate. Modern reference comparisons are run independently by `python -m validation.compare`, not used to set the native expected results.
+
+## Original example cross-reference — Cycles 01–09
+
+Selected original examples; the full locus notes include other numerical cases. Not a claim that every example in the work has been closed.
+
+| Example | Result / reference |
+|---|---|
+| Fraction operations | Original fraction division exercises; [worked example](FRACTIONS.md#living-01-lil-042) |
+| Reverse operations | Unknown 28; [worked example](ALGEBRA.md#living-02-lil-050) |
+| Square construction | 8,9 yield square sum/difference diminished by one; [worked example](ALGEBRA.md#living-03-lil-063) |
+| Kuttaka | 100x+90=63y gives (18,30); [worked example](KUTTAKA.md#living-03-lil-249) |
+| Root example | 7x/8−10√x=6, x=144; [worked example](ALGEBRA.md#living-04-lil-069) |
+| Digit sums | Five positive positions sum 13: 495; [worked example](COMBINATORICS.md#living-04-lil-270) |
+| Compound proportion | 50/3; [worked example](PROPORTIONAL_MATHEMATICS.md#living-05-lil-086) |
+| Equal fruit | 24,28,42; each accrual 42/5; [worked example](MIXTURE_MATHEMATICS.md#living-05-lil-093) |
+| Gem exchange | 24,16,1,96; common holding 233; [worked example](MIXTURE_MATHEMATICS.md#living-06-lil-102) |
+| Gold grades | Total weight 20, product sum 240, grade 12; [worked example](MIXTURE_MATHEMATICS.md#living-06-lil-104) |
+| Special quadrilateral | Diagonals 56 and 63; alternate construction 65; [worked example](PLANE_GEOMETRY.md#living-06-lil-190) |
+| Accumulation | Nine-term register; last accumulated total 165; [worked example](SERIES.md#living-07-lil-118) |
+| Polygon table | All seven coefficient examples for diameter 2000; [worked example](CIRCULAR_GEOMETRY.md#living-07-lil-209) |
+| Inverse chord | Nine rounded chords recover integer indices approximately; [worked example](CIRCULAR_GEOMETRY.md#living-07-lil-213) |
+| Inverse count | 360, start 3, increment 2 gives 18; [worked example](SERIES.md#living-08-lil-129) |
+| Four-pāda patterns | 256 + 65280 + 4294901760 = 4294967296; [worked example](PROSODY_MATHEMATICS.md#living-08-lil-134) |
+| Brick measurement | 2560 bricks, 24 courses; [worked example](SOLID_GEOMETRY.md#living-08-lil-222) |
+| Scaled root | √(169/8) ≈ 3677/800; [worked example](ROOT_EXTRACTION.md#living-09-lil-140) |
+| Broken bamboo | 32 original length, 16 ground separation gives 12 and 20; [worked example](PLANE_GEOMETRY.md#living-09-lil-150) |
+| Two-shadow height | Lamp height 156; [worked example](SHADOW_MATHEMATICS.md#living-02-lil-240) |
+
+
+## Cycle 13 integration — working mathematical evidence
+
+All 272 numbered slots now have working reviews. This is not a complete critical edition or all-example audit.
+
+## Cycles 10–12: verified accessible procedures
+
+| Loci | Native arithmetic realization | Conditions and implementation |
+|---|---|---|
+| 151–152 | x=(D−h²/D)/2 | Equal paths, D>h>0; `equal_path_meeting` |
+| 153–155 | k=(b²/d−d)/2, c=(b²/d+d)/2 | 0<d<b; `leg_and_hypotenuse_difference` |
+| 156–157 | r=hb/(b+2h) | Positive height and horizontal length; `equal_journey_rise` |
+| 158–160 | Auxiliary square 2c²−s² or 2c²−d²; halve sum/difference | Positive legs, rational auxiliary root for this API; `legs_from_hypotenuse` |
+| 161–162 | h=ab/(a+b); segments aL/(a+b), bL/(a+b) | Uprights on level ground; `crossed_cords` |
+| 163–164 | longest side < sum of other sides | Positive lengths; `admissible_straight_sides` |
+| 165–168 | p=(b²+l²−r²)/(2b), q=b−p, h²=l²−p², A=bh/2 | Signed segments; `field_triangle` |
+| 169–170 | √[s(s−a)(s−b)(s−c)] (triangle); √∏(s−side) (four sides) | Three sides exact; four sides labelled अस्फुट in general; `side_product_area` |
+| 172–174 | e²=4a²−d²; A=de/2 | Equal sides and 0<d<2a; `equal_side_diagonals` |
+| 173–175 | A=h(b+t)/2 | Parallel sides and common perpendicular; `equal_height_area` |
+| 223–226 | Mean thickness × length × cuts /576; width × thickness × cuts /576 | Inputs angula; outputs square hasta; `longitudinal_saw_area`, `transverse_saw_area` |
+| 227–231 | h=C/k, Q=(C/6)²h; wall multipliers 2,4,4/3 | Source-specific heap estimate, not general volume; `grain_heap_estimate` |
+| 237–238 | D=s(H−g)/g | Level ground and H>g>0; `lamp_ground_distance` |
+
+Sources: [Cycle 10](lilavati/LILAVATI_CYCLE_10.md), [Cycle 11](lilavati/LILAVATI_CYCLE_11.md), [Cycle 12](lilavati/LILAVATI_CYCLE_12.md). Historical evidence remains partial; the enhanced scheduled commentary output is not present in this build.
+
+## Cycle 10 — native numerical layouts
+
+| Example | Inputs (native length units) | Original result |
+|---|---|---|
+| 152 | 9, 27 | 12 (diagonal 15) |
+| 155 | 2, 1/2 | 15/4 (stem 17/4) |
+| 157 | 100, 200 | 50 (diagonal 250) |
+| 159 | 17, 23 | 8,15 |
+| 160 | 13, 7 | 5,12 |
+| 162 | 15,10; separation unspecified | 6 |
+| 162 prose | separation 5,10,15,20 | (3,2),(6,4),(9,6),(12,8); height 6 throughout |
+
+[Detailed evidence](lilavati/LILAVATI_CYCLE_10.md).
+
+
+## Cycle 12 — original worked results
+
+Saw 25/2 and 8 square hasta; twelve heap estimates across four placements and three grains; lamp height 66 angula and distance 72 angula. [Exact native table](../data/cycle12_native_examples.csv); [full derivations](lilavati/LILAVATI_CYCLE_12.md).

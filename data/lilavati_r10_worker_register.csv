@@ -1,0 +1,11 @@
+worker,scope,rule_groups,checks,execution,research_scope,evidence
+LIL-MATH-W01,परिकर्म and roots,9,56772,COMPLETE,PARTIAL,data/lilavati_r10_math_proofs.csv; data/lilavati_r10_math_results.json
+LIL-MATH-W02,"भिन्न, inverse, वर्गकर्म and मूलगुणक",13,14263,COMPLETE,PARTIAL,data/lilavati_r10_math_proofs.csv; data/lilavati_r10_math_results.json
+LIL-MATH-W03,त्रैराशिक and allocation,7,1581,COMPLETE,PARTIAL,data/lilavati_r10_math_proofs.csv; data/lilavati_r10_math_results.json
+LIL-MATH-W04,श्रेढी and choice rows,9,6798,COMPLETE,PARTIAL,data/lilavati_r10_math_proofs.csv; data/lilavati_r10_math_results.json
+LIL-MATH-W05,जात्य constructions and fields,18,13984,COMPLETE,PARTIAL,data/lilavati_r10_math_proofs.csv; data/lilavati_r10_math_results.json
+LIL-MATH-W06,"वृत्त, खात, चिति",6,8166,COMPLETE,PARTIAL,data/lilavati_r10_math_proofs.csv; data/lilavati_r10_math_results.json
+LIL-MATH-W07,"क्रकच, राशि, छाया",8,6980,COMPLETE,PARTIAL,data/lilavati_r10_math_proofs.csv; data/lilavati_r10_math_results.json
+LIL-MATH-W08,कुट्टक,6,37842,COMPLETE,PARTIAL,data/lilavati_r10_math_proofs.csv; data/lilavati_r10_math_results.json
+LIL-MATH-W09,अङ्कपाश,4,425,COMPLETE,PARTIAL,data/lilavati_r10_math_proofs.csv; data/lilavati_r10_math_results.json
+LIL-MATH-W10,Ledger reconciliation and nine-chord sensitivity,0,0,COMPLETE,PARTIAL,data/lilavati_r10_source_crosswalk.csv; data/lilavati_r10_mathematical_queue.csv; data/lilavati_r10_math_results.json

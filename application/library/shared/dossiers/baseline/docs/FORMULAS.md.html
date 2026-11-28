@@ -1,0 +1,874 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Formula register — सिद्धान्त गणित v1</title><link rel="stylesheet" href="/application/style.css"></head><body class="reader"><nav class="readerbar"><a href="/">← Research workbench</a><a href="/shared/dossiers/baseline/docs/FORMULAS.md">Original Markdown</a></nav><article><h1 id="formula-register-सदधनत-गणत-v1">Formula register — सिद्धान्त गणित v1</h1>
+<p>Complete derivations, original Sanskrit verses, numerical ledgers and source witnesses: <a href="/application/library/shared/dossiers/baseline/research/SANSKRIT_VERSES.md.html">129-locus Sanskrit anthology</a>, <a href="/application/library/shared/dossiers/baseline/research/SANSKRIT_TRIGONOMETRY.md.html">Sanskrit dossier</a>. This register consolidates the equations used in the dossier and package; it does not claim modern symbolic notation is quoted verbatim in Sanskrit.</p>
+<p><strong>Notation:</strong> A, λ, δ in कला unless specified; n = table index; R = 3438; J = ज्या, K = कोटिज्या, V = उत्क्रमज्या / sagitta. P = प्राण, T = chosen day duration in seconds. θ in radians only for continuous geometry equations. Distinguish full central bow angle 2θ from tabular argument θ.</p>
+<h2 id="angular-scale-and-time">Angular scale and time</h2>
+<p><img alt="Rotation" src="/shared/dossiers/baseline/assets/images/prana-kala.png"/></p>
+<table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Formula</th>
+<th>Basis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>विकला / कला</td>
+<td>1 कला = 60 विकला</td>
+<td>SS 1.28</td>
+</tr>
+<tr>
+<td>भाग / कला</td>
+<td>1 भाग = 60 कला</td>
+<td>SS 1.28</td>
+</tr>
+<tr>
+<td>राशि</td>
+<td>30 × 60 = 1800 कला</td>
+<td>SS 1.28</td>
+</tr>
+<tr>
+<td>भगण</td>
+<td>12 × 1800 = 21600 कला = 1296000 विकला</td>
+<td>SS 1.28</td>
+</tr>
+<tr>
+<td>Equal नक्षत्र sector</td>
+<td>21600 / 27 = 800 कला</td>
+<td>Derived equal sector; not star extent</td>
+</tr>
+<tr>
+<td>Quadrant</td>
+<td>21600 / 4 = 5400 कला</td>
+<td>Derived</td>
+</tr>
+<tr>
+<td>Step</td>
+<td>1800 / 8 = 225 कला; 5400 / 225 = 24</td>
+<td>SS 2.15–16</td>
+</tr>
+<tr>
+<td>Degree conversion</td>
+<td>A = 60d; d = A/60</td>
+<td>Derived from SS 1.28</td>
+</tr>
+<tr>
+<td>Wrap</td>
+<td>A mod 21600</td>
+<td>Engine</td>
+</tr>
+<tr>
+<td>विनाडी</td>
+<td>6 प्राण</td>
+<td>SS 1.11</td>
+</tr>
+<tr>
+<td>नाडी</td>
+<td>60 विनाडी = 360 प्राण</td>
+<td>SS 1.11</td>
+</tr>
+<tr>
+<td>नाक्षत्र अहोरात्र</td>
+<td>60 नाडी = 21600 प्राण</td>
+<td>SS 1.12</td>
+</tr>
+<tr>
+<td>Uniform rotation</td>
+<td>angular increment in कला = P</td>
+<td>AB 1.6; SS 1.11–12</td>
+</tr>
+<tr>
+<td>कालांश</td>
+<td>D = P/60</td>
+<td>SS 9.5, specified rising-time interval</td>
+</tr>
+<tr>
+<td>Explicit seconds</td>
+<td>s = PT/21600; P = 21600s/T</td>
+<td>Engine; T &gt; 0</td>
+</tr>
+</tbody>
+</table>
+<p>3438 प्राण at T=86400 gives 13752 s; T=86164.0905 gives about 13714.45 s. The first is nominal civil scaling, the second an illustrative sidereal scale, not an epoch-specific conversion.</p>
+<h2 id="circle-and-bow-geometry">Circle and bow geometry</h2>
+<p><img alt="Bow" src="/shared/dossiers/baseline/assets/images/dhanus-jya-shara.png"/></p>
+<table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Formula</th>
+<th>Basis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Circumference approximation</td>
+<td>C/D = ((104×8)+62000)/20000 = 3.1416</td>
+<td>AB 2.10</td>
+</tr>
+<tr>
+<td>Radius from circumference</td>
+<td>R = C/(2π); C=21600 ⇒ R≈3438</td>
+<td>Derived</td>
+</tr>
+<tr>
+<td>π implied by rounded radius</td>
+<td>π≈21600/(2×3438)</td>
+<td>Derived</td>
+</tr>
+<tr>
+<td>Modern radian equivalent</td>
+<td>21600/(2π)≈3437.74677 कला</td>
+<td>Separate reference only</td>
+</tr>
+<tr>
+<td>Full chord</td>
+<td>AB = 2J</td>
+<td>Geometry</td>
+</tr>
+<tr>
+<td>Bow arc length</td>
+<td>L = 2Rθ</td>
+<td>Separate continuous-geometry comparison</td>
+</tr>
+<tr>
+<td>Right triangle</td>
+<td>J² + K² = R²</td>
+<td>AB 2.17</td>
+</tr>
+<tr>
+<td>Sagitta</td>
+<td>V = R − K</td>
+<td>Derived</td>
+</tr>
+<tr>
+<td>Complementary sagittas</td>
+<td>V and 2R−V</td>
+<td>AB 2.17</td>
+</tr>
+<tr>
+<td>Product of sagittas</td>
+<td>J² = V(2R−V)</td>
+<td>AB 2.17</td>
+</tr>
+<tr>
+<td>Half-chord from sagitta</td>
+<td>J = √[V(2R−V)]</td>
+<td>Derived</td>
+</tr>
+<tr>
+<td>Sagitta from half-chord</td>
+<td>V = R ± √(R²−J²)</td>
+<td>Derived; minus minor arc, plus major</td>
+</tr>
+<tr>
+<td>Stable minor branch</td>
+<td>V = J²/(R+√(R²−J²))</td>
+<td>Derived computational form</td>
+</tr>
+<tr>
+<td>Complementary geometry</td>
+<td>K = √(R²−J²) for first quadrant</td>
+<td>Derived</td>
+</tr>
+<tr>
+<td>30° sine</td>
+<td>J(30°) = R/2</td>
+<td>AB 2.9</td>
+</tr>
+<tr>
+<td>Half-angle</td>
+<td>J(θ/2) = √[R(R−K(θ))/2]</td>
+<td>Derived</td>
+</tr>
+<tr>
+<td>Rotation J</td>
+<td>J(a+b) = [J(a)K(b)+K(a)J(b)]/R</td>
+<td>Derived</td>
+</tr>
+<tr>
+<td>Rotation K</td>
+<td>K(a+b) = [K(a)K(b)−J(a)J(b)]/R</td>
+<td>Derived</td>
+</tr>
+</tbody>
+</table>
+<p><img alt="Radius" src="/shared/dossiers/baseline/assets/images/trijya-3438.png"/></p>
+<p>Exact geometric closure does not hold for every rounded textual node; e.g. 1719² + 2978² − 3438² = 3601. The geometric profile never overwrites the textual table.</p>
+<h2 id="tabular-trigonometry-and-recurrence">Tabular trigonometry and recurrence</h2>
+<p><img alt="Quadrant" src="/shared/dossiers/baseline/assets/images/jya-24-table.png"/></p>
+<table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Formula</th>
+<th>Basis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Node argument</td>
+<td>A[n] = 225n</td>
+<td>SS 2.15–16</td>
+</tr>
+<tr>
+<td>First difference</td>
+<td>d[n] = J[n] − J[n−1]</td>
+<td>AB 1.12</td>
+</tr>
+<tr>
+<td>Cumulative reconstruction</td>
+<td>J[n] = sum of d[1..n], J[0]=0</td>
+<td>AB 1.12</td>
+</tr>
+<tr>
+<td>Second-difference loss</td>
+<td>d[n−1] − d[n]</td>
+<td>Derived</td>
+</tr>
+<tr>
+<td>Complementary node</td>
+<td>K[n] = J[24−n]</td>
+<td>SS 2.29–30</td>
+</tr>
+<tr>
+<td>Versed node</td>
+<td>V[n] = R−J[24−n]</td>
+<td>SS 2.22–27</td>
+</tr>
+<tr>
+<td>Recurrence initial values</td>
+<td>J[0]=0, J[1]=d[1]=225</td>
+<td>SS 2.15–16 reconstruction</td>
+</tr>
+<tr>
+<td>Recurrence increment</td>
+<td>d[n+1] = d[n]−J[n]/225</td>
+<td>Same, research only</td>
+</tr>
+<tr>
+<td>Recurrence cumulative</td>
+<td>J[n+1] = J[n]+d[n+1]</td>
+<td>Same</td>
+</tr>
+<tr>
+<td>Equivalent recurrence</td>
+<td>J[n+1] = 2J[n]−J[n−1]−J[n]/225</td>
+<td>Derived</td>
+</tr>
+<tr>
+<td>Modern exact recurrence coefficient</td>
+<td>2(1−cos(π/48))</td>
+<td>Validation only</td>
+</tr>
+<tr>
+<td>Interpolation cell</td>
+<td>n=floor(A/225), r=A−225n</td>
+<td>SS 2.31–32</td>
+</tr>
+<tr>
+<td>Forward</td>
+<td>J(A)=J[n]+r(J[n+1]−J[n])/225</td>
+<td>SS 2.31–32</td>
+</tr>
+<tr>
+<td>Versed forward</td>
+<td>V(A)=V[n]+r(V[n+1]−V[n])/225</td>
+<td>SS 2.32</td>
+</tr>
+<tr>
+<td>Inverse</td>
+<td>A=225n+225(y−J[n])/(J[n+1]−J[n])</td>
+<td>SS 2.33</td>
+</tr>
+<tr>
+<td>Full-circle cosine</td>
+<td>K(A)=J(5400−A)</td>
+<td>Engine signed extension</td>
+</tr>
+<tr>
+<td>Full-circle versed sine</td>
+<td>V(A)=R−K(A)</td>
+<td>Engine signed extension</td>
+</tr>
+</tbody>
+</table>
+<p>For A=5400 return J[24] directly; inverse endpoints ±R return ±5400. For signed full-circle sine, normalize a=A mod 21600 and fold:</p>
+<table>
+<thead>
+<tr>
+<th>Interval</th>
+<th>Result (Q = quadrantal lookup)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0 ≤ a ≤ 5400</td>
+<td>Q(a)</td>
+</tr>
+<tr>
+<td>5400 &lt; a ≤ 10800</td>
+<td>Q(10800−a)</td>
+</tr>
+<tr>
+<td>10800 &lt; a ≤ 16200</td>
+<td>−Q(a−10800)</td>
+</tr>
+<tr>
+<td>16200 &lt; a &lt; 21600</td>
+<td>−Q(21600−a)</td>
+</tr>
+</tbody>
+</table>
+<h2 id="declination-and-comparison">Declination and comparison</h2>
+<table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Formula</th>
+<th>Basis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Maximum declination sine</td>
+<td>Jmax = 1397</td>
+<td>SS 2.28</td>
+</tr>
+<tr>
+<td>Ecliptic-point declination ordinate</td>
+<td>Jδ = 1397 J(λ)/3438</td>
+<td>SS 2.28</td>
+</tr>
+<tr>
+<td>Declination angle</td>
+<td>δ = inverse_jya(Jδ)</td>
+<td>SS 2.28, 2.33</td>
+</tr>
+<tr>
+<td>Modern comparison</td>
+<td>Jref(A)=3438 sin(πA/10800)</td>
+<td>Validation only</td>
+</tr>
+<tr>
+<td>Node or sampled error</td>
+<td>Jnative−Jref; max absolute error</td>
+<td>Validation only</td>
+</tr>
+</tbody>
+</table>
+<p>Example: J(1440)=1315+90(1520−1315)/225=1397. Inverse returns 1440. At λ=1800, Jδ=698.5 and δ≈11°43′15.2″. The equinoctial origin and zero ecliptic latitude assumptions are required.</p>
+<h2 id="complete-tables">Complete tables</h2>
+<ul>
+<li><a href="/application/library/shared/dossiers/baseline/research/SANSKRIT_TRIGONOMETRY.md.html#6-complete-numerical-ledger">25-row canonical ledger including zero, all differences, complementary and versed sines, modern reference and residual</a> · <a href="/shared/dossiers/baseline/data/jya_ledger.csv">CSV</a></li>
+<li><a href="/shared/dossiers/baseline/data/reconstruction.csv">All recurrence and geometry reconstruction nodes</a></li>
+<li><a href="/shared/dossiers/baseline/data/numeric_discrepancies.csv">Sanskrit numerical discrepancies</a></li>
+<li><a href="/shared/dossiers/baseline/data/validation_report.json">Validation results</a></li>
+</ul>
+<h2 id="expanded-mathematical-astronomy-native-formula-register">Expanded mathematical astronomy — native formula register</h2>
+<p>Original Sanskrit, independent working translations, detailed explanations and witness qualifications: <a href="/application/library/shared/dossiers/baseline/research/ASTRONOMICAL_MATHEMATICS.md.html">ASTRONOMICAL_MATHEMATICS.md</a>. T = text rule; D = composition or derivation; E = engineering convention. The formulas below are arithmetic transcription of the cited procedures, not modern replacements. R=3438, J=ज्या, K=कोटिज्या, V=उत्क्रमज्या.</p>
+<table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Native arithmetic</th>
+<th>Locus / status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Shadow hypotenuse</td>
+<td>H=√(g²+s²)</td>
+<td>SS 3.8 T</td>
+</tr>
+<tr>
+<td>Equinoctial अक्षज्या</td>
+<td>Rs/H</td>
+<td>SS 3.13–14 T</td>
+</tr>
+<tr>
+<td>Equinoctial लम्बज्या</td>
+<td>Rg/H</td>
+<td>SS 3.13–14 T</td>
+</tr>
+<tr>
+<td>Noon shadow / hypotenuse</td>
+<td>gJ(z)/K(z), gR/K(z), z=φ−δ in signed convention</td>
+<td>SS 3.20–22 T/E</td>
+</tr>
+<tr>
+<td>Day-circle radius</td>
+<td>H=R−V(δ)</td>
+<td>SS 2.60 T</td>
+</tr>
+<tr>
+<td>क्षितिज्या</td>
+<td>X=J(δ)B/12</td>
+<td>SS 2.61 T</td>
+</tr>
+<tr>
+<td>चर</td>
+<td>C=J⁻¹(RX/H)</td>
+<td>SS 2.61–62 T</td>
+</tr>
+<tr>
+<td>Day and night</td>
+<td>A/2+2C, A/2−2C</td>
+<td>SS 2.62–63 T/E</td>
+</tr>
+<tr>
+<td>Local rising durations</td>
+<td>e−c, reverse(e+c), then reverse first six</td>
+<td>SS 3.44–45 T; received profile e=(1670,1795,1935)</td>
+</tr>
+<tr>
+<td>Rising fraction</td>
+<td>(remaining time / sign duration)×1800 कला</td>
+<td>SS 3.46–48 T</td>
+</tr>
+<tr>
+<td>Visibility threshold</td>
+<td>abs(lagna interval in प्राण)/60 vs stated कालांश</td>
+<td>SS 9.5–9 T; equality E</td>
+</tr>
+<tr>
+<td>ग्रास</td>
+<td>min(a,max(0,(a+b)/2−abs(x)))</td>
+<td>SS 4.10–11 T/E</td>
+</tr>
+<tr>
+<td>स्थित्यर्ध / विमर्दार्ध</td>
+<td>60√(((a±b)/2)²−x²)/v, when radicand nonnegative</td>
+<td>SS 4.12–13 T</td>
+</tr>
+<tr>
+<td>अवनति</td>
+<td>Xv/(15R), X/70, 49X/R, separately</td>
+<td>SS 5.10–11 T</td>
+</tr>
+<tr>
+<td>Terrestrial cycle days</td>
+<td>1582237828−4320000=1577917828</td>
+<td>SS 1.34,39 T/D</td>
+</tr>
+<tr>
+<td>Mean motion</td>
+<td>(origin+21600<em>d</em>N/B) modulo 21600</td>
+<td>SS 1.53–54 T/E</td>
+</tr>
+<tr>
+<td>Variable periphery</td>
+<td>e+(o−e)abs(J)/R</td>
+<td>SS 2.38 T</td>
+</tr>
+<tr>
+<td>मान्द magnitude</td>
+<td>J⁻¹(abs(J)*periphery/360)</td>
+<td>SS 2.39 T</td>
+</tr>
+<tr>
+<td>Calibrated water vessel</td>
+<td>60 sinkings = one अहोरात्र; 1 sinking = 1 नाडी</td>
+<td>SS 13.23 T/D</td>
+</tr>
+<tr>
+<td>Drawing circle radii</td>
+<td>49, (a+b)<em>scale/2, a</em>scale/2</td>
+<td>SS 6.2–3 T/E</td>
+</tr>
+<tr>
+<td>Three-point path</td>
+<td>intersect two perpendicular bisectors via squared-distance differences</td>
+<td>SS 6.14–16 D</td>
+</tr>
+</tbody>
+</table>
+<p>The completed kernel boundaries and open work are listed in the <a href="/shared/dossiers/baseline/data/milestone_status.csv">milestone ledger</a>.</p>
+<h2 id="additional-contextual-rules-not-implemented-by-this-supplement">Additional contextual rules (not implemented by this supplement)</h2>
+<table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Native arithmetic or scope</th>
+<th>Verse</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Lunar months</td>
+<td>57753336−4320000=53433336</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/SANSKRIT_VERSES.md.html#ss-1-35">SS 1.35</a></td>
+</tr>
+<tr>
+<td>Solar months</td>
+<td>12×4320000=51840000</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/SANSKRIT_VERSES.md.html#ss-1-39">SS 1.39</a></td>
+</tr>
+<tr>
+<td>Intercalary month count</td>
+<td>53433336−51840000=1593336</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/SANSKRIT_VERSES.md.html#ss-1-38">SS 1.35, 1.38</a></td>
+</tr>
+<tr>
+<td>Lunar day count</td>
+<td>30×53433336=1603000080</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/SANSKRIT_VERSES.md.html#ss-1-37">SS 1.37</a></td>
+</tr>
+<tr>
+<td>Tithi-loss count</td>
+<td>1603000080−1577917828=25082252</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/SANSKRIT_VERSES.md.html#ss-1-36">SS 1.36–38</a></td>
+</tr>
+<tr>
+<td>Body-specific अहोरात्र</td>
+<td>21600 + motion×rising_prana/1800; inputs to be established</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/SANSKRIT_VERSES.md.html#ss-2-59">SS 2.59</a></td>
+</tr>
+<tr>
+<td>Reference rising intervals</td>
+<td>successive differences of the prescribed arcs; preceding 3.42 is required</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/SANSKRIT_VERSES.md.html#ss-3-43">SS 3.43</a></td>
+</tr>
+<tr>
+<td>Equatorial duration</td>
+<td>30 नाडी day and 30 नाडी night</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/SANSKRIT_VERSES.md.html#ss-12-56">SS 12.56</a></td>
+</tr>
+<tr>
+<td>Instrument ring construction</td>
+<td>scale, directional offsets, star and horizon circles; construction audit required</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/SANSKRIT_VERSES.md.html#ss-13-3">SS 13.3–15</a></td>
+</tr>
+</tbody>
+</table>
+<p>These cycle identities and contextual rules are documented, not promoted to new software APIs. See <a href="/shared/dossiers/baseline/data/verse_inventory.csv">verse inventory</a> and <a href="/shared/dossiers/baseline/data/milestone_status.csv">milestone status</a>.</p>
+<h2 id="expanded-research-and-proofs">Expanded research and proofs</h2>
+<p>See the <a href="/application/library/shared/dossiers/baseline/research/RESEARCH_INDEX.md.html">research index</a>, <a href="/application/library/shared/dossiers/baseline/research/MATHEMATICAL_PROOFS.md.html">mathematical proof register</a>, <a href="/application/library/shared/dossiers/baseline/research/NUMERICAL_EXAMPLES.md.html">checked examples</a> and <a href="/application/library/shared/dossiers/baseline/research/NATIVE_ALGORITHMS.md.html">algorithm register</a>. The fixed वलन radius of 49 अङ्गुल in <code>projection_circles</code> is not rescaled; the scale applies only to the two apparent-diameter-derived radii.</p>
+<h2 id="general-mathematical-rules-mathematics-first-batch">General mathematical rules (mathematics-first batch)</h2>
+<p>For the full Sanskrit, scope and derivation see <a href="/application/library/shared/dossiers/baseline/research/GENERAL_MATHEMATICS.md.html">General mathematics corpus</a> and <a href="/application/library/shared/dossiers/baseline/docs/GENERAL_MATH_API.md.html">API</a>.</p>
+<table>
+<thead>
+<tr>
+<th>Native operation</th>
+<th>Formula / arithmetic realization</th>
+<th>Basis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>दशगुणस्थान</td>
+<td>next place = 10 × previous</td>
+<td>AB 2.2</td>
+</tr>
+<tr>
+<td>वर्ग, घन</td>
+<td>a², a³</td>
+<td>AB 2.3</td>
+</tr>
+<tr>
+<td>वर्गमूल</td>
+<td>increment 2bd+d², b=10r</td>
+<td>AB 2.4 derived digit procedure</td>
+</tr>
+<tr>
+<td>घनमूल</td>
+<td>increment 3b²d+3bd²+d³</td>
+<td>AB 2.5 derived digit procedure</td>
+</tr>
+<tr>
+<td>भिन्न सङ्कलित / व्यवकलित</td>
+<td>(ad±bc)/bd</td>
+<td>BSS 12.2</td>
+</tr>
+<tr>
+<td>भिन्न प्रत्युत्पन्न</td>
+<td>ac/bd</td>
+<td>BSS 12.3</td>
+</tr>
+<tr>
+<td>भिन्न भागहार</td>
+<td>ad/bc, nonzero divisor</td>
+<td>BSS 12.4</td>
+</tr>
+<tr>
+<td>धन–ऋण</td>
+<td>signed arithmetic, ordinary nonzero divisor profile</td>
+<td>BSS 18.30–35</td>
+</tr>
+<tr>
+<td>श्रेढी</td>
+<td>n(a+(n−1)d/2)</td>
+<td>AB 2.19</td>
+</tr>
+<tr>
+<td>वर्गचिति</td>
+<td>n(n+1)(2n+1)/6</td>
+<td>AB 2.22</td>
+</tr>
+<tr>
+<td>घनचिति</td>
+<td>[n(n+1)/2]²</td>
+<td>AB 2.22</td>
+</tr>
+<tr>
+<td>संवर्ग</td>
+<td>((sum a)²−sum a²)/2</td>
+<td>AB 2.23</td>
+</tr>
+<tr>
+<td>two factors</td>
+<td>t²=4P+D²; (t±D)/2</td>
+<td>AB 2.24</td>
+</tr>
+<tr>
+<td>त्रैराशिक</td>
+<td>फल × इच्छा / प्रमाण</td>
+<td>AB 2.26</td>
+</tr>
+<tr>
+<td>सङ्क्रमण</td>
+<td>(S±D)/2</td>
+<td>BSS 18.36</td>
+</tr>
+<tr>
+<td>एकवर्णसमीकरण</td>
+<td>(d−b)/(a−c)</td>
+<td>BSS 18.43 first clause</td>
+</tr>
+<tr>
+<td>rope diagonal</td>
+<td>a²+b² (squared length)</td>
+<td>BaudhSS 0.12</td>
+</tr>
+<tr>
+<td>द्विकरणी</td>
+<td>a(1+1/3+1/12−1/408)</td>
+<td>BaudhSS 1.12; ApastSS 1.6</td>
+</tr>
+<tr>
+<td>सूक्ष्मफल</td>
+<td>product of four half-sum-minus-side factors (area squared); cyclic guard for quadrilateral</td>
+<td>BSS 12.21</td>
+</tr>
+</tbody>
+</table>
+<p>Zero-denominator textual rules are recorded independently, not overwritten by a software domain convention.</p>
+<h2 id="advanced-native-mathematics">Advanced native mathematics</h2>
+<p><a href="/application/library/shared/dossiers/baseline/research/ADVANCED_MATHEMATICS.md.html">Root-text loci and explanations</a>. Symbols express source operations or separately labelled derivations.</p>
+<table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Formula / procedure</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Feasibility</td>
+<td>g divides a,b,c for a x+c=b y</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/KUTTAKA.md.html">कुट्टक</a></td>
+</tr>
+<tr>
+<td>Quotient ascent</td>
+<td>(u,v) → (q u+v,u), starting (C,0); parity sign and reduction</td>
+<td>same</td>
+</tr>
+<tr>
+<td>वर्गप्रकृति</td>
+<td>x²−D y²=k</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/CHAKRAVALA.md.html">चक्रवाल</a></td>
+</tr>
+<tr>
+<td>भावना</td>
+<td>(x u+D y v, x v+y u, k l)</td>
+<td>same</td>
+</tr>
+<tr>
+<td>Cyclic reduction</td>
+<td>((xm+Dy)/abs(k),(x+ym)/abs(k),(m²−D)/k)</td>
+<td>same</td>
+</tr>
+<tr>
+<td>करणी square</td>
+<td>u+v ± root(4uv)</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/KARANI.md.html">करणी</a></td>
+</tr>
+<tr>
+<td>करणी inverse</td>
+<td>(S±root(S²−C))/2 for cross radicand C</td>
+<td>same</td>
+</tr>
+<tr>
+<td>Arrangements</td>
+<td>descending product, divided by repeated multiplicity products where applicable</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/COMBINATORICS.md.html">अङ्कपाश</a></td>
+</tr>
+<tr>
+<td>Unordered choices</td>
+<td>descending product / ascending product; GSS OCR provisional</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/GANITASARASANGRAHA.md.html">गणितसारसङ्ग्रह</a></td>
+</tr>
+<tr>
+<td>उद्दिष्ट</td>
+<td>one + successive doubled weights at L positions</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/PROSODY_MATHEMATICS.md.html">छन्दोगणित</a></td>
+</tr>
+<tr>
+<td>नष्ट</td>
+<td>even row → L, halve; odd → G, add one and halve</td>
+<td>same</td>
+</tr>
+<tr>
+<td>सङ्ख्या</td>
+<td>repeated doubling of one</td>
+<td>same</td>
+</tr>
+<tr>
+<td>गुणोत्तर</td>
+<td>a(r^n−1)/(r−1), constant ratio case separately derived</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/LILAVATI_ADDITIONAL_MATH.md.html">लीलावती</a></td>
+</tr>
+<tr>
+<td>Inverse progression</td>
+<td>a=S/n−(n−1)d/2</td>
+<td>same</td>
+</tr>
+<tr>
+<td>Circle</td>
+<td>C=d × ratio; separate profiles 3927/1250 and 22/7</td>
+<td>same</td>
+</tr>
+<tr>
+<td>Globe</td>
+<td>A=Cd/4, surface=4A, volume=surface×d/6</td>
+<td>same</td>
+</tr>
+<tr>
+<td>Chord</td>
+<td>c=2root(s(d−s)); d=c²/(4s)+s</td>
+<td>same</td>
+</tr>
+<tr>
+<td>Brick count</td>
+<td>area×height / single brick volume</td>
+<td>same</td>
+</tr>
+</tbody>
+</table>
+<h2 id="additional-independent-ललवत-rules">Additional independent लीलावती rules</h2>
+<p><a href="/application/library/shared/dossiers/baseline/research/LILAVATI_STUDY.md.html">Detailed source passages, examples and domains</a>.</p>
+<table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Source</th>
+<th>Formula</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>वर्ग — square by chosen offset</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/LILAVATI_STUDY.md.html#lil-study-parikarma-9">parikarma 9</a></td>
+<td><code>(u+v)^2=u^2+2uv+v^2; n²=(n−e)(n+e)+e²</code></td>
+</tr>
+<tr>
+<td>भागानुबन्ध / भागापवाह</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/LILAVATI_STUDY.md.html#lil-study-fractions-17-18">fractions 17–18</a></td>
+<td><code>v=a/b; share=c/d; v_new=a(d+c)/(bd) with signed c</code></td>
+</tr>
+<tr>
+<td>व्यस्तविधि — inverse operations</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/LILAVATI_STUDY.md.html#lil-study-reverse-23-24">reverse 23–24</a></td>
+<td><code>v←v−a, v+a, v/a, va, √v, v² or v/(1+c/d), according to the forward operation</code></td>
+</tr>
+<tr>
+<td>इष्टकर्म — chosen trial</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/LILAVATI_STUDY.md.html#lil-study-ishta-25">ishta 25</a></td>
+<td><code>x=x0 y/y0</code></td>
+</tr>
+<tr>
+<td>वर्गसंक्रमण — recover from differences</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/LILAVATI_STUDY.md.html#lil-study-sankramana-26">sankramana 26</a></td>
+<td><code>s=(a²−b²)/d; a=(s+d)/2; b=(s−d)/2</code></td>
+</tr>
+<tr>
+<td>मूलगुणक — quantity and its root</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/LILAVATI_STUDY.md.html#lil-study-mulagunaka-31">mulagunaka 31</a></td>
+<td><code>u²+cu=v; (u+c/2)²=v+c²/4; x=u²</code></td>
+</tr>
+<tr>
+<td>त्रैराशिक — three quantities</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/LILAVATI_STUDY.md.html#lil-study-proportion-33">proportion 33</a></td>
+<td><code>f_new=f×i/p; inverse f_new=f×p/i</code></td>
+</tr>
+<tr>
+<td>व्यस्तत्रैराशिक — inverse proportion</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/LILAVATI_STUDY.md.html#lil-study-proportion-34">proportion 34</a></td>
+<td><code>p f=i f_new</code></td>
+</tr>
+<tr>
+<td>पञ्चराशिकादि — compound proportion</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/LILAVATI_STUDY.md.html#lil-study-proportion-35">proportion 35</a></td>
+<td><code>f_new=f×Π(i/p)direct×Π(p/i)inverse</code></td>
+</tr>
+<tr>
+<td>प्रक्षेपक — proportional allocation</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/LILAVATI_STUDY.md.html#lil-study-mishra-unnumbered-after-36">mishra unnumbered-after-36</a></td>
+<td><code>s_i=T w_i/Σw</code></td>
+</tr>
+<tr>
+<td>वापीपरिपूर्ति — simultaneous filling</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/LILAVATI_STUDY.md.html#lil-study-mishra-40">mishra 40</a></td>
+<td><code>T=1/(Σ1/t_i)</code></td>
+</tr>
+<tr>
+<td>सुवर्ण — mixing two grades</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/LILAVATI_STUDY.md.html#lil-study-suvarna-46">suvarna 46</a></td>
+<td><code>w_low:w_high=(high−target):(target−low)</code></td>
+</tr>
+<tr>
+<td>सङ्कलितैक्य — sum of successive sums</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/LILAVATI_STUDY.md.html#lil-study-shredhi-50">shredhi 50</a></td>
+<td><code>S=n(n+1)/2; A=S(n+2)/3</code></td>
+</tr>
+<tr>
+<td>जात्यत्रिभुज — construction of three sides</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/LILAVATI_STUDY.md.html#lil-study-kshetra-7">kshetra 7</a></td>
+<td><code>(2pq)²+(p²−q²)²=(p²+q²)²</code></td>
+</tr>
+<tr>
+<td>आबाधा / लम्ब — triangle measurement</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/LILAVATI_STUDY.md.html#lil-study-kshetra-16-17">kshetra 16–17</a></td>
+<td><code>x=(b²+l²−r²)/(2b); y=b−x; h²=l²−x²; area²=b²h²/4</code></td>
+</tr>
+<tr>
+<td>चतुर्भुज — limit of side-only area rules</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/LILAVATI_STUDY.md.html#lil-study-kshetra-18-19">kshetra 18–19</a></td>
+<td><code>Triangle: A²=s(s−a)(s−b)(s−c), derived with fourth side zero; general quadrilateral: underdetermined</code></td>
+</tr>
+<tr>
+<td>स्थूलजीवा — direct approximate chord</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/LILAVATI_STUDY.md.html#lil-study-kshetra-47-arc-rule">kshetra 47 (arc rule)</a></td>
+<td><code>P=a(C−a); chord=4DP/(5C²/4−P)</code></td>
+</tr>
+<tr>
+<td>खात — excavation and pointed volume</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/LILAVATI_STUDY.md.html#lil-study-khata-50-51">khata 50–51</a></td>
+<td><code>V=h[wl+uv+(w+u)(l+v)]/6</code></td>
+</tr>
+<tr>
+<td>छाया — lamp shadow</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/LILAVATI_STUDY.md.html#lil-study-chaya-unnumbered-before-59">chaya unnumbered-before-59</a></td>
+<td><code>s=h d/(H−h)</code></td>
+</tr>
+<tr>
+<td>दीपौच्च — recover lamp height</td>
+<td><a href="/application/library/shared/dossiers/baseline/research/LILAVATI_STUDY.md.html#lil-study-chaya-59">chaya 59</a></td>
+<td><code>H=h+h d/s</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="ललवत-opening-arithmetic-supplement">लीलावती opening arithmetic supplement</h2>
+<p>See <a href="/application/library/shared/dossiers/baseline/research/lilavati/OPENING_LOCUS_AUDIT.md.html">loci 1–54</a> for formulas, conditions and examples, including the independent multiplication layouts, reduced common-denominator operation and successive remainder calculation. Zero-denominator expressions are separately documented as textual forms.</p>
+</article></body></html>

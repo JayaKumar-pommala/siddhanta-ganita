@@ -1,0 +1,14 @@
+{
+  "worker_id": "C14-W09",
+  "scope": "Chinmaya PM0012",
+  "online_review": "COMPLETE",
+  "historical_status": "PARTIAL",
+  "evidence": "EAP729/1/2/12: 125 TIFF images in extent; 124 in viewer link; Sanskrit Devanagari; catalogue date range 16th–20th century. Viewer link returned catalogue again; thumbnail endpoint requires JS robot verification.",
+  "remaining": "No image retrieved; contents and relevant folios unverified.",
+  "urls": [
+    "https://eap.bl.uk/archive-file/EAP729-1-2-12",
+    "https://images.eap.bl.uk/EAP729/EAP729_1_2_12/1.jp2/full/!600,300/0/default.jpg"
+  ],
+  "execution": "Sequential local work package, not independent agent",
+  "date": "2026-11-28"
+}

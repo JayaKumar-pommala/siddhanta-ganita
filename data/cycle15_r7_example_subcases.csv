@@ -1,0 +1,42 @@
+parent,subcase,case,actual,expected,source,result
+E-013-01,E-013-01-R7-01,"sum of 2,5,32,193,18,10,100",360,360,research/ARITHMETIC.md#living-opening-lil-013,PASS
+E-013-01,E-013-01-R7-02,subtract sum from 10000,9640,9640,research/ARITHMETIC.md#living-opening-lil-013,PASS
+E-118-01,E-118-01-R7-01,n=1 accumulated sum,1,1,research/SERIES.md#living-07-lil-118,PASS
+E-118-01,E-118-01-R7-02,n=1 sum of accumulated sums,1,1,research/SERIES.md#living-07-lil-118,PASS
+E-118-01,E-118-01-R7-03,n=2 accumulated sum,3,3,research/SERIES.md#living-07-lil-118,PASS
+E-118-01,E-118-01-R7-04,n=2 sum of accumulated sums,4,4,research/SERIES.md#living-07-lil-118,PASS
+E-118-01,E-118-01-R7-05,n=3 accumulated sum,6,6,research/SERIES.md#living-07-lil-118,PASS
+E-118-01,E-118-01-R7-06,n=3 sum of accumulated sums,10,10,research/SERIES.md#living-07-lil-118,PASS
+E-118-01,E-118-01-R7-07,n=4 accumulated sum,10,10,research/SERIES.md#living-07-lil-118,PASS
+E-118-01,E-118-01-R7-08,n=4 sum of accumulated sums,20,20,research/SERIES.md#living-07-lil-118,PASS
+E-118-01,E-118-01-R7-09,n=5 accumulated sum,15,15,research/SERIES.md#living-07-lil-118,PASS
+E-118-01,E-118-01-R7-10,n=5 sum of accumulated sums,35,35,research/SERIES.md#living-07-lil-118,PASS
+E-118-01,E-118-01-R7-11,n=6 accumulated sum,21,21,research/SERIES.md#living-07-lil-118,PASS
+E-118-01,E-118-01-R7-12,n=6 sum of accumulated sums,56,56,research/SERIES.md#living-07-lil-118,PASS
+E-118-01,E-118-01-R7-13,n=7 accumulated sum,28,28,research/SERIES.md#living-07-lil-118,PASS
+E-118-01,E-118-01-R7-14,n=7 sum of accumulated sums,84,84,research/SERIES.md#living-07-lil-118,PASS
+E-118-01,E-118-01-R7-15,n=8 accumulated sum,36,36,research/SERIES.md#living-07-lil-118,PASS
+E-118-01,E-118-01-R7-16,n=8 sum of accumulated sums,120,120,research/SERIES.md#living-07-lil-118,PASS
+E-118-01,E-118-01-R7-17,n=9 accumulated sum,45,45,research/SERIES.md#living-07-lil-118,PASS
+E-118-01,E-118-01-R7-18,n=9 sum of accumulated sums,165,165,research/SERIES.md#living-07-lil-118,PASS
+E-120-01,E-120-01-R7-01,n=1 square sum,1,1,research/SERIES.md#living-07-lil-120,PASS
+E-120-01,E-120-01-R7-02,n=1 cube sum,1,1,research/SERIES.md#living-07-lil-120,PASS
+E-120-01,E-120-01-R7-03,n=2 square sum,5,5,research/SERIES.md#living-07-lil-120,PASS
+E-120-01,E-120-01-R7-04,n=2 cube sum,9,9,research/SERIES.md#living-07-lil-120,PASS
+E-120-01,E-120-01-R7-05,n=3 square sum,14,14,research/SERIES.md#living-07-lil-120,PASS
+E-120-01,E-120-01-R7-06,n=3 cube sum,36,36,research/SERIES.md#living-07-lil-120,PASS
+E-120-01,E-120-01-R7-07,n=4 square sum,30,30,research/SERIES.md#living-07-lil-120,PASS
+E-120-01,E-120-01-R7-08,n=4 cube sum,100,100,research/SERIES.md#living-07-lil-120,PASS
+E-120-01,E-120-01-R7-09,n=5 square sum,55,55,research/SERIES.md#living-07-lil-120,PASS
+E-120-01,E-120-01-R7-10,n=5 cube sum,225,225,research/SERIES.md#living-07-lil-120,PASS
+E-120-01,E-120-01-R7-11,n=6 square sum,91,91,research/SERIES.md#living-07-lil-120,PASS
+E-120-01,E-120-01-R7-12,n=6 cube sum,441,441,research/SERIES.md#living-07-lil-120,PASS
+E-120-01,E-120-01-R7-13,n=7 square sum,140,140,research/SERIES.md#living-07-lil-120,PASS
+E-120-01,E-120-01-R7-14,n=7 cube sum,784,784,research/SERIES.md#living-07-lil-120,PASS
+E-120-01,E-120-01-R7-15,n=8 square sum,204,204,research/SERIES.md#living-07-lil-120,PASS
+E-120-01,E-120-01-R7-16,n=8 cube sum,1296,1296,research/SERIES.md#living-07-lil-120,PASS
+E-120-01,E-120-01-R7-17,n=9 square sum,285,285,research/SERIES.md#living-07-lil-120,PASS
+E-120-01,E-120-01-R7-18,n=9 cube sum,2025,2025,research/SERIES.md#living-07-lil-120,PASS
+E-123-01,E-123-01-R7-01,last,42,42,research/SERIES.md#living-07-lil-123,PASS
+E-123-01,E-123-01-R7-02,central pair average,49/2,49/2,research/SERIES.md#living-07-lil-123,PASS
+E-123-01,E-123-01-R7-03,total,196,196,research/SERIES.md#living-07-lil-123,PASS

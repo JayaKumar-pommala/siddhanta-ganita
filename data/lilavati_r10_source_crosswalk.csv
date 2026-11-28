@@ -1,0 +1,99 @@
+locus,proof_id,source_locators,callable,checks,conditions,limitation
+LIL-112,M01,research/COMBINATORICS.md#living-07-lil-112,sc.selection_row,62,integer n≥0; empty selection separately counted,Applications 114–116 require separate reading.
+LIL-113,M01,research/COMBINATORICS.md#living-07-lil-113,sc.selection_row,62,integer n≥0; empty selection separately counted,Applications 114–116 require separate reading.
+LIL-117,M02,research/SERIES.md#living-07-lil-117,sc.accumulated_sums,61,integer n≥0; zero is software boundary,
+LIL-119,M03,research/SERIES.md#living-07-lil-119,series.square_sum; series.cube_sum,61,integer n≥0,
+LIL-121,M04,research/SERIES.md#living-07-lil-121,lm.progression_layout; series.progression_sum,2420,positive integer count; fixed difference,
+LIL-124,M05,research/SERIES.md#living-07-lil-124,lm.progression_first,1201,n>0,
+LIL-126,M06,research/SERIES.md#living-07-lil-126,lm.progression_increment,1181,n>1,
+LIL-128,M07,research/SERIES.md#living-08-lil-128,ps.progression_count,1201,"positive a,d,S; integer n; exact root",Only positive increasing profile.
+LIL-130,M08,research/SERIES.md#living-08-lil-130,lm.geometric_power,306,integer n≥0; constant multiplier,
+LIL-132,M09,research/SERIES.md#living-08-lil-132,lm.geometric_sum,305,integer n≥0; r≠1 in stated quotient,
+LIL-135,M10,research/PLANE_GEOMETRY.md#living-08-lil-135,ps.right_side_root,401,positive perpendicular sides; known hypotenuse greater than leg,
+LIL-136,M10,research/PLANE_GEOMETRY.md#living-08-lil-136,ps.right_side_root,401,positive perpendicular sides; known hypotenuse greater than leg,
+LIL-138,M11,research/PLANE_GEOMETRY.md#living-09-lil-138,tc.square_sum_difference,400,"rational a,b; signed difference",
+LIL-141,M12,research/PLANE_GEOMETRY.md#living-09-lil-141,tc.triangle_given_leg(ratio),401,"a>0,t>1",
+LIL-142,M13,research/PLANE_GEOMETRY.md#living-09-lil-142,tc.triangle_given_leg(difference),401,"a>0,0<t<a",
+LIL-144,M14,research/PLANE_GEOMETRY.md#living-09-lil-144,tc.triangle_given_hypotenuse(first),401,"c>0,t>1",
+LIL-146,M15,research/PLANE_GEOMETRY.md#living-09-lil-146,tc.triangle_given_hypotenuse(second),400,"c>0,t>1",
+LIL-149,M16,research/PLANE_GEOMETRY.md#living-09-lil-149,tc.broken_bamboo,401,"0<b<S, straight pole level ground",
+LIL-151,M17,research/PLANE_GEOMETRY.md#living-10-lil-151,at.equal_path_meeting,401,0<h<D; equal path lengths,
+LIL-153,M18,research/PLANE_GEOMETRY.md#living-10-lil-153,at.leg_and_hypotenuse_difference,401,0<d<b; straight rigid lotus model,
+LIL-154,M18,research/PLANE_GEOMETRY.md#living-10-lil-154,at.leg_and_hypotenuse_difference,401,0<d<b; straight rigid lotus model,
+LIL-156,M19,research/PLANE_GEOMETRY.md#living-10-lil-156,at.equal_journey_rise,401,"h,b>0; equal path lengths",
+LIL-158,M20,research/PLANE_GEOMETRY.md#living-10-lil-158,at.legs_from_hypotenuse,801,"c>0, positive rational legs; relation sum or difference",Irrational legs outside callable profile.
+LIL-161,M21,research/PLANE_GEOMETRY.md#living-10-lil-161,at.crossed_cords,401,positive upright heights; level ground; positive separation if given,
+LIL-163,M22,research/PLANE_GEOMETRY.md#living-10-lil-163,at.admissible_straight_sides,3376,at least three positive lengths; nondegenerate field,"Only length obstruction, not specified shape or area."
+LIL-165,M23,research/PLANE_GEOMETRY.md#living-11-lil-165,fa.field_triangle,1696,strict triangle inequalities; signed projection,
+LIL-166,M23,research/PLANE_GEOMETRY.md#living-11-lil-166,fa.field_triangle,1696,strict triangle inequalities; signed projection,
+LIL-169,M24,research/PLANE_GEOMETRY.md#living-11-lil-169,fa.side_product_area,1696,strict side admissibility; triangle exact; 4-side rule approximate in general,Four-factor field quantity not certified exact for arbitrary quadrilateral.
+LIL-171,M25,research/PLANE_GEOMETRY.md#living-11-lil-171,fa.side_product_area (counterexample only),4,nondegenerate quadrilaterals; fixed side lengths,
+LIL-172,M26,research/PLANE_GEOMETRY.md#living-11-lil-172,fa.equal_side_diagonals,1601,0<d<2a; equal-sided simple quadrilateral,
+LIL-173,M27,research/PLANE_GEOMETRY.md#living-11-lil-173,fa.equal_height_area,401,positive parallel bases and common perpendicular,
+LIL-204,M28,research/CIRCULAR_GEOMETRY.md#living-07-lil-204,sc.minor_sagitta; lm.full_chord; lm.diameter_from_chord,2561,"D>0, 0≤J≤D; minor sagitta; inverse D needs s>0",
+LIL-210,M29,research/CIRCULAR_GEOMETRY.md#living-07-lil-210,p.approximate_chord,2001,"D,C>0; 0≤a≤C; approximate model","Verifies internal model, not exact physical chord."
+LIL-212,M30,research/CIRCULAR_GEOMETRY.md#living-07-lil-212,sc.approximate_minor_arc,2001,"D,C>0; 0≤J≤D; approximate chord inverse",No claim of exact physical arc.
+LIL-214,M31,research/SOLID_GEOMETRY.md#living-07-lil-214,sc.sampled_excavation_volume,401,nonempty positive measurement sets; sampled estimate,A product of averages need not equal average of products.
+LIL-217,M32,research/SOLID_GEOMETRY.md#living-08-lil-217,p.excavation_volume; ps.pointed_excavation,801,parallel rectangular cross-sections; dimensions linear; pointed case similar sections,"Independent polynomial validation, not an asserted Sanskrit derivation."
+LIL-220,M33,research/SOLID_GEOMETRY.md#living-08-lil-220,ps.brick_course_measure,401,positive lengths; 24 angula/hasta; volume-only model,Does not establish tiling or mortar model.
+LIL-221,M33,research/SOLID_GEOMETRY.md#living-08-lil-221,ps.brick_course_measure,401,positive lengths; 24 angula/hasta; volume-only model,Does not establish tiling or mortar model.
+LIL-223,M34,research/MEASUREMENT_SYSTEMS.md#living-12-lil-223,th.longitudinal_saw_area,401,"positive dimensions; integer cuts; equal cut paths, linear thickness",
+LIL-225,M35,research/MEASUREMENT_SYSTEMS.md#living-12-lil-225,th.transverse_saw_area,401,"positive widths/thickness, integer cuts; equal rectangular cuts",
+LIL-227,M36,research/SOLID_GEOMETRY.md#living-12-lil-227,th.grain_heap_estimate,1201,"positive C; grain k=10,11,9; open heap","Textual empirical estimate, not an exact general solid theorem."
+LIL-229,M37,research/SOLID_GEOMETRY.md#living-12-lil-229,th.grain_heap_estimate,3601,"positive C; position multiplier 2,4,4/3",Numerical layout variants remain separate.
+LIL-232,M38,research/SHADOW_MATHEMATICS.md#living-01-lil-232,sh.shadow_pair,173,d>e>0; h=12 source; nonnegative shadows; rational-root profile,Variable gnomon is derived extension.
+LIL-234,M39,research/SHADOW_MATHEMATICS.md#living-01-lil-234,p.lamp_shadow; p.lamp_height,401,"level ground; H>g>0, d>0 for inverse; same units",
+LIL-235,M39,research/SHADOW_MATHEMATICS.md#living-01-lil-235,p.lamp_shadow; p.lamp_height,401,"level ground; H>g>0, d>0 for inverse; same units",
+LIL-236,M39,research/SHADOW_MATHEMATICS.md#living-01-lil-236,p.lamp_shadow; p.lamp_height,401,"level ground; H>g>0, d>0 for inverse; same units",
+LIL-238,M40,research/SHADOW_MATHEMATICS.md#living-12-lil-238,th.lamp_ground_distance,401,"H>g>0,s>0",
+LIL-239,M41,research/SHADOW_MATHEMATICS.md#living-02-lil-239,sh.two_shadow_height,401,same ray; unequal positive shadows; tip distance > difference for higher lamp,
+LIL-248,M42,research/KUTTAKA.md#living-03-lil-248,kv.pair_cancel,12568,"positive integer a,b; common divisor divides c",
+LIL-250,M43,research/KUTTAKA.md#living-03-lil-250,kv.complement_subtraction,2015,positive coefficients; c≥0; compatible offset,
+LIL-252,M44,research/KUTTAKA.md#living-03-lil-252,kv.offset_reduction,4900,positive coefficients; integer compatible offset,
+LIL-256,M45,research/KUTTAKA.md#living-03-lil-256,kv.shift_family,3834,integer solution; positive coefficients,
+LIL-257,M46,research/KUTTAKA.md#living-03-lil-257,kv.fixed_unit,4900,"positive a,b; compatible integer offset",
+LIL-259,M47,research/KUTTAKA.md#living-04-lil-259,rr.merged_remainder_candidates,9625,positive multipliers/modulus; canonical remainders,Filtering is derived safeguard.
+LIL-261,M48,research/COMBINATORICS.md#living-04-lil-261,co.fixed_digit_count; co.fixed_digit_sum,7,nonempty distinct digits 1..9,
+LIL-264,M49,research/COMBINATORICS.md#living-04-lil-264,co.fixed_digit_count; co.fixed_digit_sum,329,nonempty digits 1..9; repeats allowed,
+LIL-266,M50,research/COMBINATORICS.md#living-04-lil-266,co.arrangement_count,42,"distinct objects, integer n,r≥0",
+LIL-268,M51,research/COMBINATORICS.md#living-04-lil-268,co.positive_digit_sum_count,47,"positive p, p≤total<p+9; digits 1..9",No extrapolation beyond source bound.
+LIL-269,M51,research/COMBINATORICS.md#living-04-lil-269,co.positive_digit_sum_count,47,"positive p, p≤total<p+9; digits 1..9",No extrapolation beyond source bound.
+LIL-012,M52,research/ARITHMETIC.md#living-09-lil-012 | research/ARITHMETIC.md#living-opening-lil-012,la.addition_layout; la.subtraction_layout,5431,nonnegative decimal integers; subtraction result nonnegative,
+LIL-014,M53,research/ARITHMETIC.md#living-opening-lil-014,la.multiply_by_places; la.multiply_by_parts; la.multiply_by_factor_split,10801,nonnegative positional integers; exact factor divisor; signed parts extension,
+LIL-015,M53,research/ARITHMETIC.md#living-opening-lil-015,la.multiply_by_places; la.multiply_by_parts; la.multiply_by_factor_split,10801,nonnegative positional integers; exact factor divisor; signed parts extension,
+LIL-016,M53,research/ARITHMETIC.md#living-opening-lil-016,la.multiply_by_places; la.multiply_by_parts; la.multiply_by_factor_split,10801,nonnegative positional integers; exact factor divisor; signed parts extension,
+LIL-018,M54,research/ARITHMETIC.md#living-opening-lil-018,la.divide_by_places,3541,"n≥0, integer d>0",
+LIL-020,M55,research/ARITHMETIC.md#living-opening-lil-020,p.square_shift; la.square_by_parts,7200,exact rational quantities,
+LIL-022,M56,research/ROOT_EXTRACTION.md#living-opening-lil-022,roots.square_root,10002,nonnegative integer magnitude,Shared AB/LIL arithmetic kernel; not a diplomatic layout.
+LIL-028,M57,research/ROOT_EXTRACTION.md#living-opening-lil-028,roots.cube_root,10002,nonnegative integer magnitude,Shared AB/LIL arithmetic kernel; individual stage locators retained.
+LIL-029,M57,research/ROOT_EXTRACTION.md#living-opening-lil-029,roots.cube_root,10002,nonnegative integer magnitude,Shared AB/LIL arithmetic kernel; individual stage locators retained.
+LIL-030,M58,research/FRACTIONS.md#living-opening-lil-030,la.common_denominator,2402,positive denominators; positive exact common divisor,
+LIL-032,M59,research/FRACTIONS.md#living-opening-lil-032,la.fraction_chain,225,finite list of rational portions,
+LIL-034,M60,research/FRACTIONS.md#living-opening-lil-034,la.self_share_chain,225,rational quantity and signed current shares,Only own-share profile; mixed notation retains separate review.
+LIL-035,M60,research/FRACTIONS.md#living-opening-lil-035,la.self_share_chain,225,rational quantity and signed current shares,Only own-share profile; mixed notation retains separate review.
+LIL-036,M60,research/FRACTIONS.md#living-opening-lil-036,la.self_share_chain,225,rational quantity and signed current shares,Only own-share profile; mixed notation retains separate review.
+LIL-037,M61,research/FRACTIONS.md#living-01-lil-037 | research/FRACTIONS.md#living-opening-lil-037,ar.fraction_add,4802,"integer numerator, positive denominators",
+LIL-039,M62,research/FRACTIONS.md#living-01-lil-039 | research/FRACTIONS.md#living-opening-lil-039,ar.fraction_multiply,2401,positive denominators,
+LIL-041,M63,research/FRACTIONS.md#living-01-lil-041 | research/FRACTIONS.md#living-opening-lil-041,ar.fraction_divide,2402,positive denominators; nonzero divisor numerator,
+LIL-043,M64,research/FRACTIONS.md#living-opening-lil-043,la.rational_power_root,451,"nonnegative rational perfect square/cube, power 2 or 3",
+LIL-048,M65,research/ALGEBRA.md#living-02-lil-048 | research/ALGEBRA.md#living-opening-lil-048,p.reverse_operations,226,each operation invertible on declared nonnegative rational root branch,Full signed/irrational inverse not claimed.
+LIL-049,M65,research/ALGEBRA.md#living-02-lil-049 | research/ALGEBRA.md#living-opening-lil-049,p.reverse_operations,226,each operation invertible on declared nonnegative rational root branch,Full signed/irrational inverse not claimed.
+LIL-051,M66,research/ALGEBRA.md#living-03-lil-051 | research/ALGEBRA.md#living-opening-lil-051,p.ishta_scale,226,homogeneous proportional mapping; nonzero trial result,
+LIL-060,M67,research/ALGEBRA.md#living-03-lil-060,sq.square_pair_first,225,"t>0, 8t²>1",
+LIL-061,M68,research/ALGEBRA.md#living-03-lil-061,sq.square_pair_second,226,rational t>0,
+LIL-063,M69,research/ALGEBRA.md#living-03-lil-063,sq.square_pair_third,226,rational t>0,
+LIL-065,M70,research/ALGEBRA.md#living-04-lil-065,rr.scaled_root_quantity,226,nonzero retained share; nonnegative rational roots,All rational branches extension; negative discriminant has no real root.
+LIL-066,M70,research/ALGEBRA.md#living-04-lil-066,rr.scaled_root_quantity,226,nonzero retained share; nonnegative rational roots,All rational branches extension; negative discriminant has no real root.
+LIL-073,M71,research/PROPORTIONAL_MATHEMATICS.md#living-04-lil-073,src.algebra.rule_of_three,226,"nonzero reference, comparable quantities",
+LIL-077,M72,research/PROPORTIONAL_MATHEMATICS.md#living-04-lil-077,p.inverse_proportion,226,positive reference and desired comparable quantities,
+LIL-078,M72,research/PROPORTIONAL_MATHEMATICS.md#living-04-lil-078,p.inverse_proportion,226,positive reference and desired comparable quantities,
+LIL-079,M73,research/PROPORTIONAL_MATHEMATICS.md#living-05-lil-079,p.compound_proportion,226,positive factor pairs; direct/inverse roles explicit,
+LIL-088,M74,research/PROPORTIONAL_MATHEMATICS.md#living-05-lil-088,pg.exchanged_quantity,225,positive prices/lots; shared monetary unit,
+LIL-090,M75,research/MIXTURE_MATHEMATICS.md#living-05-lil-090,pg.split_principal_interest,226,positive reference principal/period; nonnegative interest/time,
+LIL-092,M76,research/MIXTURE_MATHEMATICS.md#living-05-lil-092,pg.equal_interest_allocation,226,positive reference quantities and time; nonnegative total,
+LIL-094,M77,research/MIXTURE_MATHEMATICS.md#living-05-lil-094,mx.proportional_shares,226,positive contributions and nonnegative total,
+LIL-095,M77,research/MIXTURE_MATHEMATICS.md#living-06-lil-095,mx.proportional_shares,226,positive contributions and nonnegative total,
+LIL-019,M78,research/ARITHMETIC.md#living-opening-lil-019,la.square_by_places,3896,nonnegative decimal integers,
+LIL-024,M79,research/ARITHMETIC.md#living-opening-lil-024,la.cube_by_places,3896,nonnegative decimal integers,
+LIL-025,M79,research/ARITHMETIC.md#living-opening-lil-025,la.cube_by_places,3896,nonnegative decimal integers,
+LIL-026,M80,research/ARITHMETIC.md#living-opening-lil-026,la.cube_by_parts; la.cube_of_square_root,2003,rational parts; nonnegative supplied root for square profile,

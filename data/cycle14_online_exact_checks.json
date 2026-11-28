@@ -1,0 +1,14 @@
+{
+  "positive_5_digits_sum_13_enumerated": 495,
+  "binomial": 495,
+  "squares": {
+    "9": 81,
+    "14": 196,
+    "297": 88209,
+    "1005": 1010025
+  },
+  "split_297_as_transcribed": 87009,
+  "split_297_arithmetic_comparison": 88209,
+  "direct_folios_acquired": 0,
+  "catalogue_excerpt_records": 2
+}

@@ -1,0 +1,107 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>कालगणना — Time mathematics</title><link rel="stylesheet" href="/application/style.css"></head><body class="reader"><nav class="readerbar"><a href="/">← Research workbench</a><a href="/research/TIME_MATHEMATICS.md">Original Markdown</a></nav><article><h1 id="कलगणन-time-mathematics">कालगणना — Time mathematics</h1>
+<p><a href="/application/library/research/RESEARCH_INDEX.md.html">Research index</a> · <a href="/application/library/research/SANSKRIT_VERSES.md.html">Complete Sanskrit anthology</a> · <a href="/application/library/docs/FORMULAS.md.html">Formula register</a></p>
+<p><strong>Evidence policy.</strong> Original Sanskrit is primary. Pre-1500 Sanskrit commentary is supplementary when actually checked; uncertain and 1500–1600 dating is held, post-1600 is reference only. All derivations below distinguish the textual prescription from derived arithmetic and engineering. Figures are newly authored explanations, not manuscript illustrations. Modern comparisons are outside the native procedure.</p>
+<p><strong>Primary loci:</strong> <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-1-10">SS 1.10</a>, <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-1-11">SS 1.11</a>, <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-1-12">SS 1.12</a>, <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-1-13">SS 1.13</a>, <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-1-28">SS 1.28</a>, <a href="/application/library/research/SANSKRIT_VERSES.md.html#ab-1-6">AB 1.6</a>, <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-1-34">SS 1.34</a>, <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-1-35">SS 1.35</a>, <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-1-36">SS 1.36</a>, <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-1-37">SS 1.37</a>, <a href="/application/library/research/SANSKRIT_VERSES.md.html#ss-1-38">SS 1.38</a>. See each linked मूलश्लोक for the full quotation, translation, lexical notes, working अन्वय or procedural sense and source status.</p>
+<h2 id="reckoning-units">Reckoning units</h2>
+<p>SS 1.10 distinguishes the calculable काल from the time that brings worlds to an end. Its computable subdivisions follow in 1.11–13. The unit hierarchy is exact as a set of ratios:</p>
+<table>
+<thead>
+<tr>
+<th>Time measure</th>
+<th style="text-align:right">प्राण</th>
+<th>Native relation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>प्राण</td>
+<td style="text-align:right">1</td>
+<td>fundamental listed measurable unit</td>
+</tr>
+<tr>
+<td>विनाडी</td>
+<td style="text-align:right">6</td>
+<td>6 प्राण</td>
+</tr>
+<tr>
+<td>नाडी / नाडिका</td>
+<td style="text-align:right">360</td>
+<td>60 विनाडी</td>
+</tr>
+<tr>
+<td>नाक्षत्र अहोरात्र</td>
+<td style="text-align:right">21600</td>
+<td>60 नाडी</td>
+</tr>
+<tr>
+<td>30 stellar cycles</td>
+<td style="text-align:right">648000</td>
+<td>नाक्षत्र month measure</td>
+</tr>
+</tbody>
+</table>
+<p>SS 1.28 independently defines the angular scale: 60 विकला=1 कला, 60 कला=1 भाग, 30 भाग=1 राशि, 12 राशि=1 भगण. AB 1.6 explicitly states प्राणेन एति कलां भम्. Thus under uniform stellar rotation, the numerical count of प्राण corresponds to the increment in कला. A duration is not a geometric length, and an angular increment is not intrinsically a time duration. A rising sign does not necessarily traverse the horizon in 1800 प्राण: the local rising rule supplies its own duration.</p>
+<p><img alt="Native time and angular cycle" src="/assets/images/prana-kala.png"/></p>
+<h2 id="month-types-and-cycle-counts">Month types and cycle counts</h2>
+<p>SS 1.12–13 distinguish सावन (successive solar risings), नाक्षत्र, ऐन्दव (तिथि-based), सौर (संक्रान्ति-based). SS 1.34–39 supply the following internally connected count system for the received profile:</p>
+<table>
+<thead>
+<tr>
+<th>Quantity</th>
+<th style="text-align:right">Count per युग</th>
+<th>Arithmetic source relation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>भोदया</td>
+<td style="text-align:right">1582237828</td>
+<td>SS 1.34</td>
+</tr>
+<tr>
+<td>सूर्यभगण</td>
+<td style="text-align:right">4320000</td>
+<td>SS 1.29</td>
+</tr>
+<tr>
+<td>भूमिसावनवासर</td>
+<td style="text-align:right">1577917828</td>
+<td>1582237828−4320000</td>
+</tr>
+<tr>
+<td>चन्द्रभगण</td>
+<td style="text-align:right">57753336</td>
+<td>SS 1.30</td>
+</tr>
+<tr>
+<td>चान्द्रमास</td>
+<td style="text-align:right">53433336</td>
+<td>57753336−4320000</td>
+</tr>
+<tr>
+<td>रविमास</td>
+<td style="text-align:right">51840000</td>
+<td>12×4320000</td>
+</tr>
+<tr>
+<td>अधिमास</td>
+<td style="text-align:right">1593336</td>
+<td>53433336−51840000</td>
+</tr>
+<tr>
+<td>चान्द्र days</td>
+<td style="text-align:right">1603000080</td>
+<td>30×53433336</td>
+</tr>
+<tr>
+<td>तिथिक्षय</td>
+<td style="text-align:right">25082252</td>
+<td>1603000080−1577917828</td>
+</tr>
+</tbody>
+</table>
+<p>The difference rules concern complete counts. They do not assign actual leap months or missing tithi to a civil date. This requires an elapsed-day calculation, phase and ingress procedures, and the applicable calendar convention. Keep model origin explicit.</p>
+<h2 id="numerical-and-implementation-example">Numerical and implementation example</h2>
+<p>3 नाडी = 180 विनाडी = 1080 प्राण. Under the explicitly stated stellar rotation relation, this is an unwrapped increment of 1080 कला. For the specified rising-time computation of SS 9.5, 720 प्राण / 60 = 12 कालांश. The latter is a conversion of the relevant computed interval, not a claim that every ecliptic interval of 720 कला rises in 720 प्राण.</p>
+<p><a href="/src/prana.py"><code>src/prana.py</code></a> implements duration/rotation mappings. <a href="/src/units.py"><code>src/units.py</code></a> keeps normalization explicit. The cycle counts and calendar derivation above are documented, not a new absolute calendar implementation. Any second or civil-clock conversion is a separate reference boundary with a supplied day duration; the native identities do not depend on it.</p>
+</article></body></html>

@@ -1,0 +1,14 @@
+{
+  "worker_id": "C14-W12",
+  "scope": "रङ्गनाथ",
+  "online_review": "COMPLETE",
+  "historical_status": "PARTIAL",
+  "evidence": "GOML descriptive catalogue vol 24 nos.13486–87 (printed 9109–9110): 13486 breaks off in खातव्यवहार, 13487 begins क्षेत्रव्यवहार and continues to end. Opening catalogue excerpt names author.",
+  "remaining": "No mathematical passage image; reported 15th century provisional; not conflated with later मितभाषिणी author.",
+  "urls": [
+    "https://www.wisdomlib.org/history/compilation/catalogue-sanskrit-manuscripts-madras/ocr/1537598/114",
+    "https://www.wisdomlib.org/history/compilation/catalogue-sanskrit-manuscripts-madras/ocr/1537598/115"
+  ],
+  "execution": "Sequential local work package, not independent agent",
+  "date": "2026-11-28"
+}

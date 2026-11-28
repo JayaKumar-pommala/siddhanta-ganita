@@ -1,0 +1,147 @@
+{
+  "revision": 9,
+  "prior_counts": {
+    "PARTIAL": 2682,
+    "COMPLETE": 483,
+    "N/A": 15,
+    "BLOCKED": 109,
+    "PENDING": 2984
+  },
+  "counts": {
+    "PARTIAL": 2672,
+    "COMPLETE": 502,
+    "N/A": 15,
+    "BLOCKED": 109,
+    "PENDING": 2975
+  },
+  "cycle15_counts": {
+    "PARTIAL": 849,
+    "N/A": 10,
+    "PENDING": 727,
+    "COMPLETE": 146
+  },
+  "changed_records": 29,
+  "checks": {
+    "assertions": {
+      "W01": 2467,
+      "W02": 2,
+      "W03": 6,
+      "W04": 404,
+      "W05": 60
+    },
+    "offset_states": {
+      "2": 46,
+      "-4": 98,
+      "-2": 71,
+      "4": 312
+    },
+    "comparisons": 969,
+    "comparisons_pass": 969,
+    "different_solutions": 0,
+    "old_steps": 6691,
+    "new_steps": 4444,
+    "example_groups": 19,
+    "example_checks": 60,
+    "rising_exact": [
+      "163260739395/97784023",
+      "12134147269849982810505/6755529088796816503",
+      "133627571345700/69086225761"
+    ],
+    "rising_display": [
+      1669.60546709149,
+      1796.1801526357008,
+      1934.2143802728092
+    ]
+  },
+  "remaining_historical_examples": [
+    {
+      "id": "E-211-01",
+      "status": "PARTIAL",
+      "task": "Direct chord table using nine arcs"
+    },
+    {
+      "id": "Z47-1",
+      "status": "PARTIAL",
+      "task": "Ten divided by zero: source symbol 10/0, not ordinary arithmetic"
+    },
+    {
+      "id": "Z47-2",
+      "status": "PARTIAL",
+      "task": "Special zero-multiplier sequence: recorded result 14; full symbolic scope pending"
+    },
+    {
+      "id": "F-175-MS229-24",
+      "status": "PARTIAL",
+      "task": "Leaf 24 trapezium and three constituent figures"
+    }
+  ],
+  "regression_tests": 195,
+  "documentation_checks": 45,
+  "cumulative_formula_entries_with_arithmetic_coverage": 226,
+  "historical_gate_promotions": 0,
+  "workers": [
+    {
+      "worker": "C15-P4-W01",
+      "scope": "Small-offset completion",
+      "execution": "COMPLETE",
+      "checks": 2467,
+      "research_scope": "PARTIAL",
+      "evidence": "data/cycle15_r9_chakravala_comparison.csv",
+      "limitation": "Derived schedule, not complete historical proof"
+    },
+    {
+      "worker": "C15-P4-W02",
+      "scope": "Instrument construction",
+      "execution": "COMPLETE",
+      "checks": 2,
+      "research_scope": "PARTIAL",
+      "evidence": "src/instrument_plan.py",
+      "limitation": "Checklist only; physical geometry open"
+    },
+    {
+      "worker": "C15-P4-W03",
+      "scope": "Reference rising",
+      "execution": "COMPLETE",
+      "checks": 6,
+      "research_scope": "PARTIAL",
+      "evidence": "data/cycle15_r9_checks.json",
+      "limitation": "Rounded received profile retained"
+    },
+    {
+      "worker": "C15-P4-W04",
+      "scope": "Retained zero",
+      "execution": "COMPLETE",
+      "checks": 404,
+      "research_scope": "PARTIAL",
+      "evidence": "src/zero_retained.py",
+      "limitation": "Bounded trace, no ordinary zero division"
+    },
+    {
+      "worker": "C15-P4-W05",
+      "scope": "Original example groups",
+      "execution": "COMPLETE",
+      "checks": 60,
+      "research_scope": "PARTIAL",
+      "evidence": "data/cycle15_r9_examples.csv",
+      "limitation": "19 groups; remaining special cases open"
+    },
+    {
+      "worker": "C15-P4-W06",
+      "scope": "Formula conditions and consolidation",
+      "execution": "COMPLETE",
+      "checks": 0,
+      "research_scope": "PARTIAL",
+      "evidence": "data/cycle15_r9_condition_review.csv",
+      "limitation": "Five targeted entries; not full 233-entry historical audit"
+    },
+    {
+      "worker": "C15-P4-W07",
+      "scope": "Paramesvara variant review",
+      "execution": "COMPLETE",
+      "checks": 0,
+      "research_scope": "PARTIAL",
+      "evidence": "research/collation/PCL_CYCLE_10.md",
+      "limitation": "Existing evidence reviewed; no new direct manuscript"
+    }
+  ]
+}

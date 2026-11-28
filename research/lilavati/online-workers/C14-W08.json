@@ -1,0 +1,13 @@
+{
+  "worker_id": "C14-W08",
+  "scope": "Nepal A 424/23",
+  "online_review": "COMPLETE",
+  "historical_status": "PARTIAL",
+  "evidence": "Fol.5r1–v1: वर्ग inputs 9,14,297,1005; transcription tokens 81|196|88209|100|10025 and 290|300 retained; 70r–v: 495; extra post-colophon folio has shadow inputs 12,16,3. Retake A 1067/22 same manuscript. Detailed 66 leaves vs infobox 59.",
+  "remaining": "No folio images. Numerical discrepancies may be manuscript or catalogue transcription errors; lineage unverified.",
+  "urls": [
+    "https://indology.info/NGMCP-Descriptive-Catalogue/A%20424-23%20L%C4%ABl%C4%81vat%C4%AB.html"
+  ],
+  "execution": "Sequential local work package, not independent agent",
+  "date": "2026-11-28"
+}
